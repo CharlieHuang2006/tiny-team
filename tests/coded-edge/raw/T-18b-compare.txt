@@ -1,0 +1,20 @@
+sc  enc          policy   | T-17 dec/fa/ok | T-18b dec/fa/ok | diff
+F2  parity       strict   |  0/0/ 0 |  0/0/ 0 | +0
+F2  parity       accept_k | 10/0/10 | 10/0/10 | +0
+F2  vandermonde  strict   |  0/0/ 0 |  0/0/ 0 | +0
+F2  vandermonde  accept_k | 10/0/10 | 10/0/10 | +0
+F3  parity       strict   |  0/0/ 0 |  0/0/ 0 | +0
+F3  parity       accept_k | 10/0/10 | 10/0/10 | +0
+F3  vandermonde  strict   | 10/0/10 | 10/0/10 | +0
+F3  vandermonde  accept_k | 10/0/10 | 10/0/10 | +0
+F4  parity       strict   |  0/0/ 0 |  0/0/ 0 | +0
+F4  parity       accept_k | 10/0/10 | 10/0/10 | +0
+F4  vandermonde  strict   | 10/0/10 | 10/0/10 | +0
+F4  vandermonde  accept_k | 10/0/10 | 10/0/10 | +0
+F5  parity       strict   |  0/0/ 0 |  0/0/ 0 | +0
+F5  parity       accept_k | 10/0/10 | 10/0/10 | +0
+F5  vandermonde  strict   | 10/0/10 | 10/0/10 | +0
+F5  vandermonde  accept_k | 10/0/10 | 10/0/10 | +0
+
+child A: boot_markers=0 after_start=[] file=raw/T-18b-child-A.log
+child B: boot_markers=0 after_start=[] file=raw/T-18b-child-B.log

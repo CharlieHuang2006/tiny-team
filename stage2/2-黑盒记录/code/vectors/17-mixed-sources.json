@@ -1,0 +1,20 @@
+{
+ "name": "17-mixed-sources",
+ "note": "heartbeat / minitask / minireply keep their source byte",
+ "events": [
+  {
+   "at": 4000,
+   "frame": "BB1|18|1700000000000|0|0|0|1|aGI=\n"
+  },
+  {
+   "at": 4010,
+   "frame": "BB1|19|1700000000000|1|0|0|1|dGFzaw==\n"
+  },
+  {
+   "at": 4020,
+   "frame": "BB1|20|1700000000000|2|0|0|1|cmVwbHk=\n"
+  }
+ ],
+ "records": 3,
+ "sha256": "468c72a41f274d4166b3f641120b7be4ea307112049aa94830616025d1b92610"
+}

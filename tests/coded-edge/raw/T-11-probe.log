@@ -1,0 +1,63 @@
+# T-10 probe tag=after port=/dev/cu.usbserial-COORD baud=115200 runs=30 interval=3.0 burst=0 gap=0.3 base_id=6000 seed=20261201 reset=False settle=22
+>>> run=0 id=6000 237B t=0.000
+    no reply within 6 s - unknown, not 0 s
+>>> run=1 id=6001 237B t=0.000
+    no reply within 6 s - unknown, not 0 s
+>>> run=2 id=6002 237B t=0.000
+    no reply within 6 s - unknown, not 0 s
+>>> run=3 id=6003 237B t=0.000
+    no reply within 6 s - unknown, not 0 s
+>>> run=4 id=6004 237B t=0.000
+    no reply within 6 s - unknown, not 0 s
+>>> run=5 id=6005 237B t=0.000
+    no reply within 6 s - unknown, not 0 s
+>>> run=6 id=6006 237B t=0.000
+    no reply within 6 s - unknown, not 0 s
+>>> run=7 id=6007 237B t=0.000
+    no reply within 6 s - unknown, not 0 s
+>>> run=8 id=6008 237B t=0.000
+    no reply within 6 s - unknown, not 0 s
+>>> run=9 id=6009 237B t=0.000
+    no reply within 6 s - unknown, not 0 s
+>>> run=10 id=6010 237B t=0.000
+    no reply within 6 s - unknown, not 0 s
+>>> run=11 id=6011 237B t=0.000
+    no reply within 6 s - unknown, not 0 s
+>>> run=12 id=6012 237B t=0.000
+    no reply within 6 s - unknown, not 0 s
+>>> run=13 id=6013 237B t=0.000
+    no reply within 6 s - unknown, not 0 s
+>>> run=14 id=6014 237B t=0.000
+    no reply within 6 s - unknown, not 0 s
+>>> run=15 id=6015 237B t=0.000
+    no reply within 6 s - unknown, not 0 s
+>>> run=16 id=6016 237B t=0.000
+    no reply within 6 s - unknown, not 0 s
+>>> run=17 id=6017 237B t=0.000
+    no reply within 6 s - unknown, not 0 s
+>>> run=18 id=6018 237B t=0.000
+    no reply within 6 s - unknown, not 0 s
+>>> run=19 id=6019 237B t=0.000
+    no reply within 6 s - unknown, not 0 s
+>>> run=20 id=6020 237B t=0.000
+    no reply within 6 s - unknown, not 0 s
+>>> run=21 id=6021 237B t=0.000
+    no reply within 6 s - unknown, not 0 s
+>>> run=22 id=6022 237B t=0.000
+    no reply within 6 s - unknown, not 0 s
+>>> run=23 id=6023 237B t=0.000
+    no reply within 6 s - unknown, not 0 s
+>>> run=24 id=6024 237B t=0.000
+    no reply within 6 s - unknown, not 0 s
+>>> run=25 id=6025 237B t=0.000
+    no reply within 6 s - unknown, not 0 s
+>>> run=26 id=6026 237B t=0.000
+    no reply within 6 s - unknown, not 0 s
+>>> run=27 id=6027 237B t=0.000
+    no reply within 6 s - unknown, not 0 s
+>>> run=28 id=6028 237B t=0.000
+    no reply within 6 s - unknown, not 0 s
+>>> run=29 id=6029 237B t=0.000
+    no reply within 6 s - unknown, not 0 s
+
+# single: replies 0/30, value+crc ok 0/30, median n/a s, max n/a s

@@ -1,0 +1,33 @@
+# S2-09 L01 变异：把"只认字面量"的检查改坏（Mac 侧 literal_payload_reasons 直接 return []）
+
+## 变异后（期望：对应测试变红）
+Traceback (most recent call last):
+  File "~/.cline/data/workspaces/chat/learning-loop/mini-team/Project Stage 2/3-可调试任务/code/tests/test_check.py", line 167, in test_every_injection_shape_is_refused
+    self.assertTrue(task_check.literal_payload_reasons(text),
+AssertionError: [] is not true : (([i for i in [1]],), 1)
+
+======================================================================
+FAIL: test_every_injection_shape_is_refused (test_check.PayloadLiteral) (payload='(([-x],), 1)')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "~/.cline/data/workspaces/chat/learning-loop/mini-team/Project Stage 2/3-可调试任务/code/tests/test_check.py", line 167, in test_every_injection_shape_is_refused
+    self.assertTrue(task_check.literal_payload_reasons(text),
+AssertionError: [] is not true : (([-x],), 1)
+
+======================================================================
+FAIL: test_out_of_range_int_is_refused (test_check.PayloadLiteral)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "~/.cline/data/workspaces/chat/learning-loop/mini-team/Project Stage 2/3-可调试任务/code/tests/test_check.py", line 171, in test_out_of_range_int_is_refused
+    self.assertTrue(task_check.literal_payload_reasons(
+AssertionError: [] is not true
+
+----------------------------------------------------------------------
+Ran 82 tests in 4.785s
+
+FAILED (failures=13, errors=1)
+
+## 还原后
+Ran 82 tests in 4.182s
+
+OK

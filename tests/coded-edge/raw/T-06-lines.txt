@@ -1,0 +1,23 @@
+{"t":"cc","i":100,"o":"mv","r":0,"w":4,"n":1,"M":"bbe9e2a2c7bb186c","v":"fcf4"}
+{"t":"cc","i":101,"o":"mv","r":1,"w":1,"n":6,"M":"64d463e95c22eee38c65dd2b","v":"b2600e8e3b9bbe845bd01888"}
+{"t":"cc","i":102,"o":"mv","r":2,"w":4,"n":2,"M":"7b8144ab5c39b78d99bad5a90bcc8713","v":"1f953a08"}
+{"t":"cc","i":103,"o":"mv","r":3,"w":4,"n":3,"M":"4f7ea0d0da54f86e38e6b3c439c38c528186449ad9cff78e","v":"efb778e8ca6c"}
+{"t":"cc","i":104,"o":"mv","r":4,"w":3,"n":2,"M":"0fd5d73730a03abb15c0e164","v":"121f1601"}
+{"t":"cc","i":200,"o":"crc","r":0,"v":""}
+{"t":"cc","i":201,"o":"crc","r":1,"v":"30"}
+{"t":"cc","i":202,"o":"crc","r":2,"v":"b93a03c903"}
+{"t":"cc","i":203,"o":"crc","r":3,"v":"97cebda5541670346a6fc1d5"}
+{"t":"cc","i":204,"o":"crc","r":4,"v":"ccf718bda518cddcea1e12dcf05e1fcdfd1d9b86"}
+{"t":"cc","i":301,"o":"fft","r":0,"v":"00"}
+{"t":"cc","i":302,"o":"mv","r":0,"w":2,"n":2,"M":"00010002","v":"00010002"}
+{"t":"cc","i":303,"r":0,"v":"00"}
+{"t":"cc","i":401,"o":"mv","r":0,"w":1,"n":1,"M":"0002","v":"0003","f":1}
+{"t":"cc","i":402,"o":"mv","r":0,"w":1,"n":1,"M":"0002","v":"0003","f":2}
+{"t":"cc","i":403,"o":"mv","r":0,"w":1,"n":1,"M":"0002","v":"0003","f":0}
+@3 {"t":"cc","i":404,"o":"crc","r":0,"v":"00112233","d":1}
+@4.5 {"t":"cc","i":405,"o":"crc","r":0,"v":"00112233","y":1500}
+{"kind":"task","task_type":"team_ping","from":"deepseek","to":"coordinator"}
+{"kind":"task","task_type":"edge_compute","from":"deepseek","to":"coordinator","op":"poisson_cdf","n":3,"m":2.5}
+{"t":"cc","i":610,"o":"mv","r":0,"w":4,"n":1,"M":"bbe9e2a2c7bb186c","v":"fcf4","pad":"xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"}
+{"t":"cc","i":611,"o":"mv","r":0,"w":4,"n":1,"M":"bbe9e2a2c7bb186c","v":"fcf4","pad":"xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"}
+@2 {"kind":"task","task_type":"team_ping","pad":"xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx","from":"deepseek","to":"coordinator"}

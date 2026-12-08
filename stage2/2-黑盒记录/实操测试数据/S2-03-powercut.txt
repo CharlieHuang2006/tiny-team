@@ -1,0 +1,11 @@
+# S2-03 power-cut test, 2026-11-29 03:52
+# lines sent: 40, cuts: 5
+# cut 1 after line 2 (msg 1891835684): 8.45 s, post-reset fragment seen=True, rom rst: seen=True
+# cut 2 after line 8 (msg 1891835690): 8.57 s, post-reset fragment seen=True, rom rst: seen=True
+# cut 3 after line 14 (msg 1891835696): 9.41 s, post-reset fragment seen=True, rom rst: seen=True
+# cut 4 after line 20 (msg 1891835702): 9.38 s, post-reset fragment seen=True, rom rst: seen=True
+# cut 5 after line 26 (msg 1891835708): 9.32 s, post-reset fragment seen=True, rom rst: seen=True
+# chain: records=45 ok=True head=10affea687b833e2 tail=None
+# boot records: 5
+# acknowledged: 40 / 40  (unacked after retries: 0)
+# line records: 40  sent: 40  missing: 0  duplicated: 0

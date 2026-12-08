@@ -1,0 +1,131 @@
+round 1 id 539954 written
+round 1 id 539955 written
+round 1 id 539956 written
+round 1 id 539957 written
+round 1 id 539958 written
+round 1 id 539959 written
+round 1 id 539960 written
+round 1 id 539961 written
+round 1 id 539962 written
+round 1 id 539963 written
+round 1 id 539964 written
+round 1 id 539965 written
+round 1 id 539966 written
+round 1 id 539967 written
+round 1 id 539968 written
+round 2 id 539954 conflict
+round 2 id 539955 conflict
+round 2 id 539956 conflict
+round 2 id 539957 conflict
+round 2 id 539958 conflict
+round 2 id 539959 conflict
+round 2 id 539960 conflict
+round 2 id 539961 conflict
+round 2 id 539962 conflict
+round 2 id 539963 conflict
+round 2 id 539964 conflict
+round 2 id 539965 conflict
+round 2 id 539966 conflict
+round 2 id 539967 conflict
+round 2 id 539968 conflict
+{
+ "card": [
+  {
+   "payload": "s211-conflict|1|539954",
+   "seq": 11321,
+   "src": "heartbeat"
+  },
+  {
+   "payload": "s211-conflict|1|539955",
+   "seq": 11322,
+   "src": "heartbeat"
+  },
+  {
+   "payload": "s211-conflict|1|539956",
+   "seq": 11323,
+   "src": "heartbeat"
+  },
+  {
+   "payload": "s211-conflict|1|539957",
+   "seq": 11324,
+   "src": "heartbeat"
+  },
+  {
+   "payload": "s211-conflict|1|539958",
+   "seq": 11325,
+   "src": "heartbeat"
+  },
+  {
+   "payload": "s211-conflict|1|539959",
+   "seq": 11326,
+   "src": "heartbeat"
+  },
+  {
+   "payload": "s211-conflict|1|539960",
+   "seq": 11327,
+   "src": "heartbeat"
+  },
+  {
+   "payload": "s211-conflict|1|539961",
+   "seq": 11328,
+   "src": "heartbeat"
+  },
+  {
+   "payload": "s211-conflict|1|539962",
+   "seq": 11329,
+   "src": "heartbeat"
+  },
+  {
+   "payload": "s211-conflict|1|539963",
+   "seq": 11330,
+   "src": "heartbeat"
+  },
+  {
+   "payload": "s211-conflict|1|539964",
+   "seq": 11331,
+   "src": "heartbeat"
+  },
+  {
+   "payload": "s211-conflict|1|539965",
+   "seq": 11332,
+   "src": "heartbeat"
+  },
+  {
+   "payload": "s211-conflict|1|539966",
+   "seq": 11333,
+   "src": "heartbeat"
+  },
+  {
+   "payload": "s211-conflict|1|539967",
+   "seq": 11334,
+   "src": "heartbeat"
+  },
+  {
+   "payload": "s211-conflict|1|539968",
+   "seq": 11335,
+   "src": "heartbeat"
+  }
+ ],
+ "conflicts": 15,
+ "fetch": "records 15, missing 0, requests 1, fragments 30, first pass 0 holes, repaired 0",
+ "heartbeat_records": 15,
+ "id0": 539954,
+ "lost": 0,
+ "receipts": 15,
+ "receipts_equal_records": true,
+ "records_in_window": 15,
+ "round1": {
+  "conflict": 0,
+  "lost": 0,
+  "written": 15
+ },
+ "round2": {
+  "conflict": 15,
+  "lost": 0,
+  "written": 0
+ },
+ "seq_window": [
+  11321,
+  11336
+ ]
+}

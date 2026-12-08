@@ -1,0 +1,101 @@
+请将 JSON 填充成以下 JSON 对象：
+
+```json
+{
+  "task_id": 123,
+  "entry": "count_leaves",
+  "src": "def count_leaves(s):\n    total = 0\n    for x in s:\n        if isinstance(x, list):\n            total += len(x)\n        else:\n            total += x\n    return total\n",
+  "cases": [
+    {"case_id": 0, "args": [[]], "expect": 0},
+    {"case_id": 1, "args": [[1, 2]], "expect": 2},
+    {"case_id": 2, "args": [[2, 4]], "expect": 6},
+    {"case_id": 3, "args": [[-2, 3, 6]], "expect": 4},
+    {"case_id": 4, "args": ["AaA", "A"], "expect": 2}
+  ]
+}
+```
+
+```json
+{
+  "task_id": 124,
+  "entry": "count_leaves",
+  "src": "def count_leaves(s):\n    total = 0\n    for x in s:\n        if isinstance(x, list):\n            total += len(x)\n        else:\n            total += x\n    return total\n",
+  "cases": [
+    {"case_id": 0, "args": [[]], "expect": 0},
+    {"case_id": 1, "args": [[1, 2]], "expect": 2},
+    {"case_id": 2, "args": [[2, 4]], "expect": 6},
+    {"case_id": 3, "args": [[-2, 3, 6]], "expect": 4},
+    {"case_id": 4, "args": ["AaA", "A"], "expect": 2}
+  ]
+}
+```
+
+```json
+{
+  "task_id": 125,
+  "entry": "count_leaves",
+  "src": "def count_leaves(s):\n    total = 0\n    for x in s:\n        if isinstance(x, list):\n            total += len(x)\n        else:\n            total += x\n    return total\n",
+  "cases": [
+    {"case_id": 0, "args": [[]], "expect": 0},
+    {"case_id": 1, "args": [[1, 2]], "expect": 2},
+    {"case_id": 2, "args": [[2, 4]], "expect": 6},
+    {"case_id": 3, "args": [[-2, 3, 6]], "expect": 4},
+    {"case_id": 4, "args": ["AaA", "A"], "expect": 2}
+  ]
+}
+```
+
+### 解释
+
+### 1. 函数实现
+```python
+def count_leaves(s):
+    total = 0
+    for x in s:
+        if isinstance(x, list):
+            total += len(x)
+        else:
+            total += x
+    return total
+```
+
+### 2. 用例
+```json
+{
+  "entry": "count_leaves",
+  "visible_cases": [
+    {
+      "case_id": 0,
+      "args": [
+        []
+      ],
+      "expect": 0
+    },
+    {
+      "case_id": 1,
+      "args": [
+        [
+          1,
+          2
+        ]
+      ],
+      "expect": 2
+    }
+  ]
+}
+```
+
+### 3. 指令
+```sh
+cd "mini-team/Project Stage 2/3-可调试任务/code"
+python3 task_model.py /path/to/your_task.json
+```
+
+### 4. 两个正例
+1. **整数**：`f` 整个挪到 `_helper` 前面（函数体里的调用不用改），同一份 JSON 就过：`OK 1 cases`
+2. **字符串**：`f` 整个挪到 `_helper` 前面（函数体里的调用不用改），同一份 JSON 就过：`OK 1 cases`
+
+### 5. 反例
+1. **偷用 import**：`return os` → `REJECT src line 1: 'import' is banned (no import, no IO, no introspection, no class)`
+2. **用 `/` 做除法**：`return 1.5` → `REJECT src line 2: '/' is float division; use '//' for ints`
+3. **偷用 open（文件和内省同罪

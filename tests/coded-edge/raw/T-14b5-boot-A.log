@@ -1,0 +1,1369 @@
+# boot capture port=/dev/cu.usbmodem-A seconds=40 mac=02:00:00:00:00:02 (no bytes sent)
+  0.544 ESP-ROM:esp32s3-20210327
+  0.544 Build:Mar 27 2021
+  0.544 rst:0x1 (POWERON),boot:0xa (SPI_FAST_FLASH_BOOT)
+  0.544 SPIWP:0xee
+  0.544 mode:DIO, clock div:1
+  0.544 load:0x3fce2810,len:0x18�:0xce8
+  0.544 load:0x403cb700,len:0x2eb8
+  0.544 entry 0x403c8918
+  0.544 [0;32mI (27) boot: ESP-IDF v5.3.6-23-gc54ee794c20 2nd stage bootloader[0m
+  0.544 [0;32mI (27) boot: compile time Nov 27 2026 09:19:12[0m
+  0.544 [0;32mI (27) boot: Multicore bootloader[0m
+  0.544 [0;32mI (31) boot: chip revision: v0.2[0m
+  0.544 [0;32mI (35) boot: efuse block revision: v1.3[0m
+  0.544 [0;32mI (40) boot.esp32s3: Boot SPI Speed : 80MHz[0m
+  0.544 [0;32mI (44) boot.esp32s3: SPI Mode       : DIO[0m
+  0.544 [0;32mI (49) boot.esp32s3: SPI Flash Size : 8MB[0m
+  0.544 [0;32mI (54) boot: Enabling RNG early entropy source...[0m
+  0.544 [0;32mI (59) boot: Partition Table:[0m
+  0.544 [0;32mI (63) boot: ## Label            Usage          Type ST Offset   Length[0m
+  0.544 [0;32mI (70) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+  0.544 [0;32mI (78) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+  0.544 [0;32mI (85) boot:  2 factory          factory app      00 00 00010000 00100000[0m
+  0.545 [0;32mI (93) boot: End of partition table[0m
+  0.545 [0;32mI (97) esp_image: segment 0: paddr=00010020 vaddr=3c0c0020 size=26488h (156808) map[0m
+  0.545 [0;32mI (134) esp_image: segment 1: paddr=000364b0 vaddr=3fc9cf00 size=057c8h ( 22472) load[0m
+  0.545 [0;32mI (139) esp_image: segment 2: paddr=0003bc80 vaddr=40374000 size=04398h ( 17304) load[0m
+  0.545 [0;32mI (144) esp_image: segment 3: paddr=00040020 vaddr=42000020 size=b343ch (734268) map[0m
+  0.545 [0;32mI (282) esp_image: segment 4: paddr=000f3464 vaddr=40378398 size=14a60h ( 84576) load[0m
+  0.545 [0;32mI (311) boot: Loaded app from partition at offset 0x10000[0m
+  0.545 [0;32mI (311) boot: Disabling RNG early entropy source...[0m
+  0.545 [0;32mI (324) octal_psram: vendor id    : 0x0d (AP)[0m
+  0.545 [0;32mI (324) octal_psram: dev id       : 0x02 (generation 3)[0m
+  0.545 [0;32mI (324) octal_psram: density      : 0x03 (64 Mbit)[0m
+  0.545 [0;32mI (329) octal_psram: good-die     : 0x01 (Pass)[0m
+  0.545 [0;32mI (334) octal_psram: Latency      : 0x01 (Fixed)[0m
+  0.545 [0;32mI (339) octal_psram: VCC          : 0x01 (3V)[0m
+  0.545 [0;32mI (344) octal_psram: SRF          : 0x01 (Fast Refresh)[0m
+  0.545 [0;32mI (350) octal_psram: BurstType    : 0x01 (Hybrid Wrap)[0m
+  0.545 [0;32mI (356) octal_psram: BurstLen     : 0x01 (32 Byte)[0m
+  0.545 [0;32mI (361) octal_psram: Readlatency  : 0x02 (10 cycles@Fixed)[0m
+  0.545 [0;32mI (368) octal_psram: DriveStrength: 0x00 (1/1)[0m
+  0.545 [0;32mI (373) MSPI Timing: PSRAM timing tuning index: 5[0m
+  0.545 [0;32mI (378) esp_psram: Found 8MB PSRAM device[0m
+  0.545 [0;32mI (383) esp_psram: Speed: 80MHz[0m
+  0.545 [0;32mI (387) cpu_start: Multicore app[0m
+  1.077 [0;32mI (843) esp_psram: SPI SRAM memory test OK[0m
+  1.077 [0;32mI (852) cpu_start: Pro cpu start user code[0m
+  1.077 [0;32mI (852) cpu_start: cpu freq: 240000000 Hz[0m
+  1.077 [0;32mI (852) app_init: Application information:[0m
+  1.077 [0;32mI (855) app_init: Project name:     chaos_bench[0m
+  1.077 [0;32mI (860) app_init: App version:      dcf00ba[0m
+  1.077 [0;32mI (865) app_init: Compile time:     Nov 28 2026 06:39:01[0m
+  1.077 [0;32mI (871) app_init: ELF file SHA256:  eb9fbef11...[0m
+  1.077 [0;32mI (876) app_init: ESP-IDF:          v5.3.6-23-gc54ee794c20[0m
+  1.077 [0;32mI (882) efuse_init: Min chip rev:     v0.0[0m
+  1.077 [0;32mI (887) efuse_init: Max chip rev:     v0.99 [0m
+  1.077 [0;32mI (892) efuse_init: Chip rev:         v0.2[0m
+  1.077 [0;32mI (897) heap_init: Initializing. RAM available for dynamic allocation:[0m
+  1.077 [0;32mI (904) heap_init: At 3FCB18C0 len 00037E50 (223 KiB): RAM[0m
+  1.077 [0;32mI (910) heap_init: At 3FCE9710 len 00005724 (21 KiB): RAM[0m
+  1.077 [0;32mI (916) heap_init: At 3FCF0000 len 00008000 (32 KiB): DRAM[0m
+  1.077 [0;32mI (922) heap_init: At 600FE000 len 00001FE8 (7 KiB): RTCRAM[0m
+  1.077 [0;32mI (929) esp_psram: Adding pool of 8192K of PSRAM memory to heap allocator[0m
+  1.077 [0;32mI (937) spi_flash: detected chip: generic[0m
+  1.077 [0;32mI (941) spi_flash: flash io: dio[0m
+  1.077 [0;32mI (945) sleep: Configure to isolate all GPIO pins in sleep state[0m
+  1.077 [0;32mI (952) sleep: Enable automatic switching of GPIO sleep configuration[0m
+  1.077 [0;32mI (959) main_task: Started on CPU0[0m
+  1.077 [0;32mI (963) esp_psram: Reserving pool of 32K of internal memory for DMA/internal allocations[0m
+  1.077 [0;32mI (972) main_task: Calling app_main()[0m
+  5.257 [0;32mI (4976) run: ===== chaos-run  unit A =====[0m
+  5.257 [0;32mI (4976) run: ESP32-S3  2 core(s)  240 MHz[0m
+  5.257 [0;32mI (4976) run: MAC 02:00:00:00:00:02[0m
+  5.257 [0;33mW (4999) run: --- record from the last power cycle: complete runs 2930, boots 196, stopped at phase 1/4 ---[0m
+  5.257 [0;33mW (5000) run:   ph0  g=0.05 T=1   diam  0.2667 drift  0.2846 err 0.3892 errf 0.3892 CLAMPED[0m
+  5.257 [0;33mW (5008) run:        x[ -8.60   0.50] y[ -8.60   0.50] z[ 25.00  27.00]  h 0.0534/1.0869[0m
+  5.257 [0;33mW (5017) run: --- resuming run 2931 at phase 1, phases 0..0 are in the record ---[0m
+  5.257 [0;32mI (5025) gpio: GPIO[17]| InputEn: 1| OutputEn: 1| OpenDrain: 1| Pullup: 1| Pulldown: 0| Intr:0 [0m
+  5.257 [0;32mI (5034) gpio: GPIO[18]| InputEn: 1| OutputEn: 1| OpenDrain: 1| Pullup: 1| Pulldown: 0| Intr:0 [0m
+  5.257 [0;32mI (5247) oled: 400000 Hz: 24/24 transfers ok[0m
+  5.257 [0;32mI (5272) oled: ssd1306 at 0x3c  scl=18 sda=17  400000 Hz[0m
+  5.806 [0;32mI (5417) run: couple link up: uart1 tx=8 rx=9 2000000 baud g=2.00 every 16 sym[0m
+  5.806 [0;32mI (5418) run: engine L on core 0, engine R on core 1, block 131072[0m
+  5.806 [0;32mI (5423) pp: pp rom version: e7ae62f[0m
+  5.806 [0;32mI (5426) net80211: net80211 rom version: e7ae62f[0m
+  5.806 I (5432) wifi:wifi driver task: 3fcc5d14, prio:23, stack:6656, core=0
+  5.806 I (5447) wifi:wifi firmware version: d7c8292
+  5.806 I (5447) wifi:wifi certification version: v7.0
+  5.806 I (5447) wifi:config NVS flash: enabled
+  5.806 I (5449) wifi:config nano formating: disabled
+  5.806 I (5453) wifi:Init data frame dynamic rx buffer num: 32
+  5.806 I (5458) wifi:Init static rx mgmt buffer num: 5
+  5.806 I (5462) wifi:Init management short buffer num: 32
+  5.806 I (5467) wifi:Init dynamic tx buffer num: 32
+  5.806 I (5471) wifi:Init static tx FG buffer num: 2
+  5.806 I (5475) wifi:Init static rx buffer size: 1600
+  5.806 I (5479) wifi:Init static rx buffer num: 10
+  5.806 I (5483) wifi:Init dynamic rx buffer num: 32
+  5.806 [0;32mI (5487) wifi_init: rx ba win: 6[0m
+  5.806 [0;32mI (5491) wifi_init: accept mbox: 6[0m
+  5.806 [0;32mI (5495) wifi_init: tcpip mbox: 32[0m
+  5.806 [0;32mI (5499) wifi_init: udp mbox: 6[0m
+  5.806 [0;32mI (5503) wifi_init: tcp mbox: 6[0m
+  5.806 [0;32mI (5506) wifi_init: tcp tx win: 5760[0m
+  5.806 [0;32mI (5511) wifi_init: tcp rx win: 5760[0m
+  5.806 [0;32mI (5515) wifi_init: tcp mss: 1440[0m
+  5.806 [0;32mI (5519) wifi_init: WiFi IRAM OP enabled[0m
+  5.806 [0;32mI (5523) wifi_init: WiFi RX IRAM OP enabled[0m
+  5.806 I (5528) wifi:Set ps type: 0, coexist: 0
+  5.806 
+  5.806 [0;32mI (5533) phy_init: phy_version 712,87e8c20e,Apr 13 2026,18:51:10[0m
+  5.806 I (5590) wifi:mode : sta (02:00:00:00:00:02) + softAP (02:00:00:00:00:07)
+  5.806 I (5591) wifi:enable tsf
+  5.806 I (5594) wifi:Total power save buffer number: 16
+  5.806 I (5595) wifi:Init max length of beacon: 752/752
+  5.806 I (5597) wifi:Init max length of beacon: 752/752
+  5.806 I (5605) mesh: <nvs>read layer:0, err:0x1102
+  5.806 I (5606) mesh: <nvs>read assoc:0, err:0x1102
+  5.806 I (5610) wifi:Set ps type: 0, coexist: 0
+  5.806 
+  5.806 I (5620) wifi:Total power save buffer number: 16
+  5.806 [0;32mI (5680) mesh: esp_mesh_set_config 返回: ESP_OK (0x0)[0m
+  5.806 I (5686) wifi:mode : sta (02:00:00:00:00:02)
+  5.806 I (5688) mesh: <MESH_NWK_LOOK_FOR_NETWORK>need_scan:0x1, need_scan_router:0x0, look_for_nwk_count:1
+  5.806 [0;32mI (5690) mesh: mesh started[0m
+  5.806 [0;32mI (5692) mesh: esp_mesh_start 返回: ESP_OK (0x0)[0m
+  5.806 I (5692) mesh: [IO]disable self-organizing<stop reconnect>
+  5.806 [0;33mW (5702) mesh: T-14b self_organized=0[0m
+  5.806 [0;32mI (5707) mesh: T-14b scan_start -> ESP_OK[0m
+  5.806 I (5712) mesh: <WIFI_EVENT_SCAN_DONE>status:fail, num:0, id:129
+  5.806 [0;32mI (5717) mesh: ESP-MESH 启动，角色=child(S3)，mesh_id=TMNTEA，assoc_expire=10 s，fix_root=1[0m
+  5.806 [0;32mI (5727) run: mesh child up (unit A), TinyML ready[0m
+  5.806 [0;33mW (5766) run: --- phase 1: g=0.05 T=8 for 100 s ---[0m
+  6.869 [0;32mI (6770) run: [0m
+  6.869 [0;32mI (6770) run: unit A  t=   5.8 s  tick 1[0m
+  6.869 [0;32mI (6770) run:   L    177293 steps/s     35459 sym/s  h=0.0000  H1=0.7620 dH=0.0019[0m
+  6.869 [0;32mI (6774) run:   R    487148 steps/s     97430 sym/s  h=0.0000  H1=3.6571 dH=1.2253[0m
+  6.869 [0;32mI (6782) run:   cut x[ -2.73   9.25] y[ -2.73   9.25] z[ 21.70  28.31]  g=0.05[0m
+  6.869 [0;32mI (6790) run:   L n=36675 blk=0   R n=102471 blk=0[0m
+  6.869 [0;32mI (6796) run:   link: sent=2293 got=1884 rej=44 gap=1 age=29147us max=83559us ivavg=617us ivp50<0.8ms ivslow=19/1883[0m
+  6.869 [0;32mI (6807) run:   coupled pair: g=2.00 resid=1.104e-05 peer=live[0m
+  6.869 [0;32mI (6813) run:   heap int 185563  psram 4159676[0m
+ 11.060 I (10757) mesh: 4025<scan>self-organized is disabled, users shall read out scan results by themselves.
+ 11.061 [0;32mI (10758) mesh: T-14b mesh_scan_done number=27[0m
+ 11.061 [0;32mI (10761) mesh: T-14b ap[0] ssid=ESPM_DB6718 bssid=02:00:00:00:00:06 ch=1 rssi=-19 auth=3 ie=58/58 mtype=1 layer=1[0m
+ 11.061 I (10773) mesh: [IO]disable self-organizing<reconnect>
+ 11.061 [0;33mW (10777) mesh: T-14b set_parent(MESH_LEAF, 2) -> ERROR (0x1)[0m
+ 11.061 I (10784) wifi:mode : sta (02:00:00:00:00:02) + softAP (02:00:00:00:00:07)
+ 11.061 W (10791) wifi:<MESH AP>adjust channel:1, secondary channel offset:1(40U)
+ 11.061 I (10799) wifi:Total power save buffer number: 16
+ 11.061 I (10801) wifi:Init max length of beacon: 752/752
+ 11.061 I (10806) wifi:Init max length of beacon: 752/752
+ 11.061 I (10812) mesh: [IO]disable self-organizing<reconnect>
+ 11.061 W (10819) wifi:<MESH AP>adjust channel:1, secondary channel offset:1(40U)
+ 11.061 I (10824) wifi:Total power save buffer number: 16
+ 11.061 W (10826) wifi:Password length matches WPA2 standards, authmode threshold changes from OPEN to WPA2
+ 11.061 I (10835) mesh: [MANUAL]connect to parent:ESPM_DB6718, 02:00:00:00:00:06[layer:1], ID:54:4d:4e:54:45:41<connect>
+ 11.061 [0;33mW (10846) mesh: T-14b set_parent(MESH_NODE, 2) -> ESP_OK (0x0)[0m
+ 11.061 I (10873) wifi:state: init -> auth (0xb0)
+ 11.061 I (10879) wifi:state: auth -> assoc (0x0)
+ 11.061 I (10899) wifi:Association refused temporarily time 1500, comeback time 1600 (TUs)
+ 12.115 I (11936) wifi:state: assoc -> init (0x5c0)
+ 12.115 I (11938) wifi:new:<1,0>, old:<1,1>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+ 12.115 I (11940) mesh: [wifi]disconnected reason:5(too many), continuous:1/max:12, non-root, vote(,)<><>
+ 12.115 [0;32mI (11940) mesh: mesh event id=8[0m
+ 12.115 I (11999) wifi:new:<1,1>, old:<1,0>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+ 12.115 I (12001) wifi:state: init -> auth (0xb0)
+ 12.115 I (12008) wifi:state: auth -> init (0x5c0)
+ 12.115 I (12010) wifi:new:<1,0>, old:<1,1>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+ 12.115 I (12012) mesh: [wifi]disconnected reason:5(too many), continuous:2/max:12, non-root, vote(,)<><>
+ 12.115 [0;32mI (12012) mesh: mesh event id=8[0m
+ 12.115 I (12101) wifi:new:<1,1>, old:<1,0>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+ 12.115 I (12102) wifi:state: init -> auth (0xb0)
+ 12.115 I (12109) wifi:state: auth -> init (0x5c0)
+ 12.115 I (12112) wifi:new:<1,0>, old:<1,1>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+ 12.115 I (12113) mesh: [wifi]disconnected reason:5(too many), continuous:3/max:12, non-root, vote(,)<><>
+ 12.115 [0;32mI (12113) mesh: mesh event id=8[0m
+ 12.627 I (12203) wifi:new:<1,1>, old:<1,0>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+ 12.627 I (12204) wifi:state: init -> auth (0xb0)
+ 12.627 I (12214) wifi:state: auth -> init (0x5c0)
+ 12.627 I (12216) wifi:new:<1,0>, old:<1,1>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+ 12.627 I (12218) mesh: [wifi]disconnected reason:5(too many), continuous:4/max:12, non-root, vote(,)<><>
+ 12.627 [0;32mI (12218) mesh: mesh event id=8[0m
+ 12.627 I (12306) wifi:new:<1,1>, old:<1,0>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+ 12.627 I (12307) wifi:state: init -> auth (0xb0)
+ 12.627 I (12315) wifi:state: auth -> init (0x5c0)
+ 12.627 I (12317) wifi:new:<1,0>, old:<1,1>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+ 12.627 I (12319) mesh: [wifi]disconnected reason:5(too many), continuous:5/max:12, non-root, vote(,)<><>
+ 12.627 [0;32mI (12319) mesh: mesh event id=8[0m
+ 12.627 I (12408) wifi:new:<1,1>, old:<1,0>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+ 12.627 I (12409) wifi:state: init -> auth (0xb0)
+ 12.627 I (12417) wifi:state: auth -> init (0x5c0)
+ 12.627 I (12419) wifi:new:<1,0>, old:<1,1>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+ 12.627 I (12421) mesh: [wifi]disconnected reason:5(too many), continuous:6/max:12, non-root, vote(,)<><>
+ 12.627 [0;32mI (12421) mesh: mesh event id=8[0m
+ 12.627 I (12511) wifi:new:<1,1>, old:<1,0>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+ 12.627 I (12512) wifi:state: init -> auth (0xb0)
+ 12.627 I (12520) wifi:state: auth -> init (0x5c0)
+ 12.627 I (12522) wifi:new:<1,0>, old:<1,1>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+ 12.627 I (12524) mesh: [wifi]disconnected reason:5(too many), continuous:0/max:12, non-root, vote(,)<><>
+ 12.627 [0;32mI (12524) mesh: mesh event id=8[0m
+ 12.627 I (12613) wifi:new:<1,1>, old:<1,0>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+ 12.627 I (12614) wifi:state: init -> auth (0xb0)
+ 12.627 I (12621) wifi:state: auth -> init (0x5c0)
+ 12.627 I (12623) wifi:new:<1,0>, old:<1,1>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+ 12.627 I (12626) mesh: [wifi]disconnected reason:5(too many), continuous:1/max:12, non-root, vote(,)<><>
+ 12.627 [0;32mI (12626) mesh: mesh event id=8[0m
+ 13.138 I (12715) wifi:new:<1,1>, old:<1,0>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+ 13.138 I (12716) wifi:state: init -> auth (0xb0)
+ 13.138 I (12723) wifi:state: auth -> init (0x5c0)
+ 13.138 I (12725) wifi:new:<1,0>, old:<1,1>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+ 13.138 I (12728) mesh: [wifi]disconnected reason:5(too many), continuous:2/max:12, non-root, vote(,)<><>
+ 13.138 [0;32mI (12728) mesh: mesh event id=8[0m
+ 13.138 I (12817) wifi:new:<1,1>, old:<1,0>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+ 13.138 I (12818) wifi:state: init -> auth (0xb0)
+ 13.138 I (12827) wifi:state: auth -> init (0x5c0)
+ 13.138 I (12829) wifi:new:<1,0>, old:<1,1>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+ 13.138 I (12831) mesh: [wifi]disconnected reason:5(too many), continuous:3/max:12, non-root, vote(,)<><>
+ 13.138 [0;32mI (12831) mesh: mesh event id=8[0m
+ 13.138 I (12920) wifi:new:<1,1>, old:<1,0>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+ 13.138 I (12921) wifi:state: init -> auth (0xb0)
+ 13.138 I (12933) wifi:state: auth -> init (0x5c0)
+ 13.138 I (12935) wifi:new:<1,0>, old:<1,1>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+ 13.138 I (12937) mesh: [wifi]disconnected reason:5(too many), continuous:4/max:12, non-root, vote(,)<><>
+ 13.138 [0;32mI (12937) mesh: mesh event id=8[0m
+ 13.138 I (13022) wifi:new:<1,1>, old:<1,0>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+ 13.138 I (13023) wifi:state: init -> auth (0xb0)
+ 13.138 I (13032) wifi:state: auth -> init (0x5c0)
+ 13.138 I (13034) wifi:new:<1,0>, old:<1,1>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+ 13.138 I (13036) mesh: [wifi]disconnected reason:5(too many), continuous:5/max:12, non-root, vote(,)<><>
+ 13.138 [0;32mI (13036) mesh: mesh event id=8[0m
+ 13.138 I (13124) wifi:new:<1,1>, old:<1,0>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+ 13.138 I (13126) wifi:state: init -> auth (0xb0)
+ 13.138 I (13132) wifi:state: auth -> init (0x5c0)
+ 13.138 I (13134) wifi:new:<1,0>, old:<1,1>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+ 13.138 I (13137) mesh: [wifi]disconnected reason:5(too many), continuous:6/max:12, non-root, vote(,)<><>
+ 13.138 [0;32mI (13137) mesh: mesh event id=8[0m
+ 13.650 I (13227) wifi:new:<1,1>, old:<1,0>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+ 13.650 I (13228) wifi:state: init -> auth (0xb0)
+ 13.650 I (13237) wifi:state: auth -> init (0x5c0)
+ 13.650 I (13239) wifi:new:<1,0>, old:<1,1>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+ 13.650 I (13241) mesh: [wifi]disconnected reason:5(too many), continuous:0/max:12, non-root, vote(,)<><>
+ 13.650 [0;32mI (13241) mesh: mesh event id=8[0m
+ 13.650 I (13329) wifi:new:<1,1>, old:<1,0>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+ 13.650 I (13331) wifi:state: init -> auth (0xb0)
+ 13.650 I (13339) wifi:state: auth -> init (0x5c0)
+ 13.650 I (13341) wifi:new:<1,0>, old:<1,1>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+ 13.650 I (13342) mesh: [wifi]disconnected reason:5(too many), continuous:1/max:12, non-root, vote(,)<><>
+ 13.650 [0;32mI (13343) mesh: mesh event id=8[0m
+ 13.650 I (13432) wifi:new:<1,1>, old:<1,0>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+ 13.650 I (13433) wifi:state: init -> auth (0xb0)
+ 13.650 I (13442) wifi:state: auth -> init (0x5c0)
+ 13.650 I (13444) wifi:new:<1,0>, old:<1,1>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+ 13.650 I (13446) mesh: [wifi]disconnected reason:5(too many), continuous:2/max:12, non-root, vote(,)<><>
+ 13.650 [0;32mI (13446) mesh: mesh event id=8[0m
+ 13.650 I (13534) wifi:new:<1,1>, old:<1,0>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+ 13.650 I (13535) wifi:state: init -> auth (0xb0)
+ 13.650 I (13544) wifi:state: auth -> init (0x5c0)
+ 13.650 I (13546) wifi:new:<1,0>, old:<1,1>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+ 13.650 I (13548) mesh: [wifi]disconnected reason:5(too many), continuous:3/max:12, non-root, vote(,)<><>
+ 13.650 [0;32mI (13548) mesh: mesh event id=8[0m
+ 13.650 I (13637) wifi:new:<1,1>, old:<1,0>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+ 13.650 I (13638) wifi:state: init -> auth (0xb0)
+ 13.650 I (13647) wifi:state: auth -> init (0x5c0)
+ 13.650 I (13649) wifi:new:<1,0>, old:<1,1>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+ 13.650 I (13651) mesh: [wifi]disconnected reason:5(too many), continuous:4/max:12, non-root, vote(,)<><>
+ 13.650 [0;32mI (13651) mesh: mesh event id=8[0m
+ 14.162 I (13739) wifi:new:<1,1>, old:<1,0>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+ 14.162 I (13740) wifi:state: init -> auth (0xb0)
+ 14.162 I (13747) wifi:state: auth -> init (0x5c0)
+ 14.162 I (13749) wifi:new:<1,0>, old:<1,1>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+ 14.162 I (13751) mesh: [wifi]disconnected reason:5(too many), continuous:5/max:12, non-root, vote(,)<><>
+ 14.162 [0;32mI (13751) mesh: mesh event id=8[0m
+ 14.162 I (13841) wifi:new:<1,1>, old:<1,0>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+ 14.162 I (13842) wifi:state: init -> auth (0xb0)
+ 14.162 I (13851) wifi:state: auth -> init (0x5c0)
+ 14.162 I (13853) wifi:new:<1,0>, old:<1,1>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+ 14.162 I (13855) mesh: [wifi]disconnected reason:5(too many), continuous:6/max:12, non-root, vote(,)<><>
+ 14.162 [0;32mI (13855) mesh: mesh event id=8[0m
+ 14.162 I (13944) wifi:new:<1,1>, old:<1,0>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+ 14.162 I (13945) wifi:state: init -> auth (0xb0)
+ 14.162 I (13955) wifi:state: auth -> init (0x5c0)
+ 14.162 I (13957) wifi:new:<1,0>, old:<1,1>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+ 14.162 I (13959) mesh: [wifi]disconnected reason:5(too many), continuous:0/max:12, non-root, vote(,)<><>
+ 14.162 [0;32mI (13959) mesh: mesh event id=8[0m
+ 14.162 I (14046) wifi:new:<1,1>, old:<1,0>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+ 14.162 I (14047) wifi:state: init -> auth (0xb0)
+ 14.162 I (14056) wifi:state: auth -> init (0x5c0)
+ 14.162 I (14058) wifi:new:<1,0>, old:<1,1>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+ 14.162 I (14060) mesh: [wifi]disconnected reason:5(too many), continuous:1/max:12, non-root, vote(,)<><>
+ 14.162 [0;32mI (14060) mesh: mesh event id=8[0m
+ 14.162 I (14148) wifi:new:<1,1>, old:<1,0>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+ 14.162 I (14149) wifi:state: init -> auth (0xb0)
+ 14.162 I (14158) wifi:state: auth -> init (0x5c0)
+ 14.162 I (14160) wifi:new:<1,0>, old:<1,1>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+ 14.162 I (14162) mesh: [wifi]disconnected reason:5(too many), continuous:2/max:12, non-root, vote(,)<><>
+ 14.162 [0;32mI (14162) mesh: mesh event id=8[0m
+ 14.674 I (14251) wifi:new:<1,1>, old:<1,0>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+ 14.674 I (14252) wifi:state: init -> auth (0xb0)
+ 14.674 I (14261) wifi:state: auth -> init (0x5c0)
+ 14.674 I (14263) wifi:new:<1,0>, old:<1,1>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+ 14.674 I (14265) mesh: [wifi]disconnected reason:5(too many), continuous:3/max:12, non-root, vote(,)<><>
+ 14.674 [0;32mI (14265) mesh: mesh event id=8[0m
+ 14.674 I (14354) wifi:new:<1,1>, old:<1,0>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+ 14.674 I (14355) wifi:state: init -> auth (0xb0)
+ 14.674 I (14363) wifi:state: auth -> init (0x5c0)
+ 14.674 I (14365) wifi:new:<1,0>, old:<1,1>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+ 14.674 I (14367) mesh: [wifi]disconnected reason:5(too many), continuous:4/max:12, non-root, vote(,)<><>
+ 14.674 [0;32mI (14367) mesh: mesh event id=8[0m
+ 14.674 I (14456) wifi:new:<1,1>, old:<1,0>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+ 14.674 I (14457) wifi:state: init -> auth (0xb0)
+ 14.674 I (14466) wifi:state: auth -> init (0x5c0)
+ 14.674 I (14468) wifi:new:<1,0>, old:<1,1>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+ 14.674 I (14470) mesh: [wifi]disconnected reason:5(too many), continuous:5/max:12, non-root, vote(,)<><>
+ 14.674 [0;32mI (14470) mesh: mesh event id=8[0m
+ 14.674 I (14558) wifi:new:<1,1>, old:<1,0>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+ 14.674 I (14559) wifi:state: init -> auth (0xb0)
+ 14.674 I (14568) wifi:state: auth -> init (0x5c0)
+ 14.674 I (14570) wifi:new:<1,0>, old:<1,1>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+ 14.674 I (14571) mesh: [wifi]disconnected reason:5(too many), continuous:6/max:12, non-root, vote(,)<><>
+ 14.674 [0;32mI (14572) mesh: mesh event id=8[0m
+ 14.674 I (14661) wifi:new:<1,1>, old:<1,0>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+ 14.674 I (14662) wifi:state: init -> auth (0xb0)
+ 14.674 I (14671) wifi:state: auth -> init (0x5c0)
+ 14.674 I (14673) wifi:new:<1,0>, old:<1,1>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+ 14.674 I (14675) mesh: [wifi]disconnected reason:5(too many), continuous:0/max:12, non-root, vote(,)<><>
+ 14.674 [0;32mI (14675) mesh: mesh event id=8[0m
+ 15.186 I (14764) wifi:new:<1,1>, old:<1,0>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+ 15.186 I (14765) wifi:state: init -> auth (0xb0)
+ 15.186 I (14774) wifi:state: auth -> init (0x5c0)
+ 15.186 I (14776) wifi:new:<1,0>, old:<1,1>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+ 15.186 I (14778) mesh: [wifi]disconnected reason:5(too many), continuous:1/max:12, non-root, vote(,)<><>
+ 15.186 [0;32mI (14778) mesh: mesh event id=8[0m
+ 15.186 I (14866) wifi:new:<1,1>, old:<1,0>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+ 15.186 I (14867) wifi:state: init -> auth (0xb0)
+ 15.186 I (14876) wifi:state: auth -> init (0x5c0)
+ 15.186 I (14878) wifi:new:<1,0>, old:<1,1>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+ 15.186 I (14880) mesh: [wifi]disconnected reason:5(too many), continuous:2/max:12, non-root, vote(,)<><>
+ 15.186 [0;32mI (14880) mesh: mesh event id=8[0m
+ 15.186 I (14968) wifi:new:<1,1>, old:<1,0>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+ 15.186 I (14969) wifi:state: init -> auth (0xb0)
+ 15.186 I (14976) wifi:state: auth -> init (0x5c0)
+ 15.186 I (14978) wifi:new:<1,0>, old:<1,1>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+ 15.186 I (14980) mesh: [wifi]disconnected reason:5(too many), continuous:3/max:12, non-root, vote(,)<><>
+ 15.186 [0;32mI (14980) mesh: mesh event id=8[0m
+ 15.186 I (15070) wifi:new:<1,1>, old:<1,0>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+ 15.186 I (15071) wifi:state: init -> auth (0xb0)
+ 15.186 I (15080) wifi:state: auth -> init (0x5c0)
+ 15.186 I (15082) wifi:new:<1,0>, old:<1,1>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+ 15.186 I (15084) mesh: [wifi]disconnected reason:5(too many), continuous:4/max:12, non-root, vote(,)<><>
+ 15.186 [0;32mI (15084) mesh: mesh event id=8[0m
+ 15.186 I (15173) wifi:new:<1,1>, old:<1,0>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+ 15.186 I (15174) wifi:state: init -> auth (0xb0)
+ 15.186 I (15183) wifi:state: auth -> init (0x5c0)
+ 15.186 I (15185) wifi:new:<1,0>, old:<1,1>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+ 15.186 I (15187) mesh: [wifi]disconnected reason:5(too many), continuous:5/max:12, non-root, vote(,)<><>
+ 15.186 [0;32mI (15187) mesh: mesh event id=8[0m
+ 15.699 I (15275) wifi:new:<1,1>, old:<1,0>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+ 15.699 I (15276) wifi:state: init -> auth (0xb0)
+ 15.699 I (15285) wifi:state: auth -> init (0x5c0)
+ 15.699 I (15287) wifi:new:<1,0>, old:<1,1>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+ 15.699 I (15289) mesh: [wifi]disconnected reason:5(too many), continuous:6/max:12, non-root, vote(,)<><>
+ 15.699 [0;32mI (15289) mesh: mesh event id=8[0m
+ 15.699 I (15377) wifi:new:<1,1>, old:<1,0>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+ 15.699 I (15378) wifi:state: init -> auth (0xb0)
+ 15.699 I (15387) wifi:state: auth -> init (0x5c0)
+ 15.699 I (15389) wifi:new:<1,0>, old:<1,1>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+ 15.699 I (15391) mesh: [wifi]disconnected reason:5(too many), continuous:0/max:12, non-root, vote(,)<><>
+ 15.699 [0;32mI (15391) mesh: mesh event id=8[0m
+ 15.699 I (15480) wifi:new:<1,1>, old:<1,0>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+ 15.699 I (15481) wifi:state: init -> auth (0xb0)
+ 15.699 I (15490) wifi:state: auth -> init (0x5c0)
+ 15.699 I (15492) wifi:new:<1,0>, old:<1,1>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+ 15.699 I (15494) mesh: [wifi]disconnected reason:5(too many), continuous:1/max:12, non-root, vote(,)<><>
+ 15.699 [0;32mI (15494) mesh: mesh event id=8[0m
+ 15.699 I (15582) wifi:new:<1,1>, old:<1,0>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+ 15.699 I (15583) wifi:state: init -> auth (0xb0)
+ 15.699 I (15590) wifi:state: auth -> init (0x5c0)
+ 15.699 I (15592) wifi:new:<1,0>, old:<1,1>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+ 15.699 I (15595) mesh: [wifi]disconnected reason:5(too many), continuous:2/max:12, non-root, vote(,)<><>
+ 15.699 [0;32mI (15595) mesh: mesh event id=8[0m
+ 15.699 I (15685) wifi:new:<1,1>, old:<1,0>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+ 15.699 I (15686) wifi:state: init -> auth (0xb0)
+ 15.699 I (15695) wifi:state: auth -> init (0x5c0)
+ 15.699 I (15697) wifi:new:<1,0>, old:<1,1>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+ 15.699 I (15699) mesh: [wifi]disconnected reason:5(too many), continuous:3/max:12, non-root, vote(,)<><>
+ 15.699 [0;32mI (15699) mesh: mesh event id=8[0m
+ 16.210 I (15787) wifi:new:<1,1>, old:<1,0>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+ 16.210 I (15789) wifi:state: init -> auth (0xb0)
+ 16.210 I (15797) wifi:state: auth -> init (0x5c0)
+ 16.210 I (15799) wifi:new:<1,0>, old:<1,1>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+ 16.210 I (15801) mesh: [wifi]disconnected reason:5(too many), continuous:4/max:12, non-root, vote(,)<><>
+ 16.210 [0;32mI (15801) mesh: mesh event id=8[0m
+ 16.210 [0;32mI (15877) run: [0m
+ 16.210 [0;32mI (15878) run: unit A  t=  14.9 s  tick 10[0m
+ 16.210 [0;32mI (15878) run:   L    149624 steps/s     29925 sym/s  h=0.0995  H1=2.6597 dH=0.0050[0m
+ 16.210 [0;32mI (15882) run:   R    347199 steps/s     69439 sym/s  h=1.0900  H1=3.6513 dH=1.2218[0m
+ 16.210 I (15890) wifi:new:<1,1>, old:<1,0>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+ 16.210 I (15898) wifi:state: init -> auth (0xb0)
+ 16.210 [0;32mI (15902) run:   cut x[ -0.50   8.52] y[ -0.50   8.55] z[ 25.00  27.00]  g=0.05[0m
+ 16.210 I (15909) wifi:state: auth -> init (0x5c0)
+ 16.210 I (15915) wifi:new:<1,0>, old:<1,1>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+ 16.210 [0;32mI (15909) run:   L n=332044 blk=2   R n=750667 blk=5[0m
+ 16.210 [0;32mI (15922) mesh: mesh event id=8[0m
+ 16.210 I (15922) mesh: [wifi]disconnected reason:5(too many), continuous:5/max:12, non-root, vote(,)<><>
+ 16.210 [0;32mI (15930) run:   link: sent=20753 got=18245 rej=44 gap=6 age=56380us max=112986us ivavg=562us ivp50<0.8ms ivslow=175/18244[0m
+ 16.210 [0;32mI (15950) run:   coupled pair: g=2.00 resid=1.104e-05 peer=live[0m
+ 16.210 [0;32mI (15956) run:   heap int 180591  psram 4159676[0m
+ 16.210 I (15992) wifi:new:<1,1>, old:<1,0>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+ 16.210 I (15993) wifi:state: init -> auth (0xb0)
+ 16.210 I (16002) wifi:state: auth -> init (0x5c0)
+ 16.210 I (16004) wifi:new:<1,0>, old:<1,1>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+ 16.210 I (16006) mesh: [wifi]disconnected reason:5(too many), continuous:6/max:12, non-root, vote(,)<><>
+ 16.210 [0;32mI (16006) mesh: mesh event id=8[0m
+ 16.210 I (16094) wifi:new:<1,1>, old:<1,0>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+ 16.210 I (16095) wifi:state: init -> auth (0xb0)
+ 16.210 I (16104) wifi:state: auth -> init (0x5c0)
+ 16.210 I (16134) wifi:new:<1,0>, old:<1,1>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+ 16.210 I (16137) mesh: [wifi]disconnected reason:5(too many), continuous:0/max:12, non-root, vote(,)<><>
+ 16.210 [0;32mI (16137) mesh: mesh event id=8[0m
+ 16.210 I (16197) wifi:new:<1,1>, old:<1,0>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+ 16.210 I (16198) wifi:state: init -> auth (0xb0)
+ 16.210 I (16207) wifi:state: auth -> init (0x5c0)
+ 16.210 I (16209) wifi:new:<1,0>, old:<1,1>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+ 16.210 I (16211) mesh: [wifi]disconnected reason:5(too many), continuous:1/max:12, non-root, vote(,)<><>
+ 16.210 [0;32mI (16211) mesh: mesh event id=8[0m
+ 16.735 I (16299) wifi:new:<1,1>, old:<1,0>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+ 16.735 I (16301) wifi:state: init -> auth (0xb0)
+ 16.735 I (16309) wifi:state: auth -> init (0x5c0)
+ 16.735 I (16311) wifi:new:<1,0>, old:<1,1>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+ 16.735 I (16313) mesh: [wifi]disconnected reason:5(too many), continuous:2/max:12, non-root, vote(,)<><>
+ 16.735 [0;32mI (16313) mesh: mesh event id=8[0m
+ 16.735 I (16401) wifi:new:<1,1>, old:<1,0>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+ 16.735 I (16402) wifi:state: init -> auth (0xb0)
+ 16.735 I (16411) wifi:state: auth -> init (0x5c0)
+ 16.735 I (16413) wifi:new:<1,0>, old:<1,1>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+ 16.735 I (16415) mesh: [wifi]disconnected reason:5(too many), continuous:3/max:12, non-root, vote(,)<><>
+ 16.735 [0;32mI (16415) mesh: mesh event id=8[0m
+ 16.735 I (16505) wifi:new:<1,1>, old:<1,0>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+ 16.735 I (16506) wifi:state: init -> auth (0xb0)
+ 16.735 I (16514) wifi:state: auth -> init (0x5c0)
+ 16.735 I (16516) wifi:new:<1,0>, old:<1,1>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+ 16.735 I (16518) mesh: [wifi]disconnected reason:5(too many), continuous:4/max:12, non-root, vote(,)<><>
+ 16.735 [0;32mI (16518) mesh: mesh event id=8[0m
+ 16.735 I (16606) wifi:new:<1,1>, old:<1,0>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+ 16.735 I (16607) wifi:state: init -> auth (0xb0)
+ 16.735 I (16616) wifi:state: auth -> init (0x5c0)
+ 16.735 I (16618) wifi:new:<1,0>, old:<1,1>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+ 16.735 I (16620) mesh: [wifi]disconnected reason:5(too many), continuous:5/max:12, non-root, vote(,)<><>
+ 16.735 [0;32mI (16620) mesh: mesh event id=8[0m
+ 16.735 I (16710) wifi:new:<1,1>, old:<1,0>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+ 16.735 I (16711) wifi:state: init -> auth (0xb0)
+ 16.735 I (16732) wifi:state: auth -> init (0x5c0)
+ 16.735 I (16734) wifi:new:<1,0>, old:<1,1>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+ 16.735 I (16736) mesh: [wifi]disconnected reason:5(too many), continuous:6/max:12, non-root, vote(,)<><>
+ 16.735 [0;32mI (16736) mesh: mesh event id=8[0m
+ 17.294 I (16811) wifi:new:<1,1>, old:<1,0>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+ 17.294 I (16812) wifi:state: init -> auth (0xb0)
+ 17.294 I (16821) wifi:state: auth -> init (0x5c0)
+ 17.294 I (16823) wifi:new:<1,0>, old:<1,1>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+ 17.294 I (16825) mesh: [wifi]disconnected reason:5(too many), continuous:0/max:12, non-root, vote(,)<><>
+ 17.294 [0;32mI (16825) mesh: mesh event id=8[0m
+ 17.294 I (16913) wifi:new:<1,1>, old:<1,0>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+ 17.294 I (16914) wifi:state: init -> auth (0xb0)
+ 17.294 I (16923) wifi:state: auth -> init (0x5c0)
+ 17.294 I (16925) wifi:new:<1,0>, old:<1,1>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+ 17.294 I (16927) mesh: [wifi]disconnected reason:5(too many), continuous:1/max:12, non-root, vote(,)<><>
+ 17.294 [0;32mI (16927) mesh: mesh event id=8[0m
+ 17.294 I (17016) wifi:new:<1,1>, old:<1,0>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+ 17.294 I (17017) wifi:state: init -> auth (0xb0)
+ 17.294 I (17026) wifi:state: auth -> init (0x5c0)
+ 17.294 I (17028) wifi:new:<1,0>, old:<1,1>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+ 17.294 I (17030) mesh: [wifi]disconnected reason:5(too many), continuous:2/max:12, non-root, vote(,)<><>
+ 17.294 [0;32mI (17030) mesh: mesh event id=8[0m
+ 17.294 I (17118) wifi:new:<1,1>, old:<1,0>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+ 17.294 I (17119) wifi:state: init -> auth (0xb0)
+ 17.294 I (17128) wifi:state: auth -> init (0x5c0)
+ 17.294 I (17130) wifi:new:<1,0>, old:<1,1>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+ 17.294 I (17132) mesh: [wifi]disconnected reason:5(too many), continuous:3/max:12, non-root, vote(,)<><>
+ 17.294 [0;32mI (17132) mesh: mesh event id=8[0m
+ 17.294 I (17220) wifi:new:<1,1>, old:<1,0>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+ 17.294 I (17221) wifi:state: init -> auth (0xb0)
+ 17.294 I (17230) wifi:state: auth -> init (0x5c0)
+ 17.294 I (17232) wifi:new:<1,0>, old:<1,1>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+ 17.294 [0;32mI (17233) mesh: mesh event id=8[0m
+ 17.294 I (17233) mesh: [wifi]disconnected reason:5(too many), continuous:4/max:12, non-root, vote(,)<><>
+ 17.803 I (17323) wifi:new:<1,1>, old:<1,0>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+ 17.803 I (17324) wifi:state: init -> auth (0xb0)
+ 17.803 I (17333) wifi:state: auth -> init (0x5c0)
+ 17.803 I (17335) wifi:new:<1,0>, old:<1,1>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+ 17.803 I (17337) mesh: [wifi]disconnected reason:5(too many), continuous:5/max:12, non-root, vote(,)<><>
+ 17.803 [0;32mI (17337) mesh: mesh event id=8[0m
+ 17.803 I (17425) wifi:new:<1,1>, old:<1,0>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+ 17.803 I (17427) wifi:state: init -> auth (0xb0)
+ 17.803 I (17435) wifi:state: auth -> init (0x5c0)
+ 17.803 I (17437) wifi:new:<1,0>, old:<1,1>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+ 17.803 I (17439) mesh: [wifi]disconnected reason:5(too many), continuous:6/max:12, non-root, vote(,)<><>
+ 17.803 [0;32mI (17439) mesh: mesh event id=8[0m
+ 17.803 I (17528) wifi:new:<1,1>, old:<1,0>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+ 17.803 I (17529) wifi:state: init -> auth (0xb0)
+ 17.803 I (17538) wifi:state: auth -> init (0x5c0)
+ 17.803 I (17540) wifi:new:<1,0>, old:<1,1>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+ 17.803 I (17542) mesh: [wifi]disconnected reason:5(too many), continuous:0/max:12, non-root, vote(,)<><>
+ 17.803 [0;32mI (17542) mesh: mesh event id=8[0m
+ 17.803 I (17630) wifi:new:<1,1>, old:<1,0>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+ 17.803 I (17631) wifi:state: init -> auth (0xb0)
+ 17.803 I (17638) wifi:state: auth -> init (0x5c0)
+ 17.803 I (17640) wifi:new:<1,0>, old:<1,1>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+ 17.803 I (17643) mesh: [wifi]disconnected reason:5(too many), continuous:1/max:12, non-root, vote(,)<><>
+ 17.803 [0;32mI (17643) mesh: mesh event id=8[0m
+ 17.803 I (17733) wifi:new:<1,1>, old:<1,0>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+ 17.803 I (17734) wifi:state: init -> auth (0xb0)
+ 17.803 I (17743) wifi:state: auth -> init (0x5c0)
+ 17.803 I (17745) wifi:new:<1,0>, old:<1,1>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+ 17.803 I (17747) mesh: [wifi]disconnected reason:5(too many), continuous:2/max:12, non-root, vote(,)<><>
+ 17.803 [0;32mI (17747) mesh: mesh event id=8[0m
+ 18.313 I (17835) wifi:new:<1,1>, old:<1,0>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+ 18.313 I (17836) wifi:state: init -> auth (0xb0)
+ 18.313 I (17845) wifi:state: auth -> init (0x5c0)
+ 18.313 I (17847) wifi:new:<1,0>, old:<1,1>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+ 18.313 I (17849) mesh: [wifi]disconnected reason:5(too many), continuous:3/max:12, non-root, vote(,)<><>
+ 18.313 [0;32mI (17849) mesh: mesh event id=8[0m
+ 18.313 I (17938) wifi:new:<1,1>, old:<1,0>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+ 18.313 I (17939) wifi:state: init -> auth (0xb0)
+ 18.313 I (17948) wifi:state: auth -> init (0x5c0)
+ 18.313 I (17950) wifi:new:<1,0>, old:<1,1>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+ 18.313 I (17952) mesh: [wifi]disconnected reason:5(too many), continuous:4/max:12, non-root, vote(,)<><>
+ 18.313 [0;32mI (17952) mesh: mesh event id=8[0m
+ 18.313 I (18040) wifi:new:<1,1>, old:<1,0>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+ 18.313 I (18041) wifi:state: init -> auth (0xb0)
+ 18.313 I (18050) wifi:state: auth -> init (0x5c0)
+ 18.313 I (18052) wifi:new:<1,0>, old:<1,1>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+ 18.313 I (18054) mesh: [wifi]disconnected reason:5(too many), continuous:5/max:12, non-root, vote(,)<><>
+ 18.313 [0;32mI (18054) mesh: mesh event id=8[0m
+ 18.313 I (18142) wifi:new:<1,1>, old:<1,0>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+ 18.313 I (18143) wifi:state: init -> auth (0xb0)
+ 18.313 I (18152) wifi:state: auth -> init (0x5c0)
+ 18.313 I (18154) wifi:new:<1,0>, old:<1,1>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+ 18.313 I (18156) mesh: [wifi]disconnected reason:5(too many), continuous:6/max:12, non-root, vote(,)<><>
+ 18.313 [0;32mI (18156) mesh: mesh event id=8[0m
+ 18.313 I (18244) wifi:new:<1,1>, old:<1,0>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+ 18.313 I (18245) wifi:state: init -> auth (0xb0)
+ 18.313 I (18256) wifi:state: auth -> init (0x5c0)
+ 18.313 I (18258) wifi:new:<1,0>, old:<1,1>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+ 18.313 I (18260) mesh: [wifi]disconnected reason:5(too many), continuous:0/max:12, non-root, vote(,)<><>
+ 18.313 [0;32mI (18260) mesh: mesh event id=8[0m
+ 18.825 I (18347) wifi:new:<1,1>, old:<1,0>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+ 18.825 I (18348) wifi:state: init -> auth (0xb0)
+ 18.825 I (18357) wifi:state: auth -> init (0x5c0)
+ 18.825 I (18359) wifi:new:<1,0>, old:<1,1>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+ 18.825 I (18361) mesh: [wifi]disconnected reason:5(too many), continuous:1/max:12, non-root, vote(,)<><>
+ 18.825 [0;32mI (18361) mesh: mesh event id=8[0m
+ 18.825 I (18450) wifi:new:<1,1>, old:<1,0>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+ 18.825 I (18452) wifi:state: init -> auth (0xb0)
+ 18.825 I (18459) wifi:state: auth -> init (0x5c0)
+ 18.825 I (18461) wifi:new:<1,0>, old:<1,1>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+ 18.825 I (18463) mesh: [wifi]disconnected reason:5(too many), continuous:2/max:12, non-root, vote(,)<><>
+ 18.825 [0;32mI (18463) mesh: mesh event id=8[0m
+ 18.825 I (18552) wifi:new:<1,1>, old:<1,0>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+ 18.825 I (18553) wifi:state: init -> auth (0xb0)
+ 18.825 I (18562) wifi:state: auth -> init (0x5c0)
+ 18.825 I (18564) wifi:new:<1,0>, old:<1,1>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+ 18.825 I (18566) mesh: [wifi]disconnected reason:5(too many), continuous:3/max:12, non-root, vote(,)<><>
+ 18.825 [0;32mI (18566) mesh: mesh event id=8[0m
+ 18.825 I (18654) wifi:new:<1,1>, old:<1,0>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+ 18.825 I (18655) wifi:state: init -> auth (0xb0)
+ 18.825 I (18664) wifi:state: auth -> init (0x5c0)
+ 18.825 I (18666) wifi:new:<1,0>, old:<1,1>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+ 18.825 I (18668) mesh: [wifi]disconnected reason:5(too many), continuous:4/max:12, non-root, vote(,)<><>
+ 18.825 [0;32mI (18668) mesh: mesh event id=8[0m
+ 18.825 I (18757) wifi:new:<1,1>, old:<1,0>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+ 18.825 I (18758) wifi:state: init -> auth (0xb0)
+ 18.825 I (18767) wifi:state: auth -> init (0x5c0)
+ 18.825 I (18769) wifi:new:<1,0>, old:<1,1>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+ 18.825 I (18771) mesh: [wifi]disconnected reason:5(too many), continuous:5/max:12, non-root, vote(,)<><>
+ 18.825 [0;32mI (18771) mesh: mesh event id=8[0m
+ 19.343 I (18860) wifi:new:<1,1>, old:<1,0>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+ 19.343 I (18861) wifi:state: init -> auth (0xb0)
+ 19.343 I (18870) wifi:state: auth -> init (0x5c0)
+ 19.343 I (18872) wifi:new:<1,0>, old:<1,1>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+ 19.343 I (18874) mesh: [wifi]disconnected reason:5(too many), continuous:6/max:12, non-root, vote(,)<><>
+ 19.343 [0;32mI (18874) mesh: mesh event id=8[0m
+ 19.343 I (18962) wifi:new:<1,1>, old:<1,0>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+ 19.343 I (18963) wifi:state: init -> auth (0xb0)
+ 19.343 I (18971) wifi:state: auth -> init (0x5c0)
+ 19.343 I (18973) wifi:new:<1,0>, old:<1,1>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+ 19.343 I (18975) mesh: [wifi]disconnected reason:5(too many), continuous:0/max:12, non-root, vote(,)<><>
+ 19.343 [0;32mI (18975) mesh: mesh event id=8[0m
+ 19.343 I (19064) wifi:new:<1,1>, old:<1,0>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+ 19.343 I (19065) wifi:state: init -> auth (0xb0)
+ 19.343 I (19074) wifi:state: auth -> init (0x5c0)
+ 19.343 I (19076) wifi:new:<1,0>, old:<1,1>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+ 19.343 I (19078) mesh: [wifi]disconnected reason:5(too many), continuous:1/max:12, non-root, vote(,)<><>
+ 19.343 [0;32mI (19078) mesh: mesh event id=8[0m
+ 19.343 I (19166) wifi:new:<1,1>, old:<1,0>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+ 19.343 I (19167) wifi:state: init -> auth (0xb0)
+ 19.343 I (19176) wifi:state: auth -> init (0x5c0)
+ 19.343 I (19178) wifi:new:<1,0>, old:<1,1>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+ 19.343 I (19180) mesh: [wifi]disconnected reason:5(too many), continuous:2/max:12, non-root, vote(,)<><>
+ 19.343 [0;32mI (19180) mesh: mesh event id=8[0m
+ 19.343 I (19269) wifi:new:<1,1>, old:<1,0>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+ 19.343 I (19270) wifi:state: init -> auth (0xb0)
+ 19.343 I (19279) wifi:state: auth -> init (0x5c0)
+ 19.343 I (19281) wifi:new:<1,0>, old:<1,1>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+ 19.343 I (19283) mesh: [wifi]disconnected reason:5(too many), continuous:3/max:12, non-root, vote(,)<><>
+ 19.343 [0;32mI (19283) mesh: mesh event id=8[0m
+ 19.852 I (19371) wifi:new:<1,1>, old:<1,0>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+ 19.852 I (19372) wifi:state: init -> auth (0xb0)
+ 19.852 I (19381) wifi:state: auth -> init (0x5c0)
+ 19.852 I (19383) wifi:new:<1,0>, old:<1,1>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+ 19.852 I (19385) mesh: [wifi]disconnected reason:5(too many), continuous:4/max:12, non-root, vote(,)<><>
+ 19.852 [0;32mI (19385) mesh: mesh event id=8[0m
+ 19.852 I (19474) wifi:new:<1,1>, old:<1,0>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+ 19.852 I (19475) wifi:state: init -> auth (0xb0)
+ 19.852 I (19484) wifi:state: auth -> init (0x5c0)
+ 19.852 I (19486) wifi:new:<1,0>, old:<1,1>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+ 19.852 I (19488) mesh: [wifi]disconnected reason:5(too many), continuous:5/max:12, non-root, vote(,)<><>
+ 19.852 [0;32mI (19488) mesh: mesh event id=8[0m
+ 19.852 I (19576) wifi:new:<1,1>, old:<1,0>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+ 19.852 I (19577) wifi:state: init -> auth (0xb0)
+ 19.852 I (19584) wifi:state: auth -> init (0x5c0)
+ 19.852 I (19586) wifi:new:<1,0>, old:<1,1>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+ 19.852 [0;32mI (19588) mesh: mesh event id=8[0m
+ 19.852 I (19588) mesh: [wifi]disconnected reason:5(too many), continuous:6/max:12, non-root, vote(,)<><>
+ 19.852 I (19678) wifi:new:<1,1>, old:<1,0>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+ 19.852 I (19679) wifi:state: init -> auth (0xb0)
+ 19.852 I (19688) wifi:state: auth -> init (0x5c0)
+ 19.852 I (19690) wifi:new:<1,0>, old:<1,1>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+ 19.852 I (19692) mesh: [wifi]disconnected reason:5(too many), continuous:0/max:12, non-root, vote(,)<><>
+ 19.852 [0;32mI (19692) mesh: mesh event id=8[0m
+ 19.852 I (19781) wifi:new:<1,1>, old:<1,0>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+ 19.852 I (19782) wifi:state: init -> auth (0xb0)
+ 19.852 I (19791) wifi:state: auth -> init (0x5c0)
+ 19.852 I (19793) wifi:new:<1,0>, old:<1,1>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+ 19.852 I (19795) mesh: [wifi]disconnected reason:5(too many), continuous:1/max:12, non-root, vote(,)<><>
+ 19.852 [0;32mI (19795) mesh: mesh event id=8[0m
+ 20.362 I (19883) wifi:new:<1,1>, old:<1,0>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+ 20.362 I (19884) wifi:state: init -> auth (0xb0)
+ 20.362 I (19893) wifi:state: auth -> init (0x5c0)
+ 20.362 I (19895) wifi:new:<1,0>, old:<1,1>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+ 20.362 I (19897) mesh: [wifi]disconnected reason:5(too many), continuous:2/max:12, non-root, vote(,)<><>
+ 20.362 [0;32mI (19897) mesh: mesh event id=8[0m
+ 20.362 I (19989) wifi:new:<1,1>, old:<1,0>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+ 20.362 I (19990) wifi:state: init -> auth (0xb0)
+ 20.362 I (19999) wifi:state: auth -> init (0x5c0)
+ 20.362 I (20001) wifi:new:<1,0>, old:<1,1>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+ 20.362 I (20003) mesh: [wifi]disconnected reason:5(too many), continuous:3/max:12, non-root, vote(,)<><>
+ 20.362 [0;32mI (20003) mesh: mesh event id=8[0m
+ 20.362 I (20088) wifi:new:<1,1>, old:<1,0>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+ 20.362 I (20089) wifi:state: init -> auth (0xb0)
+ 20.362 I (20098) wifi:state: auth -> init (0x5c0)
+ 20.362 I (20100) wifi:new:<1,0>, old:<1,1>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+ 20.362 I (20102) mesh: [wifi]disconnected reason:5(too many), continuous:4/max:12, non-root, vote(,)<><>
+ 20.362 [0;32mI (20102) mesh: mesh event id=8[0m
+ 20.362 I (20190) wifi:new:<1,1>, old:<1,0>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+ 20.362 I (20191) wifi:state: init -> auth (0xb0)
+ 20.362 I (20200) wifi:state: auth -> init (0x5c0)
+ 20.362 I (20202) wifi:new:<1,0>, old:<1,1>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+ 20.362 I (20204) mesh: [wifi]disconnected reason:5(too many), continuous:5/max:12, non-root, vote(,)<><>
+ 20.362 [0;32mI (20204) mesh: mesh event id=8[0m
+ 20.362 I (20293) wifi:new:<1,1>, old:<1,0>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+ 20.362 I (20294) wifi:state: init -> auth (0xb0)
+ 20.362 I (20303) wifi:state: auth -> init (0x5c0)
+ 20.362 I (20305) wifi:new:<1,0>, old:<1,1>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+ 20.362 I (20307) mesh: [wifi]disconnected reason:5(too many), continuous:6/max:12, non-root, vote(,)<><>
+ 20.362 [0;32mI (20307) mesh: mesh event id=8[0m
+ 20.879 I (20396) wifi:new:<1,1>, old:<1,0>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+ 20.879 I (20397) wifi:state: init -> auth (0xb0)
+ 20.879 I (20405) wifi:state: auth -> init (0x5c0)
+ 20.879 I (20407) wifi:new:<1,0>, old:<1,1>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+ 20.879 I (20409) mesh: [wifi]disconnected reason:5(too many), continuous:0/max:12, non-root, vote(,)<><>
+ 20.879 [0;32mI (20409) mesh: mesh event id=8[0m
+ 20.879 I (20502) wifi:new:<1,1>, old:<1,0>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+ 20.879 I (20503) wifi:state: init -> auth (0xb0)
+ 20.879 I (20512) wifi:state: auth -> init (0x5c0)
+ 20.879 I (20514) wifi:new:<1,0>, old:<1,1>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+ 20.879 I (20516) mesh: [wifi]disconnected reason:5(too many), continuous:1/max:12, non-root, vote(,)<><>
+ 20.879 [0;32mI (20516) mesh: mesh event id=8[0m
+ 20.879 I (20600) wifi:new:<1,1>, old:<1,0>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+ 20.879 I (20601) wifi:state: init -> auth (0xb0)
+ 20.879 I (20610) wifi:state: auth -> init (0x5c0)
+ 20.879 I (20612) wifi:new:<1,0>, old:<1,1>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+ 20.879 I (20614) mesh: [wifi]disconnected reason:5(too many), continuous:2/max:12, non-root, vote(,)<><>
+ 20.879 [0;32mI (20614) mesh: mesh event id=8[0m
+ 20.879 I (20702) wifi:new:<1,1>, old:<1,0>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+ 20.879 I (20703) wifi:state: init -> auth (0xb0)
+ 20.879 I (20712) wifi:state: auth -> init (0x5c0)
+ 20.879 I (20714) wifi:new:<1,0>, old:<1,1>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+ 20.879 I (20715) mesh: [wifi]disconnected reason:5(too many), continuous:3/max:12, non-root, vote(,)<><>
+ 20.879 [0;32mI (20716) mesh: mesh event id=8[0m
+ 20.879 I (20806) wifi:new:<1,1>, old:<1,0>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+ 20.879 I (20807) wifi:state: init -> auth (0xb0)
+ 20.879 I (20816) wifi:state: auth -> init (0x5c0)
+ 20.879 I (20818) wifi:new:<1,0>, old:<1,1>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+ 20.879 I (20820) mesh: [wifi]disconnected reason:5(too many), continuous:4/max:12, non-root, vote(,)<><>
+ 20.879 [0;32mI (20820) mesh: mesh event id=8[0m
+ 21.383 I (20907) wifi:new:<1,1>, old:<1,0>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+ 21.383 I (20908) wifi:state: init -> auth (0xb0)
+ 21.383 I (20917) wifi:state: auth -> init (0x5c0)
+ 21.383 I (20919) wifi:new:<1,0>, old:<1,1>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+ 21.383 I (20921) mesh: [wifi]disconnected reason:5(too many), continuous:5/max:12, non-root, vote(,)<><>
+ 21.383 [0;32mI (20921) mesh: mesh event id=8[0m
+ 21.383 I (21010) wifi:new:<1,1>, old:<1,0>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+ 21.383 I (21011) wifi:state: init -> auth (0xb0)
+ 21.383 I (21020) wifi:state: auth -> init (0x5c0)
+ 21.383 I (21022) wifi:new:<1,0>, old:<1,1>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+ 21.383 I (21024) mesh: [wifi]disconnected reason:5(too many), continuous:6/max:12, non-root, vote(,)<><>
+ 21.383 [0;32mI (21024) mesh: mesh event id=8[0m
+ 21.383 I (21112) wifi:new:<1,1>, old:<1,0>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+ 21.383 I (21113) wifi:state: init -> auth (0xb0)
+ 21.383 I (21122) wifi:state: auth -> init (0x5c0)
+ 21.383 I (21124) wifi:new:<1,0>, old:<1,1>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+ 21.383 I (21126) mesh: [wifi]disconnected reason:5(too many), continuous:0/max:12, non-root, vote(,)<><>
+ 21.383 [0;32mI (21126) mesh: mesh event id=8[0m
+ 21.383 I (21214) wifi:new:<1,1>, old:<1,0>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+ 21.383 I (21215) wifi:state: init -> auth (0xb0)
+ 21.383 I (21224) wifi:state: auth -> init (0x5c0)
+ 21.383 I (21226) wifi:new:<1,0>, old:<1,1>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+ 21.383 I (21228) mesh: [wifi]disconnected reason:5(too many), continuous:1/max:12, non-root, vote(,)<><>
+ 21.383 [0;32mI (21228) mesh: mesh event id=8[0m
+ 21.383 I (21317) wifi:new:<1,1>, old:<1,0>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+ 21.383 I (21318) wifi:state: init -> auth (0xb0)
+ 21.383 I (21327) wifi:state: auth -> init (0x5c0)
+ 21.383 I (21329) wifi:new:<1,0>, old:<1,1>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+ 21.383 I (21331) mesh: [wifi]disconnected reason:5(too many), continuous:2/max:12, non-root, vote(,)<><>
+ 21.383 [0;32mI (21331) mesh: mesh event id=8[0m
+ 21.900 I (21419) wifi:new:<1,1>, old:<1,0>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+ 21.900 I (21420) wifi:state: init -> auth (0xb0)
+ 21.900 I (21429) wifi:state: auth -> init (0x5c0)
+ 21.900 I (21431) wifi:new:<1,0>, old:<1,1>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+ 21.900 I (21433) mesh: [wifi]disconnected reason:5(too many), continuous:3/max:12, non-root, vote(,)<><>
+ 21.900 [0;32mI (21433) mesh: mesh event id=8[0m
+ 21.900 I (21522) wifi:new:<1,1>, old:<1,0>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+ 21.900 I (21523) wifi:state: init -> auth (0xb0)
+ 21.900 I (21532) wifi:state: auth -> init (0x5c0)
+ 21.900 I (21563) wifi:new:<1,0>, old:<1,1>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+ 21.900 I (21565) mesh: [wifi]disconnected reason:5(too many), continuous:4/max:12, non-root, vote(,)<><>
+ 21.900 [0;32mI (21565) mesh: mesh event id=8[0m
+ 21.900 I (21624) wifi:new:<1,1>, old:<1,0>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+ 21.900 I (21625) wifi:state: init -> auth (0xb0)
+ 21.900 I (21633) wifi:state: auth -> init (0x5c0)
+ 21.900 I (21635) wifi:new:<1,0>, old:<1,1>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+ 21.900 [0;32mI (21637) mesh: mesh event id=8[0m
+ 21.900 I (21637) mesh: [wifi]disconnected reason:5(too many), continuous:5/max:12, non-root, vote(,)<><>
+ 21.900 I (21726) wifi:new:<1,1>, old:<1,0>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+ 21.900 I (21727) wifi:state: init -> auth (0xb0)
+ 21.900 I (21736) wifi:state: auth -> init (0x5c0)
+ 21.900 I (21738) wifi:new:<1,0>, old:<1,1>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+ 21.900 I (21740) mesh: [wifi]disconnected reason:5(too many), continuous:6/max:12, non-root, vote(,)<><>
+ 21.900 [0;32mI (21740) mesh: mesh event id=8[0m
+ 21.900 I (21829) wifi:new:<1,1>, old:<1,0>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+ 21.900 I (21830) wifi:state: init -> auth (0xb0)
+ 21.900 I (21839) wifi:state: auth -> init (0x5c0)
+ 21.900 I (21841) wifi:new:<1,0>, old:<1,1>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+ 21.900 I (21843) mesh: [wifi]disconnected reason:5(too many), continuous:0/max:12, non-root, vote(,)<><>
+ 21.900 [0;32mI (21843) mesh: mesh event id=8[0m
+ 22.415 I (21931) wifi:new:<1,1>, old:<1,0>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+ 22.415 I (21932) wifi:state: init -> auth (0xb0)
+ 22.415 I (21946) wifi:state: auth -> init (0x5c0)
+ 22.415 I (21948) wifi:new:<1,0>, old:<1,1>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+ 22.415 I (21950) mesh: [wifi]disconnected reason:5(too many), continuous:1/max:12, non-root, vote(,)<><>
+ 22.415 [0;32mI (21950) mesh: mesh event id=8[0m
+ 22.415 I (22037) wifi:new:<1,1>, old:<1,0>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+ 22.415 I (22038) wifi:state: init -> auth (0xb0)
+ 22.415 I (22047) wifi:state: auth -> init (0x5c0)
+ 22.415 I (22049) wifi:new:<1,0>, old:<1,1>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+ 22.415 I (22051) mesh: [wifi]disconnected reason:5(too many), continuous:2/max:12, non-root, vote(,)<><>
+ 22.415 [0;32mI (22051) mesh: mesh event id=8[0m
+ 22.415 I (22180) mesh: [wifi]disconnected reason:201(), continuous:3/max:12, non-root, vote(,)<><>
+ 22.415 [0;32mI (22180) mesh: mesh event id=8[0m
+ 22.415 I (22303) mesh: [wifi]disconnected reason:201(), continuous:4/max:12, non-root, vote(,)<><>
+ 22.415 [0;32mI (22303) mesh: mesh event id=8[0m
+ 22.415 I (22341) wifi:new:<1,1>, old:<1,0>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+ 22.415 I (22342) wifi:state: init -> auth (0xb0)
+ 22.415 I (22351) wifi:state: auth -> init (0x5c0)
+ 22.415 I (22353) wifi:new:<1,0>, old:<1,1>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+ 22.415 I (22355) mesh: [wifi]disconnected reason:5(too many), continuous:5/max:12, non-root, vote(,)<><>
+ 22.415 [0;32mI (22355) mesh: mesh event id=8[0m
+ 22.958 I (22484) mesh: [wifi]disconnected reason:201(), continuous:6/max:12, non-root, vote(,)<><>
+ 22.958 [0;32mI (22484) mesh: mesh event id=8[0m
+ 22.958 I (22607) mesh: [wifi]disconnected reason:201(), continuous:0/max:12, non-root, vote(,)<><>
+ 22.958 [0;32mI (22607) mesh: mesh event id=8[0m
+ 22.958 I (22648) wifi:new:<1,1>, old:<1,0>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+ 22.958 I (22649) wifi:state: init -> auth (0xb0)
+ 22.958 I (22658) wifi:state: auth -> init (0x5c0)
+ 22.958 I (22660) wifi:new:<1,0>, old:<1,1>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+ 22.958 I (22662) mesh: [wifi]disconnected reason:5(too many), continuous:1/max:12, non-root, vote(,)<><>
+ 22.958 [0;32mI (22662) mesh: mesh event id=8[0m
+ 22.958 I (22791) mesh: [wifi]disconnected reason:201(), continuous:2/max:12, non-root, vote(,)<><>
+ 22.958 [0;32mI (22791) mesh: mesh event id=8[0m
+ 22.958 I (22914) mesh: [wifi]disconnected reason:201(), continuous:3/max:12, non-root, vote(,)<><>
+ 22.958 [0;32mI (22914) mesh: mesh event id=8[0m
+ 23.513 I (22956) wifi:new:<1,1>, old:<1,0>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+ 23.513 I (22957) wifi:state: init -> auth (0xb0)
+ 23.513 I (22966) wifi:state: auth -> init (0x5c0)
+ 23.513 I (22968) wifi:new:<1,0>, old:<1,1>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+ 23.513 I (22970) mesh: [wifi]disconnected reason:5(too many), continuous:4/max:12, non-root, vote(,)<><>
+ 23.513 [0;32mI (22970) mesh: mesh event id=8[0m
+ 23.513 I (23099) mesh: [wifi]disconnected reason:201(), continuous:5/max:12, non-root, vote(,)<><>
+ 23.513 [0;32mI (23099) mesh: mesh event id=8[0m
+ 23.513 I (23222) mesh: [wifi]disconnected reason:201(), continuous:6/max:12, non-root, vote(,)<><>
+ 23.513 [0;32mI (23222) mesh: mesh event id=8[0m
+ 23.513 I (23263) wifi:new:<1,1>, old:<1,0>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+ 23.513 I (23264) wifi:state: init -> auth (0xb0)
+ 23.513 I (23272) wifi:state: auth -> init (0x5c0)
+ 23.513 I (23274) wifi:new:<1,0>, old:<1,1>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+ 23.513 I (23276) mesh: [wifi]disconnected reason:5(too many), continuous:0/max:12, non-root, vote(,)<><>
+ 23.513 [0;32mI (23276) mesh: mesh event id=8[0m
+ 23.513 I (23405) mesh: [wifi]disconnected reason:201(), continuous:1/max:12, non-root, vote(,)<><>
+ 23.513 [0;32mI (23405) mesh: mesh event id=8[0m
+ 24.067 I (23529) mesh: [wifi]disconnected reason:201(), continuous:2/max:12, non-root, vote(,)<><>
+ 24.067 [0;32mI (23529) mesh: mesh event id=8[0m
+ 24.067 I (23570) wifi:new:<1,1>, old:<1,0>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+ 24.067 I (23571) wifi:state: init -> auth (0xb0)
+ 24.067 I (23580) wifi:state: auth -> init (0x5c0)
+ 24.067 I (23582) wifi:new:<1,0>, old:<1,1>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+ 24.067 I (23584) mesh: [wifi]disconnected reason:5(too many), continuous:3/max:12, non-root, vote(,)<><>
+ 24.067 [0;32mI (23584) mesh: mesh event id=8[0m
+ 24.067 I (23713) mesh: [wifi]disconnected reason:201(), continuous:4/max:12, non-root, vote(,)<><>
+ 24.067 [0;32mI (23713) mesh: mesh event id=8[0m
+ 24.067 I (23836) mesh: [wifi]disconnected reason:201(), continuous:5/max:12, non-root, vote(,)<><>
+ 24.067 [0;32mI (23836) mesh: mesh event id=8[0m
+ 24.067 I (23877) wifi:new:<1,1>, old:<1,0>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+ 24.067 I (23878) wifi:state: init -> auth (0xb0)
+ 24.067 I (23887) wifi:state: auth -> init (0x5c0)
+ 24.067 I (23889) wifi:new:<1,0>, old:<1,1>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+ 24.067 I (23891) mesh: [wifi]disconnected reason:5(too many), continuous:6/max:12, non-root, vote(,)<><>
+ 24.067 [0;32mI (23891) mesh: mesh event id=8[0m
+ 24.067 I (24020) mesh: [wifi]disconnected reason:201(), continuous:0/max:12, non-root, vote(,)<><>
+ 24.067 [0;32mI (24020) mesh: mesh event id=8[0m
+ 24.621 I (24144) mesh: [wifi]disconnected reason:201(), continuous:1/max:12, non-root, vote(,)<><>
+ 24.621 [0;32mI (24144) mesh: mesh event id=8[0m
+ 24.621 I (24184) wifi:new:<1,1>, old:<1,0>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+ 24.621 I (24185) wifi:state: init -> auth (0xb0)
+ 24.621 I (24194) wifi:state: auth -> init (0x5c0)
+ 24.621 I (24196) wifi:new:<1,0>, old:<1,1>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+ 24.621 I (24198) mesh: [wifi]disconnected reason:5(too many), continuous:2/max:12, non-root, vote(,)<><>
+ 24.621 [0;32mI (24198) mesh: mesh event id=8[0m
+ 24.621 I (24326) mesh: [wifi]disconnected reason:201(), continuous:3/max:12, non-root, vote(,)<><>
+ 24.621 [0;32mI (24328) mesh: mesh event id=8[0m
+ 24.621 I (24450) mesh: [wifi]disconnected reason:201(), continuous:4/max:12, non-root, vote(,)<><>
+ 24.621 [0;32mI (24450) mesh: mesh event id=8[0m
+ 24.621 I (24491) wifi:new:<1,1>, old:<1,0>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+ 24.621 I (24492) wifi:state: init -> auth (0xb0)
+ 24.621 I (24501) wifi:state: auth -> init (0x5c0)
+ 24.621 I (24503) wifi:new:<1,0>, old:<1,1>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+ 24.621 I (24505) mesh: [wifi]disconnected reason:5(too many), continuous:5/max:12, non-root, vote(,)<><>
+ 24.621 [0;32mI (24505) mesh: mesh event id=8[0m
+ 25.175 I (24634) mesh: [wifi]disconnected reason:201(), continuous:6/max:12, non-root, vote(,)<><>
+ 25.175 [0;32mI (24634) mesh: mesh event id=8[0m
+ 25.175 I (24757) mesh: [wifi]disconnected reason:201(), continuous:0/max:12, non-root, vote(,)<><>
+ 25.175 [0;32mI (24757) mesh: mesh event id=8[0m
+ 25.175 I (24798) wifi:new:<1,1>, old:<1,0>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+ 25.175 I (24800) wifi:state: init -> auth (0xb0)
+ 25.175 I (24806) wifi:state: auth -> init (0x5c0)
+ 25.175 I (24808) wifi:new:<1,0>, old:<1,1>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+ 25.175 I (24811) mesh: [wifi]disconnected reason:5(too many), continuous:1/max:12, non-root, vote(,)<><>
+ 25.175 [0;32mI (24811) mesh: mesh event id=8[0m
+ 25.175 I (24941) mesh: [wifi]disconnected reason:201(), continuous:2/max:12, non-root, vote(,)<><>
+ 25.175 [0;32mI (24941) mesh: mesh event id=8[0m
+ 25.175 I (25064) mesh: [wifi]disconnected reason:201(), continuous:3/max:12, non-root, vote(,)<><>
+ 25.175 [0;32mI (25064) mesh: mesh event id=8[0m
+ 25.175 I (25106) wifi:new:<1,1>, old:<1,0>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+ 25.175 I (25107) wifi:state: init -> auth (0xb0)
+ 25.175 I (25116) wifi:state: auth -> init (0x5c0)
+ 25.175 I (25118) wifi:new:<1,0>, old:<1,1>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+ 25.175 I (25119) mesh: [wifi]disconnected reason:5(too many), continuous:4/max:12, non-root, vote(,)<><>
+ 25.175 [0;32mI (25119) mesh: mesh event id=8[0m
+ 25.731 I (25249) mesh: [wifi]disconnected reason:201(), continuous:5/max:12, non-root, vote(,)<><>
+ 25.731 [0;32mI (25249) mesh: mesh event id=8[0m
+ 25.731 I (25372) mesh: [wifi]disconnected reason:201(), continuous:6/max:12, non-root, vote(,)<><>
+ 25.731 [0;32mI (25372) mesh: mesh event id=8[0m
+ 25.731 I (25413) wifi:new:<1,1>, old:<1,0>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+ 25.731 I (25414) wifi:state: init -> auth (0xb0)
+ 25.731 I (25423) wifi:state: auth -> init (0x5c0)
+ 25.731 I (25425) wifi:new:<1,0>, old:<1,1>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+ 25.731 I (25427) mesh: [wifi]disconnected reason:5(too many), continuous:0/max:12, non-root, vote(,)<><>
+ 25.731 [0;32mI (25427) mesh: mesh event id=8[0m
+ 25.731 I (25556) mesh: [wifi]disconnected reason:201(), continuous:1/max:12, non-root, vote(,)<><>
+ 25.731 [0;32mI (25556) mesh: mesh event id=8[0m
+ 25.731 I (25680) mesh: [wifi]disconnected reason:201(), continuous:2/max:12, non-root, vote(,)<><>
+ 25.731 [0;32mI (25680) mesh: mesh event id=8[0m
+ 26.245 I (25720) wifi:new:<1,1>, old:<1,0>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+ 26.245 I (25721) wifi:state: init -> auth (0xb0)
+ 26.245 I (25730) wifi:state: auth -> init (0x5c0)
+ 26.245 I (25732) wifi:new:<1,0>, old:<1,1>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+ 26.245 I (25734) mesh: [wifi]disconnected reason:5(too many), continuous:3/max:12, non-root, vote(,)<><>
+ 26.245 [0;32mI (25734) mesh: mesh event id=8[0m
+ 26.245 I (25863) mesh: [wifi]disconnected reason:201(), continuous:4/max:12, non-root, vote(,)<><>
+ 26.245 [0;32mI (25863) mesh: mesh event id=8[0m
+ 26.245 I (25986) mesh: [wifi]disconnected reason:201(), continuous:5/max:12, non-root, vote(,)<><>
+ 26.245 [0;32mI (25986) mesh: mesh event id=8[0m
+ 26.245 I (26027) wifi:new:<1,1>, old:<1,0>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+ 26.245 I (26028) wifi:state: init -> auth (0xb0)
+ 26.245 [0;32mI (26035) run: [0m
+ 26.245 [0;32mI (26036) run: unit A  t=  25.1 s  tick 20[0m
+ 26.245 [0;32mI (26036) run:   L    162284 steps/s     32457 sym/s  h=0.1048  H1=2.7390 dH=0.0057[0m
+ 26.245 I (26037) wifi:state: auth -> init (0x5c0)
+ 26.245 I (26048) wifi:new:<1,0>, old:<1,1>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+ 26.245 [0;32mI (26055) run:   R    369632 steps/s     73926 sym/s  h=1.0886  H1=3.6482 dH=1.2201[0m
+ 26.245 [0;32mI (26056) mesh: mesh event id=8[0m
+ 26.245 I (26056) mesh: [wifi]disconnected reason:5(too many), continuous:6/max:12, non-root, vote(,)<><>
+ 26.245 [0;32mI (26066) run:   cut x[ -0.50   8.55] y[ -0.50   8.50] z[ 25.00  27.00]  g=0.05[0m
+ 26.245 [0;32mI (26082) run:   L n=635035 blk=4   R n=1441792 blk=11[0m
+ 26.245 [0;32mI (26089) run:   link: sent=39690 got=36746 rej=44 gap=15 age=14039us max=112986us ivavg=557us ivp50<0.8ms ivslow=343/36745[0m
+ 26.245 [0;32mI (26100) run:   coupled pair: g=2.00 resid=1.104e-05 peer=live[0m
+ 26.245 [0;32mI (26107) run:   heap int 180591  psram 4159676[0m
+ 26.245 I (26198) mesh: [wifi]disconnected reason:201(), continuous:0/max:12, non-root, vote(,)<><>
+ 26.245 [0;32mI (26198) mesh: mesh event id=8[0m
+ 26.771 I (26321) mesh: [wifi]disconnected reason:201(), continuous:1/max:12, non-root, vote(,)<><>
+ 26.771 [0;32mI (26321) mesh: mesh event id=8[0m
+ 26.771 I (26334) wifi:new:<1,1>, old:<1,0>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+ 26.771 I (26335) wifi:state: init -> auth (0xb0)
+ 26.771 I (26344) wifi:state: auth -> init (0x5c0)
+ 26.771 I (26346) wifi:new:<1,0>, old:<1,1>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+ 26.771 I (26347) mesh: [wifi]disconnected reason:5(too many), continuous:2/max:12, non-root, vote(,)<><>
+ 26.771 [0;32mI (26348) mesh: mesh event id=8[0m
+ 26.771 I (26477) mesh: [wifi]disconnected reason:201(), continuous:3/max:12, non-root, vote(,)<><>
+ 26.771 [0;32mI (26477) mesh: mesh event id=8[0m
+ 26.771 I (26600) mesh: [wifi]disconnected reason:201(), continuous:4/max:12, non-root, vote(,)<><>
+ 26.771 [0;32mI (26600) mesh: mesh event id=8[0m
+ 26.771 I (26641) wifi:new:<1,1>, old:<1,0>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+ 26.771 I (26642) wifi:state: init -> auth (0xb0)
+ 26.771 I (26651) wifi:state: auth -> init (0x5c0)
+ 26.771 I (26653) wifi:new:<1,0>, old:<1,1>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+ 26.771 I (26655) mesh: [wifi]disconnected reason:5(too many), continuous:5/max:12, non-root, vote(,)<><>
+ 26.771 [0;32mI (26655) mesh: mesh event id=8[0m
+ 27.329 I (26785) mesh: [wifi]disconnected reason:201(), continuous:6/max:12, non-root, vote(,)<><>
+ 27.329 [0;32mI (26785) mesh: mesh event id=8[0m
+ 27.329 I (26908) mesh: [wifi]disconnected reason:201(), continuous:0/max:12, non-root, vote(,)<><>
+ 27.329 [0;32mI (26908) mesh: mesh event id=8[0m
+ 27.329 I (26949) wifi:new:<1,1>, old:<1,0>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+ 27.329 I (26950) wifi:state: init -> auth (0xb0)
+ 27.329 I (26959) wifi:state: auth -> init (0x5c0)
+ 27.329 I (26961) wifi:new:<1,0>, old:<1,1>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+ 27.329 I (26963) mesh: [wifi]disconnected reason:5(too many), continuous:1/max:12, non-root, vote(,)<><>
+ 27.329 [0;32mI (26963) mesh: mesh event id=8[0m
+ 27.329 I (27091) mesh: [wifi]disconnected reason:201(), continuous:2/max:12, non-root, vote(,)<><>
+ 27.329 [0;32mI (27091) mesh: mesh event id=8[0m
+ 27.329 [0;32mI (27214) mesh: mesh event id=8[0m
+ 27.329 I (27214) mesh: [wifi]disconnected reason:201(), continuous:3/max:12, non-root, vote(,)<><>
+ 27.329 I (27256) wifi:new:<1,1>, old:<1,0>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+ 27.329 I (27257) wifi:state: init -> auth (0xb0)
+ 27.329 I (27265) wifi:state: auth -> init (0x5c0)
+ 27.329 I (27267) wifi:new:<1,0>, old:<1,1>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+ 27.329 I (27268) mesh: [wifi]disconnected reason:5(too many), continuous:4/max:12, non-root, vote(,)<><>
+ 27.329 [0;32mI (27269) mesh: mesh event id=8[0m
+ 27.881 [0;32mI (27398) mesh: mesh event id=8[0m
+ 27.881 I (27398) mesh: [wifi]disconnected reason:201(), continuous:5/max:12, non-root, vote(,)<><>
+ 27.881 I (27522) mesh: [wifi]disconnected reason:201(), continuous:6/max:12, non-root, vote(,)<><>
+ 27.881 [0;32mI (27522) mesh: mesh event id=8[0m
+ 27.881 I (27563) wifi:new:<1,1>, old:<1,0>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+ 27.881 I (27564) wifi:state: init -> auth (0xb0)
+ 27.881 I (27573) wifi:state: auth -> init (0x5c0)
+ 27.881 I (27575) wifi:new:<1,0>, old:<1,1>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+ 27.881 I (27577) mesh: [wifi]disconnected reason:5(too many), continuous:0/max:12, non-root, vote(,)<><>
+ 27.881 [0;32mI (27577) mesh: mesh event id=8[0m
+ 27.881 I (27707) mesh: [wifi]disconnected reason:201(), continuous:1/max:12, non-root, vote(,)<><>
+ 27.881 [0;32mI (27707) mesh: mesh event id=8[0m
+ 27.881 I (27830) mesh: [wifi]disconnected reason:201(), continuous:2/max:12, non-root, vote(,)<><>
+ 27.881 [0;32mI (27830) mesh: mesh event id=8[0m
+ 28.428 I (27870) wifi:new:<1,1>, old:<1,0>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+ 28.428 I (27872) wifi:state: init -> auth (0xb0)
+ 28.428 I (27880) wifi:state: auth -> init (0x5c0)
+ 28.428 I (27882) wifi:new:<1,0>, old:<1,1>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+ 28.428 I (27884) mesh: [wifi]disconnected reason:5(too many), continuous:3/max:12, non-root, vote(,)<><>
+ 28.428 [0;32mI (27884) mesh: mesh event id=8[0m
+ 28.428 [0;32mI (28014) mesh: mesh event id=8[0m
+ 28.428 I (28013) mesh: [wifi]disconnected reason:201(), continuous:4/max:12, non-root, vote(,)<><>
+ 28.428 I (28137) mesh: [wifi]disconnected reason:201(), continuous:5/max:12, non-root, vote(,)<><>
+ 28.428 [0;32mI (28137) mesh: mesh event id=8[0m
+ 28.428 I (28178) wifi:new:<1,1>, old:<1,0>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+ 28.428 I (28179) wifi:state: init -> auth (0xb0)
+ 28.428 I (28186) wifi:state: auth -> init (0x5c0)
+ 28.428 I (28188) wifi:new:<1,0>, old:<1,1>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+ 28.428 I (28190) mesh: [wifi]disconnected reason:5(too many), continuous:6/max:12, non-root, vote(,)<><>
+ 28.428 [0;32mI (28190) mesh: mesh event id=8[0m
+ 28.428 I (28320) mesh: [wifi]disconnected reason:201(), continuous:0/max:12, non-root, vote(,)<><>
+ 28.428 [0;32mI (28322) mesh: mesh event id=8[0m
+ 28.930 I (28445) mesh: [wifi]disconnected reason:201(), continuous:1/max:12, non-root, vote(,)<><>
+ 28.931 [0;32mI (28445) mesh: mesh event id=8[0m
+ 28.931 I (28485) wifi:new:<1,1>, old:<1,0>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+ 28.931 I (28486) wifi:state: init -> auth (0xb0)
+ 28.931 I (28506) wifi:state: auth -> init (0x5c0)
+ 28.931 I (28508) wifi:new:<1,0>, old:<1,1>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+ 28.931 I (28510) mesh: [wifi]disconnected reason:5(too many), continuous:2/max:12, non-root, vote(,)<><>
+ 28.931 [0;32mI (28510) mesh: mesh event id=8[0m
+ 28.931 I (28637) mesh: [wifi]disconnected reason:201(), continuous:3/max:12, non-root, vote(,)<><>
+ 28.931 [0;32mI (28637) mesh: mesh event id=8[0m
+ 28.931 I (28761) mesh: [wifi]disconnected reason:201(), continuous:4/max:12, non-root, vote(,)<><>
+ 28.931 [0;32mI (28761) mesh: mesh event id=8[0m
+ 28.931 I (28797) wifi:new:<1,1>, old:<1,0>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+ 28.931 I (28798) wifi:state: init -> auth (0xb0)
+ 28.931 I (28807) wifi:state: auth -> init (0x5c0)
+ 28.931 I (28809) wifi:new:<1,0>, old:<1,1>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+ 28.931 I (28811) mesh: [wifi]disconnected reason:5(too many), continuous:5/max:12, non-root, vote(,)<><>
+ 28.931 [0;32mI (28811) mesh: mesh event id=8[0m
+ 28.931 I (28939) mesh: [wifi]disconnected reason:201(), continuous:6/max:12, non-root, vote(,)<><>
+ 28.931 [0;32mI (28939) mesh: mesh event id=8[0m
+ 29.480 I (29062) mesh: [wifi]disconnected reason:201(), continuous:0/max:12, non-root, vote(,)<><>
+ 29.480 [0;32mI (29062) mesh: mesh event id=8[0m
+ 29.480 I (29099) wifi:new:<1,1>, old:<1,0>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+ 29.480 I (29101) wifi:state: init -> auth (0xb0)
+ 29.480 I (29109) wifi:state: auth -> init (0x5c0)
+ 29.480 I (29111) wifi:new:<1,0>, old:<1,1>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+ 29.480 I (29112) mesh: [wifi]disconnected reason:5(too many), continuous:1/max:12, non-root, vote(,)<><>
+ 29.480 [0;32mI (29113) mesh: mesh event id=8[0m
+ 29.480 I (29242) mesh: [wifi]disconnected reason:201(), continuous:2/max:12, non-root, vote(,)<><>
+ 29.480 [0;32mI (29242) mesh: mesh event id=8[0m
+ 29.480 I (29365) mesh: [wifi]disconnected reason:201(), continuous:3/max:12, non-root, vote(,)<><>
+ 29.480 [0;32mI (29365) mesh: mesh event id=8[0m
+ 29.480 I (29406) wifi:new:<1,1>, old:<1,0>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+ 29.480 I (29407) wifi:state: init -> auth (0xb0)
+ 29.480 I (29416) wifi:state: auth -> init (0x5c0)
+ 29.480 I (29418) wifi:new:<1,0>, old:<1,1>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+ 29.480 I (29420) mesh: [wifi]disconnected reason:5(too many), continuous:4/max:12, non-root, vote(,)<><>
+ 29.480 [0;32mI (29420) mesh: mesh event id=8[0m
+ 30.035 I (29549) mesh: [wifi]disconnected reason:201(), continuous:5/max:12, non-root, vote(,)<><>
+ 30.035 [0;32mI (29549) mesh: mesh event id=8[0m
+ 30.035 I (29672) mesh: [wifi]disconnected reason:201(), continuous:6/max:12, non-root, vote(,)<><>
+ 30.035 [0;32mI (29672) mesh: mesh event id=8[0m
+ 30.035 I (29714) wifi:new:<1,1>, old:<1,0>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+ 30.035 I (29715) wifi:state: init -> auth (0xb0)
+ 30.035 I (29723) wifi:state: auth -> init (0x5c0)
+ 30.035 I (29725) wifi:new:<1,0>, old:<1,1>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+ 30.035 [0;32mI (29727) mesh: mesh event id=8[0m
+ 30.035 I (29727) mesh: [wifi]disconnected reason:5(too many), continuous:0/max:12, non-root, vote(,)<><>
+ 30.035 I (29861) mesh: [wifi]disconnected reason:201(), continuous:1/max:12, non-root, vote(,)<><>
+ 30.035 [0;32mI (29861) mesh: mesh event id=8[0m
+ 30.035 I (29985) mesh: [wifi]disconnected reason:201(), continuous:2/max:12, non-root, vote(,)<><>
+ 30.035 [0;32mI (29985) mesh: mesh event id=8[0m
+ 30.035 I (30021) wifi:new:<1,1>, old:<1,0>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+ 30.035 I (30022) wifi:state: init -> auth (0xb0)
+ 30.035 I (30031) wifi:state: auth -> init (0x5c0)
+ 30.035 I (30033) wifi:new:<1,0>, old:<1,1>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+ 30.035 I (30035) mesh: [wifi]disconnected reason:5(too many), continuous:3/max:12, non-root, vote(,)<><>
+ 30.035 [0;32mI (30035) mesh: mesh event id=8[0m
+ 30.576 I (30164) mesh: [wifi]disconnected reason:201(), continuous:4/max:12, non-root, vote(,)<><>
+ 30.576 [0;32mI (30164) mesh: mesh event id=8[0m
+ 30.576 I (30287) mesh: [wifi]disconnected reason:201(), continuous:5/max:12, non-root, vote(,)<><>
+ 30.576 [0;32mI (30287) mesh: mesh event id=8[0m
+ 30.576 I (30328) wifi:new:<1,1>, old:<1,0>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+ 30.576 I (30329) wifi:state: init -> auth (0xb0)
+ 30.576 I (30338) wifi:state: auth -> init (0x5c0)
+ 30.576 I (30340) wifi:new:<1,0>, old:<1,1>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+ 30.576 I (30342) mesh: [wifi]disconnected reason:5(too many), continuous:6/max:12, non-root, vote(,)<><>
+ 30.576 [0;32mI (30342) mesh: mesh event id=8[0m
+ 30.576 I (30471) mesh: [wifi]disconnected reason:201(), continuous:0/max:12, non-root, vote(,)<><>
+ 30.576 [0;32mI (30471) mesh: mesh event id=8[0m
+ 31.076 I (30595) mesh: [wifi]disconnected reason:201(), continuous:1/max:12, non-root, vote(,)<><>
+ 31.076 [0;32mI (30595) mesh: mesh event id=8[0m
+ 31.076 I (30635) wifi:new:<1,1>, old:<1,0>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+ 31.076 I (30636) wifi:state: init -> auth (0xb0)
+ 31.076 I (30645) wifi:state: auth -> init (0x5c0)
+ 31.076 I (30647) wifi:new:<1,0>, old:<1,1>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+ 31.076 I (30648) mesh: [wifi]disconnected reason:5(too many), continuous:2/max:12, non-root, vote(,)<><>
+ 31.076 [0;32mI (30648) mesh: mesh event id=8[0m
+ 31.076 I (30778) mesh: [wifi]disconnected reason:201(), continuous:3/max:12, non-root, vote(,)<><>
+ 31.076 [0;32mI (30778) mesh: mesh event id=8[0m
+ 31.076 I (30902) mesh: [wifi]disconnected reason:201(), continuous:4/max:12, non-root, vote(,)<><>
+ 31.076 [0;32mI (30902) mesh: mesh event id=8[0m
+ 31.076 I (30942) wifi:new:<1,1>, old:<1,0>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+ 31.076 I (30944) wifi:state: init -> auth (0xb0)
+ 31.076 I (30950) wifi:state: auth -> init (0x5c0)
+ 31.076 I (30952) wifi:new:<1,0>, old:<1,1>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+ 31.076 I (30955) mesh: [wifi]disconnected reason:5(too many), continuous:5/max:12, non-root, vote(,)<><>
+ 31.076 [0;32mI (30955) mesh: mesh event id=8[0m
+ 31.628 I (31085) mesh: [wifi]disconnected reason:201(), continuous:6/max:12, non-root, vote(,)<><>
+ 31.628 [0;32mI (31085) mesh: mesh event id=8[0m
+ 31.628 I (31208) mesh: [wifi]disconnected reason:201(), continuous:0/max:12, non-root, vote(,)<><>
+ 31.628 [0;32mI (31208) mesh: mesh event id=8[0m
+ 31.628 I (31250) wifi:new:<1,1>, old:<1,0>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+ 31.628 I (31251) wifi:state: init -> auth (0xb0)
+ 31.628 I (31260) wifi:state: auth -> init (0x5c0)
+ 31.628 I (31262) wifi:new:<1,0>, old:<1,1>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+ 31.628 I (31264) mesh: [wifi]disconnected reason:5(too many), continuous:1/max:12, non-root, vote(,)<><>
+ 31.628 [0;32mI (31264) mesh: mesh event id=8[0m
+ 31.628 I (31393) mesh: [wifi]disconnected reason:201(), continuous:2/max:12, non-root, vote(,)<><>
+ 31.628 [0;32mI (31393) mesh: mesh event id=8[0m
+ 31.628 I (31517) mesh: [wifi]disconnected reason:201(), continuous:3/max:12, non-root, vote(,)<><>
+ 31.628 [0;32mI (31517) mesh: mesh event id=8[0m
+ 31.628 I (31557) wifi:new:<1,1>, old:<1,0>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+ 31.628 I (31558) wifi:state: init -> auth (0xb0)
+ 31.628 I (31567) wifi:state: auth -> init (0x5c0)
+ 31.628 I (31569) wifi:new:<1,0>, old:<1,1>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+ 31.628 I (31571) mesh: [wifi]disconnected reason:5(too many), continuous:4/max:12, non-root, vote(,)<><>
+ 31.628 [0;32mI (31571) mesh: mesh event id=8[0m
+ 32.182 I (31700) mesh: [wifi]disconnected reason:201(), continuous:5/max:12, non-root, vote(,)<><>
+ 32.182 [0;32mI (31700) mesh: mesh event id=8[0m
+ 32.182 I (31823) mesh: [wifi]disconnected reason:201(), continuous:6/max:12, non-root, vote(,)<><>
+ 32.182 [0;32mI (31823) mesh: mesh event id=8[0m
+ 32.182 I (31864) wifi:new:<1,1>, old:<1,0>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+ 32.182 I (31865) wifi:state: init -> auth (0xb0)
+ 32.182 I (31874) wifi:state: auth -> init (0x5c0)
+ 32.182 I (31876) wifi:new:<1,0>, old:<1,1>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+ 32.182 I (31877) mesh: [wifi]disconnected reason:5(too many), continuous:0/max:12, non-root, vote(,)<><>
+ 32.182 [0;32mI (31878) mesh: mesh event id=8[0m
+ 32.182 I (32007) mesh: [wifi]disconnected reason:201(), continuous:1/max:12, non-root, vote(,)<><>
+ 32.182 [0;32mI (32007) mesh: mesh event id=8[0m
+ 32.182 I (32131) mesh: [wifi]disconnected reason:201(), continuous:2/max:12, non-root, vote(,)<><>
+ 32.182 [0;32mI (32131) mesh: mesh event id=8[0m
+ 32.734 I (32171) wifi:new:<1,1>, old:<1,0>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+ 32.734 I (32172) wifi:state: init -> auth (0xb0)
+ 32.734 I (32181) wifi:state: auth -> init (0x5c0)
+ 32.734 I (32183) wifi:new:<1,0>, old:<1,1>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+ 32.734 I (32185) mesh: [wifi]disconnected reason:5(too many), continuous:3/max:12, non-root, vote(,)<><>
+ 32.734 [0;32mI (32185) mesh: mesh event id=8[0m
+ 32.734 I (32314) mesh: [wifi]disconnected reason:201(), continuous:4/max:12, non-root, vote(,)<><>
+ 32.734 [0;32mI (32314) mesh: mesh event id=8[0m
+ 32.734 I (32437) mesh: [wifi]disconnected reason:201(), continuous:5/max:12, non-root, vote(,)<><>
+ 32.734 [0;32mI (32437) mesh: mesh event id=8[0m
+ 32.734 I (32479) wifi:new:<1,1>, old:<1,0>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+ 32.734 I (32480) wifi:state: init -> auth (0xb0)
+ 32.734 I (32489) wifi:state: auth -> init (0x5c0)
+ 32.734 I (32491) wifi:new:<1,0>, old:<1,1>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+ 32.734 I (32493) mesh: [wifi]disconnected reason:5(too many), continuous:6/max:12, non-root, vote(,)<><>
+ 32.734 [0;32mI (32493) mesh: mesh event id=8[0m
+ 32.734 I (32622) mesh: [wifi]disconnected reason:201(), continuous:0/max:12, non-root, vote(,)<><>
+ 32.734 [0;32mI (32622) mesh: mesh event id=8[0m
+ 33.287 I (32746) mesh: [wifi]disconnected reason:201(), continuous:1/max:12, non-root, vote(,)<><>
+ 33.287 [0;32mI (32746) mesh: mesh event id=8[0m
+ 33.287 I (32786) wifi:new:<1,1>, old:<1,0>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+ 33.287 I (32787) wifi:state: init -> auth (0xb0)
+ 33.287 I (32796) wifi:state: auth -> init (0x5c0)
+ 33.287 I (32798) wifi:new:<1,0>, old:<1,1>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+ 33.287 I (32800) mesh: [wifi]disconnected reason:5(too many), continuous:2/max:12, non-root, vote(,)<><>
+ 33.287 [0;32mI (32800) mesh: mesh event id=8[0m
+ 33.287 I (32929) mesh: [wifi]disconnected reason:201(), continuous:3/max:12, non-root, vote(,)<><>
+ 33.287 [0;32mI (32929) mesh: mesh event id=8[0m
+ 33.287 I (33052) mesh: [wifi]disconnected reason:201(), continuous:4/max:12, non-root, vote(,)<><>
+ 33.287 [0;32mI (33052) mesh: mesh event id=8[0m
+ 33.287 I (33093) wifi:new:<1,1>, old:<1,0>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+ 33.287 I (33094) wifi:state: init -> auth (0xb0)
+ 33.287 I (33102) wifi:state: auth -> init (0x5c0)
+ 33.287 I (33104) wifi:new:<1,0>, old:<1,1>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+ 33.287 I (33106) mesh: [wifi]disconnected reason:5(too many), continuous:5/max:12, non-root, vote(,)<><>
+ 33.287 [0;32mI (33106) mesh: mesh event id=8[0m
+ 33.287 I (33235) mesh: [wifi]disconnected reason:201(), continuous:6/max:12, non-root, vote(,)<><>
+ 33.287 [0;32mI (33235) mesh: mesh event id=8[0m
+ 33.828 I (33359) mesh: [wifi]disconnected reason:201(), continuous:0/max:12, non-root, vote(,)<><>
+ 33.828 [0;32mI (33359) mesh: mesh event id=8[0m
+ 33.828 I (33400) wifi:new:<1,1>, old:<1,0>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+ 33.828 I (33401) wifi:state: init -> auth (0xb0)
+ 33.828 I (33410) wifi:state: auth -> init (0x5c0)
+ 33.828 I (33412) wifi:new:<1,0>, old:<1,1>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+ 33.828 I (33414) mesh: [wifi]disconnected reason:5(too many), continuous:1/max:12, non-root, vote(,)<><>
+ 33.828 [0;32mI (33414) mesh: mesh event id=8[0m
+ 33.828 I (33543) mesh: [wifi]disconnected reason:201(), continuous:2/max:12, non-root, vote(,)<><>
+ 33.828 [0;32mI (33543) mesh: mesh event id=8[0m
+ 33.828 I (33666) mesh: [wifi]disconnected reason:201(), continuous:3/max:12, non-root, vote(,)<><>
+ 33.828 [0;32mI (33666) mesh: mesh event id=8[0m
+ 33.828 I (33707) wifi:new:<1,1>, old:<1,0>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+ 33.828 I (33708) wifi:state: init -> auth (0xb0)
+ 33.828 I (33717) wifi:state: auth -> init (0x5c0)
+ 33.828 I (33719) wifi:new:<1,0>, old:<1,1>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+ 33.828 I (33721) mesh: [wifi]disconnected reason:5(too many), continuous:4/max:12, non-root, vote(,)<><>
+ 33.828 [0;32mI (33721) mesh: mesh event id=8[0m
+ 34.332 I (33849) mesh: [wifi]disconnected reason:201(), continuous:5/max:12, non-root, vote(,)<><>
+ 34.332 [0;32mI (33849) mesh: mesh event id=8[0m
+ 34.332 I (33973) mesh: [wifi]disconnected reason:201(), continuous:6/max:12, non-root, vote(,)<><>
+ 34.332 [0;32mI (33973) mesh: mesh event id=8[0m
+ 34.332 I (34015) wifi:new:<1,1>, old:<1,0>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+ 34.332 I (34016) wifi:state: init -> auth (0xb0)
+ 34.332 I (34023) wifi:state: auth -> init (0x5c0)
+ 34.332 I (34025) wifi:new:<1,0>, old:<1,1>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+ 34.332 I (34027) mesh: [wifi]disconnected reason:5(too many), continuous:0/max:12, non-root, vote(,)<><>
+ 34.332 [0;32mI (34027) mesh: mesh event id=8[0m
+ 34.332 I (34157) mesh: [wifi]disconnected reason:201(), continuous:1/max:12, non-root, vote(,)<><>
+ 34.332 [0;32mI (34157) mesh: mesh event id=8[0m
+ 34.332 I (34281) mesh: [wifi]disconnected reason:201(), continuous:2/max:12, non-root, vote(,)<><>
+ 34.332 [0;32mI (34281) mesh: mesh event id=8[0m
+ 34.883 I (34322) wifi:new:<1,1>, old:<1,0>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+ 34.883 I (34323) wifi:state: init -> auth (0xb0)
+ 34.883 I (34332) wifi:state: auth -> init (0x5c0)
+ 34.883 I (34334) wifi:new:<1,0>, old:<1,1>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+ 34.883 I (34336) mesh: [wifi]disconnected reason:5(too many), continuous:3/max:12, non-root, vote(,)<><>
+ 34.883 [0;32mI (34336) mesh: mesh event id=8[0m
+ 34.883 I (34464) mesh: [wifi]disconnected reason:201(), continuous:4/max:12, non-root, vote(,)<><>
+ 34.883 [0;32mI (34464) mesh: mesh event id=8[0m
+ 34.883 I (34587) mesh: [wifi]disconnected reason:201(), continuous:5/max:12, non-root, vote(,)<><>
+ 34.883 [0;32mI (34588) mesh: mesh event id=8[0m
+ 34.883 I (34629) wifi:new:<1,1>, old:<1,0>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+ 34.883 I (34630) wifi:state: init -> auth (0xb0)
+ 34.883 I (34643) wifi:state: auth -> init (0x5c0)
+ 34.883 I (34645) wifi:new:<1,0>, old:<1,1>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+ 34.883 I (34647) mesh: [wifi]disconnected reason:5(too many), continuous:6/max:12, non-root, vote(,)<><>
+ 34.883 [0;32mI (34647) mesh: mesh event id=8[0m
+ 34.883 I (34774) mesh: [wifi]disconnected reason:201(), continuous:0/max:12, non-root, vote(,)<><>
+ 34.883 [0;32mI (34774) mesh: mesh event id=8[0m
+ 35.438 I (34898) mesh: [wifi]disconnected reason:201(), continuous:1/max:12, non-root, vote(,)<><>
+ 35.438 [0;32mI (34898) mesh: mesh event id=8[0m
+ 35.438 I (34936) wifi:new:<1,1>, old:<1,0>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+ 35.438 I (34937) wifi:state: init -> auth (0xb0)
+ 35.438 I (34946) wifi:state: auth -> init (0x5c0)
+ 35.438 I (34948) wifi:new:<1,0>, old:<1,1>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+ 35.438 I (34950) mesh: [wifi]disconnected reason:5(too many), continuous:2/max:12, non-root, vote(,)<><>
+ 35.438 [0;32mI (34950) mesh: mesh event id=8[0m
+ 35.438 I (35079) mesh: [wifi]disconnected reason:201(), continuous:3/max:12, non-root, vote(,)<><>
+ 35.438 [0;32mI (35079) mesh: mesh event id=8[0m
+ 35.438 I (35202) mesh: [wifi]disconnected reason:201(), continuous:4/max:12, non-root, vote(,)<><>
+ 35.438 [0;32mI (35202) mesh: mesh event id=8[0m
+ 35.438 I (35243) wifi:new:<1,1>, old:<1,0>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+ 35.438 I (35245) wifi:state: init -> auth (0xb0)
+ 35.438 I (35253) wifi:state: auth -> init (0x5c0)
+ 35.438 I (35255) wifi:new:<1,0>, old:<1,1>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+ 35.438 I (35257) mesh: [wifi]disconnected reason:5(too many), continuous:5/max:12, non-root, vote(,)<><>
+ 35.438 [0;32mI (35257) mesh: mesh event id=8[0m
+ 35.438 I (35386) mesh: [wifi]disconnected reason:201(), continuous:6/max:12, non-root, vote(,)<><>
+ 35.438 [0;32mI (35386) mesh: mesh event id=8[0m
+ 35.984 I (35510) mesh: [wifi]disconnected reason:201(), continuous:0/max:12, non-root, vote(,)<><>
+ 35.984 [0;32mI (35510) mesh: mesh event id=8[0m
+ 35.984 I (35551) wifi:new:<1,1>, old:<1,0>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+ 35.984 I (35552) wifi:state: init -> auth (0xb0)
+ 35.984 I (35559) wifi:state: auth -> init (0x5c0)
+ 35.984 I (35561) wifi:new:<1,0>, old:<1,1>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+ 35.984 I (35563) mesh: [wifi]disconnected reason:5(too many), continuous:1/max:12, non-root, vote(,)<><>
+ 35.984 [0;32mI (35563) mesh: mesh event id=8[0m
+ 35.984 I (35694) mesh: [wifi]disconnected reason:201(), continuous:2/max:12, non-root, vote(,)<><>
+ 35.984 [0;32mI (35694) mesh: mesh event id=8[0m
+ 35.984 I (35817) mesh: [wifi]disconnected reason:201(), continuous:3/max:12, non-root, vote(,)<><>
+ 35.984 [0;32mI (35817) mesh: mesh event id=8[0m
+ 35.984 I (35858) wifi:new:<1,1>, old:<1,0>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+ 35.984 I (35859) wifi:state: init -> auth (0xb0)
+ 35.984 I (35868) wifi:state: auth -> init (0x5c0)
+ 35.984 I (35870) wifi:new:<1,0>, old:<1,1>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+ 35.984 I (35872) mesh: [wifi]disconnected reason:5(too many), continuous:4/max:12, non-root, vote(,)<><>
+ 35.984 [0;32mI (35872) mesh: mesh event id=8[0m
+ 36.486 I (36001) mesh: [wifi]disconnected reason:201(), continuous:5/max:12, non-root, vote(,)<><>
+ 36.486 [0;32mI (36001) mesh: mesh event id=8[0m
+ 36.486 I (36124) mesh: [wifi]disconnected reason:201(), continuous:6/max:12, non-root, vote(,)<><>
+ 36.486 [0;32mI (36124) mesh: mesh event id=8[0m
+ 36.486 I (36165) wifi:new:<1,1>, old:<1,0>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+ 36.486 I (36166) wifi:state: init -> auth (0xb0)
+ 36.486 [0;32mI (36174) run: [0m
+ 36.486 [0;32mI (36174) run: unit A  t=  35.2 s  tick 30[0m
+ 36.486 [0;32mI (36174) run:   L    159865 steps/s     31973 sym/s  h=0.1093  H1=2.7450 dH=0.0059[0m
+ 36.486 I (36175) wifi:state: auth -> init (0x5c0)
+ 36.486 I (36186) wifi:new:<1,0>, old:<1,1>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+ 36.486 [0;32mI (36193) run:   R    345301 steps/s     69060 sym/s  h=1.0870  H1=3.6463 dH=1.2189[0m
+ 36.486 [0;32mI (36194) mesh: mesh event id=8[0m
+ 36.486 I (36194) mesh: [wifi]disconnected reason:5(too many), continuous:0/max:12, non-root, vote(,)<><>
+ 36.486 [0;32mI (36204) run:   cut x[ -0.50   8.50] y[ -0.50   8.50] z[ 25.00  27.00]  g=0.05[0m
+ 36.486 [0;32mI (36221) run:   L n=953693 blk=7   R n=2159521 blk=16[0m
+ 36.486 [0;32mI (36227) run:   link: sent=59606 got=56391 rej=44 gap=20 age=14141us max=112986us ivavg=542us ivp50<0.8ms ivslow=436/56390[0m
+ 36.486 [0;32mI (36238) run:   coupled pair: g=2.00 resid=1.104e-05 peer=live[0m
+ 36.486 [0;32mI (36245) run:   heap int 180591  psram 4159676[0m
+ 36.486 I (36336) mesh: [wifi]disconnected reason:201(), continuous:1/max:12, non-root, vote(,)<><>
+ 36.486 [0;32mI (36336) mesh: mesh event id=8[0m
+ 36.486 [0;32mI (36459) mesh: mesh event id=8[0m
+ 36.486 I (36459) mesh: [wifi]disconnected reason:201(), continuous:2/max:12, non-root, vote(,)<><>
+ 36.486 I (36472) wifi:new:<1,1>, old:<1,0>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+ 36.486 I (36473) wifi:state: init -> auth (0xb0)
+ 36.486 I (36480) wifi:state: auth -> init (0x5c0)
+ 36.486 I (36482) wifi:new:<1,0>, old:<1,1>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+ 36.486 I (36485) mesh: [wifi]disconnected reason:5(too many), continuous:3/max:12, non-root, vote(,)<><>
+ 36.486 [0;32mI (36485) mesh: mesh event id=8[0m
+ 37.001 I (36615) mesh: [wifi]disconnected reason:201(), continuous:4/max:12, non-root, vote(,)<><>
+ 37.001 [0;32mI (36615) mesh: mesh event id=8[0m
+ 37.001 I (36738) mesh: [wifi]disconnected reason:201(), continuous:5/max:12, non-root, vote(,)<><>
+ 37.001 [0;32mI (36738) mesh: mesh event id=8[0m
+ 37.001 I (36780) wifi:new:<1,1>, old:<1,0>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+ 37.001 I (36781) wifi:state: init -> auth (0xb0)
+ 37.001 I (36818) wifi:state: auth -> init (0x5c0)
+ 37.001 I (36820) wifi:new:<1,0>, old:<1,1>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+ 37.001 I (36822) mesh: [wifi]disconnected reason:5(too many), continuous:6/max:12, non-root, vote(,)<><>
+ 37.001 [0;32mI (36822) mesh: mesh event id=8[0m
+ 37.001 I (36950) mesh: [wifi]disconnected reason:201(), continuous:0/max:12, non-root, vote(,)<><>
+ 37.001 [0;32mI (36950) mesh: mesh event id=8[0m
+ 37.526 I (37074) mesh: [wifi]disconnected reason:201(), continuous:1/max:12, non-root, vote(,)<><>
+ 37.526 [0;32mI (37074) mesh: mesh event id=8[0m
+ 37.526 I (37087) wifi:new:<1,1>, old:<1,0>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+ 37.526 I (37088) wifi:state: init -> auth (0xb0)
+ 37.526 I (37096) wifi:state: auth -> init (0x5c0)
+ 37.526 I (37098) wifi:new:<1,0>, old:<1,1>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+ 37.526 I (37099) mesh: [wifi]disconnected reason:5(too many), continuous:2/max:12, non-root, vote(,)<><>
+ 37.526 [0;32mI (37100) mesh: mesh event id=8[0m
+ 37.526 I (37230) mesh: [wifi]disconnected reason:201(), continuous:3/max:12, non-root, vote(,)<><>
+ 37.526 [0;32mI (37230) mesh: mesh event id=8[0m
+ 37.526 [0;32mI (37354) mesh: mesh event id=8[0m
+ 37.526 I (37354) mesh: [wifi]disconnected reason:201(), continuous:4/max:12, non-root, vote(,)<><>
+ 37.526 I (37394) wifi:new:<1,1>, old:<1,0>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+ 37.526 I (37395) wifi:state: init -> auth (0xb0)
+ 37.526 I (37403) wifi:state: auth -> init (0x5c0)
+ 37.526 I (37405) wifi:new:<1,0>, old:<1,1>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+ 37.526 I (37406) mesh: [wifi]disconnected reason:5(too many), continuous:5/max:12, non-root, vote(,)<><>
+ 37.526 [0;32mI (37406) mesh: mesh event id=8[0m
+ 38.077 I (37536) mesh: [wifi]disconnected reason:201(), continuous:6/max:12, non-root, vote(,)<><>
+ 38.077 [0;32mI (37536) mesh: mesh event id=8[0m
+ 38.077 [0;32mI (37659) mesh: mesh event id=8[0m
+ 38.077 I (37659) mesh: [wifi]disconnected reason:201(), continuous:0/max:12, non-root, vote(,)<><>
+ 38.077 I (37701) wifi:new:<1,1>, old:<1,0>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+ 38.077 I (37702) wifi:state: init -> auth (0xb0)
+ 38.077 I (37709) wifi:state: auth -> init (0x5c0)
+ 38.077 I (37712) wifi:new:<1,0>, old:<1,1>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+ 38.077 I (37713) mesh: [wifi]disconnected reason:5(too many), continuous:1/max:12, non-root, vote(,)<><>
+ 38.077 [0;32mI (37713) mesh: mesh event id=8[0m
+ 38.077 I (37843) mesh: [wifi]disconnected reason:201(), continuous:2/max:12, non-root, vote(,)<><>
+ 38.077 [0;32mI (37843) mesh: mesh event id=8[0m
+ 38.077 I (37967) mesh: [wifi]disconnected reason:201(), continuous:3/max:12, non-root, vote(,)<><>
+ 38.077 [0;32mI (37967) mesh: mesh event id=8[0m
+ 38.077 I (38008) wifi:new:<1,1>, old:<1,0>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+ 38.077 I (38009) wifi:state: init -> auth (0xb0)
+ 38.077 I (38018) wifi:state: auth -> init (0x5c0)
+ 38.077 I (38020) wifi:new:<1,0>, old:<1,1>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+ 38.077 I (38022) mesh: [wifi]disconnected reason:5(too many), continuous:4/max:12, non-root, vote(,)<><>
+ 38.077 [0;32mI (38022) mesh: mesh event id=8[0m
+ 38.634 I (38150) mesh: [wifi]disconnected reason:201(), continuous:5/max:12, non-root, vote(,)<><>
+ 38.634 [0;32mI (38151) mesh: mesh event id=8[0m
+ 38.634 I (38274) mesh: [wifi]disconnected reason:201(), continuous:6/max:12, non-root, vote(,)<><>
+ 38.634 [0;32mI (38274) mesh: mesh event id=8[0m
+ 38.634 I (38316) wifi:new:<1,1>, old:<1,0>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+ 38.634 I (38317) wifi:state: init -> auth (0xb0)
+ 38.634 I (38324) wifi:state: auth -> init (0x5c0)
+ 38.634 I (38326) wifi:new:<1,0>, old:<1,1>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+ 38.634 I (38329) mesh: [wifi]disconnected reason:5(too many), continuous:0/max:12, non-root, vote(,)<><>
+ 38.634 [0;32mI (38329) mesh: mesh event id=8[0m
+ 38.634 I (38459) mesh: [wifi]disconnected reason:201(), continuous:1/max:12, non-root, vote(,)<><>
+ 38.634 [0;32mI (38459) mesh: mesh event id=8[0m
+ 38.634 I (38582) mesh: [wifi]disconnected reason:201(), continuous:2/max:12, non-root, vote(,)<><>
+ 38.634 [0;32mI (38582) mesh: mesh event id=8[0m
+ 39.177 I (38622) wifi:new:<1,1>, old:<1,0>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+ 39.177 I (38624) wifi:state: init -> auth (0xb0)
+ 39.177 I (38632) wifi:state: auth -> init (0x5c0)
+ 39.177 I (38634) wifi:new:<1,0>, old:<1,1>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+ 39.177 I (38636) mesh: [wifi]disconnected reason:5(too many), continuous:3/max:12, non-root, vote(,)<><>
+ 39.177 [0;32mI (38636) mesh: mesh event id=8[0m
+ 39.177 I (38766) mesh: [wifi]disconnected reason:201(), continuous:4/max:12, non-root, vote(,)<><>
+ 39.177 [0;32mI (38766) mesh: mesh event id=8[0m
+ 39.177 I (38889) mesh: [wifi]disconnected reason:201(), continuous:5/max:12, non-root, vote(,)<><>
+ 39.177 [0;32mI (38889) mesh: mesh event id=8[0m
+ 39.177 I (38931) wifi:new:<1,1>, old:<1,0>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+ 39.177 I (38932) wifi:state: init -> auth (0xb0)
+ 39.177 I (38941) wifi:state: auth -> init (0x5c0)
+ 39.177 I (38943) wifi:new:<1,0>, old:<1,1>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+ 39.177 I (38945) mesh: [wifi]disconnected reason:5(too many), continuous:6/max:12, non-root, vote(,)<><>
+ 39.177 [0;32mI (38945) mesh: mesh event id=8[0m
+ 39.177 I (39073) mesh: [wifi]disconnected reason:201(), continuous:0/max:12, non-root, vote(,)<><>
+ 39.177 [0;32mI (39073) mesh: mesh event id=8[0m
+ 39.678 I (39197) mesh: [wifi]disconnected reason:201(), continuous:1/max:12, non-root, vote(,)<><>
+ 39.678 [0;32mI (39197) mesh: mesh event id=8[0m
+ 39.678 I (39237) wifi:new:<1,1>, old:<1,0>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+ 39.678 I (39238) wifi:state: init -> auth (0xb0)
+ 39.678 I (39245) wifi:state: auth -> init (0x5c0)
+ 39.678 I (39247) wifi:new:<1,0>, old:<1,1>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+ 39.678 I (39249) mesh: [wifi]disconnected reason:5(too many), continuous:2/max:12, non-root, vote(,)<><>
+ 39.678 [0;32mI (39249) mesh: mesh event id=8[0m
+ 39.678 I (39379) mesh: [wifi]disconnected reason:201(), continuous:3/max:12, non-root, vote(,)<><>
+ 39.678 [0;32mI (39379) mesh: mesh event id=8[0m
+ 39.678 I (39503) mesh: [wifi]disconnected reason:201(), continuous:4/max:12, non-root, vote(,)<><>
+ 39.678 [0;32mI (39503) mesh: mesh event id=8[0m
+ 39.678 I (39544) wifi:new:<1,1>, old:<1,0>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+ 39.678 I (39545) wifi:state: init -> auth (0xb0)
+ 39.678 I (39554) wifi:state: auth -> init (0x5c0)
+ 39.678 I (39556) wifi:new:<1,0>, old:<1,1>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+ 39.678 I (39558) mesh: [wifi]disconnected reason:5(too many), continuous:5/max:12, non-root, vote(,)<><>
+ 39.678 [0;32mI (39558) mesh: mesh event id=8[0m
+ 40.045 I (39687) mesh: [wifi]disconnected reason:201(), continuous:6/max:12, non-root, vote(,)<><>
+ 40.045 [0;32mI (39687) mesh: mesh event id=8[0m
+ 40.045 I (39811) mesh: [wifi]disconnected reason:201(), continuous:0/max:12, non-root, vote(,)<><>
+ 40.045 [0;32mI (39811) mesh: mesh event id=8[0m
+ 40.045 I (39851) wifi:new:<1,1>, old:<1,0>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+ 40.045 I (39852) wifi:state: init -> auth (0xb0)
+ 40.045 I (39860) wifi:state: auth -> init (0x5c0)
+ 40.045 I (39862) wifi:new:<1,0>, old:<1,1>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+ 40.045 I (39864) mesh: [wifi]disconnected reason:5(too many), continuous:1/max:12, non-root, vote(,)<><>
+ 40.045 [0;32mI (39864) mesh: mesh event id=8[0m
+ 40.045 I (39994) mesh: [wifi]disconnected reason:201(), continuous:2/max:12, non-root, vote(,)<><>
+ 40.045 [0;32mI (39994) mesh: mesh event id=8[0m

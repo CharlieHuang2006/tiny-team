@@ -1,0 +1,64 @@
+=== 好的 ===
+`task_check.py` 通过了。
+
+=== 反的 ===
+`task_check.py` 不通过，`task_check.py` 输出错误信息。错误信息是：
+```
+REJECT src line 1: 'import' is banned (no import, no IO, no introspection, no class)
+```
+
+如果你能自己解决这个，继续。如果不能，可以看看参考模型，或者询问 TA。如果你对 LLM
+编码还有其他问题，也可以提问。 === 这道题的 spec ===
+返回列表里第二大的不同值（严格小于最大值的最大值）；没有这样的值时返回 None。
+空表、单元素、全部相同都返回 None；最大值的重复不算第二。
+
+=== 这道题的可见用例（visible.json）===
+{
+ "entry": "second_largest",
+ "visible_cases": [
+  {
+   "case_id": 0,
+   "args": [
+    []
+   ],
+   "expect": null
+  },
+  {
+   "case_id": 1,
+   "args": [
+    [
+     5,
+     5,
+     5
+    ]
+   ],
+   "expect": null
+  }
+ ]
+}
+
+=== 你写什么 ===
+
+=== 你的答案 ===
+
+```json
+{
+  "task_id": 100,
+  "entry": "second_largest",
+  "src": "def second_largest(nums):\n    if len(nums) < 2:\n        return None\n    max_val = max(nums)\n    nums.remove(max_val)\n    second_max = max(nums)\n    return second_max\n",
+  "cases": [
+    {"case_id": 0, "args": [[]], "expect": null},
+    {"case_id": 1, "args": [[5, 5, 5]], "expect": null},
+    {"case_id": 2, "args": [[1, 2, 3, 4, 5]], "expect": 4},
+    {"case_id": 3, "args": [[1, 2, 3, 4, 5, 6]], "expect": 5},
+    {"case_id": 4, "args": [[1, 2, 3, 4, 5, 6, 7]], "expect": 6},
+    {"case_id": 5, "args": [[1, 2, 3, 4, 5, 6, 7, 8]], "expect": 7},
+    {"case_id": 6, "args": [[1, 2, 3, 4, 5, 6, 7, 8, 9]], "expect": 8},
+    {"case_id": 7, "args": [[1, 2, 3, 4, 5, 6, 7, 8, 9, 10]], "expect": 9},
+    {"case_id": 8, "args": [[1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]], "expect": 10},
+    {"case_id": 9, "args": [[1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]], "expect": 11},
+    {"case_id": 10, "args": [[1, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]], "expect": 10},
+    {"case_id": 11, "args": [[1, 1, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]], "expect": 9},
+    {"case_id": 12, "args": [[1, 1, 1, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]], "expect": 8},
+    {"case_id": 13, "args": [[1, 1, 1, 1, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]], "expect": 7},
+    {"case_id": 14, "args": [[1, 1, 1, 1

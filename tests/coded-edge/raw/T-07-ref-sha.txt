@@ -1,0 +1,3 @@
+coordinator ref_sha256=7ea3e269ffc7dd9a76b303ebc3bbd105abc47a10a1f1daab7d9be7d7abe638c7 size=16777216 source=T-06/cu.usbserial-COORD-38-18-2b-db-67-18-full.bin + T-01 app@0x10000
+A ref_sha256=a99caf8c2f8677f1a8c2ab9943157ea71a872a64708aede971d75b88942801c8 size=8388608 source=T-06/cu.usbmodem-A-e8-f6-0a-a7-9b-14-full.bin + T-01 app@0x10000
+B ref_sha256=df9346c21cce9b36bb9762493156a0fcf9aa7c693a59702490edbee81a32b6a8 size=16777216 source=T-06/cu.usbmodem-B-44-b1-76-ba-a7-e0-full.bin (pre-flash, unpatched)

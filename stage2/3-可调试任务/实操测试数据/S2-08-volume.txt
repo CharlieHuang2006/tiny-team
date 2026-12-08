@@ -1,0 +1,26 @@
+# S2-08 体积实测（只编不烧；新构建目录，未动现有 build）
+
+== 基线（S2 现有固件，未嵌 MicroPython）==
+A 基线 build-s2-judge-A/chaos_bench.bin:  843072 B (0xcdd40)
+B 基线 build-s2-judge2-B/chaos_bench.bin: 953584 B (0xe8cf0)
+（基线数字来源：现有 .bin 实测 —— build-s2-judge-A（09:43 重编）843,072 B、
+  build-s2-judge2-B（10:57 重编）953,584 B；S2-05-build.txt 里的 0xcdbc0/0xe8260 是更早一版，
+  两个目录后来被重编过，差 640/2192 B，不混用）
+
+== 嵌入 MicroPython 后 ==
+A build-s2-mpy-A/chaos_bench.bin: 942880 B (0xe6320)
+B build-s2-mpy-B/chaos_bench.bin: 1053712 B (0x101410)
+增量 A: +99808 B；B: +100128 B（同一个 embed 包）
+
+== 构建日志原文（文件:行号）==
+A S2-08-build-A.log:1208  chaos_bench.bin binary size 0xe6320 bytes. Smallest app partition is 0x200000 bytes. 0x119ce0 bytes (55%) free.
+B S2-08-build-B.log:1333  chaos_bench.bin binary size 0x101410 bytes. Smallest app partition is 0x200000 bytes. 0xfebf0 bytes (50%) free.
+B 先按默认 1 MB 分区编过一次：S2-08-build-B-overflow-1mb.log:1320
+  "Partition 'factory' ... overflow 0x1410" —— 1 MB 不够，这是改表的直接原因。
+
+== 真实 flash 大小（来源：已有启动日志，未跑 flash_id）==
+A: 8 MB  — mini-team/测试/raw/T-14b2-boot-A.log:17  "SPI Flash Size : 8MB"
+B: 16 MB — mini-team/测试/raw/T-14b2-boot-B.log:17 "SPI Flash Size : 16MB"
+
+== 结论 ==
+新表 factory = 2 MB，A/B 余量 55% / 50%（≥25% 满足）；nvs/phy_init/app 偏移未动。

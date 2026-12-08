@@ -1,0 +1,158 @@
+# phase=S2-03-120 port=/dev/cu.usbserial-COORD baud=115200 duration=120s interval=5.0s reset=True child_logs=False
+[0.000 coord] h1=0.933 L=2582 C=127 R=659
+[0.000 coord] s wave=+0.012 bal=-926504864249319 PI_FAST_FLASH_BOOT)
+[0.000 coord] configsip: 0, SPIWP:0xee
+[0.306 coord] clk_drv:0x00,q_drREC t=22s wave=-0.018 bal=-926510094425920 h1=0.995 L=2666 C=203 R=659
+[1.306 coord] REC t=23s wave=+0.050 bal=926510094425920 h1=1.046 L=2684 C=210 R=794
+[2.046 tx] >>> {"kind":"task","task_type":"team_ping","to":"team"}
+[2.062 coord] [route] task -> mesh broadcast: {"kind":"task","task_type":"team_ping","to":"team"}
+[2.080 coord] [mesh] {"kind":"result","status":"ok","task_type":"team_ping","from":"edge-coding","to":"coordinator","unit":"A"}
+[2.089 coord] [mesh] {"kind":"result","status":"ok","task_type":"team_ping","from":"edge-debugging","to":"coordinator","unit":"B"}
+[2.316 coord] REC t=24s wave=+0.015 bal=926510094425920 h1=1.090 L=2684 C=210 R=954
+[2.908 coord] [0;32mI (31047) enow: [ENOW] tx_ok=2 tx_fail=0 rx=2 drop_unknown=0 drop_frag=0 tx_toobig=0 rxq_full=0 trunc=0[0m
+[3.316 coord] REC t=25s wave=+0.047 bal=926510094425920 h1=1.124 L=2684 C=210 R=1114
+[4.316 coord] REC t=26s wave=-0.138 bal=926510094425920 h1=1.149 L=2684 C=210 R=1274
+[5.316 coord] REC t=27s wave=-0.102 bal=926510094425920 h1=1.167 L=2684 C=210 R=1434
+[6.316 coord] REC t=28s wave=+0.029 bal=926510094425920 h1=1.181 L=2684 C=210 R=1594
+[7.050 tx] >>> {"kind":"task","task_type":"team_ping","to":"team"}
+[7.066 coord] [route] task -> mesh broadcast: {"kind":"task","task_type":"team_ping","to":"team"}
+[7.079 coord] [mesh] {"kind":"result","status":"ok","task_type":"team_ping","from":"edge-coding","to":"coordinator","unit":"A"}
+[7.088 coord] [mesh] {"kind":"result","status":"ok","task_type":"team_ping","from":"edge-debugging","to":"coordinator","unit":"B"}
+[7.326 coord] REC t=29s wave=-0.106 bal=926510094425920 h1=1.190 L=2684 C=210 R=1754
+[8.326 coord] REC t=30s wave=-0.013 bal=926510094425920 h1=1.196 L=2684 C=210 R=1914
+[9.326 coord] REC t=31s wave=-0.039 bal=926510094425920 h1=1.199 L=2684 C=210 R=2074
+[10.326 coord] REC t=32s wave=+0.019 bal=-926510094425920 h1=1.214 L=2741 C=237 R=2150
+[11.326 coord] REC t=33s wave=-0.006 bal=926510094425920 h1=1.226 L=2810 C=264 R=2214
+[12.056 tx] >>> {"kind":"task","task_type":"team_ping","to":"team"}
+[12.072 coord] [route] task -> mesh broadcast: {"kind":"task","task_type":"team_ping","to":"team"}
+[12.086 coord] [mesh] {"kind":"result","status":"ok","task_type":"team_ping","from":"edge-coding","to":"coordinator","unit":"A"}
+[12.094 coord] [mesh] {"kind":"result","status":"ok","task_type":"team_ping","from":"edge-debugging","to":"coordinator","unit":"B"}
+[12.336 coord] REC t=34s wave=+0.014 bal=-926510094425920 h1=1.231 L=2889 C=279 R=2280
+[12.908 coord] [0;32mI (41047) enow: [ENOW] tx_ok=6 tx_fail=0 rx=6 drop_unknown=0 drop_frag=0 tx_toobig=0 rxq_full=0 trunc=0[0m
+[13.336 coord] REC t=35s wave=-0.054 bal=-141214768240 h1=1.263 L=2978 C=350 R=2280
+[14.336 coord] REC t=36s wave=-0.052 bal=926510094425920 h1=1.261 L=3061 C=357 R=2350
+[15.336 coord] REC t=37s wave=-0.092 bal=926510094425920 h1=1.261 L=3061 C=357 R=2510
+[16.336 coord] REC t=38s wave=-0.109 bal=926510094425920 h1=1.260 L=3061 C=357 R=2670
+[17.054 tx] >>> {"kind":"task","task_type":"team_ping","to":"team"}
+[17.070 coord] [route] task -> mesh broadcast: {"kind":"task","task_type":"team_ping","to":"team"}
+[17.083 coord] [mesh] {"kind":"result","status":"ok","task_type":"team_ping","from":"edge-coding","to":"coordinator","unit":"A"}
+[17.092 coord] [mesh] {"kind":"result","status":"ok","task_type":"team_ping","from":"edge-debugging","to":"coordinator","unit":"B"}
+[17.336 coord] REC t=39s wave=+0.044 bal=926510094425920 h1=1.258 L=3061 C=357 R=2830
+[18.336 coord] REC t=40s wave=-0.049 bal=926510094425920 h1=1.254 L=3061 C=357 R=2990
+[19.336 coord] REC t=41s wave=+0.093 bal=926510094425920 h1=1.250 L=3061 C=357 R=3150
+[20.336 coord] REC t=42s wave=+0.040 bal=-64570081 h1=1.272 L=3078 C=415 R=3235
+[21.336 coord] REC t=43s wave=-0.089 bal=926510094425920 h1=1.272 L=3174 C=425 R=3289
+[22.056 tx] >>> {"kind":"task","task_type":"team_ping","to":"team"}
+[22.072 coord] [route] task -> mesh broadcast: {"kind":"task","task_type":"team_ping","to":"team"}
+[22.085 coord] [mesh] {"kind":"result","status":"ok","task_type":"team_ping","from":"edge-coding","to":"coordinator","unit":"A"}
+[22.095 coord] [mesh] {"kind":"result","status":"ok","task_type":"team_ping","from":"edge-debugging","to":"coordinator","unit":"B"}
+[22.336 coord] REC t=44s wave=-0.054 bal=926510094425920 h1=1.267 L=3174 C=425 R=3449
+[22.908 coord] [0;32mI (51047) enow: [ENOW] tx_ok=10 tx_fail=0 rx=10 drop_unknown=0 drop_frag=0 tx_toobig=0 rxq_full=0 trunc=0[0m
+[23.336 coord] REC t=45s wave=+0.040 bal=926510094425920 h1=1.262 L=3174 C=425 R=3609
+[24.336 coord] REC t=46s wave=+0.031 bal=-926510094425920 h1=1.279 L=3215 C=479 R=3674
+[25.336 coord] REC t=47s wave=-0.054 bal=926510094425920 h1=1.278 L=3291 C=487 R=3750
+[26.336 coord] REC t=48s wave=-0.071 bal=926510094425920 h1=1.272 L=3291 C=487 R=3910
+[27.048 tx] >>> {"kind":"task","task_type":"team_ping","to":"team"}
+[27.064 coord] [route] task -> mesh broadcast: {"kind":"task","task_type":"team_ping","to":"team"}
+[27.077 coord] [mesh] {"kind":"result","status":"ok","task_type":"team_ping","from":"edge-coding","to":"coordinator","unit":"A"}
+[27.086 coord] [mesh] {"kind":"result","status":"ok","task_type":"team_ping","from":"edge-debugging","to":"coordinator","unit":"B"}
+[27.336 coord] REC t=49s wave=-0.196 bal=926510094425920 h1=1.266 L=3291 C=487 R=4070
+[28.336 coord] REC t=50s wave=-0.005 bal=926510094425920 h1=1.259 L=3291 C=487 R=4230
+[29.336 coord] REC t=51s wave=+0.060 bal=926494403896116 h1=1.261 L=3291 C=509 R=4368
+[30.336 coord] REC t=52s wave=+0.025 bal=-926510094422639 h1=1.279 L=3395 C=564 R=4369
+[31.336 coord] REC t=53s wave=+0.023 bal=926510094425920 h1=1.272 L=3395 C=564 R=4529
+[32.052 tx] >>> {"kind":"task","task_type":"team_ping","to":"team"}
+[32.068 coord] [route] task -> mesh broadcast: {"kind":"task","task_type":"team_ping","to":"team"}
+[32.082 coord] [mesh] {"kind":"result","status":"ok","task_type":"team_ping","from":"edge-coding","to":"coordinator","unit":"A"}
+[32.091 coord] [mesh] {"kind":"result","status":"ok","task_type":"team_ping","from":"edge-debugging","to":"coordinator","unit":"B"}
+[32.336 coord] REC t=54s wave=+0.052 bal=926510094425920 h1=1.265 L=3395 C=564 R=4689
+[32.908 coord] [0;32mI (61047) enow: [ENOW] tx_ok=14 tx_fail=0 rx=14 drop_unknown=0 drop_frag=0 tx_toobig=0 rxq_full=0 trunc=0[0m
+[33.336 coord] REC t=55s wave=+0.032 bal=926510094425920 h1=1.258 L=3395 C=564 R=4849
+[34.336 coord] REC t=56s wave=+0.020 bal=926510094425920 h1=1.251 L=3395 C=564 R=5009
+[35.336 coord] REC t=57s wave=+0.142 bal=926510094425920 h1=1.257 L=3395 C=604 R=5129
+[36.336 coord] REC t=58s wave=-0.013 bal=-926510094425920 h1=1.261 L=3511 C=614 R=5163
+[37.056 tx] >>> {"kind":"task","task_type":"team_ping","to":"team"}
+[37.072 coord] [route] task -> mesh broadcast: {"kind":"task","task_type":"team_ping","to":"team"}
+[37.085 coord] [mesh] {"kind":"result","status":"ok","task_type":"team_ping","from":"edge-coding","to":"coordinator","unit":"A"}
+[37.095 coord] [mesh] {"kind":"result","status":"ok","task_type":"team_ping","from":"edge-debugging","to":"coordinator","unit":"B"}
+[37.337 coord] REC t=59s wave=-0.125 bal=-926510094425920 h1=1.263 L=3671 C=614 R=5163
+[38.337 coord] REC t=60s wave=+0.059 bal=-926510092034436 h1=1.268 L=3817 C=628 R=5163
+[38.337 coord] REC DONE
+[42.051 tx] >>> {"kind":"task","task_type":"team_ping","to":"team"}
+[42.067 coord] [route] task -> mesh broadcast: {"kind":"task","task_type":"team_ping","to":"team"}
+[42.080 coord] [mesh] {"kind":"result","status":"ok","task_type":"team_ping","from":"edge-coding","to":"coordinator","unit":"A"}
+[42.090 coord] [mesh] {"kind":"result","status":"ok","task_type":"team_ping","from":"edge-debugging","to":"coordinator","unit":"B"}
+[42.908 coord] [0;32mI (71047) enow: [ENOW] tx_ok=18 tx_fail=0 rx=18 drop_unknown=0 drop_frag=0 tx_toobig=0 rxq_full=0 trunc=0[0m
+[47.049 tx] >>> {"kind":"task","task_type":"team_ping","to":"team"}
+[47.064 coord] [route] task -> mesh broadcast: {"kind":"task","task_type":"team_ping","to":"team"}
+[47.078 coord] [mesh] {"kind":"result","status":"ok","task_type":"team_ping","from":"edge-coding","to":"coordinator","unit":"A"}
+[47.087 coord] [mesh] {"kind":"result","status":"ok","task_type":"team_ping","from":"edge-debugging","to":"coordinator","unit":"B"}
+[52.055 tx] >>> {"kind":"task","task_type":"team_ping","to":"team"}
+[52.070 coord] [route] task -> mesh broadcast: {"kind":"task","task_type":"team_ping","to":"team"}
+[52.084 coord] [mesh] {"kind":"result","status":"ok","task_type":"team_ping","from":"edge-coding","to":"coordinator","unit":"A"}
+[52.093 coord] [mesh] {"kind":"result","status":"ok","task_type":"team_ping","from":"edge-debugging","to":"coordinator","unit":"B"}
+[52.909 coord] [0;32mI (81047) enow: [ENOW] tx_ok=22 tx_fail=0 rx=22 drop_unknown=0 drop_frag=0 tx_toobig=0 rxq_full=0 trunc=0[0m
+[57.055 tx] >>> {"kind":"task","task_type":"team_ping","to":"team"}
+[57.072 coord] [route] task -> mesh broadcast: {"kind":"task","task_type":"team_ping","to":"team"}
+[57.089 coord] [mesh] {"kind":"result","status":"ok","task_type":"team_ping","from":"edge-coding","to":"coordinator","unit":"A"}
+[57.098 coord] [mesh] {"kind":"result","status":"ok","task_type":"team_ping","from":"edge-debugging","to":"coordinator","unit":"B"}
+[62.048 tx] >>> {"kind":"task","task_type":"team_ping","to":"team"}
+[62.065 coord] [route] task -> mesh broadcast: {"kind":"task","task_type":"team_ping","to":"team"}
+[62.079 coord] [mesh] {"kind":"result","status":"ok","task_type":"team_ping","from":"edge-coding","to":"coordinator","unit":"A"}
+[62.088 coord] [mesh] {"kind":"result","status":"ok","task_type":"team_ping","from":"edge-debugging","to":"coordinator","unit":"B"}
+[62.909 coord] [0;32mI (91047) enow: [ENOW] tx_ok=26 tx_fail=0 rx=26 drop_unknown=0 drop_frag=0 tx_toobig=0 rxq_full=0 trunc=0[0m
+[67.048 tx] >>> {"kind":"task","task_type":"team_ping","to":"team"}
+[67.065 coord] [route] task -> mesh broadcast: {"kind":"task","task_type":"team_ping","to":"team"}
+[67.078 coord] [mesh] {"kind":"result","status":"ok","task_type":"team_ping","from":"edge-coding","to":"coordinator","unit":"A"}
+[67.087 coord] [mesh] {"kind":"result","status":"ok","task_type":"team_ping","from":"edge-debugging","to":"coordinator","unit":"B"}
+[72.047 tx] >>> {"kind":"task","task_type":"team_ping","to":"team"}
+[72.063 coord] [route] task -> mesh broadcast: {"kind":"task","task_type":"team_ping","to":"team"}
+[72.076 coord] [mesh] {"kind":"result","status":"ok","task_type":"team_ping","from":"edge-coding","to":"coordinator","unit":"A"}
+[72.085 coord] [mesh] {"kind":"result","status":"ok","task_type":"team_ping","from":"edge-debugging","to":"coordinator","unit":"B"}
+[72.909 coord] [0;32mI (101047) enow: [ENOW] tx_ok=30 tx_fail=0 rx=30 drop_unknown=0 drop_frag=0 tx_toobig=0 rxq_full=0 trunc=0[0m
+[77.051 tx] >>> {"kind":"task","task_type":"team_ping","to":"team"}
+[77.067 coord] [route] task -> mesh broadcast: {"kind":"task","task_type":"team_ping","to":"team"}
+[77.081 coord] [mesh] {"kind":"result","status":"ok","task_type":"team_ping","from":"edge-coding","to":"coordinator","unit":"A"}
+[77.089 coord] [mesh] {"kind":"result","status":"ok","task_type":"team_ping","from":"edge-debugging","to":"coordinator","unit":"B"}
+[82.049 tx] >>> {"kind":"task","task_type":"team_ping","to":"team"}
+[82.065 coord] [route] task -> mesh broadcast: {"kind":"task","task_type":"team_ping","to":"team"}
+[82.079 coord] [mesh] {"kind":"result","status":"ok","task_type":"team_ping","from":"edge-coding","to":"coordinator","unit":"A"}
+[82.088 coord] [mesh] {"kind":"result","status":"ok","task_type":"team_ping","from":"edge-debugging","to":"coordinator","unit":"B"}
+[82.909 coord] [0;32mI (111047) enow: [ENOW] tx_ok=34 tx_fail=0 rx=34 drop_unknown=0 drop_frag=0 tx_toobig=0 rxq_full=0 trunc=0[0m
+[87.047 tx] >>> {"kind":"task","task_type":"team_ping","to":"team"}
+[87.063 coord] [route] task -> mesh broadcast: {"kind":"task","task_type":"team_ping","to":"team"}
+[87.076 coord] [mesh] {"kind":"result","status":"ok","task_type":"team_ping","from":"edge-coding","to":"coordinator","unit":"A"}
+[87.086 coord] [mesh] {"kind":"result","status":"ok","task_type":"team_ping","from":"edge-debugging","to":"coordinator","unit":"B"}
+[92.049 tx] >>> {"kind":"task","task_type":"team_ping","to":"team"}
+[92.065 coord] [route] task -> mesh broadcast: {"kind":"task","task_type":"team_ping","to":"team"}
+[92.078 coord] [mesh] {"kind":"result","status":"ok","task_type":"team_ping","from":"edge-debugging","to":"coordinator","unit":"B"}
+[92.088 coord] [mesh] {"kind":"result","status":"ok","task_type":"team_ping","from":"edge-coding","to":"coordinator","unit":"A"}
+[92.910 coord] [0;32mI (121047) enow: [ENOW] tx_ok=38 tx_fail=0 rx=38 drop_unknown=0 drop_frag=0 tx_toobig=0 rxq_full=0 trunc=0[0m
+[97.051 tx] >>> {"kind":"task","task_type":"team_ping","to":"team"}
+[97.067 coord] [route] task -> mesh broadcast: {"kind":"task","task_type":"team_ping","to":"team"}
+[97.081 coord] [mesh] {"kind":"result","status":"ok","task_type":"team_ping","from":"edge-coding","to":"coordinator","unit":"A"}
+[97.090 coord] [mesh] {"kind":"result","status":"ok","task_type":"team_ping","from":"edge-debugging","to":"coordinator","unit":"B"}
+[102.051 tx] >>> {"kind":"task","task_type":"team_ping","to":"team"}
+[102.067 coord] [route] task -> mesh broadcast: {"kind":"task","task_type":"team_ping","to":"team"}
+[102.080 coord] [mesh] {"kind":"result","status":"ok","task_type":"team_ping","from":"edge-coding","to":"coordinator","unit":"A"}
+[102.089 coord] [mesh] {"kind":"result","status":"ok","task_type":"team_ping","from":"edge-debugging","to":"coordinator","unit":"B"}
+[102.910 coord] [0;32mI (131047) enow: [ENOW] tx_ok=42 tx_fail=0 rx=42 drop_unknown=0 drop_frag=0 tx_toobig=0 rxq_full=0 trunc=0[0m
+[107.046 tx] >>> {"kind":"task","task_type":"team_ping","to":"team"}
+[107.062 coord] [route] task -> mesh broadcast: {"kind":"task","task_type":"team_ping","to":"team"}
+[107.076 coord] [mesh] {"kind":"result","status":"ok","task_type":"team_ping","from":"edge-coding","to":"coordinator","unit":"A"}
+[107.085 coord] [mesh] {"kind":"result","status":"ok","task_type":"team_ping","from":"edge-debugging","to":"coordinator","unit":"B"}
+[112.047 tx] >>> {"kind":"task","task_type":"team_ping","to":"team"}
+[112.063 coord] [route] task -> mesh broadcast: {"kind":"task","task_type":"team_ping","to":"team"}
+[112.077 coord] [mesh] {"kind":"result","status":"ok","task_type":"team_ping","from":"edge-debugging","to":"coordinator","unit":"B"}
+[112.086 coord] [mesh] {"kind":"result","status":"ok","task_type":"team_ping","from":"edge-coding","to":"coordinator","unit":"A"}
+[112.910 coord] [0;32mI (141047) enow: [ENOW] tx_ok=46 tx_fail=0 rx=46 drop_unknown=0 drop_frag=0 tx_toobig=0 rxq_full=0 trunc=0[0m
+[117.047 tx] >>> {"kind":"task","task_type":"team_ping","to":"team"}
+[117.063 coord] [route] task -> mesh broadcast: {"kind":"task","task_type":"team_ping","to":"team"}
+[117.076 coord] [mesh] {"kind":"result","status":"ok","task_type":"team_ping","from":"edge-coding","to":"coordinator","unit":"A"}
+[117.085 coord] [mesh] {"kind":"result","status":"ok","task_type":"team_ping","from":"edge-debugging","to":"coordinator","unit":"B"}
+[122.050 tx] >>> {"kind":"task","task_type":"team_ping","to":"team"}
+[122.066 coord] [route] task -> mesh broadcast: {"kind":"task","task_type":"team_ping","to":"team"}
+[122.080 coord] [mesh] {"kind":"result","status":"ok","task_type":"team_ping","from":"edge-coding","to":"coordinator","unit":"A"}
+[122.089 coord] [mesh] {"kind":"result","status":"ok","task_type":"team_ping","from":"edge-debugging","to":"coordinator","unit":"B"}
+[122.910 coord] [0;32mI (151047) enow: [ENOW] tx_ok=50 tx_fail=0 rx=50 drop_unknown=0 drop_frag=0 tx_toobig=0 rxq_full=0 trunc=0[0m
+# done, 25 pings, 50 replies

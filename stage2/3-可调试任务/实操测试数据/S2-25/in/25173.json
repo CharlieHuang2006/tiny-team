@@ -1,0 +1,63 @@
+{
+ "task_id": 25173,
+ "entry": "longest_valid_parens",
+ "src": "import re\n\n\ndef longest_valid_parens(s):\n    s2 = s\n    prev = None\n    while prev != s2:\n        prev = s2\n        s2 = re.sub(re.escape('()'), '', s2)\n    return len(s) - len(s2)\n",
+ "cases": [
+  {
+   "case_id": 0,
+   "args": [
+    ""
+   ],
+   "expect": 0
+  },
+  {
+   "case_id": 1,
+   "args": [
+    "("
+   ],
+   "expect": 0
+  },
+  {
+   "case_id": 2,
+   "args": [
+    ")"
+   ],
+   "expect": 0
+  },
+  {
+   "case_id": 3,
+   "args": [
+    "(()"
+   ],
+   "expect": 2
+  },
+  {
+   "case_id": 4,
+   "args": [
+    ")()())"
+   ],
+   "expect": 4
+  },
+  {
+   "case_id": 5,
+   "args": [
+    "()(()"
+   ],
+   "expect": 2
+  },
+  {
+   "case_id": 6,
+   "args": [
+    "()(())"
+   ],
+   "expect": 6
+  },
+  {
+   "case_id": 7,
+   "args": [
+    "()()"
+   ],
+   "expect": 4
+  }
+ ]
+}

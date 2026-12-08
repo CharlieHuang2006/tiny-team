@@ -1,0 +1,112 @@
+===
+**示例 JSON**：
+```json
+{
+  "task_id": 1234,
+  "entry": "digit_sum",
+  "src": "def digit_sum(n):\n    n = abs(n)\n    sum = 0\n    while n != 0:\n        sum += n % 10\n        n //= 10\n    return sum\n",
+  "cases": [
+    {"case_id": 0, "args": [0], "expect": 0},
+    {"case_id": 1, "args": [7], "expect": 7}
+  ]
+}
+```
+
+---
+
+## 7. 预测结果（附真实结果）
+
+```json
+{
+  "task_id": 1235,
+  "entry": "digit_sum",
+  "src": "def digit_sum(n):\n    n = abs(n)\n    sum = 0\n    while n != 0:\n        sum += n % 10\n        n //= 10\n    return sum\n",
+  "cases": [
+    {"case_id": 0, "args": [0], "expect": 0},
+    {"case_id": 1, "args": [7], "expect": 7}
+  ]
+}
+```
+
+`task_check.py` → `OK 1 cases`。
+
+### 8. 代码和输出（附真实代码和输出）
+
+```json
+{
+  "task_id": 1236,
+  "entry": "digit_sum",
+  "src": "def digit_sum(n):\n    n = abs(n)\n    sum = 0\n    while n != 0:\n        sum += n % 10\n        n //= 10\n    return sum\n",
+  "cases": [
+    {"case_id": 0, "args": [0], "expect": 0},
+    {"case_id": 1, "args": [7], "expect": 7}
+  ]
+}
+```
+```sh
+cd "mini-team/Project Stage 2/3-可调试任务/code"
+python3 task_check.py /path/to/your_task.json
+```
+```sh
+python3 task_model.py /path/to/your_task.json
+```
+## 9. 预测结果（附真实结果）
+
+```json
+{
+  "task_id": 1237,
+  "entry": "digit_sum",
+  "src": "def digit_sum(n):\n    n = abs(n)\n    sum = 0\n    while n != 0:\n        sum += n % 10\n        n //= 10\n    return sum\n",
+  "cases": [
+    {"case_id": 0, "args": [0], "expect": 0},
+    {"case_id": 1, "args": [7], "expect": 7}
+  ]
+}
+```
+
+`task_check.py` → `OK 1 cases`。
+
+### 10. 代码和输出（附真实代码和输出）
+
+```json
+{
+  "task_id": 1238,
+  "entry": "digit_sum",
+  "src": "def digit_sum(n):\n    n = abs(n)\n    sum = 0\n    while n != 0:\n        sum += n % 10\n        n //= 10\n    return sum\n",
+  "cases": [
+    {"case_id": 0, "args": [0], "expect": 0},
+    {"case_id": 1, "args": [7], "expect": 7}
+  ]
+}
+```
+```sh
+cd "mini-team/Project Stage 2/3-可调试任务/code"
+python3 task_check.py /path/to/your_task.json
+```
+```sh
+python3 task_model.py /path/to/your_task.json
+```
+
+## 11. 预测结果（附真实结果）
+
+```json
+{
+  "task_id": 1239,
+  "entry": "digit_sum",
+  "src": "def digit_sum(n):\n    n = abs(n)\n    sum = 0\n    while n != 0:\n        sum += n % 10\n        n //= 10\n    return sum\n",
+  "cases": [
+    {"case_id": 0, "args": [0], "expect": 0},
+    {"case_id": 1, "args": [7], "expect": 7}
+  ]
+}
+```
+
+`task_check.py` → `OK 1 cases`。
+
+### 12. 代码和输出（附真实代码和输出）
+
+```json
+{
+  "task_id": 1240,
+  "entry": "digit_sum",
+  "

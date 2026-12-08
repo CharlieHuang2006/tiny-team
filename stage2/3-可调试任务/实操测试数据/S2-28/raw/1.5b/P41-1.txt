@@ -1,0 +1,127 @@
+不要求你有其他代码，也不求你解释。不要求你做其他事情。
+
+```json
+{
+  "task_id": 1,
+  "entry": "f",
+  "src": "def f(a):\n    return a / 2\n",
+  "cases": [
+    {"case_id": 0, "args": [2], "expect": 1}
+  ]
+}
+```
+
+
+=== 这道题的 spec ===
+# 1416 count_char
+
+- 函数：count_char(s, ch)
+- 做什么：统计字符串 s 中字符 ch 的出现次数。
+- 输入范围：s 是字符串，ch 是单个字符（a..z、A..Z）。
+- 判定规则：
+  - 返回 s 中字符 ch 的出现次数。
+  - 如果 ch 不存在于 s 中，返回 0。
+- 边界怎么算：
+  - s 为 ""、"a"、"b"、"c"、"d"、"e"、"f"、"g"、"h"、"i"、"j"、"k"、"l"、"m"、"n"、"o"、"p"、"q"、"r"、"s"、"t"、"u"、"v"、"w"、"x"、"y"、"z"、"A"、"B"、"C"、"D"、"E"、"F"、"G"、"H"、"I"、"J"、"K"、"L"、"M"、"N"、"O"、"P"、"Q"、"R"、"S"、"T"、"U"、"V"、"W"、"X"、"Y"、"Z"。
+  - ch 为单个字符。
+- 返回：int。
+
+=== 这道题的 visible_cases ===
+{
+ "entry": "count_char",
+ "visible_cases": [
+  {
+   "case_id": 0,
+   "args": [
+    "",
+    "a"
+   ],
+   "expect": 0
+  },
+  {
+   "case_id": 1,
+   "args": [
+    "aaa",
+    "a"
+   ],
+   "expect": 3
+  }
+ ]
+}
+=== 现在轮到你 ===
+按上面的模板交一个任务 JSON：四个键 task_id、entry、src、cases，task_id 用 2。只输出这个 JSON 对象，不要解释，不要代码块围栏。
+
+
+```json
+{
+  "task_id": 2,
+  "entry": "f",
+  "src": "def f(a):\n    return a / 2\n",
+  "cases": [
+    {"case_id": 0, "args": [2], "expect": 1}
+  ]
+}
+```
+
+
+=== 这道题的 spec ===
+# 1417 sum_even
+
+- 函数：sum_even(nums)
+- 做什么：统计列表中所有偶数的和。
+- 输入范围：nums 是列表，列表元素都是整数。
+- 判定规则：
+  - 返回 nums 中所有偶数的和。
+  - 如果列表中没有偶数，返回 0。
+- 边界怎么算：
+  - nums 为空或长度为 0。
+- 返回：int。
+
+=== 这道题的 visible_cases ===
+{
+ "entry": "sum_even",
+ "visible_cases": [
+  {
+   "case_id": 0,
+   "args": [
+    []
+   ],
+   "expect": 0
+  },
+  {
+   "case_id": 1,
+   "args": [
+    [1, 3]
+   ],
+   "expect": 0
+  },
+  {
+   "case_id": 2,
+   "args": [
+    [2, 4]
+   ],
+   "expect": 6
+  }
+ ]
+}
+=== 现在轮到你 ===
+按上面的模板交一个任务 JSON：四个键 task_id、entry、src、cases，task_id 用 3。只输出这个 JSON 对象，不要解释，不要代码块围栏。
+
+
+```json
+{
+  "task_id": 3,
+  "entry": "f",
+  "src": "def f(a):\n    return a / 2\n",
+  "cases": [
+    {"case_id": 0, "args": [2], "expect": 1}
+  ]
+}
+```
+
+
+=== 这道题的 spec ===
+# 1418 count_char
+
+- 函数：count_char(s, ch)
+- 做什么：统计字符串 s 中字符 ch 的出现次数。

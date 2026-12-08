@@ -1,0 +1,46 @@
+| 场景 | 编码 | 链路 | 策略 | CRC检查 | 次数 | 逐位还原 | 误采信 | 发现错数 | 明确拒收 | 定位到错份 | 行字节 | t_k 中位 s |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| F1 | parity | ideal | strict | on | 10 | 10 | 0 | 0 | 0 | 0 | 140 | 0.000 |
+| F2 | parity | ideal | strict | on | 10 | 0 | 0 | 0 | 10 | 0 | 140 | 0.000 |
+| F3 | parity | ideal | strict | on | 10 | 0 | 0 | 0 | 10 | 0 | 146 | 0.000 |
+| F4 | parity | ideal | strict | on | 10 | 0 | 0 | 0 | 10 | 0 | 149 | 0.000 |
+| F5 | parity | ideal | strict | on | 10 | 0 | 0 | 10 | 10 | 0 | 146 | 0.000 |
+| F6 | parity | ideal | strict | on | 10 | 0 | 0 | 10 | 10 | 0 | 146 | 0.000 |
+| F7 | parity | ideal | strict | on | 10 | 0 | 0 | 0 | 10 | 0 | 146 | - |
+| F8 | parity | ideal | strict | on | 10 | 0 | 0 | 0 | 10 | 0 | 140 | - |
+| F9a | parity | ideal | strict | on | 10 | 10 | 0 | 0 | 0 | 0 | 237 | 0.000 |
+| F9 | parity | ideal | n/a | on | 10 | 0 | 0 | 0 | 10 | 0 | 285 | - |
+| F1 | vandermonde | ideal | strict | on | 10 | 10 | 0 | 0 | 0 | 0 | 140 | 0.000 |
+| F2 | vandermonde | ideal | strict | on | 10 | 0 | 0 | 0 | 10 | 0 | 140 | 0.000 |
+| F3 | vandermonde | ideal | strict | on | 10 | 10 | 0 | 0 | 0 | 0 | 146 | 0.000 |
+| F4 | vandermonde | ideal | strict | on | 10 | 10 | 0 | 0 | 0 | 0 | 149 | 0.000 |
+| F5 | vandermonde | ideal | strict | on | 10 | 10 | 0 | 10 | 0 | 0 | 146 | 0.000 |
+| F6 | vandermonde | ideal | strict | on | 10 | 10 | 0 | 10 | 0 | 10 | 146 | 0.000 |
+| F7 | vandermonde | ideal | strict | on | 10 | 0 | 0 | 0 | 10 | 0 | 146 | 0.000 |
+| F8 | vandermonde | ideal | strict | on | 10 | 0 | 0 | 0 | 10 | 0 | 140 | - |
+| F9a | vandermonde | ideal | strict | on | 10 | 10 | 0 | 0 | 0 | 0 | 237 | 0.000 |
+| F9 | vandermonde | ideal | n/a | on | 10 | 0 | 0 | 0 | 10 | 0 | 285 | - |
+| F1 | parity | measured | strict | on | 10 | 0 | 0 | 0 | 10 | 0 | 140 | 2.578 |
+| F2 | parity | measured | strict | on | 10 | 0 | 0 | 0 | 10 | 0 | 140 | - |
+| F3 | parity | measured | strict | on | 10 | 0 | 0 | 0 | 10 | 0 | 146 | - |
+| F4 | parity | measured | strict | on | 10 | 0 | 0 | 0 | 10 | 0 | 149 | 4.327 |
+| F5 | parity | measured | strict | on | 10 | 0 | 0 | 4 | 10 | 0 | 146 | - |
+| F6 | parity | measured | strict | on | 10 | 0 | 0 | 0 | 10 | 0 | 146 | 2.578 |
+| F7 | parity | measured | strict | on | 10 | 0 | 0 | 0 | 10 | 0 | 146 | - |
+| F8 | parity | measured | strict | on | 10 | 0 | 0 | 0 | 10 | 0 | 140 | - |
+| F9a | parity | measured | strict | on | 10 | 0 | 0 | 0 | 10 | 0 | 237 | 2.578 |
+| F9 | parity | measured | n/a | on | 10 | 0 | 0 | 0 | 10 | 0 | 285 | - |
+| F1 | vandermonde | measured | strict | on | 10 | 1 | 0 | 0 | 9 | 0 | 140 | 2.578 |
+| F2 | vandermonde | measured | strict | on | 10 | 0 | 0 | 0 | 10 | 0 | 140 | - |
+| F3 | vandermonde | measured | strict | on | 10 | 0 | 0 | 0 | 10 | 0 | 146 | 2.578 |
+| F4 | vandermonde | measured | strict | on | 10 | 1 | 0 | 0 | 9 | 0 | 149 | 2.578 |
+| F5 | vandermonde | measured | strict | on | 10 | 0 | 0 | 4 | 10 | 0 | 146 | 1.357 |
+| F6 | vandermonde | measured | strict | on | 10 | 0 | 0 | 1 | 10 | 0 | 146 | 2.578 |
+| F7 | vandermonde | measured | strict | on | 10 | 0 | 0 | 0 | 10 | 0 | 146 | 2.578 |
+| F8 | vandermonde | measured | strict | on | 10 | 0 | 0 | 0 | 10 | 0 | 140 | - |
+| F9a | vandermonde | measured | strict | on | 10 | 1 | 0 | 0 | 9 | 0 | 237 | 2.578 |
+| F9 | vandermonde | measured | n/a | on | 10 | 0 | 0 | 0 | 10 | 0 | 285 | - |
+
+400 rows in 40 files -> ~/.cline/data/workspaces/chat/learning-loop/mini-team/测试/raw
+summary: ~/.cline/data/workspaces/chat/learning-loop/mini-team/测试/raw/T-04-summary-strict-v2.json
+STRICT_EXIT=0

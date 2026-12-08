@@ -1,0 +1,50 @@
+请先附 `visible.json` 文件。在运行前，先运行 `task_model.py /path/to/your_task.json`，然后运行 `task_check.py /path/to/your_task.json`。
+
+## 7. 总结
+
+该题是基于给定的任务格式，由 Python 代码实现，需要两个正例和反例。题目要求你结合正例和反例来实现一个逻辑判断函数 `is_armstrong`，使得 `is_armstrong` 返回 `True` 或 `False`，并且你必须提供一个可验证的 spec 文件来说明输入和输出。
+
+你的任务是根据给定的任务格式，结合正例和反例来实现一个逻辑判断函数 `is_armstrong`，使得 `is_armstrong` 返回 `True` 或 `False`，并且你必须提供一个可验证的 spec 文件来说明输入和输出。
+
+## 8. 其他注意事项
+
+1. **代码逻辑清晰**：逻辑清晰是关键，需要编写一个简洁、易读的逻辑判断函数，避免冗长和混乱。
+2. **边界处理**：边界处理是逻辑判断中的一个重要部分，需要处理空输入、0、负数、单元素、全相同、最后一段。
+3. **数据类型**：数据类型是逻辑判断中的一个重要部分，需要处理不同类型的数据。
+4. **时间复杂度**：时间复杂度是逻辑判断中的一个重要部分，需要处理不同的输入。
+5. **内存限制**：内存限制是逻辑判断中的一个重要部分，需要处理不同的输入。
+
+### 9. 附注
+
+1. **示例代码**：提供一个示例代码，展示了如何实现 `is_armstrong` 函数。
+2. **提交要求**：请附一个提交要求，包括任务 ID、entry、src、cases、spec 和 visible.json 文件。
+3. **示例用例**：提供一个示例用例，展示了如何运行 `task_model.py /path/to/your_task.json`，然后运行 `task_check.py /path/to/your_task.json`。
+
+### 示例代码
+```python
+def is_armstrong(n):
+    n = abs(n)  # 取绝对值
+    original_n = n  # 存储原始值
+    
+    # 统计各位数字的「位数次方」之和
+    total = 0
+    while n > 0:
+        digit = n % 10
+        total += digit ** 3
+        n //= 10
+    
+    # 如果原始值不是 0，说明不是阿姆斯特朗数
+    return original_n == 0 or total == n
+```
+
+### 示例用例
+```sh
+cd "mini-team/Project Stage 2/3-可调试任务/code"
+python3 task_check.py /path/to/your_task.json
+```
+
+```sh
+python3 task_model.py /path/to/your_task.json
+```
+
+通过以上步骤，你可以实现一个逻辑判断函数 `is_armstrong`，使得 `is_armstrong` 返回 `True` 或 `False`，并且你必须提供一个可验证的 spec 文件来说明输入和输出。

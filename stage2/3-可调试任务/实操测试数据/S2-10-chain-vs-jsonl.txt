@@ -1,0 +1,58 @@
+{
+ "chain_parsed": 562,
+ "chain_task_records": 562,
+ "dump_reason": null,
+ "extra_in_chain": 280,
+ "field_mismatch": 0,
+ "heartbeat": {
+  "missing": [
+   "S2-10|hb|1|1795934607347",
+   "S2-10|hb|2|1795934616816",
+   "S2-10|hb|3|1795934626094",
+   "S2-10|hb|4|1795934636104",
+   "S2-10|hb|5|1795934645625",
+   "S2-10|hb|6|1795934656062",
+   "S2-10|hb|7|1795934666700",
+   "S2-10|hb|8|1795934676675",
+   "S2-10|hb|9|1795934687468"
+  ],
+  "on_card": 6,
+  "sent": 15
+ },
+ "matched": 282,
+ "missing_in_chain": 0,
+ "records": 10882,
+ "rows": 282,
+ "rows_with_result": 282,
+ "samples": {
+  "extra": [
+   [
+    1,
+    0,
+    "b98e0a18af575c28"
+   ],
+   [
+    1,
+    0,
+    "b98e0a18af575c28"
+   ],
+   [
+    1,
+    0,
+    "b98e0a18af575c28"
+   ],
+   [
+    1,
+    0,
+    "b98e0a18af575c28"
+   ],
+   [
+    1,
+    0,
+    "b98e0a18af575c28"
+   ]
+  ],
+  "field_mismatch": [],
+  "missing": []
+ }
+}

@@ -1,0 +1,122 @@
+```json
+{
+  "task_id": 1420,
+  "entry": "count_islands",
+  "src": "def count_islands(grid):\n    n = len(grid)\n    m = len(grid[0])\n    def dfs(i, j):\n        if grid[i][j] == 0:\n            return\n        grid[i][j] = 0\n        dfs(i-1, j)\n        dfs(i+1, j)\n        dfs(i, j-1)\n        dfs(i, j+1)\n    count = 0\n    for i in range(n):\n        for j in range(m):\n            if grid[i][j] == 1:\n                dfs(i, j)\n                count += 1\n    return count\n",
+  "cases": [
+    {"case_id": 0, "args": [[]], "expect": 0},
+    {"case_id": 1, "args": [[
+     [
+      0
+     ]
+    ]]], "expect": 0},
+    {"case_id": 2, "args": [[
+     [
+      1
+     ]
+    ]]], "expect": 1},
+    {"case_id": 3, "args": [[
+     [
+      1,
+      0
+     ]
+    ]]], "expect": 1},
+    {"case_id": 4, "args": [[
+     [
+      1,
+      1
+     ]
+    ]]], "expect": 2},
+    {"case_id": 5, "args": [[
+     [
+      1,
+      1,
+      1
+     ]
+    ]]], "expect": 3},
+    {"case_id": 6, "args": [[
+     [
+      1,
+      1,
+      1,
+      0
+     ]
+    ]]], "expect": 2},
+    {"case_id": 7, "args": [[
+     [
+      1,
+      1,
+      1,
+      0,
+      1
+     ]
+    ]]], "expect": 3},
+    {"case_id": 8, "args": [[
+     [
+      1,
+      1,
+      1,
+      0,
+      1,
+      1
+     ]
+    ]]], "expect": 4},
+    {"case_id": 9, "args": [[
+     [
+      1,
+      1,
+      1,
+      0,
+      1,
+      1,
+      1
+     ]
+    ]]], "expect": 5},
+    {"case_id": 10, "args": [[
+     [
+      1,
+      1,
+      1,
+      0,
+      1,
+      1,
+      1,
+      0
+     ]
+    ]]], "expect": 4}
+  ]
+}
+```json
+
+=== 下一步 ===
+将你的 JSON 交到 `https://code.aliyun.com/popen/mini-team/Project Stage 2/3-可调试任务/code`，然后等待判题结果，按规则提交答案。在项目群里回复“已提交”，我将查收并处理你的结果。如果有问题，可以在项目群里提问。 ===
+```json
+{
+  "task_id": 1420,
+  "entry": "count_islands",
+  "src": "def count_islands(grid):\n    n = len(grid)\n    m = len(grid[0])\n    def dfs(i, j):\n        if grid[i][j] == 0:\n            return\n        grid[i][j] = 0\n        dfs(i-1, j)\n        dfs(i+1, j)\n        dfs(i, j-1)\n        dfs(i, j+1)\n    count = 0\n    for i in range(n):\n        for j in range(m):\n            if grid[i][j] == 1:\n                dfs(i, j)\n                count += 1\n    return count\n",
+  "cases": [
+    {"case_id": 0, "args": [[]], "expect": 0},
+    {"case_id": 1, "args": [[
+     [
+      0
+     ]
+    ]]], "expect": 0},
+    {"case_id": 2, "args": [[
+     [
+      1
+     ]
+    ]]], "expect": 1},
+    {"case_id": 3, "args": [[
+     [
+      1,
+      0
+     ]
+    ]]], "expect": 1},
+    {"case_id": 4, "args": [[
+     [
+      1,
+      1
+     ]
+    ]]], "expect": 2},
+    {"

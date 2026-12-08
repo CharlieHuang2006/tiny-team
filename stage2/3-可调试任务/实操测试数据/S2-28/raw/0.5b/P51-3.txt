@@ -1,0 +1,7 @@
+```json
+{
+  "task_id": 1425,
+  "entry": "collapse_adjacent",
+  "src": "def collapse_adjacent(s):\n    if len(s) <= 1:\n        return s\n    else:\n        for i in range(len(s) - 1):\n            if s[i] == s[i + 1]:\n                s = s[:i] + s[i + 2:] + s[i + 1]\n                break\n        return s\n"
+}
+```

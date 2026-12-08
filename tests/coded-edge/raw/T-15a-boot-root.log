@@ -1,0 +1,431 @@
+# boot capture port=/dev/cu.usbserial-COORD seconds=30 mac=02:00:00:00:00:01 (no bytes sent)
+  0.503 len:3904
+  0.503 entry 0x40080640
+  0.503 st:0x1 (POWERON_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+  0.503 configsip: 0, SPIWP:0xee
+  0.503 clk_drv:0x00,q_dr32mI (�/��v5.3.6-23-gc54ee794c20 2nd stage bootloader[0m
+  0.503 [0;32mI (31) boot: compile time Nov 27 2026 06:43:16[0m
+  0.503 [0;32mI (32) boot: Multicore bootloader[0m
+  0.503 [0;32mI (36) boot: chip revision: v1.1[0m
+  0.503 [0;32mI (40) boot.esp32: SPI Speed      : 40MHz[0m
+  0.503 [0;32mI (45) boot.esp32: SPI Mode       : DIO[0m
+  0.503 [0;32mI (49) boot.esp32: SPI Flash Size : 16MB[0m
+  0.503 [0;32mI (54) boot: Enabling RNG early entropy source...[0m
+  0.503 [0;32mI (59) boot: Partition Table:[0m
+  0.503 [0;32mI (63) boot: ## Label            Usage          Type ST Offset   Length[0m
+  0.503 [0;32mI (70) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+  0.503 [0;32mI (78) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+  0.503 [0;32mI (85) boot:  2 factory          factory app      00 00 00010000 00300000[0m
+  0.503 [0;32mI (93) boot: End of partition table[0m
+  0.503 [0;32mI (97) esp_image: segment 0: paddr=00010020 vaddr=3f400020 size=35a1ch (219676) map[0m
+  0.503 [0;32mI (180) esp_image: segment 1: paddr=00045a44 vaddr=3ffb0000 size=047b4h ( 18356) load[0m
+  0.503 [0;32mI (188) esp_image: segment 2: paddr=0004a200 vaddr=40080000 size=05e18h ( 24088) load[0m
+  0.503 [0;32mI (197) esp_image: segment 3: paddr=00050020 vaddr=400d0020 size=c8478h (820344) map[0m
+  0.503 [0;32mI (478) esp_image: segment 4: paddr=001184a0 vaddr=40085e18 size=154c8h ( 87240) load[0m
+  0.503 [0;32mI (526) boot: Loaded app from partition at offset 0x10000[0m
+  1.018 [0;32mI (527) boot: Disabling RNG early entropy source...[0m
+  1.018 [0;32mI (539) cpu_start: Multicore app[0m
+  1.018 [0;32mI (547) cpu_start: Pro cpu start user code[0m
+  1.018 [0;32mI (547) cpu_start: cpu freq: 160000000 Hz[0m
+  1.018 [0;32mI (548) app_init: Application information:[0m
+  1.018 [0;32mI (550) app_init: Project name:     ternary_hud[0m
+  1.018 [0;32mI (556) app_init: App version:      dcf00ba-dirty[0m
+  1.018 [0;32mI (561) app_init: Compile time:     Nov 28 2026 16:42:47[0m
+  1.018 [0;32mI (567) app_init: ELF file SHA256:  5c5282cda...[0m
+  1.018 [0;32mI (572) app_init: ESP-IDF:          v5.3.6-23-gc54ee794c20[0m
+  1.018 [0;32mI (578) efuse_init: Min chip rev:     v0.0[0m
+  1.018 [0;32mI (583) efuse_init: Max chip rev:     v3.99 [0m
+  1.018 [0;32mI (588) efuse_init: Chip rev:         v1.1[0m
+  1.018 [0;32mI (593) heap_init: Initializing. RAM available for dynamic allocation:[0m
+  1.018 [0;32mI (600) heap_init: At 3FFAE6E0 len 00001920 (6 KiB): DRAM[0m
+  1.018 [0;32mI (606) heap_init: At 3FFBB9D0 len 00024630 (145 KiB): DRAM[0m
+  1.018 [0;32mI (612) heap_init: At 3FFE0440 len 00003AE0 (14 KiB): D/IRAM[0m
+  1.018 [0;32mI (619) heap_init: At 3FFE4350 len 0001BCB0 (111 KiB): D/IRAM[0m
+  1.018 [0;32mI (625) heap_init: At 4009B2E0 len 00004D20 (19 KiB): IRAM[0m
+  1.018 [0;32mI (633) spi_flash: detected chip: generic[0m
+  1.018 [0;32mI (636) spi_flash: flash io: dio[0m
+  1.018 [0;32mI (641) main_task: Started on CPU0[0m
+  1.018 [0;32mI (651) main_task: Calling app_main()[0m
+  1.018 [0;32mI (651) main: ternary-hud: 三进制 Lorenz 混沌计算单元启动[0m
+  1.018 [0;32mI (651) gpio: GPIO[4]| InputEn: 0| OutputEn: 1| OpenDrain: 0| Pullup: 0| Pulldown: 0| Intr:0 [0m
+  1.018 [0;32mI (661) gpio: GPIO[16]| InputEn: 0| OutputEn: 1| OpenDrain: 0| Pullup: 0| Pulldown: 0| Intr:0 [0m
+  1.018 [0;32mI (671) gpio: GPIO[23]| InputEn: 0| OutputEn: 1| OpenDrain: 0| Pullup: 0| Pulldown: 0| Intr:0 [0m
+  1.018 [0;32mI (801) lcd: ST7789 240x135 on SPI2, MOSI=19 SCLK=18 CS=5 DC=16 RST=23 BL=4[0m
+  1.018 [0;32mI (801) speaker: 混沌音频输���就绪 (DAC1=GPIO25, 20000Hz)[0m
+  1.018 I (851) wifi:wifi driver task: 3ffe815c, prio:23, stack:6656, core=0
+  1.018 I (861) wifi:wifi firmware version: d7c8292
+  1.018 I (861) wifi:wifi certification version: v7.0
+  1.018 I (861) wifi:config NVS flash: enabled
+  1.018 I (861) wifi:config nano formating: disabled
+  1.018 I (871) wifi:Init data frame dynamic rx buffer num: 32
+  1.018 I (871) wifi:Init static rx mgmt buffer num: 5
+  1.018 I (881) wifi:Init management short buffer num: 32
+  1.018 I (881) wifi:Init dynamic tx buffer num: 32
+  1.018 I (891) wifi:Init static rx buffer size: 1600
+  1.018 I (891) wifi:Init static rx buffer num: 10
+  1.018 I (891) wifi:Init dynamic rx buffer num: 32
+  1.018 D (901) wifi:Reset scan defaults in ms : min,max,passive,chan_dwell :(0,120,360,30)
+  1.018 [0;32mI (911) wifi_init: rx ba win: 6[0m
+  1.018 [0;32mI (911) wifi_init: accept mbox: 6[0m
+  1.018 [0;32mI (911) wifi_init: tcpip mbox: 32[0m
+  1.018 [0;32mI (921) wifi_init: udp mbox: 6[0m
+  1.018 [0;32mI (921) wifi_init: tcp mbox: 6[0m
+  1.018 [0;32mI (921) wifi_init: tcp tx win: 5760[0m
+  1.018 [0;32mI (931) wifi_init: tcp rx win: 5760[0m
+  1.018 [0;32mI (931) wifi_init: tcp mss: 1440[0m
+  1.018 [0;32mI (941) wifi_init: WiFi IRAM OP enabled[0m
+  1.018 [0;32mI (941) wifi_init: WiFi RX IRAM OP enabled[0m
+  1.018 I (951) wifi:Set ps type: 0, coexist: 0
+  1.018 
+  1.018 [0;32mI (951) phy_init: phy_version 4863,a3a4459,Oct 28 2025,14:30:06[0m
+  1.518 [0;32mI (1041) phy_init: Saving new calibration data due to checksum failure or outdated calibration data, mode(0)[0m
+  1.518 D (1111) wifi:filter: set rx policy=0
+  1.518 I (1121) wifi:mode : sta (02:00:00:00:00:01) + softAP (02:00:00:00:00:06)
+  1.518 I (1121) wifi:enable tsf
+  1.518 D (1121) wifi:filter: set rx policy=1
+  1.518 D (1121) wifi:connect status 0 -> 0
+  1.518 D (1121) wifi:filter: set rx policy=9
+  1.518 D (1131) wpa: hostap_init : pmf optional[0m
+  1.518 D (1131) wpa: Deriving WPA PSK based on passphrase
+  1.518 [0m
+  1.518 D (1141) wpa: SSID - hexdump(len=11):[0m
+  1.518 D (1141) wpa: 45 53 50 4d 5f 44 42 36 37 31 38 [0m
+  1.518 D (1141) wpa: PSK (ASCII passphrase) - hexdump(len=8):[0m
+  1.518 D (1151) wpa: 6d 69 6e 69 74 65 61 6d [0m
+  1.518 D (1151) wpa: PSK (from passphrase) - hexdump(len=32):[0m
+  1.518 D (1161) wpa: 8b dc ff 39 fe 06 09 ec f9 3a e2 05 54 9c 93 33 [0m
+  1.518 D (1161) wpa: 64 1c e0 9e 29 07 ee 3d 4f 06 58 3f 65 a4 96 6c [0m
+  1.518 D (1171) wpa: GMK - hexdump(len=32):[0m
+  1.518 D (1171) wpa: 4c 22 ac d6 c2 5d fe 5e 0f 42 a0 97 bd f9 ab e0 [0m
+  1.518 D (1181) wpa: cb e7 cf 2a 20 44 79 65 b9 aa fd e0 e3 12 76 77 [0m
+  1.518 D (1191) wpa: Key Counter - hexdump(len=32):[0m
+  1.518 D (1191) wpa: 0b 3e 18 5a 80 94 c8 b3 97 57 2e 0f 72 c1 8f 11 [0m
+  1.518 D (1201) wpa: 4b 7d 40 2f ca 59 32 f6 5a 38 10 24 2c a6 2d 3e [0m
+  1.518 D (1201) wpa: WPA: group state machine entering state GTK_INIT (VLAN-ID 0)[0m
+  1.518 D (1211) wpa: GTK - hexdump(len=16):[0m
+  1.518 D (1211) wpa: c0 4e 40 70 e1 7e ab 83 0c 5e 85 d5 0d 00 55 70 [0m
+  1.518 D (1221) wpa: IGTK - hexdump(len=16):[0m
+  1.519 D (1221) wpa: 68 9e 67 3b 95 c4 e1 e7 2b e6 5e 09 34 43 37 a4 [0m
+  1.519 D (1231) wpa: WPA: group state machine entering state SETKEYSDONE (VLAN-ID 0)[0m
+  1.519 D (1231) wpa: wpa_auth_set_key : key idx  1 alg 3 vlan_id 0 key_len 16 key[0m
+  1.519 D (1241) wpa: wpa_auth_set_key : igtk idx 4[0m
+  1.519 I (1251) wifi:Total power save buffer number: 16
+  1.519 I (1251) wifi:Init max length of beacon: 752/752
+  1.519 I (1261) wifi:Init max length of beacon: 752/752
+  1.519 I (1261) mesh: <nvs>read layer:0, err:0x1102
+  1.519 I (1271) mesh: <nvs>read assoc:0, err:0x1102
+  1.519 I (1271) wifi:Set ps type: 0, coexist: 0
+  1.519 
+  1.519 D (1271) wifi:clear deauth mac list
+  1.519 D (1271) wifi:clear deauth mac list
+  1.519 D (1281) wifi:filter: set rx policy=10
+  1.519 D (1281) wpa: g_wpa3_hostap_auth_api_lock not found[0m
+  1.519 D (1291) wpa: failed to send task delete event[0m
+  1.519 [0;31mE (1291) wpa: hostap_deinit: failed to post SIG_TASK_DEL, skipping WPA3 API lock wait[0m
+  1.519 D (1301) wifi:filter: set rx policy=9
+  1.519 D (1301) wpa: hostap_init : pmf optional[0m
+  1.519 D (1311) wpa: Deriving WPA PSK based on passphrase
+  1.519 [0m
+  1.519 D (1311) wpa: SSID - hexdump(len=11):[0m
+  1.519 D (1311) wpa: 45 53 50 4d 5f 44 42 36 37 31 38 [0m
+  1.519 D (1321) wpa: PSK (ASCII passphrase) - hexdump(len=8):[0m
+  1.519 D (1321) wpa: 6d 69 6e 69 74 65 61 6d [0m
+  1.519 D (1331) wpa: PSK (from passphrase) - hexdump(len=32):[0m
+  1.519 D (1331) wpa: 8b dc ff 39 fe 06 09 ec f9 3a e2 05 54 9c 93 33 [0m
+  1.519 D (1341) wpa: 64 1c e0 9e 29 07 ee 3d 4f 06 58 3f 65 a4 96 6c [0m
+  1.519 D (1351) wpa: GMK - hexdump(len=32):[0m
+  1.519 D (1351) wpa: 6e a6 9c 08 d7 9a 62 02 4b 90 90 eb 3d b3 4a 23 [0m
+  1.519 D (1361) wpa: 35 4d 72 a6 9e 88 02 5c 31 a2 62 e0 c7 16 07 20 [0m
+  1.519 D (1361) wpa: Key Counter - hexdump(len=32):[0m
+  1.519 D (1371) wpa: 14 c7 29 37 86 78 5e 34 be 0b e6 fd ea 13 b8 29 [0m
+  1.519 D (1371) wpa: 7f 02 91 bb 11 bd 82 6a e4 2d 3a 94 9e 60 c1 9d [0m
+  1.519 D (1381) wpa: WPA: group state machine entering state GTK_INIT (VLAN-ID 0)[0m
+  1.519 D (1381) wpa: GTK - hexdump(len=16):[0m
+  1.519 D (1391) wpa: c7 67 75 bd 91 64 82 dd 12 4f 36 69 06 e3 32 be [0m
+  1.519 D (1391) wpa: IGTK - hexdump(len=16):[0m
+  1.519 D (1401) wpa: 11 fb e0 67 4b 10 26 b6 66 7e f4 b6 7a ce 60 ca [0m
+  1.519 D (1401) wpa: WPA: group state machine entering state SETKEYSDONE (VLAN-ID 0)[0m
+  1.519 D (1411) wpa: wpa_auth_set_key : key idx  1 alg 3 vlan_id 0 key_len 16 key[0m
+  1.519 D (1421) wpa: wpa_auth_set_key : igtk idx 4[0m
+  1.519 I (1421) wifi:Total power save buffer number: 16
+  2.021 [0;32mI (1711) mesh: esp_mesh_set_config 返回: ESP_OK (0x0)[0m
+  2.021 I (1721) mesh: [IO]disable self-organizing<reconnect>
+  2.021 D (1721) wifi:clear rc list
+  2.021 D (1721) wifi:filter: set rx policy=8
+  2.021 D (1721) wifi:Removing nodes for all stations 
+  2.021 D (1731) wifi:clear rc list
+  2.021 D (1731) wifi:filter: set rx policy=8
+  2.021 I (1731) mesh: [CONFIG]connect to router:NONE, 02:00:00:00:00:05
+  2.021 [0;32mI (1741) mesh: mesh started[0m
+  2.021 D (1741) wifi:clear blacklist
+  2.021 D (1771) wifi:stop scan
+  2.021 D (1771) wifi:Start wifi connect
+  2.021 D (1771) wifi:connect status 0 -> 0
+  2.021 D (1771) wifi:connect chan=0
+  2.021 D (1771) wifi:first chan=1
+  2.021 D (1771) wifi:connect status 0 -> 1
+  2.021 D (1781) wifi:clear rc list
+  2.021 D (1781) wifi:filter: set rx policy=3
+  2.021 D (1781) wifi:clear scan ap list
+  2.021 D (1791) wifi:start scan: type=0x50f, priority=2, cb=0x4013c464, arg=0x0, ss_state=0x1, time=672214, index=0
+  2.021 D (1801) wifi:perform scan: ss_state=0x9, chan<1,0>, dur<0,120>
+  2.021 I (1801) mesh: [IO]disable self-organizing<stop reconnect>
+  2.021 [0;32mI (1741) mesh: esp_mesh_start 返回: ESP_OK (0x0)[0m
+  2.021 D (1811) wifi:ap recv assoc/reassoc request
+  2.021 D (1821) wifi:bss=0x3fffbddc, resp=16 join
+  2.021 I (1821) wifi:station: 02:00:00:00:00:02 join, AID=1, bgn, 40U
+  2.021 D (1821) wpa:   New STA[0m
+  2.021 D (1831) wpa: add sm, index=0 bitmap=1[0m
+  2.021 D (1831) wpa: init wpa sm=0x3fffc198[0m
+  2.021 [0;33mW (1811) mesh: T-14b self_organized=0[0m
+  2.021 D (1841) wifi:join success bss=0x3fffbddc, ap send assoc response
+  2.021 D (1851) wpa: WPA: 02:00:00:00:00:02 WPA_PTK entering state INITIALIZE
+  2.021 [0m
+  2.021 D (1851) wpa: wpa_auth_set_key : key idx  0 alg 0 vlan_id 0 key_len 0 key[0m
+  2.021 D (1861) wpa: WPA: 02:00:00:00:00:02 WPA_PTK_GROUP entering state IDLE
+  2.021 [0m
+  2.021 D (1871) wpa: WPA: 02:00:00:00:00:02 WPA_PTK entering state AUTHENTICATION
+  2.021 [0m
+  2.021 D (1871) wpa: WPA: 02:00:00:00:00:02 WPA_PTK entering state AUTHENTICATION2
+  2.021 [0m
+  2.021 D (1881) wpa: WPA: Re-initialize GMK/Counter on first station[0m
+  2.021 D (1891) wpa: GMK - hexdump(len=32):[0m
+  2.021 D (1891) wpa: 03 8f 56 09 9d 94 34 45 af a7 31 13 f2 af f1 71 [0m
+  2.021 D (1901) wpa: e4 89 e8 be 78 f6 a9 ed 84 27 71 62 da 21 09 4d [0m
+  2.021 D (1901) wpa: Key Counter - hexdump(len=32):[0m
+  2.021 D (1911) wpa: 06 53 43 90 20 cf 9c cc 0b 58 24 fb 78 93 5e 55 [0m
+  2.021 D (1911) wpa: 01 0e 4f 8c ca 3a 81 8b ca 39 3d 74 e6 0c dd 4a [0m
+  2.021 D (1921) wpa: GTK - hexdump(len=16):[0m
+  2.021 D (1921) wpa: 89 e2 2c 1d 99 8a a4 18 1b 58 5f 86 2a 15 6d 60 [0m
+  2.021 D (1931) wpa: IGTK - hexdump(len=16):[0m
+  2.021 D (1931) wpa: b2 7a f1 d2 70 89 89 a9 05 0b bd 1d 0d 82 b9 9f [0m
+  2.021 D (1941) wpa: wpa_auth_set_key : key idx  1 alg 3 vlan_id 0 key_len 16 key[0m
+  2.021 D (1941) wpa: wpa_auth_set_key : igtk idx 4[0m
+  2.021 D (1951) wpa: WPA: Assign ANonce - hexdump(len=32):[0m
+  2.021 D (1951) wpa: 54 66 9d e8 2d e5 72 33 d7 6a c4 7b 0b fa 55 c3 [0m
+  2.021 D (1961) wpa: 93 f1 6e 6a f8 eb 4c 7d 54 78 5e d9 77 e1 27 f8 [0m
+  2.021 D (1961) wpa: WPA: 02:00:00:00:00:02 WPA_PTK entering state INITPSK
+  2.021 [0m
+  2.021 D (1971) wpa: WPA: 02:00:00:00:00:02 WPA_PTK entering state PTKSTART
+  2.021 [0m
+  2.021 D (1981) wpa: wpa_auth=0x3ffefff8 sm=0x3fffc198  kdersc=0x0 kde=0x0 nounce=0x3fffc1e8 kde_len=0 keyidx=0 encr=0 force=0[0m
+  2.021 D (1991) wpa: WPA: Send EAPOL(version=2 secure=0 mic=0 ack=1 install=0 pairwise=1 kde_len=0 keyidx=0 encr=0)[0m
+  2.021 D (2001) wifi:scan end: arg=0x3ffb9f30, status=0, ss_state=0x3
+  2.021 [0;32mI (2011) mesh: ESP-MESH 启动，角色=root(中间人)，mesh_id=TMNTEA，assoc_expire=10 s，fix_root=1[0m
+  2.021 D (2011) wpa: WPA: Received EAPOL-Key from 02:00:00:00:00:02 key_info=0x10a type=2 key_data_length=28
+  2.021 [0m
+  2.021 D (2021) wpa: WPA: Received Key Nonce - hexdump(len=32):[0m
+  2.021 D (2031) wpa: e2 41 dc 5b 28 cf 63 e0 27 ef cf 16 29 c4 d5 75 [0m
+  2.544 D (2031) wpa: 32 f8 4f 26 0e 3e 21 59 ea cf 82 2e ee 09 99 f0 [0m
+  2.544 D (2041) wpa: WPA: Received Replay Counter - hexdump(len=8):[0m
+  2.544 D (2051) wpa: 00 00 00 00 00 00 00 01 [0m
+  2.544 D (2051) wpa: wpa_rx: free eapol=0x0[0m
+  2.544 D (2051) wpa: wpa_rx: new eapol=0x3ffef10c[0m
+  2.544 D (2061) wpa: WPA: 02:00:00:00:00:02 WPA_PTK entering state PTKCALCNEGOTIATING
+  2.544 [0m
+  2.544 D (2071) wpa: wpa psk[0m
+  2.544 D (2071) wpa: WPA: PTK derivation - A1=02:00:00:00:00:06 A2=02:00:00:00:00:02
+  2.544 [0m
+  2.544 D (2081) wpa: WPA: PTK - hexdump(len=48):[0m
+  2.544 D (2081) wpa: e7 4a 58 13 a0 27 29 18 a5 ab 3d 8a 63 28 f5 dd [0m
+  2.544 D (2091) wpa: d5 cc a7 60 28 3a e0 8b 62 d6 6d 7c d7 e1 d8 f3 [0m
+  2.544 D (2091) wpa: fe 9c 29 8c 92 2c f9 44 1d a7 58 0e 49 09 61 99 [0m
+  2.544 D (2101) wpa: WPA: KCK - hexdump(len=16):[0m
+  2.544 D (2101) wpa: e7 4a 58 13 a0 27 29 18 a5 ab 3d 8a 63 28 f5 dd [0m
+  2.544 D (2111) wpa: WPA: KEK - hexdump(len=16):[0m
+  2.544 D (2111) wpa: d5 cc a7 60 28 3a e0 8b 62 d6 6d 7c d7 e1 d8 f3 [0m
+  2.544 D (2121) wpa: WPA: TK - hexdump(len=16):[0m
+  2.544 D (2121) wpa: fe 9c 29 8c 92 2c f9 44 1d a7 58 0e 49 09 61 99 [0m
+  2.544 D (2131) wpa: WPA: 02:00:00:00:00:02 WPA_PTK entering state PTKCALCNEGOTIATING2
+  2.544 [0m
+  2.544 D (2131) wpa: WPA: 02:00:00:00:00:02 WPA_PTK entering state PTKINITNEGOTIATING
+  2.544 [0m
+  2.544 D (2141) wpa: wpa_auth=0x3ffefff8 sm=0x3fffc198  kdersc=0x3ffe7e70 kde=0x3fffc3b4 nounce=0x3fffc1e8 kde_len=82 keyidx=1 encr=1 force=0[0m
+  2.544 D (2151) wpa: WPA: Send EAPOL(version=2 secure=1 mic=1 ack=1 install=1 pairwise=1 kde_len=82 keyidx=1 encr=1)[0m
+  2.544 D (2161) wpa: Plaintext EAPOL-Key Key Data - hexdump(len=96):[0m
+  2.544 D (2171) wpa: 30 1a 01 00 00 0f ac 04 01 00 00 0f ac 04 01 00 [0m
+  2.544 D (2181) wpa: 00 0f ac 02 80 00 00 00 00 0f ac 06 dd 16 00 0f [0m
+  2.544 D (2181) wpa: ac 01 01 00 89 e2 2c 1d 99 8a a4 18 1b 58 5f 86 [0m
+  2.544 D (2191) wpa: 2a 15 6d 60 dd 1c 00 0f ac 09 04 00 00 00 00 00 [0m
+  2.544 D (2191) wpa: 00 00 b2 7a f1 d2 70 89 89 a9 05 0b bd 1d 0d 82 [0m
+  2.544 D (2201) wpa: b9 9f dd 00 00 00 00 00 00 00 00 00 00 00 00 00 [0m
+  2.544 D (2211) wifi:perform scan: ss_state=0x9, chan<2,0>, dur<0,120>
+  2.544 [0;32mI (2011) mesh: mesh event id=25[0m
+  2.544 [0;33mW (2221) mesh: T-15a[start] mesh_auth=3 mesh_id=02:00:00:00:00:04 ch=2/0 pass=m..m(8)[0m
+  2.544 [0;33mW (2221) mesh: T-15a[start] AP cfg=ESP_OK ssid=ESPM_DB6718 auth=3 pwlen=8 pmf_req=0 pmf_cap=1 ap_ch=1[0m
+  2.544 D (2231) wifi:ap recv assoc/reassoc request
+  2.544 D (2241) wifi:bss=0x3fffe2bc, resp=16 join
+  2.544 I (2241) wifi:station: 02:00:00:00:00:03 join, AID=2, bgn, 40U
+  2.544 D (2251) wpa:   New STA[0m
+  2.544 D (2251) wpa: add sm, index=1 bitmap=3[0m
+  2.544 D (2251) wpa: init wpa sm=0x3fffc5f8[0m
+  2.544 D (2261) wifi:join success bss=0x3fffe2bc, ap send assoc response
+  2.544 D (2261) wpa: WPA: 02:00:00:00:00:03 WPA_PTK entering state INITIALIZE
+  2.544 [0m
+  2.544 D (2271) wpa: wpa_auth_set_key : key idx  0 alg 0 vlan_id 0 key_len 0 key[0m
+  2.544 D (2281) wpa: WPA: 02:00:00:00:00:03 WPA_PTK_GROUP entering state IDLE
+  2.544 [0m
+  2.544 D (2281) wpa: WPA: 02:00:00:00:00:03 WPA_PTK entering state AUTHENTICATION
+  2.544 [0m
+  2.544 D (2291) wpa: WPA: 02:00:00:00:00:03 WPA_PTK entering state AUTHENTICATION2
+  2.544 [0m
+  2.544 D (2301) wpa: WPA: Assign ANonce - hexdump(len=32):[0m
+  2.544 D (2301) wpa: 2e 8d 69 68 bc 43 fe 63 55 1e 55 cf f2 40 c6 ae [0m
+  2.544 D (2311) wpa: ad b1 85 fb 89 56 7c 56 4b af b2 fe a3 a2 45 24 [0m
+  2.544 D (2311) wpa: WPA: 02:00:00:00:00:03 WPA_PTK entering state INITPSK
+  2.544 [0m
+  2.544 D (2321) wpa: WPA: 02:00:00:00:00:03 WPA_PTK entering state PTKSTART
+  2.544 [0m
+  2.544 D (2331) wpa: wpa_auth=0x3ffefff8 sm=0x3fffc5f8  kdersc=0x0 kde=0x0 nounce=0x3fffc648 kde_len=0 keyidx=0 encr=0 force=0[0m
+  2.544 D (2341) wpa: WPA: Send EAPOL(version=2 secure=0 mic=0 ack=1 install=0 pairwise=1 kde_len=0 keyidx=0 encr=0)[0m
+  2.544 D (2351) wifi:scan end: arg=0x3ffb9f30, status=0, ss_state=0x3
+  2.544 [0;32mI (2361) mesh: mesh event id=25[0m
+  2.544 [0;32mI (2361) main: console rx: 4096 B ring buffer[0m
+  2.544 D (2361) wpa: WPA: Received EAPOL-Key from 02:00:00:00:00:02 key_info=0x30a type=2 key_data_length=0
+  2.544 [0m
+  2.544 D (2371) wpa: WPA: Received Key Nonce - hexdump(len=32):[0m
+  2.544 
+  2.544 [AI console ready] 输入 JSON 问题回车提交。例: {"tone":0.9,"noise":0.1,"energy":0.5}
+  2.544 
+  2.544 D (2391) wpa: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 [0m
+  2.544 D (2401) wpa: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 [0m
+  2.544 D (2401) wpa: WPA: Received Replay Counter - hexdump(len=8):[0m
+  2.544 D (2411) wpa: 00 00 00 00 00 00 00 02 [0m
+  2.544 D (2411) wpa: wpa_rx: free eapol=0x3ffef10c[0m
+  2.544 D (2421) wpa: wpa_rx: new eapol=0x3ffef10c[0m
+  2.544 D (2421) wpa: WPA: 02:00:00:00:00:02 WPA_PTK entering state PTKINITDONE
+  2.544 [0m
+  2.544 D (2431) wpa: wpa_auth_set_key : key idx  0 alg 3 vlan_id 0 key_len 16 key[0m
+  2.544 D (2431) wifi:perform scan: ss_state=0x9, chan<3,0>, dur<0,120>
+  2.544 [0;32mI (2451) mesh: mesh event id=5[0m
+  2.544 [0;32mI (2451) mesh: child connected: 02:00:00:00:00:02[0m
+  2.544 [0;33mW (2451) mesh: T-15a[child-join] mesh_auth=3 mesh_id=02:00:00:00:00:04 ch=3/0 pass=m..m(8)[0m
+  2.544 [0;33mW (2471) mesh: T-15a[child-join] AP cfg=ESP_OK ssid=ESPM_DB6718 auth=3 pwlen=8 pmf_req=0 pmf_cap=1 ap_ch=1[0m
+  2.544 D (2571) wifi:scan end: arg=0x3ffb9f30, status=0, ss_state=0x3
+  3.103 D (2601) wifi:perform scan: ss_state=0x9, chan<4,0>, dur<0,120>
+  3.103 D (2721) wifi:scan end: arg=0x3ffb9f30, status=0, ss_state=0x3
+  3.103 D (2751) wifi:perform scan: ss_state=0x9, chan<5,0>, dur<0,120>
+  3.103 D (2881) wifi:scan end: arg=0x3ffb9f30, status=0, ss_state=0x3
+  3.103 D (2911) wifi:perform scan: ss_state=0x9, chan<6,0>, dur<0,120>
+  3.103 D (3031) wifi:scan end: arg=0x3ffb9f30, status=0, ss_state=0x3
+  3.103 D (3071) wifi:perform scan: ss_state=0x9, chan<7,0>, dur<0,120>
+  3.634 D (3191) wifi:scan end: arg=0x3ffb9f30, status=0, ss_state=0x3
+  3.634 D (3221) wifi:perform scan: ss_state=0x9, chan<8,0>, dur<0,120>
+  3.634 D (3341) wifi:scan end: arg=0x3ffb9f30, status=0, ss_state=0x3
+  3.634 D (3351) wpa: resend eapol1[0m
+  3.634 D (3351) wpa: WPA: 02:00:00:00:00:03 WPA_PTK entering state PTKSTART
+  3.634 [0m
+  3.634 D (3351) wpa: wpa_auth=0x3ffefff8 sm=0x3fffc5f8  kdersc=0x0 kde=0x0 nounce=0x3fffc648 kde_len=0 keyidx=0 encr=0 force=0[0m
+  3.634 D (3361) wpa: WPA: Send EAPOL(version=2 secure=0 mic=0 ack=1 install=0 pairwise=1 kde_len=0 keyidx=0 encr=0)[0m
+  3.634 D (3381) wifi:perform scan: ss_state=0x9, chan<9,0>, dur<0,120>
+  3.634 D (3501) wifi:scan end: arg=0x3ffb9f30, status=0, ss_state=0x3
+  3.634 D (3541) wifi:perform scan: ss_state=0x9, chan<10,0>, dur<0,120>
+  4.177 D (3661) wifi:scan end: arg=0x3ffb9f30, status=0, ss_state=0x3
+  4.177 D (3691) wifi:perform scan: ss_state=0x9, chan<11,0>, dur<0,120>
+  4.177 D (3811) wifi:scan end: arg=0x3ffb9f30, status=0, ss_state=0x3
+  4.177 D (3851) wifi:perform scan: ss_state=0x9, chan<12,0>, dur<360,360>
+  4.682 D (4211) wifi:scan end: arg=0x3ffb9f30, status=0, ss_state=0x3
+  4.682 D (4241) wifi:perform scan: ss_state=0x9, chan<13,0>, dur<360,360>
+  4.682 D (4381) wpa: resend eapol1[0m
+  4.682 D (4381) wpa: WPA: 02:00:00:00:00:03 WPA_PTK entering state PTKSTART
+  4.682 [0m
+  4.682 D (4381) wpa: wpa_auth=0x3ffefff8 sm=0x3fffc5f8  kdersc=0x0 kde=0x0 nounce=0x3fffc648 kde_len=0 keyidx=0 encr=0 force=0[0m
+  4.682 D (4391) wpa: WPA: Send EAPOL(version=2 secure=0 mic=0 ack=1 install=0 pairwise=1 kde_len=0 keyidx=0 encr=0)[0m
+  4.682 D (4601) wifi:scan end: arg=0x3ffb9f30, status=0, ss_state=0x3
+  4.682 D (4611) wpa: WPA: Received EAPOL-Key from 02:00:00:00:00:03 key_info=0x10a type=2 key_data_length=28
+  4.682 [0m
+  4.682 D (4611) wpa: WPA: Received Key Nonce - hexdump(len=32):[0m
+  4.682 D (4621) wpa: ad b4 fc ff d7 ef 7d 9e d4 d2 02 9a f7 75 ea 55 [0m
+  4.682 D (4631) wpa: 36 4f 3f 6e 7c c9 7b 1c 6d c1 4e 14 f1 5a c7 e3 [0m
+  4.682 D (4631) wpa: WPA: Received Replay Counter - hexdump(len=8):[0m
+  4.682 D (4641) wpa: 00 00 00 00 00 00 00 03 [0m
+  4.682 D (4641) wpa: wpa_rx: free eapol=0x0[0m
+  4.682 D (4641) wpa: wpa_rx: new eapol=0x3fffe1dc[0m
+  4.682 D (4651) wpa: WPA: 02:00:00:00:00:03 WPA_PTK entering state PTKCALCNEGOTIATING
+  4.682 [0m
+  4.682 D (4651) wpa: wpa psk[0m
+  4.682 D (4661) wpa: WPA: PTK derivation - A1=02:00:00:00:00:06 A2=02:00:00:00:00:03
+  4.682 [0m
+  4.682 D (4671) wpa: WPA: PTK - hexdump(len=48):[0m
+  4.682 D (4671) wpa: 09 8d 11 08 28 3b cb e3 f4 d1 d0 c9 0c 33 b3 e4 [0m
+  4.682 D (4671) wpa: 15 20 d8 18 0b d2 c3 e0 42 3f f6 54 d6 f5 e9 df [0m
+  4.682 D (4681) wpa: 39 90 9c 6e a3 91 a9 f2 e5 28 dc ab 8a fc 19 a6 [0m
+  4.682 D (4691) wpa: WPA: KCK - hexdump(len=16):[0m
+  4.682 D (4691) wpa: 09 8d 11 08 28 3b cb e3 f4 d1 d0 c9 0c 33 b3 e4 [0m
+  4.682 D (4701) wpa: WPA: KEK - hexdump(len=16):[0m
+  5.187 D (4701) wpa: 15 20 d8 18 0b d2 c3 e0 42 3f f6 54 d6 f5 e9 df [0m
+  5.187 D (4711) wpa: WPA: TK - hexdump(len=16):[0m
+  5.187 D (4711) wpa: 39 90 9c 6e a3 91 a9 f2 e5 28 dc ab 8a fc 19 a6 [0m
+  5.187 D (4711) wpa: WPA: 02:00:00:00:00:03 WPA_PTK entering state PTKCALCNEGOTIATING2
+  5.187 [0m
+  5.187 D (4731) wpa: WPA: 02:00:00:00:00:03 WPA_PTK entering state PTKINITNEGOTIATING
+  5.187 [0m
+  5.187 D (4731) wpa: wpa_auth=0x3ffefff8 sm=0x3fffc5f8  kdersc=0x3ffe7e70 kde=0x3fffe260 nounce=0x3fffc648 kde_len=82 keyidx=1 encr=1 force=0[0m
+  5.187 D (4741) wpa: WPA: Send EAPOL(version=2 secure=1 mic=1 ack=1 install=1 pairwise=1 kde_len=82 keyidx=1 encr=1)[0m
+  5.187 D (4761) wpa: Plaintext EAPOL-Key Key Data - hexdump(len=96):[0m
+  5.187 D (4761) wpa: 30 1a 01 00 00 0f ac 04 01 00 00 0f ac 04 01 00 [0m
+  5.187 D (4771) wpa: 00 0f ac 02 80 00 00 00 00 0f ac 06 dd 16 00 0f [0m
+  5.187 D (4771) wpa: ac 01 01 00 89 e2 2c 1d 99 8a a4 18 1b 58 5f 86 [0m
+  5.187 D (4771) wpa: 2a 15 6d 60 dd 1c 00 0f ac 09 04 00 00 00 00 00 [0m
+  5.187 D (4791) wpa: 00 00 b2 7a f1 d2 70 89 89 a9 05 0b bd 1d 0d 82 [0m
+  5.187 D (4791) wpa: b9 9f dd 00 00 00 00 00 00 00 00 00 00 00 00 00 [0m
+  5.187 D (4801) wifi:perform scan: ss_state=0x9, chan<14,0>, dur<360,360>
+  5.187 D (5161) wifi:scan end: arg=0x3ffb9f30, status=0, ss_state=0x3
+  5.187 D (5181) wpa: WPA: Received EAPOL-Key from 02:00:00:00:00:03 key_info=0x30a type=2 key_data_length=0
+  5.187 [0m
+  5.187 D (5181) wpa: WPA: Received Key Nonce - hexdump(len=32):[0m
+  5.187 D (5191) wpa: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 [0m
+  5.187 D (5191) wpa: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 [0m
+  5.187 D (5191) wpa: WPA: Received Replay Counter - hexdump(len=8):[0m
+  5.187 D (5211) wpa: 00 00 00 00 00 00 00 04 [0m
+  5.708 D (5211) wpa: wpa_rx: free eapol=0x3fffe1dc[0m
+  5.708 D (5211) wpa: wpa_rx: new eapol=0x3fffe1a8[0m
+  5.708 D (5221) wpa: WPA: 02:00:00:00:00:03 WPA_PTK entering state PTKINITDONE
+  5.708 [0m
+  5.708 D (5221) wpa: wpa_auth_set_key : key idx  0 alg 3 vlan_id 0 key_len 16 key[0m
+  5.708 D (5221) wifi:filter: set rx policy=4
+  5.708 D (5241) wifi:first chan=1
+  5.708 D (5241) wifi:handoff_cb: status=0
+  5.708 D (5241) wifi:clear rc list
+  5.708 D (5241) wifi:clear blacklist
+  5.708 D (5241) wifi:connect status 1 -> 3
+  5.708 D (5251) wifi:Send disconnect event, reason=201
+  5.708 D (5251) wifi:disable connect timer
+  5.708 D (5251) wifi:clear scan ap list
+  5.708 [0;32mI (5261) mesh: mesh event id=5[0m
+  5.708 I (5261) mesh: [wifi]disconnected reason:201(), continuous:1/max:12, root, vote(,)<><>
+  5.708 [0;32mI (5261) mesh: child connected: 02:00:00:00:00:03[0m
+  5.708 [0;33mW (5271) mesh: T-15a[child-join] mesh_auth=3 mesh_id=02:00:00:00:00:04 ch=1/1 pass=m..m(8)[0m
+  5.708 [0;33mW (5281) mesh: T-15a[child-join] AP cfg=ESP_OK ssid=ESPM_DB6718 auth=3 pwlen=8 pmf_req=0 pmf_cap=1 ap_ch=1[0m
+  5.708 D (5271) wifi:connect status 3 -> 0
+  5.708 D (5301) wifi:clear rc list
+  5.708 D (5301) wifi:filter: set rx policy=8
+  5.708 I (5301) mesh: <mesh_nwk_task_main,4597>parent is set<stop reconnect>g_is_wifi_connecting:0, g_is_wifi_disconnecting:0, g_mesh_stop_reconnection:1
+  5.708 [0;32mI (5291) mesh: mesh event id=8[0m
+  5.708 [0;32mI (5321) mesh: mesh event id=21[0m
+  7.798 [0;31mE (7801) i2s_common: i2s_alloc_dma_desc(470): allocate DMA buffer failed[0m
+  7.798 [0;31mE (7801) i2s_std: i2s_std_set_slot(112): allocate memory for dma descriptor failed[0m
+  7.798 [0;31mE (7811) i2s_std: i2s_channel_init_std_mode(305): initialize channel failed while setting slot[0m
+  8.322 [0;33mW (7811) mic: I2S std mode init failed[0m
+  8.866 REC t=1s wave=+0.000 bal=-926510094425920 h1=1.104 L=64 C=4 R=100
+  9.922 REC t=2s wave=+0.000 bal=-926510094425920 h1=0.976 L=224 C=4 R=100
+ 10.978 REC t=3s wave=+0.000 bal=-926510094425920 h1=0.798 L=384 C=4 R=100
+ 12.043 REC t=4s wave=+0.000 bal=-926510094425920 h1=0.673 L=544 C=4 R=100
+ 13.085 REC t=5s wave=+0.000 bal=-926510094425920 h1=0.584 L=704 C=4 R=100
+ 14.154 REC t=6s wave=+0.000 bal=-926510094425920 h1=0.517 L=864 C=4 R=100
+ 15.163 REC t=7s wave=+0.000 bal=-926510094425920 h1=0.465 L=1024 C=4 R=100
+ 16.218 REC t=8s wave=+0.000 bal=-926510094425920 h1=0.424 L=1184 C=4 R=100
+ 17.278 REC t=9s wave=+0.000 bal=-926510094425920 h1=0.390 L=1344 C=4 R=100
+ 18.323 REC t=10s wave=+0.000 bal=-926510094425920 h1=0.361 L=1504 C=4 R=100
+ 18.867 REC t=11s wave=+0.000 bal=-926510094425920 h1=0.337 L=1664 C=4 R=100
+ 19.923 REC t=12s wave=+0.000 bal=-926510094425920 h1=0.316 L=1824 C=4 R=100
+ 20.983 REC t=13s wave=+0.000 bal=-926510094425920 h1=0.297 L=1984 C=4 R=100
+ 22.040 REC t=14s wave=+0.000 bal=-926510094425920 h1=0.281 L=2144 C=4 R=100
+ 23.099 REC t=15s wave=+0.000 bal=-926510094425920 h1=0.267 L=2304 C=4 R=100
+ 24.156 REC t=16s wave=+0.000 bal=-926510094425920 h1=0.254 L=2464 C=4 R=100
+ 25.212 REC t=17s wave=+0.000 bal=0 h1=0.338 L=2587 C=41 R=100
+ 26.272 REC t=18s wave=+0.000 bal=926086385551118 h1=0.544 L=2604 C=72 R=212
+ 27.331 REC t=19s wave=+0.000 bal=-926510094425920 h1=0.523 L=2764 C=72 R=212
+ 27.868 REC t=20s wave=+0.000 bal=-926510094425920 h1=0.504 L=2924 C=72 R=212
+ 28.927 REC t=21s wave=+0.000 bal=-926510094425920 h1=0.486 L=3084 C=72 R=212
+ 29.976 REC t=22s wave=+0.000 bal=926510094425920 h1=0.570 L=3157 C=91 R=280

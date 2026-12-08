@@ -1,0 +1,133 @@
+{
+ "task_id": 1520,
+ "entry": "count_islands",
+ "src": "def count_islands(grid):\n    if len(grid) == 0:\n        return 0\n    rows = len(grid)\n    cols = len(grid[0])\n    seen = []\n    for r in range(rows):\n        row = []\n        for c in range(cols):\n            row.append(0)\n        seen.append(row)\n    count = 0\n    for r in range(rows):\n        for c in range(cols):\n            if grid[r][c] == 1 and seen[r][c] == 0:\n                count += 1\n                seen[r][c] = 1\n                stack = [[r, c]]\n                while len(stack) > 0:\n                    p = stack.pop()\n                    y = p[0]\n                    x = p[1]\n                    for d in ((1, 0), (-1, 0), (0, 1), (0, -1)):\n                        ny = y + d[0]\n                        nx = x + d[1]\n                        if ny >= 0 and ny < rows and nx >= 0 and nx < cols:\n                            if grid[ny][nx] == 1 and seen[ny][nx] == 0:\n                                seen[ny][nx] = 1\n                                stack.append([ny, nx])\n    return count\n",
+ "cases": [
+  {
+   "case_id": 0,
+   "args": [
+    []
+   ],
+   "expect": 0
+  },
+  {
+   "case_id": 1,
+   "args": [
+    [
+     [
+      0
+     ]
+    ]
+   ],
+   "expect": 0
+  },
+  {
+   "case_id": 2,
+   "args": [
+    [
+     [
+      1
+     ]
+    ]
+   ],
+   "expect": 1
+  },
+  {
+   "case_id": 3,
+   "args": [
+    [
+     [
+      1,
+      1,
+      0
+     ],
+     [
+      1,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      1
+     ]
+    ]
+   ],
+   "expect": 2
+  },
+  {
+   "case_id": 4,
+   "args": [
+    [
+     [
+      1,
+      1,
+      1
+     ],
+     [
+      1,
+      1,
+      1
+     ],
+     [
+      1,
+      1,
+      1
+     ]
+    ]
+   ],
+   "expect": 1
+  },
+  {
+   "case_id": 5,
+   "args": [
+    [
+     [
+      1,
+      0,
+      1,
+      0,
+      1
+     ]
+    ]
+   ],
+   "expect": 3
+  },
+  {
+   "case_id": 6,
+   "args": [
+    [
+     [
+      1,
+      1,
+      0,
+      0,
+      0
+     ],
+     [
+      1,
+      1,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      1,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      1,
+      1
+     ]
+    ]
+   ],
+   "expect": 3
+  }
+ ]
+}

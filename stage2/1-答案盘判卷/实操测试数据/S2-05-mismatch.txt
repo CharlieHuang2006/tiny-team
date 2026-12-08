@@ -1,0 +1,20 @@
+# S2-05 JUDGE_MISMATCH: A's verdict forced wrong, 15 times
+#   force FAIL / UNKNOWN on a correct answer, PASS on a wrong one
+ 1 force FAIL    -> ASM  {'t': 'ASM', 'req': 9200, 'task': 1, 'case': 0, 'a': 'FAIL', 'b': 'PASS', 'got_sha': b'\x06\xe9\xd5,\x17 \xfc\xa4\x12\x80>;\x07\xc4\xb2(\xff\x11>0?Lz\xb9Fe1\x9d\x83+\xbf\xb7'}
+ 2 force UNKNOWN -> ASM  {'t': 'ASM', 'req': 9201, 'task': 1, 'case': 0, 'a': 'UNKNOWN', 'b': 'PASS', 'got_sha': b'\x06\xe9\xd5,\x17 \xfc\xa4\x12\x80>;\x07\xc4\xb2(\xff\x11>0?Lz\xb9Fe1\x9d\x83+\xbf\xb7'}
+ 3 force PASS    -> ASM  {'t': 'ASM', 'req': 9202, 'task': 1, 'case': 0, 'a': 'PASS', 'b': 'FAIL', 'got_sha': b"\xe3\xb0\xc4B\x98\xfc\x1c\x14\x9a\xfb\xf4\xc8\x99o\xb9$'\xaeA\xe4d\x9b\x93L\xa4\x95\x99\x1bxR\xb8U"}
+ 4 force FAIL    -> ASM  {'t': 'ASM', 'req': 9203, 'task': 1, 'case': 0, 'a': 'FAIL', 'b': 'PASS', 'got_sha': b'\x06\xe9\xd5,\x17 \xfc\xa4\x12\x80>;\x07\xc4\xb2(\xff\x11>0?Lz\xb9Fe1\x9d\x83+\xbf\xb7'}
+ 5 force UNKNOWN -> ASM  {'t': 'ASM', 'req': 9204, 'task': 1, 'case': 0, 'a': 'UNKNOWN', 'b': 'PASS', 'got_sha': b'\x06\xe9\xd5,\x17 \xfc\xa4\x12\x80>;\x07\xc4\xb2(\xff\x11>0?Lz\xb9Fe1\x9d\x83+\xbf\xb7'}
+ 6 force PASS    -> ASM  {'t': 'ASM', 'req': 9205, 'task': 1, 'case': 0, 'a': 'PASS', 'b': 'FAIL', 'got_sha': b"\xe3\xb0\xc4B\x98\xfc\x1c\x14\x9a\xfb\xf4\xc8\x99o\xb9$'\xaeA\xe4d\x9b\x93L\xa4\x95\x99\x1bxR\xb8U"}
+ 7 force FAIL    -> ASM  {'t': 'ASM', 'req': 9206, 'task': 1, 'case': 0, 'a': 'FAIL', 'b': 'PASS', 'got_sha': b'\x06\xe9\xd5,\x17 \xfc\xa4\x12\x80>;\x07\xc4\xb2(\xff\x11>0?Lz\xb9Fe1\x9d\x83+\xbf\xb7'}
+ 8 force UNKNOWN -> ASM  {'t': 'ASM', 'req': 9207, 'task': 1, 'case': 0, 'a': 'UNKNOWN', 'b': 'PASS', 'got_sha': b'\x06\xe9\xd5,\x17 \xfc\xa4\x12\x80>;\x07\xc4\xb2(\xff\x11>0?Lz\xb9Fe1\x9d\x83+\xbf\xb7'}
+ 9 force PASS    -> ASM  {'t': 'ASM', 'req': 9208, 'task': 1, 'case': 0, 'a': 'PASS', 'b': 'FAIL', 'got_sha': b"\xe3\xb0\xc4B\x98\xfc\x1c\x14\x9a\xfb\xf4\xc8\x99o\xb9$'\xaeA\xe4d\x9b\x93L\xa4\x95\x99\x1bxR\xb8U"}
+10 force FAIL    -> ASM  {'t': 'ASM', 'req': 9209, 'task': 1, 'case': 0, 'a': 'FAIL', 'b': 'PASS', 'got_sha': b'\x06\xe9\xd5,\x17 \xfc\xa4\x12\x80>;\x07\xc4\xb2(\xff\x11>0?Lz\xb9Fe1\x9d\x83+\xbf\xb7'}
+11 force UNKNOWN -> ASM  {'t': 'ASM', 'req': 9210, 'task': 1, 'case': 0, 'a': 'UNKNOWN', 'b': 'PASS', 'got_sha': b'\x06\xe9\xd5,\x17 \xfc\xa4\x12\x80>;\x07\xc4\xb2(\xff\x11>0?Lz\xb9Fe1\x9d\x83+\xbf\xb7'}
+12 force PASS    -> ASM  {'t': 'ASM', 'req': 9211, 'task': 1, 'case': 0, 'a': 'PASS', 'b': 'FAIL', 'got_sha': b"\xe3\xb0\xc4B\x98\xfc\x1c\x14\x9a\xfb\xf4\xc8\x99o\xb9$'\xaeA\xe4d\x9b\x93L\xa4\x95\x99\x1bxR\xb8U"}
+13 force FAIL    -> ASM  {'t': 'ASM', 'req': 9212, 'task': 1, 'case': 0, 'a': 'FAIL', 'b': 'PASS', 'got_sha': b'\x06\xe9\xd5,\x17 \xfc\xa4\x12\x80>;\x07\xc4\xb2(\xff\x11>0?Lz\xb9Fe1\x9d\x83+\xbf\xb7'}
+14 force UNKNOWN -> ASM  {'t': 'ASM', 'req': 9213, 'task': 1, 'case': 0, 'a': 'UNKNOWN', 'b': 'PASS', 'got_sha': b'\x06\xe9\xd5,\x17 \xfc\xa4\x12\x80>;\x07\xc4\xb2(\xff\x11>0?Lz\xb9Fe1\x9d\x83+\xbf\xb7'}
+15 force PASS    -> ASM  {'t': 'ASM', 'req': 9214, 'task': 1, 'case': 0, 'a': 'PASS', 'b': 'FAIL', 'got_sha': b"\xe3\xb0\xc4B\x98\xfc\x1c\x14\x9a\xfb\xf4\xc8\x99o\xb9$'\xaeA\xe4d\x9b\x93L\xa4\x95\x99\x1bxR\xb8U"}
+after the injections: {'t': 'ASR', 'req': 9299, 'task': 1, 'case': 0, 'verdict': 'PASS', 'got_sha': b'\x06\xe9\xd5,\x17 \xfc\xa4\x12\x80>;\x07\xc4\xb2(\xff\x11>0?Lz\xb9Fe1\x9d\x83+\xbf\xb7', 'judge': 'A'}
+ASM reported: 15/15; PASS while injected: 0; clean afterwards: True
+RESULT: PASS

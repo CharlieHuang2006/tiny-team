@@ -1,0 +1,9 @@
+---
+
+```json
+{
+  "task_id": 1412,
+  "entry": "interval_intersection",
+  "src": "def interval_intersection(a, b):\n    if len(a) == 0 or len(b) == 0:\n        return []\n    a1, a2 = sorted(a)\n    b1, b2 = sorted(b)\n    start1, end1 = a1[0], a1[-1]\n    start2, end2 = b1[0], b2[-1]\n    if start1 > end2 or start2 > end1:\n        return []\n    return [max(start1, start2), min(end1, end2)]"
+}
+```

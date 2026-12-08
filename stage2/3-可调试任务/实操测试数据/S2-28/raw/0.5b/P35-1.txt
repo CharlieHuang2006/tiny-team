@@ -1,0 +1,12 @@
+请按照要求在 JSON 中填写数据。
+```
+
+### 附示例 JSON
+
+```
+{
+  "task_id": 1409,
+  "entry": "int_to_base",
+  "src": "def int_to_base(n, base):\n    if base < 2 or base > 36:\n        raise ValueError(\'Base must be between 2 and 36\')\n    if n == 0:\n        return \'0\'\n    if n < 0:\n        return '-' + int_to_base(-n, base)\n    digits = [str(n % base)]\n    while n >= base:\n        digits.append(str(n // base))\n    return \'\'.join(digits[::-1])
+}
+```

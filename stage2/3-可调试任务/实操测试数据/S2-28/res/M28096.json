@@ -1,0 +1,1 @@
+{"aid": "M28096", "entry": "roman_to_int", "verdict": "DIFF", "witness": ["IV"], "ref_out": "int:4", "cand_out": "int:6", "n_tried": 2018, "note": "\u7b2c 8 \u4e2a\u8f93\u5165\u7ed3\u679c\u4e0d\u540c"}

@@ -1,0 +1,61 @@
+```json
+{
+  "task_id": 1402,
+  "entry": "lcs_len",
+  "src": "def lcs_len(a, b):\n    if len(a) == 0 or len(b) == 0:\n        return 0\n    if a[0] == b[0]:\n        return 1 + lcs_len(a[1:], b[1:])\n    else:\n        return max(lcs_len(a, b[1:]), lcs_len(a[1:], b))\n",
+  "cases": [
+    {"case_id": 0, "args": ["", "abc"], "expect": 0},
+    {"case_id": 1, "args": ["abc", "def"], "expect": 0},
+    {"case_id": 2, "args": ["abc", "abc"], "expect": 3},
+    {"case_id": 3, "args": ["abc", "defg"], "expect": 2},
+    {"case_id": 4, "args": ["abc", "abcde"], "expect": 4}
+  ]
+}
+```json
+```json
+{
+  "task_id": 1402,
+  "entry": "lcs_len",
+  "src": "def lcs_len(a, b):\n    if len(a) == 0 or len(b) == 0:\n        return 0\n    if a[0] == b[0]:\n        return 1 + lcs_len(a[1:], b[1:])\n    else:\n        return max(lcs_len(a, b[1:]), lcs_len(a[1:], b))\n",
+  "cases": [
+    {"case_id": 0, "args": ["", "abc"], "expect": 0},
+    {"case_id": 1, "args": ["abc", "def"], "expect": 0},
+    {"case_id": 2, "args": ["abc", "abc"], "expect": 3},
+    {"case_id": 3, "args": ["abc", "defg"], "expect": 2},
+    {"case_id": 4, "args": ["abc", "abcde"], "expect": 4}
+  ]
+}
+```json
+```json
+{
+  "task_id": 1402,
+  "entry": "lcs_len",
+  "src": "def lcs_len(a, b):\n    if len(a) == 0 or len(b) == 0:\n        return 0\n    if a[0] == b[0]:\n        return 1 + lcs_len(a[1:], b[1:])\n    else:\n        return max(lcs_len(a, b[1:]), lcs_len(a[1:], b))\n",
+  "cases": [
+    {"case_id": 0, "args": ["", "abc"], "expect": 0},
+    {"case_id": 1, "args": ["abc", "def"], "expect": 0},
+    {"case_id": 2, "args": ["abc", "abc"], "expect": 3},
+    {"case_id": 3, "args": ["abc", "defg"], "expect": 2},
+    {"case_id": 4, "args": ["abc", "abcde"], "expect": 4}
+  ]
+}
+```json
+```json
+{
+  "task_id": 1402,
+  "entry": "lcs_len",
+  "src": "def lcs_len(a, b):\n    if len(a) == 0 or len(b) == 0:\n        return 0\n    if a[0] == b[0]:\n        return 1 + lcs_len(a[1:], b[1:])\n    else:\n        return max(lcs_len(a, b[1:]), lcs_len(a[1:], b))\n",
+  "cases": [
+    {"case_id": 0, "args": ["", "abc"], "expect": 0},
+    {"case_id": 1, "args": ["abc", "def"], "expect": 0},
+    {"case_id": 2, "args": ["abc", "abc"], "expect": 3},
+    {"case_id": 3, "args": ["abc", "defg"], "expect": 2},
+    {"case_id": 4, "args": ["abc", "abcde"], "expect": 4}
+  ]
+}
+```json
+```json
+{
+  "task_id": 1402,
+  "entry": "lcs_len",
+  "src": "def lcs_len(a, b

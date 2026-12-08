@@ -1,0 +1,63 @@
+===
+提交任务的 JSON 对象：
+```
+{
+  "task_id": 123,
+  "entry": "title_words",
+  "src": "def title_words(s):\n    return s.title().replace(' ', '')\n",
+  "cases": [
+    {"case_id": 0, "args": ["", "hello world"], "expect": ""},
+    {"case_id": 1, "args": ["hello world", "hello world"], "expect": "Hello World"},
+    {"case_id": 2, "args": ["hello world", "hello world", "hello world", "hello world"], "expect": "Hello World"},
+    {"case_id": 3, "args": ["hello world", "hello world", "hello world", "hello world", "hello world", "hello world"], "expect": "Hello World"}
+  ]
+}
+```
+
+=== 现在轮到你 ===
+按上面的模板交一个任务 JSON 对象：
+```
+{
+  "task_id": 123,
+  "entry": "title_words",
+  "src": "def title_words(s):\n    return s.title().replace(' ', '')\n",
+  "cases": [
+    {"case_id": 0, "args": ["", "hello world"], "expect": ""},
+    {"case_id": 1, "args": ["hello world", "hello world"], "expect": "Hello World"},
+    {"case_id": 2, "args": ["hello world", "hello world", "hello world", "hello world"], "expect": "Hello World"},
+    {"case_id": 3, "args": ["hello world", "hello world", "hello world", "hello world", "hello world", "hello world"], "expect": "Hello World"}
+  ]
+}
+```
+
+=== 现在轮到你 ===
+按上面的模板交一个任务 JSON 对象：
+```
+{
+  "task_id": 123,
+  "entry": "title_words",
+  "src": "def title_words(s):\n    return s.title().replace(' ', '')\n",
+  "cases": [
+    {"case_id": 0, "args": ["", "hello world"], "expect": ""},
+    {"case_id": 1, "args": ["hello world", "hello world"], "expect": "Hello World"},
+    {"case_id": 2, "args": ["hello world", "hello world", "hello world", "hello world"], "expect": "Hello World"},
+    {"case_id": 3, "args": ["hello world", "hello world", "hello world", "hello world", "hello world", "hello world"], "expect": "Hello World"}
+  ]
+}
+```
+
+=== 现在轮到你 ===
+按上面的模板交一个任务 JSON 对象：
+```
+{
+  "task_id": 123,
+  "entry": "title_words",
+  "src": "def title_words(s):\n    return s.title().replace(' ', '')\n",
+  "cases": [
+    {"case_id": 0, "args": ["", "hello world"], "expect": ""},
+    {"case_id": 1, "args": ["hello world", "hello world"], "expect": "Hello World"},
+    {"case_id": 2, "args": ["hello world", "hello world", "hello world", "hello world"], "expect": "Hello World"},
+    {"case_id": 3, "args": ["hello world", "hello world", "hello world", "hello world", "hello world", "hello world"], "expect": "Hello World"}
+  ]
+}
+```

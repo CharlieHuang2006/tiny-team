@@ -1,0 +1,12 @@
+vec-len=4 seed=20261128 reps=200  line cap=254 B  P=65521
+
+encoding     n k  rows  line_B  n/k   local_ms  enc_ms  dec_ms  ok
+------------------------------------------------------------------
+parity       3 2    10     240  1.50     0.009   0.014   0.018  True
+vandermonde  4 2    10     240  2.00     0.008   0.021   0.023  True
+vandermonde  4 2     9     242  2.00     0.008   0.018   0.021  True
+direct       2 2    10     240  1.00     0.008  -       -       -
+repeat       3 1     1      77  3.00  -         -        0.000  True
+
+rows  = rows per shard block; line_B = worst-case request length
+dec_ms = decode of exactly k shards (encode+dot+decode for the coded rows)

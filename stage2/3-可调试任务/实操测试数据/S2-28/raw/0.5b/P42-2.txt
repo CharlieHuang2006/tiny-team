@@ -1,0 +1,175 @@
+```sh
+cd "mini-team/Project Stage 2/3-可调试任务/code"
+python3 task_check.py /path/to/your_task.json
+```
+
+### 注意事项
+
+- **任务名**：用 `min_add_to_valid`（可选）。
+- **src**：用 `def min_add_to_valid(s)`。
+- **case**：用 `{case_id: args, expect}`。
+- **测试数据**：附 `visible.json`。
+- **输入格式**：用 `src` 和用例以外，再写一到三句话说明输入。
+- **判定规则**：如上面的 spec。
+- **边界怎么算**：如上面的 spec。
+- **返回值**：整数（>=0）。
+
+## 7. 结果
+
+根据上面的规则，给 LLM coding agent 的任务格式是：
+
+```json
+{
+  "task_id": 7,
+  "entry": "min_add_to_valid",
+  "src": "def min_add_to_valid(s):\n    return s\n",
+  "cases": [
+    {"case_id": 0, "args": ["", "a"], "expect": 0},
+    {"case_id": 1, "args": ["aaa", "a"], "expect": 3},
+    {"case_id": 2, "args": ["abc", "a"], "expect": 1},
+    {"case_id": 3, "args": ["aaa", "b"], "expect": 0},
+    {"case_id": 4, "args": ["AaA", "A"], "expect": 2}
+  ]
+}
+```
+
+#### 示例
+
+1. **输入**：
+   ```json
+   {
+     "entry": "min_add_to_valid",
+     "src": "def min_add_to_valid(s):\n    return s\n",
+     "cases": [
+       {
+         "case_id": 0,
+         "args": [],
+         "expect": 0
+       },
+       {
+         "case_id": 1,
+         "args": [
+           "()"
+         ],
+         "expect": 0
+       }
+     ]
+   }
+   ```
+
+2. **输出**：
+   ```json
+   {
+     "task_id": 7,
+     "entry": "min_add_to_valid",
+     "src": "def min_add_to_valid(s):\n    return s\n",
+     "cases": [
+       {
+         "case_id": 0,
+         "args": ["", "a"],
+         "expect": 0
+       },
+       {
+         "case_id": 1,
+         "args": ["aaa", "a"],
+         "expect": 3
+       }
+     ]
+   }
+   ```
+
+#### 示例
+
+3. **输入**：
+   ```json
+   {
+     "entry": "min_add_to_valid",
+     "src": "def min_add_to_valid(s):\n    return s\n",
+     "cases": [
+       {
+         "case_id": 0,
+         "args": [
+           "()"
+         ],
+         "expect": 0
+       },
+       {
+         "case_id": 1,
+         "args": [
+           "aaa",
+           "a"
+         ],
+         "expect": 1
+       }
+     ]
+   }
+   ```
+
+4. **输出**：
+   ```json
+   {
+     "task_id": 7,
+     "entry": "min_add_to_valid",
+     "src": "def min_add_to_valid(s):\n    return s\n",
+     "cases": [
+       {
+         "case_id": 0,
+         "args": ["", "a"],
+         "expect": 0
+       },
+       {
+         "case_id": 1,
+         "args": ["aaa", "a"],
+         "expect": 3
+       }
+     ]
+   }
+   ```
+
+#### 示例
+
+5. **输入**：
+   ```json
+   {
+     "entry": "min_add_to_valid",
+     "src": "def min_add_to_valid(s):\n    return s\n",
+     "cases": [
+       {
+         "case_id": 0,
+         "args": [
+           "()"
+         ],
+         "expect": 0
+       },
+       {
+         "case_id": 1,
+         "args": [
+           "aaa",
+           "a"
+         ],
+         "expect": 1
+       }
+     ]
+   }
+   ```
+
+#### 示例
+
+6. **输入**：
+   ```json
+   {
+     "entry": "min_add_to_valid",
+     "src": "def min_add_to_valid(s):\n    return s\n",
+     "cases": [
+       {
+         "case_id": 0,
+         "args": [
+           "()"
+         ],
+         "expect": 0
+       },
+       {
+         "case_id": 1,
+         "args": [
+           "aaa",
+           "

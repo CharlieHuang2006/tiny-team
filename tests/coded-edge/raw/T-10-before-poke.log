@@ -1,0 +1,13 @@
+# T-10 probe tag=before-poke port=/dev/cu.usbserial-COORD baud=115200 runs=3 interval=3.0 burst=0 gap=0.3 base_id=3100 seed=20261201 reset=True settle=22
+# reset done, settle 22 s
+>>> run=0 id=3100 237B t=0.000
+<   id=3100 r=0 v=7e2cf941eec47eab4f7057dabf5ca32fb2cecd52 c=881e t=7.458
+    dt=7.458 s ok=True value_ok=True crc_ok=True stale=0
+>>> run=1 id=3101 237B t=0.000
+<   id=3101 r=0 v=3ce847dff43fbc7f544c70ffb2b7f7729c229cc3 c=18e3 t=1.570
+    dt=1.570 s ok=True value_ok=True crc_ok=True stale=0
+>>> run=2 id=3102 237B t=0.000
+<   id=3102 r=0 v=c7fb65d2ab63bf47ac261dd40e8f38ba5935aafa c=26bc t=0.543
+    dt=0.543 s ok=True value_ok=True crc_ok=True stale=0
+
+# single: replies 3/3, value+crc ok 3/3, median 1.57 s, max 7.458 s

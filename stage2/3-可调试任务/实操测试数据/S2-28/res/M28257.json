@@ -1,0 +1,1 @@
+{"aid": "M28257", "entry": "longest_palindrome_len", "verdict": "DIFF", "witness": [""], "ref_out": "int:0", "cand_out": "NoneType:None", "n_tried": 2012, "note": "\u7b2c 1 \u4e2a\u8f93\u5165\u7ed3\u679c\u4e0d\u540c"}

@@ -1,0 +1,43 @@
+# S2-05 build / flash evidence
+
+== /tmp/S2-05-build-B.log
+Bootloader binary size 0x5430 bytes. 0x2bd0 bytes (34%) free.
+chaos_bench.bin binary size 0xe8260 bytes. Smallest app partition is 0x100000 bytes. 0x17da0 bytes (9%) free.
+Project build complete. To flash, run:
+
+== /tmp/S2-05-build-A.log
+Bootloader binary size 0x5430 bytes. 0x2bd0 bytes (34%) free.
+chaos_bench.bin binary size 0xcdbc0 bytes. Smallest app partition is 0x100000 bytes. 0x32440 bytes (20%) free.
+Project build complete. To flash, run:
+A_EXIT=0
+
+== /tmp/S2-05-build-coord.log
+Bootloader binary size 0x68e0 bytes. 0x720 bytes (6%) free.
+ternary_hud.bin binary size 0xd8010 bytes. Smallest app partition is 0x300000 bytes. 0x227ff0 bytes (72%) free.
+Project build complete. To flash, run:
+COORD_EXIT=0
+
+== /tmp/S2-05-rebuild-c.log
+Hash of data verified.
+Leaving...
+Done
+DONE=0
+
+== /tmp/S2-05-flash-B.log
+chaos_bench.bin binary size 0xe8260 bytes. Smallest app partition is 0x100000 bytes. 0x17da0 bytes (9%) free.
+Hash of data verified.
+Leaving...
+Done
+
+== /tmp/S2-05-flash-A.log
+chaos_bench.bin binary size 0xcdbc0 bytes. Smallest app partition is 0x100000 bytes. 0x32440 bytes (20%) free.
+Hash of data verified.
+Leaving...
+Done
+
+== /tmp/S2-05-flash-coord.log
+ternary_hud.bin binary size 0xd8010 bytes. Smallest app partition is 0x300000 bytes. 0x227ff0 bytes (72%) free.
+Hash of data verified.
+Leaving...
+Done
+

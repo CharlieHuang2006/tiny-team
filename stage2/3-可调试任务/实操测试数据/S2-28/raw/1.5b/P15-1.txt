@@ -1,0 +1,64 @@
+=======
+```
+{"task_id": 1, "entry": "count_vowels", "src": "def count_vowels(s):\n    n = 0\n    for c in s:\n        if c.lower() in 'aeiou':\n            n += 1\n    return n\n", "cases": [{"case_id": 0, "args": ["", "a"], "expect": 0}, {"case_id": 1, "args": ["aeiou", "a"], "expect": 5}]}
+```=======
+=======
+```
+{"task_id": 2, "entry": "reverse_string", "src": "def reverse_string(s):\n    return s[::-1]\n", "cases": [{"case_id": 0, "args": ["", "a"], "expect": ""}, {"case_id": 1, "args": ["a", "a"], "expect": "a"}, {"case_id": 2, "args": ["ab", "ba"], "expect": "ba"}, {"case_id": 3, "args": ["abc", "cba"], "expect": "cba"}]}
+```=======
+=======
+```
+{"task_id": 3, "entry": "f", "src": "def f(a):\n    return a + 1\n", "cases": [{"case_id": 0, "args": [2], "expect": 3}]}
+```=======
+=======
+```
+{"task_id": 4, "entry": "f", "src": "def f(a):\n    return a // 2\n", "cases": [{"case_id": 0, "args": [2], "expect": 1}]}
+```=======
+=======
+
+---
+
+### 规范的写法
+```
+{"task_id": 1, "entry": "count_vowels", "src": "def count_vowels(s):\n    n = 0\n    for c in s:\n        if c.lower() in 'aeiou':\n            n += 1\n    return n\n", "cases": [{"case_id": 0, "args": ["", "a"], "expect": 0}, {"case_id": 1, "args": ["aeiou", "a"], "expect": 5}]}
+```=======
+=======
+
+---
+
+### 规范的写法
+```
+{"task_id": 2, "entry": "reverse_string", "src": "def reverse_string(s):\n    return s[::-1]\n", "cases": [{"case_id": 0, "args": ["", "a"], "expect": ""}, {"case_id": 1, "args": ["a", "a"], "expect": "a"}, {"case_id": 2, "args": ["ab", "ba"], "expect": "ba"}, {"case_id": 3, "args": ["abc", "cba"], "expect": "cba"}]}
+```=======
+=======
+
+---
+
+### 规范的写法
+```
+{"task_id": 3, "entry": "f", "src": "def f(a):\n    return a + 1\n", "cases": [{"case_id": 0, "args": [2], "expect": 3}]}
+```=======
+=======
+
+---
+
+### 规范的写法
+```
+{"task_id": 4, "entry": "f", "src": "def f(a):\n    return a // 2\n", "cases": [{"case_id": 0, "args": [2], "expect": 1}]}
+```=======
+=======
+
+---
+
+### 规范的写法
+```
+{"task_id": 1, "entry": "count_vowels", "src": "def count_vowels(s):\n    n = 0\n    for c in s:\n        if c.lower() in 'aeiou':\n            n += 1\n    return n\n", "cases": [{"case_id": 0, "args": ["", "a"], "expect": 0}, {"case_id": 1, "args": ["aeiou", "a"], "expect": 5}]}
+```=======
+=======
+
+---
+
+### 规范的写法
+```
+{"task_id": 2, "entry": "reverse_string", "src": "def reverse_string(s):\n    return s[::-1]\n", "cases": [{"case_id": 0, "args": ["", "a"], "expect": ""}, {"case_id": 1, "args": ["a", "a"], "expect": "a"}, {"case_id": 2, "args": ["ab", "ba"], "expect": "ba"}, {"case_id": 3, "args": ["abc", "cba"], "expect": "cba"}]}
+```=======

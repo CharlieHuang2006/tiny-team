@@ -1,0 +1,20 @@
+{
+ "name": "04-300-bytes-three-fragments",
+ "note": "300 B = 128 + 128 + 44",
+ "events": [
+  {
+   "at": 1300,
+   "frame": "BB1|4|1700000000000|0|0|0|3|AAECAwQFBgcICQoLDA0ODxAREhMUFRYXGBkaGxwdHh8gISIjJCUmJygpKissLS4vMDEyMzQ1Njc4OTo7PD0+P0BBQkNERUZHSElKS0xNTk9QUVJTVFVWV1hZWltcXV5fYGFiY2RlZmdoaWprbG1ub3BxcnN0dXZ3eHl6e3x9fn8=\n"
+  },
+  {
+   "at": 1300,
+   "frame": "BB1|4|1700000000000|0|0|1|3|gIGCg4SFhoeIiYqLjI2Oj5CRkpOUlZaXmJmam5ydnp+goaKjpKWmp6ipqqusra6vsLGys7S1tre4ubq7vL2+v8DBwsPExcbHyMnKy8zNzs/Q0dLT1NXW19jZ2tvc3d7f4OHi4+Tl5ufo6err7O3u7/Dx8vP09fb3+Pn6+/z9/v8=\n"
+  },
+  {
+   "at": 1300,
+   "frame": "BB1|4|1700000000000|0|0|2|3|Q0NDQ0NDQ0NDQ0NDQ0NDQ0NDQ0NDQ0NDQ0NDQ0NDQ0NDQ0NDQ0NDQ0NDQ0M=\n"
+  }
+ ],
+ "records": 1,
+ "sha256": "9184318db459389e82d13afd60d0fda0f895635676e54afba97b04ca9bcec56d"
+}

@@ -1,0 +1,85 @@
+```json
+{
+  "task_id": 1409,
+  "entry": "int_to_base",
+  "src": "def int_to_base(n, base):\n    if n == 0:\n        return '0'\n    elif n < 0:\n        return '-' + int_to_base(-n, base)\n    else:\n        if base == 2:\n            return bin(n)[2:]\n        elif base == 10:\n            return str(n)\n        elif base == 16:\n            return hex(n)[2:].upper()\n        elif base == 36:\n            return ''.join([chr(ord('a') + i) if i >= 0 else chr(ord('A') + i) for i in reversed(range(n))])",
+  "cases": [
+    {"case_id": 0, "args": [
+      0,
+      2
+     ],
+     "expect": "0"
+    },
+    {
+     "case_id": 1,
+     "args": [
+      10,
+      2
+     ],
+     "expect": "1010"
+    }
+  ]
+}
+```json
+
+# 好的交法
+{
+  "task_id": 1409,
+  "entry": "int_to_base",
+  "src": "def int_to_base(n, base):\n    if n == 0:\n        return '0'\n    elif n < 0:\n        return '-' + int_to_base(-n, base)\n    else:\n        if base == 2:\n            return bin(n)[2:]\n        elif base == 10:\n            return str(n)\n        elif base == 16:\n            return hex(n)[2:].upper()\n        elif base == 36:\n            return ''.join([chr(ord('a') + i) if i >= 0 else chr(ord('A') + i) for i in reversed(range(n))])",
+  "cases": [
+    {"case_id": 0, "args": [
+      0,
+      2
+     ],
+     "expect": "0"
+    },
+    {
+     "case_id": 1,
+     "args": [
+      10,
+      2
+     ],
+     "expect": "1010"
+    }
+  ]
+}json
+
+# 不好的交法
+{
+  "task_id": 1409,
+  "entry": "int_to_base",
+  "src": "def int_to_base(n, base):\n    if n == 0:\n        return '0'\n    elif n < 0:\n        return '-' + int_to_base(-n, base)\n    else:\n        if base == 2:\n            return bin(n)[2:]\n        elif base == 10:\n            return str(n)\n        elif base == 16:\n            return hex(n)[2:].upper()\n        elif base == 36:\n            return ''.join([chr(ord('a') + i) if i >= 0 else chr(ord('A') + i) for i in reversed(range(n))])",
+  "cases": [
+    {"case_id": 0, "args": [
+      0,
+      2
+     ],
+     "expect": "0"
+    },
+    {"case_id": 1,
+     "args": [
+      10,
+      2
+     ],
+     "expect": "1010"
+    }
+  ]
+}json
+
+# 要交的 spec
+# 1409 int_to_base
+# 函数：int_to_base(n, base)
+# 做什么：把整数 n 转成 base 进制的字符串。
+# 输入范围：n 是整数，绝对值不超过 10**6；base 是整数 2..36。
+# 判定规则：
+#  - 0 -> 字符串 "0"（不要前导零，也不要空串）。
+#  - 大于 9 的数位用小写字母：10->a, 11->b, ... 35->z。
+#  - n 为负时，先对绝对值按 base 转换，再在最前面加一个 "-"（负号不算数位）。
+#  - 不许有前导零（除 0 本身）。
+# 边界怎么算：
+#  - base 2、10、16、36 都要对。
+#  - n = -1 -> "-1"；n = 0 不管 base 是几都是 "0"。
+# - 返回：str。json
+```json
+# 好

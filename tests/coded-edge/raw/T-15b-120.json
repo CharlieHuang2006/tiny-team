@@ -1,0 +1,141 @@
+{
+ "child_disconnects": {
+  "5": [
+   [
+    6919.842353083,
+    4
+   ],
+   [
+    6935.887651875,
+    4
+   ],
+   [
+    6936.03179925,
+    201
+   ],
+   [
+    6950.148532666,
+    4
+   ],
+   [
+    6964.281903708,
+    4
+   ],
+   [
+    6964.406387125,
+    201
+   ],
+   [
+    6980.516041916,
+    4
+   ],
+   [
+    6980.640685291,
+    201
+   ],
+   [
+    6994.798641916,
+    4
+   ],
+   [
+    7010.9311525,
+    4
+   ],
+   [
+    7025.006226125,
+    4
+   ],
+   [
+    7025.131187083,
+    201
+   ],
+   [
+    7025.254831458,
+    201
+   ]
+  ]
+ },
+ "child_last_timeout_count": {
+  "5": 97
+ },
+ "child_wnd_lines": {
+  "5": 98
+ },
+ "continuous_max_seen": null,
+ "duration_s": 120.0,
+ "first_last_reply": {
+  "A": {
+   "first_s": null,
+   "last_s": null,
+   "raw_lines": 0
+  },
+  "B": {
+   "first_s": null,
+   "last_s": null,
+   "raw_lines": 0
+  }
+ },
+ "interval_s": 5.0,
+ "phase": "t15b-120",
+ "pings": 25,
+ "port": "/dev/cu.usbserial-COORD",
+ "reason201_continuous_counters": [],
+ "reason201_count": 0,
+ "reason201_first_s": null,
+ "replies_after_dedup": 0,
+ "replies_raw": 0,
+ "reply_latency_s": {
+  "A": {
+   "n": 0
+  },
+  "B": {
+   "n": 0
+  }
+ },
+ "reply_per_unit_dedup": {
+  "A": 0,
+  "B": 0
+ },
+ "reply_rate_pct": {
+  "A": 0.0,
+  "B": 0.0
+ },
+ "wifi_restarts_s": [],
+ "windows_30s": [
+  {
+   "A": 0,
+   "B": 0,
+   "pings": 6,
+   "t0_s": 0,
+   "t1_s": 30
+  },
+  {
+   "A": 0,
+   "B": 0,
+   "pings": 6,
+   "t0_s": 30,
+   "t1_s": 60
+  },
+  {
+   "A": 0,
+   "B": 0,
+   "pings": 6,
+   "t0_s": 60,
+   "t1_s": 90
+  },
+  {
+   "A": 0,
+   "B": 0,
+   "pings": 6,
+   "t0_s": 90,
+   "t1_s": 120
+  },
+  {
+   "A": 0,
+   "B": 0,
+   "pings": 1,
+   "t0_s": 120,
+   "t1_s": 150
+  }
+ ]
+}

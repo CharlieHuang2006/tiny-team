@@ -1,0 +1,6 @@
+def count_leaves(values):
+    n = 0
+    for v in values:
+        if isinstance(v, (list, tuple)):
+            n += count_leaves(v)
+    return n

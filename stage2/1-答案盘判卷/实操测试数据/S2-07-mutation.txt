@@ -1,0 +1,39 @@
+# S2-07 变异（L01：改坏实现 → 对应测试必须变红，再恢复 → 全绿）
+
+## M1 删掉「一个判官缺席 → final 必须是 ERROR」这条规则
+FAIL absent_but_pass
+FAIL parser accepted: ASF|1|1|1|-|PASS|PASS|00112233445566778899aabbccddeeff00112233445566778899aabbccddeeff
+2 FAILURES
+M1_EXIT=1
+
+## M2 让 jf_console_spoof() 看不见 ASF|（冒充不再被拦）
+FAIL ASF|1000|1|2|PASS|PASS|PASS|1111111111111111111111111111111111111111111111111111111111111111
+1 FAILURES
+M2_EXIT=1
+
+## 恢复后（源码还原，全绿）
+ok: 13 frame vectors, 3 receipts, 2 spoof, 7 normal, dedup
+FINAL_EXIT=0
+
+## M3 把回执里的 "-" 当成 seq 0（缺失不是 0，L02）
+======================================================================
+FAIL: test_no_record_is_dash_not_zero (tests.test_judge_final.Receipt.test_no_record_is_dash_not_zero)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "~/.cline/data/workspaces/chat/learning-loop/mini-team/Project Stage 2/1-答案盘判卷/code/tests/test_judge_final.py", line 94, in test_no_record_is_dash_not_zero
+    self.assertIsNone(rec["seq"])
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^
+AssertionError: 0 is not None
+
+----------------------------------------------------------------------
+Ran 21 tests in 0.001s
+
+FAILED (failures=1)
+M3_EXIT=1
+
+## 恢复后（python 侧全绿）
+----------------------------------------------------------------------
+Ran 55 tests in 8.530s
+
+OK
+FINAL_PY_EXIT=0

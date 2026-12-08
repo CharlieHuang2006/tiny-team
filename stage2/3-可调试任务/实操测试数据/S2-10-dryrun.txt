@@ -1,0 +1,27 @@
+{
+ "bug_pass": [],
+ "cases": 60,
+ "cp_mismatch": [],
+ "jsonl": "~/.cline/data/workspaces/chat/learning-loop/mini-team/Project Stage 2/3-可调试任务/实操测试数据/S2-08-dryrun.jsonl",
+ "ref_failures": [],
+ "rejected": {
+  "1/imports_os": "src line 1: 'import' is banned (no import, no IO, no introspection, no class)",
+  "2/float_div": "src line 2: '/' is float division; use '//' for ints",
+  "2/float_literal": "src line 2: float literal '0.5'",
+  "3/uses_open": "src line 2: 'open' is banned (no import, no IO, no introspection, no class)",
+  "7/imports_from": "src line 1: 'from' is banned (no import, no IO, no introspection, no class)",
+  "9/uses_getattr": "src line 2: 'getattr' is banned (no import, no IO, no introspection, no class)"
+ },
+ "rows": 282,
+ "solutions": 47,
+ "tasks": 10,
+ "unexpected": [],
+ "verdicts_seen": [
+  "ERROR",
+  "FAIL",
+  "MEMORY",
+  "PASS",
+  "REJECTED",
+  "TIMEOUT"
+ ]
+}

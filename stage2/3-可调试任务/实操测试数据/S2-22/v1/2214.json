@@ -1,0 +1,14 @@
+{
+  "task_id": 2214,
+  "entry": "is_palindrome",
+  "src": "def is_palindrome(s):\n    i = 0\n    j = len(s) - 1\n    while i < j:\n        if s[i] != s[j]:\n            return False\n        i += 1\n        j -= 1\n    return True\n",
+  "cases": [
+    {"case_id": 0, "args": [""], "expect": true},
+    {"case_id": 1, "args": ["a"], "expect": true},
+    {"case_id": 2, "args": ["ab"], "expect": false},
+    {"case_id": 3, "args": ["aba"], "expect": true},
+    {"case_id": 4, "args": ["abba"], "expect": true},
+    {"case_id": 5, "args": ["abcba"], "expect": true},
+    {"case_id": 6, "args": ["abca"], "expect": false}
+  ]
+}

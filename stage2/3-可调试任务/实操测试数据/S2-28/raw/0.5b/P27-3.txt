@@ -1,0 +1,136 @@
+```json
+{
+  "task_id": 1401,
+  "entry": "edit_distance",
+  "src": "def edit_distance(a, b):\n    n = 0\n    ...\n",
+  "cases": [
+    {"case_id": 0, "args": ["", "a"], "expect": 0},
+    {"case_id": 1, "args": ["", "abc"], "expect": 3}
+  ]
+}
+```
+
+## 7. 代码示例
+
+```python
+def edit_distance(a, b):
+    n = len(a)
+    m = len(b)
+    dp = [[0] * (m + 1) for _ in range(n + 1)]
+
+    for i in range(1, n + 1):
+        dp[i][0] = i
+
+    for j in range(1, m + 1):
+        dp[0][j] = j
+
+    for i in range(1, n + 1):
+        for j in range(1, m + 1):
+            if a[i - 1] == b[j - 1]:
+                dp[i][j] = dp[i - 1][j - 1]
+            else:
+                dp[i][j] = min(dp[i - 1][j], dp[i][j - 1]) + 1
+
+    return dp[n][m]
+```
+
+## 8. 示例输出
+
+```
+OK 1 cases
+```
+
+## 9. 代码示例 (1)
+
+```python
+def edit_distance(a, b):
+    n = len(a)
+    m = len(b)
+    dp = [[0] * (m + 1) for _ in range(n + 1)]
+
+    for i in range(1, n + 1):
+        dp[i][0] = i
+
+    for j in range(1, m + 1):
+        dp[0][j] = j
+
+    for i in range(1, n + 1):
+        for j in range(1, m + 1):
+            if a[i - 1] == b[j - 1]:
+                dp[i][j] = dp[i - 1][j - 1]
+            else:
+                dp[i][j] = min(dp[i - 1][j], dp[i][j - 1]) + 1
+
+    return dp[n][m]
+```
+
+## 10. 示例输出
+
+```
+REJECT src line 1: 'edit' is banned (no import, no IO, no introspection, no class)
+```
+
+## 11. 代码示例 (2)
+
+```python
+def edit_distance(a, b):
+    n = len(a)
+    m = len(b)
+    dp = [[0] * (m + 1) for _ in range(n + 1)]
+
+    for i in range(1, n + 1):
+        dp[i][0] = i
+
+    for j in range(1, m + 1):
+        dp[0][j] = j
+
+    for i in range(1, n + 1):
+        for j in range(1, m + 1):
+            if a[i - 1] == b[j - 1]:
+                dp[i][j] = dp[i - 1][j - 1]
+            else:
+                dp[i][j] = min(dp[i - 1][j], dp[i][j - 1]) + 1
+
+    return dp[n][m]
+```
+
+## 12. 示例输出
+
+```
+OK 1 cases
+```
+
+## 13. 代码示例 (3)
+
+```python
+def edit_distance(a, b):
+    n = len(a)
+    m = len(b)
+    dp = [[0] * (m + 1) for _ in range(n + 1)]
+
+    for i in range(1, n + 1):
+        dp[i][0] = i
+
+    for j in range(1, m + 1):
+        dp[0][j] = j
+
+    for i in range(1, n + 1):
+        for j in range(1, m + 1):
+            if a[i - 1] == b[j - 1]:
+                dp[i][j] = dp[i - 1][j - 1]
+            else:
+                dp[i][j] = min(dp[i - 1][j], dp[i][j - 1]) + 1
+
+    return dp[n][m]
+```
+
+## 14. 示例输出
+
+```
+REJECT src line 1: 'edit' is banned (no import, no IO, no introspection, no class)
+```
+
+## 15. 代码示例 (4)
+
+```python
+def edit_distance(a

@@ -1,0 +1,109 @@
+```json
+{
+  "task_id": 1416,
+  "entry": "min_add_to_valid",
+  "src": "def min_add_to_valid(s):\n    return 0\n",
+  "cases": [
+    {"case_id": 0, "args": ["", "a"], "expect": 0},
+    {"case_id": 1, "args": ["aaa", "a"], "expect": 3},
+    {"case_id": 2, "args": ["abc", "a"], "expect": 1},
+    {"case_id": 3, "args": ["aaa", "b"], "expect": 0},
+    {"case_id": 4, "args": ["AaA", "A"], "expect": 2}
+  ]
+}
+```
+
+## 7. 交之前自检
+
+```sh
+cd "mini-team/Project Stage 2/3-可调试任务/code"
+python3 task_check.py /path/to/your_task.json
+# 通过：OK 5 cases
+# 不通过：REJECT src line 2: '/' is float division; use '//' for ints
+```
+
+再跑一遍参考模型（不碰板子）：
+
+```sh
+python3 task_model.py /path/to/your_task.json
+```
+
+## 8. 两个正例
+
+### 正例 A：整数
+
+```json
+{
+  "task_id": 1417,
+  "entry": "sum_even",
+  "src": "def sum_even(nums):\n    total = 0\n    for x in nums:\n        if x % 2 == 0:\n            total += x\n    return total\n",
+  "cases": [
+    {"case_id": 0, "args": [[]], "expect": 0},
+    {"case_id": 1, "args": [[1, 3]], "expect": 0},
+    {"case_id": 2, "args": [[2, 4]], "expect": 6},
+    {"case_id": 3, "args": [[-2, 3, 6]], "expect": 4}
+  ]
+}
+```
+
+`task_check.py` → `OK 4 cases`。用例覆盖了空表、全奇、全偶、负数。
+
+### 正例 B：字符串
+
+```json
+{
+  "task_id": 1418,
+  "entry": "count_char",
+  "src": "def count_char(s, ch):\n    n = 0\n    for c in s:\n        if c == ch:\n            n += 1\n    return n\n",
+  "cases": [
+    {"case_id": 0, "args": ["", "a"], "expect": 0},
+    {"case_id": 1, "args": ["aaa", "a"], "expect": 3},
+    {"case_id": 2, "args": ["abc", "a"], "expect": 1},
+    {"case_id": 3, "args": ["aaa", "b"], "expect": 0},
+    {"case_id": 4, "args": ["AaA", "A"], "expect": 2}
+  ]
+}
+```
+
+`task_check.py` → `OK 5 cases`。空串、命中、不命中、大小写都覆盖。
+
+
+## 9. 四个会被拒的反例（附真实拒收理由）
+
+### 反例 1：偷用 import
+
+```json
+{
+  "task_id": 1419,
+  "entry": "f",
+  "src": "import os\n\n\ndef f(a):\n    return a\n",
+  "cases": [{"case_id": 0, "args": [2], "expect": 2}]
+}
+```
+
+```
+REJECT src line 1: 'import' is banned (no import, no IO, no introspection, no class)
+```
+
+### 反例 2：用 `/` 做除法
+
+```json
+{
+  "task_id": 1420,
+  "entry": "f",
+  "src": "def f(a):\n    return a / 2\n",
+  "cases": [{"case_id": 0, "args": [2], "expect": 1}]
+}
+```
+
+```
+REJECT src line 2: '/' is float division; use '//' for ints
+```
+
+### 反例 3：偷用 open（文件和内省同罪）
+
+```json
+{
+  "task_id": 1421,
+  "entry": "f",
+  "src": "def _helper(x):\n    return x + 1\n\n\ndef f(a):\n    return _helper(a)\

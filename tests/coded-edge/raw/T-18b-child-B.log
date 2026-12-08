@@ -1,0 +1,1437 @@
+# T-18b child console port=/dev/cu.usbmodem-B mac=02:00:00:00:00:03
+[   0.327] ll=0 trunc=0[0m
+[   0.327]  drop_unknown=0 drop_frag=0 tx_toobig=0 rxq_fu54.2 s  tick 740[0m
+[   0.327] [0;32mI (755055) run:   L    183804 steps/s     36761 sym/s  h=0.1080  H1=2.6048 dH=0.0022[0m
+[   0.965] [0;32mI (755059) run:   R    389875 steps/s     77975 sym/s  h=1.0873  H[0;32mI (758148) run: mesh task: {"t":"cc","i":4000,"o":"mv","r":0,"w":4,"n":4,"M":"75ff1d52bbe9e2a2c7bb186cfcf403aaa3c764d463e95c22eee38c65dd2bb260","v":"87131f953a08e081"}[0m
+[   0.966] [0;32mI (758354) run: mesh task: {"t":"cc","i":4001,"o":"mv","r":1,"w":4,"n":4,"M":"0e8e3b9bbe845bd01888a4e0e2e97ea3309e7b8144ab5c39b78d99bad5a90bcc","v":"87131f953a08e081"}[0m
+[   2.606] [0;32mI (759735) run: mesh task: {"t":"cc","i":4100,"o":"mv","r":0,"w":4,"n":4,"M":"05fd6cc6ac054ba72839dae8f6460b8e65104e69b822c4e0d47a28b531bfa02b","v":"01319d9790599eb2"}[0m
+[   2.606] [0;32mI (759939) run: mesh task: {"t":"cc","i":4101,"o":"mv","r":1,"w":4,"n":4,"M":"06d014147b8825310d993d3d60ca87a183f6167dc937e7fba434fda56cd49d46","v":"01319d9790599eb2"}[0m
+[   3.892] [0;32mI (761332) run: mesh task: {"t":"cc","i":4200,"o":"mv","r":0,"w":4,"n":4,"M":"c2c0239e9585f7680e9a5511e0c65966fcb04ca81720b9c4a9f1d6c9bc4da83c","v":"57a7f5a6a11be7f1"}[0m
+[   4.206] [0;32mI (761537) run: mesh task: {"t":"cc","i":4201,"o":"mv","r":1,"w":4,"n":4,"M":"df2da396cddbace92b5e4fe2e25f0063a99934c61942e66cbe71a62dd9f93c19","v":"57a7f5a6a11be7f1"}[0m
+[   5.811] [0;32mI (762936) run: mesh task: {"t":"cc","i":4300,"o":"mv","r":0,"w":4,"n":4,"M":"cb6ccc026e2f93787c58364e8eb0ff09d046297c332b8e6ca149acb5243f7b22","v":"092a7960b0aa64af"}[0m
+[   5.811] [0;32mI (763140) run: mesh task: {"t":"cc","i":4301,"o":"mv","r":1,"w":4,"n":4,"M":"77c9d60144781bd7ded7e0e7b3167d87657b8c67f0353b05e72f0a3f59a0d680","v":"092a7960b0aa64af"}[0m
+[   7.096] [0;32mI (764536) run: mesh task: {"t":"cc","i":4400,"o":"mv","r":0,"w":4,"n":4,"M":"5668d2fcbf9e08f1e85fe4363346f3d55161b3a574e71219071fc6cd7ff09a2b","v":"f237b56be20d4193"}[0m
+[   7.404] [0;32mI (764736) run: mesh task: {"t":"cc","i":4401,"o":"mv","r":1,"w":4,"n":4,"M":"518bbbe7d67f5c991fa0df2dfb7e553942f92996bca42446f73cc733d3920936","v":"f237b56be20d4193"}[0m
+[   8.038] [0;32mI (765162) run: [0m
+[   8.039] [0;32mI (765163) run: unit B  t= 764.3 s  tick 750[0m
+[   8.039] [0;32mI (765163) run:   L    183369 steps/s     36674 sym/s  h=0.1077  H1=2.6394 dH=0.0024[0m
+[   8.039] [0;32mI (765168) run:   R    386489 steps/s     77298 sym/s  h=1.0882  H1=3.6446 dH=1.2173[0m
+[   8.039] [0;32mI (765176) run:   cut x[ -0.50   8.49] y[ -0.50   8.49] z[ 25.00  27.02]  g=0.05[0m
+[   8.039] [0;32mI (765184) run:   L n=27072166 blk=206   R n=56983768 blk=434[0m
+[   8.039] [0;32mI (765191) run:   link: sent=1692011 got=1656705 rej=11 gap=309 age=32004us max=128138us ivavg=458us ivp50<0.8ms ivslow=599/1656704[0m
+[   8.039] [0;32mI (765203) run:   coupled pair: g=2.00 resid=5.561e-06 peer=live[0m
+[   8.039] [0;32mI (765210) run:   heap int 199587  psram 4187680[0m
+[   8.362] [0;32mI (765642) enow: [ENOW] tx_ok=110 tx_fail=0 rx=110 drop_unknown=0 drop_frag=0 tx_toobig=0 rxq_full=0 trunc=0[0m
+[   8.710] [0;32mI (766098) run: mesh task: {"t":"cc","i":4500,"o":"mv","r":0,"w":4,"n":4,"M":"4cc4c5dc174a55c80e550f632b987a2db20ff57dc7967888fec0c97125ebbbee","v":"6649d35eb341c491"}[0m
+[   9.020] [0;32mI (766303) run: mesh task: {"t":"cc","i":4501,"o":"mv","r":1,"w":4,"n":4,"M":"d5bd24e94a6f1b2f617792c0f2372a0a5e8c35f4030a4a52035f9397bd758a89","v":"6649d35eb341c491"}[0m
+[  10.310] [0;32mI (767695) run: mesh task: {"t":"cc","i":4600,"o":"mv","r":0,"w":4,"n":4,"M":"982b9494c6bc984f8059e747412031ccaa52f92ca007a4bc28a73318e096b9c0","v":"866bccc4fd057119"}[0m
+[  10.624] [0;32mI (767901) run: mesh task: {"t":"cc","i":4601,"o":"mv","r":1,"w":4,"n":4,"M":"3cac7f6ea983ffb529ae5737072b7914659fef1586aabb04025475b9651dd4e4","v":"866bccc4fd057119"}[0m
+[  11.929] [0;32mI (769262) run: mesh task: {"t":"cc","i":4700,"o":"mv","r":0,"w":4,"n":4,"M":"ef80657d326bbfd1762af59bb1ee2a224db6a251bb97d3e16a959348092d7cec","v":"ad7b80a51c26f908"}[0m
+[  12.236] [0;32mI (769464) run: mesh task: {"t":"cc","i":4701,"o":"mv","r":1,"w":4,"n":4,"M":"6711ac33edc4571425c3c2c584c93e5f9537425119de1324fd3c43d688ae9b68","v":"ad7b80a51c26f908"}[0m
+[  13.546] [0;32mI (770820) run: mesh task: {"t":"cc","i":4800,"o":"mv","r":0,"w":4,"n":4,"M":"fc18808b3e67c24f82e58930f1cd153d6aebbb166d3f09c64c956d47233c9093","v":"ebfedcc5ee4be9b6"}[0m
+[  13.856] [0;32mI (771026) run: mesh task: {"t":"cc","i":4801,"o":"mv","r":1,"w":4,"n":4,"M":"6d022a9202d55e3cd3d7a612999b53f5da0e0c18613d96a7e96bae72da1afe44","v":"ebfedcc5ee4be9b6"}[0m
+[  15.147] [0;32mI (772380) run: mesh task: {"t":"cc","i":4900,"o":"mv","r":0,"w":4,"n":4,"M":"198a01336c5c6681572dc87981f5ea5fba8b32e3409fc558979d335c8e230889","v":"c10665e6397143c1"}[0m
+[  15.147] [0;32mI (772586) run: mesh task: {"t":"cc","i":4901,"o":"mv","r":1,"w":4,"n":4,"M":"611fe259828e832291af507b3234e344e07ae1e064498174372fa7a34192f0a0","v":"c10665e6397143c1"}[0m
+[  16.755] [0;32mI (773936) run: mesh task: {"t":"cc","i":4000,"o":"mv","r":0,"w":4,"n":4,"M":"75ff1d52bbe9e2a2c7bb186cfcf403aaa3c764d463e95c22eee38c65dd2bb260","v":"87131f953a08e081"}[0m
+[  16.755] [0;32mI (774140) run: mesh task: {"t":"cc","i":4001,"o":"mv","r":1,"w":4,"n":4,"M":"0e8e3b9bbe845bd01888a4e0e2e97ea3309e7b8144ab5c39b78d99bad5a90bcc","v":"87131f953a08e081"}[0m
+[  18.039] [0;32mI (775270) run: [0m
+[  18.039] [0;32mI (775271) run: unit B  t= 774.4 s  tick 760[0m
+[  18.039] [0;32mI (775271) run:   L    182892 steps/s     36578 sym/s  h=0.1074  H1=2.6629 dH=0.0026[0m
+[  18.039] [0;32mI (775275) run:   R    367872 steps/s     73574 sym/s  h=1.0875  H1=3.6448 dH=1.2172[0m
+[  18.039] [0;32mI (775284) run:   cut x[ -0.50   8.48] y[ -0.50   8.48] z[ 25.00  27.00]  g=0.05[0m
+[  18.039] [0;32mI (775292) run:   L n=27432903 blk=209   R n=57737488 blk=440[0m
+[  18.039] [0;32mI (775299) run:   link: sent=1714557 got=1678513 rej=11 gap=313 age=31940us max=128138us ivavg=458us ivp50<0.8ms ivslow=607/1678512[0m
+[  18.039] [0;32mI (775311) run:   coupled pair: g=2.00 resid=5.561e-06 peer=live[0m
+[  18.039] [0;32mI (775317) run:   heap int 199587  psram 4187680[0m
+[  18.390] [0;32mI (775519) run: mesh task: {"t":"cc","i":4100,"o":"mv","r":0,"w":4,"n":4,"M":"05fd6cc6ac054ba72839dae8f6460b8e65104e69b822c4e0d47a28b531bfa02b","v":"01319d9790599eb2"}[0m
+[  18.390] [0;32mI (775643) enow: [ENOW] tx_ok=123 tx_fail=0 rx=123 drop_unknown=0 drop_frag=0 tx_toobig=0 rxq_full=0 trunc=0[0m
+[  18.390] [0;32mI (775724) run: mesh task: {"t":"cc","i":4101,"o":"mv","r":1,"w":4,"n":4,"M":"06d014147b8825310d993d3d60ca87a183f6167dc937e7fba434fda56cd49d46","v":"01319d9790599eb2"}[0m
+[  19.679] [0;32mI (777118) run: mesh task: {"t":"cc","i":4200,"o":"mv","r":0,"w":4,"n":4,"M":"c2c0239e9585f7680e9a5511e0c65966fcb04ca81720b9c4a9f1d6c9bc4da83c","v":"57a7f5a6a11be7f1"}[0m
+[  19.990] [0;32mI (777324) run: mesh task: {"t":"cc","i":4201,"o":"mv","r":1,"w":4,"n":4,"M":"df2da396cddbace92b5e4fe2e25f0063a99934c61942e66cbe71a62dd9f93c19","v":"57a7f5a6a11be7f1"}[0m
+[  21.273] [0;32mI (778712) run: mesh task: {"t":"cc","i":4300,"o":"mv","r":0,"w":4,"n":4,"M":"cb6ccc026e2f93787c58364e8eb0ff09d046297c332b8e6ca149acb5243f7b22","v":"092a7960b0aa64af"}[0m
+[  21.587] [0;32mI (778919) run: mesh task: {"t":"cc","i":4301,"o":"mv","r":1,"w":4,"n":4,"M":"77c9d60144781bd7ded7e0e7b3167d87657b8c67f0353b05e72f0a3f59a0d680","v":"092a7960b0aa64af"}[0m
+[  22.874] [0;32mI (780313) run: mesh task: {"t":"cc","i":4400,"o":"mv","r":0,"w":4,"n":4,"M":"5668d2fcbf9e08f1e85fe4363346f3d55161b3a574e71219071fc6cd7ff09a2b","v":"f237b56be20d4193"}[0m
+[  23.184] [0;32mI (780519) run: mesh task: {"t":"cc","i":4401,"o":"mv","r":1,"w":4,"n":4,"M":"518bbbe7d67f5c991fa0df2dfb7e553942f92996bca42446f73cc733d3920936","v":"f237b56be20d4193"}[0m
+[  24.463] [0;32mI (781903) run: mesh task: {"t":"cc","i":4500,"o":"mv","r":0,"w":4,"n":4,"M":"4cc4c5dc174a55c80e550f632b987a2db20ff57dc7967888fec0c97125ebbbee","v":"6649d35eb341c491"}[0m
+[  24.775] [0;32mI (782107) run: mesh task: {"t":"cc","i":4501,"o":"mv","r":1,"w":4,"n":4,"M":"d5bd24e94a6f1b2f617792c0f2372a0a5e8c35f4030a4a52035f9397bd758a89","v":"6649d35eb341c491"}[0m
+[  26.057] [0;32mI (783497) run: mesh task: {"t":"cc","i":4600,"o":"mv","r":0,"w":4,"n":4,"M":"982b9494c6bc984f8059e747412031ccaa52f92ca007a4bc28a73318e096b9c0","v":"866bccc4fd057119"}[0m
+[  26.371] [0;32mI (783701) run: mesh task: {"t":"cc","i":4601,"o":"mv","r":1,"w":4,"n":4,"M":"3cac7f6ea983ffb529ae5737072b7914659fef1586aabb04025475b9651dd4e4","v":"866bccc4fd057119"}[0m
+[  27.696] [0;32mI (785080) run: mesh task: {"t":"cc","i":4700,"o":"mv","r":0,"w":4,"n":4,"M":"ef80657d326bbfd1762af59bb1ee2a224db6a251bb97d3e16a959348092d7cec","v":"ad7b80a51c26f908"}[0m
+[  28.042] [0;32mI (785285) run: mesh task: {"t":"cc","i":4701,"o":"mv","r":1,"w":4,"n":4,"M":"6711ac33edc4571425c3c2c584c93e5f9537425119de1324fd3c43d688ae9b68","v":"ad7b80a51c26f908"}[0m
+[  28.042] [0;32mI (785378) run: [0m
+[  28.042] [0;32mI (785379) run: unit B  t= 784.5 s  tick 770[0m
+[  28.042] [0;32mI (785379) run:   L    170269 steps/s     34054 sym/s  h=0.1076  H1=2.6795 dH=0.0027[0m
+[  28.042] [0;32mI (785384) run:   R    358709 steps/s     71742 sym/s  h=1.0869  H1=3.6451 dH=1.2174[0m
+[  28.042] [0;32mI (785392) run:   cut x[ -0.50   8.47] y[ -0.50   8.50] z[ 25.00  27.02]  g=0.05[0m
+[  28.042] [0;32mI (785400) run:   L n=27792840 blk=212   R n=58489486 blk=446[0m
+[  28.042] [0;32mI (785407) run:   link: sent=1737053 got=1700455 rej=11 gap=317 age=32103us max=128138us ivavg=458us ivp50<0.8ms ivslow=615/1700454[0m
+[  28.042] [0;32mI (785419) run:   coupled pair: g=2.00 resid=5.561e-06 peer=live[0m
+[  28.042] [0;32mI (785426) run:   heap int 199587  psram 4187680[0m
+[  28.361] [0;32mI (785644) enow: [ENOW] tx_ok=136 tx_fail=0 rx=136 drop_unknown=0 drop_frag=0 tx_toobig=0 rxq_full=0 trunc=0[0m
+[  29.344] [0;32mI (786677) run: mesh task: {"t":"cc","i":4800,"o":"mv","r":0,"w":4,"n":4,"M":"fc18808b3e67c24f82e58930f1cd153d6aebbb166d3f09c64c956d47233c9093","v":"ebfedcc5ee4be9b6"}[0m
+[  29.664] [0;32mI (786883) run: mesh task: {"t":"cc","i":4801,"o":"mv","r":1,"w":4,"n":4,"M":"6d022a9202d55e3cd3d7a612999b53f5da0e0c18613d96a7e96bae72da1afe44","v":"ebfedcc5ee4be9b6"}[0m
+[  30.950] [0;32mI (788284) run: mesh task: {"t":"cc","i":4900,"o":"mv","r":0,"w":4,"n":4,"M":"198a01336c5c6681572dc87981f5ea5fba8b32e3409fc558979d335c8e230889","v":"c10665e6397143c1"}[0m
+[  31.304] [0;33mW (788475) run: ===== phase 2  g=0.05  T=64  1749 control steps =====[0m
+[  31.304] [0;33mW (788476) run:   settled  x[ -0.50   8.50]  y[ -0.50   8.49]  z[ 25.00  27.00][0m
+[  31.304] [0;33mW (788480) run:   diam   0.0845  drift   0.0082  errf 0.1723  err 0.3888  CLAMPED[0m
+[  31.304] [0;33mW (788488) run:   h  closed 0.1076   open(R) 1.0874[0m
+[  31.304] [0;32mI (788489) run: mesh task: {"t":"cc","i":4901,"o":"mv","r":1,"w":4,"n":4,"M":"611fe259828e832291af507b3234e344e07ae1e064498174372fa7a34192f0a0","v":"c10665e6397143c1"}[0m
+[  31.304] [0;33mW (788525) run: --- phase 3: g=0.05 T=512 for 100 s ---[0m
+[  31.304] [0;32mI (788526) run: [0m
+[  31.304] [0;32mI (788526) run: unit B  t= 787.6 s  tick 773[0m
+[  31.304] [0;32mI (788531) run:   L    183779 steps/s     36756 sym/s  h=0.1076  H1=2.6827 dH=0.0029[0m
+[  31.304] [0;32mI (788539) run:   R    376591 steps/s     75317 sym/s  h=1.0874  H1=3.6451 dH=1.2174[0m
+[  31.304] [0;32mI (788548) run:   cut x[ -5.00   5.00] y[ -5.00   5.00] z[ 20.00  30.00]  g=0.05[0m
+[  31.304] [0;32mI (788556) run:   L n=27904204 blk=212   R n=58722335 blk=448[0m
+[  31.304] [0;32mI (788563) run:   link: sent=1744013 got=1706927 rej=11 gap=320 age=40796us max=128138us ivavg=458us ivp50<0.8ms ivslow=621/1706926[0m
+[  31.304] [0;32mI (788575) run:   coupled pair: g=2.00 resid=1.349e-06 peer=live[0m
+[  31.304] [0;32mI (788581) run:   heap int 199587  psram 4187680[0m
+[  32.278] [0;32mI (789615) run: [0m
+[  32.278] [0;32mI (789615) run: unit B  t= 788.7 s  tick 774[0m
+[  32.278] [0;32mI (789615) run:   L    154170 steps/s     30834 sym/s  h=0.1092  H1=0.7097 dH=0.0024[0m
+[  32.278] [0;32mI (789620) run:   R    365597 steps/s     73120 sym/s  h=1.0874  H1=3.6533 dH=1.2249[0m
+[  32.278] [0;32mI (789628) run:   cut x[ -2.73   9.51] y[ -2.73   9.51] z[ 21.69  28.32]  g=0.05[0m
+[  32.278] [0;32mI (789636) run:   L n=27939655 blk=213   R n=58806117 blk=448[0m
+[  32.278] [0;32mI (789643) run:   link: sent=1746229 got=1709186 rej=11 gap=322 age=31178us max=128138us ivavg=458us ivp50<0.8ms ivslow=623/1709185[0m
+[  32.278] [0;32mI (789655) run:   coupled pair: g=2.00 resid=1.328e-05 peer=live[0m
+[  32.278] [0;32mI (789662) run:   heap int 199587  psram 4187680[0m
+[  32.607] [0;32mI (789886) run: mesh task: {"t":"cc","i":4000,"o":"mv","r":0,"w":4,"n":4,"M":"848d58ed7a7c3e81e043bd4cdfec824dd465e055a894b85ba67f262eb2e3be2c","v":"87131f953a08e081"}[0m
+[  32.916] [0;32mI (790091) run: mesh task: {"t":"cc","i":4001,"o":"mv","r":1,"w":4,"n":4,"M":"931b9488390f9a51f8cb623bc2e400ff05125be5ed3f14a35e1bbfe8889bc9f8","v":"87131f953a08e081"}[0m
+[  34.193] [0;32mI (791470) run: mesh task: {"t":"cc","i":4100,"o":"mv","r":0,"w":4,"n":4,"M":"0ccd80da279c70d835d21834571f932fe90664e68168acea78bd26699e933d80","v":"01319d9790599eb2"}[0m
+[  34.506] [0;32mI (791671) run: mesh task: {"t":"cc","i":4101,"o":"mv","r":1,"w":4,"n":4,"M":"139d94eea3249609436b5571b7e91adf6d0b7b634aae94f41d00241d0b76dac6","v":"01319d9790599eb2"}[0m
+[  35.798] [0;32mI (793036) run: mesh task: {"t":"cc","i":4200,"o":"mv","r":0,"w":4,"n":4,"M":"a1fcc734636fa46039f8a4f3c33459c9a658816e3062a03f68717d059655e455","v":"57a7f5a6a11be7f1"}[0m
+[  35.798] [0;32mI (793237) run: mesh task: {"t":"cc","i":4201,"o":"mv","r":1,"w":4,"n":4,"M":"81386ad9315951586556f4d5a5a25a2c5000b63449a486ba26f12341705d207d","v":"57a7f5a6a11be7f1"}[0m
+[  37.419] [0;32mI (794602) run: mesh task: {"t":"cc","i":4300,"o":"mv","r":0,"w":4,"n":4,"M":"4344a212b2a7af4f5b3e174441d57c9f35d0b5e3236fc9718887b6f47ddf51b1","v":"092a7960b0aa64af"}[0m
+[  37.419] [0;32mI (794805) run: mesh task: {"t":"cc","i":4301,"o":"mv","r":1,"w":4,"n":4,"M":"bb0d7822f71fcb263a24f82bf4ebfa269b4b425913b304856fc5c133d77f2840","v":"092a7960b0aa64af"}[0m
+[  38.370] [0;32mI (795645) enow: [ENOW] tx_ok=148 tx_fail=0 rx=148 drop_unknown=0 drop_frag=0 tx_toobig=0 rxq_full=0 trunc=0[0m
+[  38.370] [0;32mI (795709) run: [0m
+[  38.370] [0;32mI (795709) run: unit B  t= 794.8 s  tick 780[0m
+[  38.370] [0;32mI (795709) run:   L    180489 steps/s     36098 sym/s  h=0.0974  H1=1.0635 dH=0.0004[0m
+[  38.370] [0;32mI (795713) run:   R    362493 steps/s     72498 sym/s  h=1.0894  H1=3.6483 dH=1.2202[0m
+[  38.370] [0;32mI (795722) run:   cut x[ -0.50  25.00] y[ -0.50  25.00] z[ 24.50  25.50]  g=0.05[0m
+[  38.370] [0;32mI (795730) run:   L n=28156933 blk=214   R n=59257677 blk=452[0m
+[  38.370] [0;32mI (795737) run:   link: sent=1759809 got=1722387 rej=11 gap=325 age=31235us max=128138us ivavg=458us ivp50<0.8ms ivslow=628/1722386[0m
+[  38.370] [0;32mI (795749) run:   coupled pair: g=2.00 resid=1.328e-05 peer=live[0m
+[  38.370] [0;32mI (795756) run:   heap int 199587  psram 4187680[0m
+[  39.000] [0;32mI (796157) run: mesh task: {"t":"cc","i":4400,"o":"mv","r":0,"w":4,"n":4,"M":"a7f38ef2962c658a080ec3722ed3491d945add3b319a365ffe5b8e0f5391a361","v":"f237b56be20d4193"}[0m
+[  39.001] [0;32mI (796363) run: mesh task: {"t":"cc","i":4401,"o":"mv","r":1,"w":4,"n":4,"M":"f97e4ae86cbac22327aea2ae2a609e56d75306e0ee3e5aa5f5a655512732ac97","v":"f237b56be20d4193"}[0m
+[  40.617] [0;32mI (797741) run: mesh task: {"t":"cc","i":4500,"o":"mv","r":0,"w":4,"n":4,"M":"2290eac561b970f76fcca2231ddea43710aa2b80caa0c2da022e5d17e3604686","v":"6649d35eb341c491"}[0m
+[  40.617] [0;32mI (797949) run: mesh task: {"t":"cc","i":4501,"o":"mv","r":1,"w":4,"n":4,"M":"f84d0fbdac288c26d14334f21024ce416f366174cdaa0d3b058df0aea0e4d10f","v":"6649d35eb341c491"}[0m
+[  41.894] [0;32mI (799334) run: mesh task: {"t":"cc","i":4600,"o":"mv","r":0,"w":4,"n":4,"M":"d4d71411704e9813aa073e8d484baae01000e85026c05fcf2afba8d145c28eb3","v":"866bccc4fd057119"}[0m
+[  42.204] [0;32mI (799538) run: mesh task: {"t":"cc","i":4601,"o":"mv","r":1,"w":4,"n":4,"M":"1192937f19e097d7d3b595c44f762403759fd774ad6a1ae22d4f1e99aadf63a6","v":"866bccc4fd057119"}[0m
+[  43.491] [0;32mI (800880) run: mesh task: {"t":"cc","i":4700,"o":"mv","r":0,"w":4,"n":4,"M":"56a011bf203e16f49bedb86f36c66881e2ede4a2d575e70567e0d71e91db1863","v":"ad7b80a51c26f908"}[0m
+[  43.806] [0;32mI (801080) run: mesh task: {"t":"cc","i":4701,"o":"mv","r":1,"w":4,"n":4,"M":"bdb1bdf20e116e08c1b07b43bb8fa6e078332702ef53fa29652b1b031a98b3cb","v":"ad7b80a51c26f908"}[0m
+[  45.079] [0;32mI (802409) run: mesh task: {"t":"cc","i":4800,"o":"mv","r":0,"w":4,"n":4,"M":"6929ab1d413c209a56cb2f518b7769324508c72ece7ca06d360f1bc8fd568ee6","v":"ebfedcc5ee4be9b6"}[0m
+[  45.392] [0;32mI (802614) run: mesh task: {"t":"cc","i":4801,"o":"mv","r":1,"w":4,"n":4,"M":"d62bd5af44117ed62ab1d5632521bd271f25d3462fc837231f89ca3ad77f8d39","v":"ebfedcc5ee4be9b6"}[0m
+[  46.711] [0;32mI (803994) run: mesh task: {"t":"cc","i":4900,"o":"mv","r":0,"w":4,"n":4,"M":"7aa9e38ceeeae9a3e8dc1903b429cdb29b1414d2a4e846dbceccdaffcfb5f929","v":"c10665e6397143c1"}[0m
+[  47.032] [0;32mI (804197) run: mesh task: {"t":"cc","i":4901,"o":"mv","r":1,"w":4,"n":4,"M":"dbc8c5f471876cd47a9a697ee65db1057b9df6b20940c84f060a82b11156e9d8","v":"c10665e6397143c1"}[0m
+[  48.311] [0;32mI (805580) run: mesh task: {"t":"cc","i":4000,"o":"mv","r":0,"w":4,"n":4,"M":"848d58ed7a7c3e81e043bd4cdfec824dd465e055a894b85ba67f262eb2e3be2c","v":"87131f953a08e081"}[0m
+[  48.311] [0;32mI (805645) enow: [ENOW] tx_ok=161 tx_fail=0 rx=161 drop_unknown=0 drop_frag=0 tx_toobig=0 rxq_full=0 trunc=0[0m
+[  48.642] [0;32mI (805785) run: mesh task: {"t":"cc","i":4001,"o":"mv","r":1,"w":4,"n":4,"M":"931b9488390f9a51f8cb623bc2e400ff05125be5ed3f14a35e1bbfe8889bc9f8","v":"87131f953a08e081"}[0m
+[  48.642] [0;32mI (805815) run: [0m
+[  48.642] [0;32mI (805815) run: unit B  t= 804.9 s  tick 790[0m
+[  48.642] [0;32mI (805816) run:   L    181974 steps/s     36395 sym/s  h=0.0614  H1=0.5851 dH=0.0002[0m
+[  48.642] [0;32mI (805820) run:   R    384901 steps/s     76980 sym/s  h=1.0892  H1=3.6479 dH=1.2203[0m
+[  48.642] [0;32mI (805828) run:   cut x[ -0.50  25.00] y[ -0.50  25.00] z[ 24.50  25.50]  g=0.05[0m
+[  48.642] [0;32mI (805836) run:   L n=28514712 blk=217   R n=60013041 blk=457[0m
+[  48.642] [0;32mI (805843) run:   link: sent=1782170 got=1744464 rej=11 gap=329 age=31360us max=128138us ivavg=458us ivp50<0.8ms ivslow=635/1744463[0m
+[  48.642] [0;32mI (805855) run:   coupled pair: g=2.00 resid=1.328e-05 peer=live[0m
+[  48.642] [0;32mI (805862) run:   heap int 199587  psram 4187680[0m
+[  49.946] [0;32mI (807180) run: mesh task: {"t":"cc","i":4100,"o":"mv","r":0,"w":4,"n":4,"M":"0ccd80da279c70d835d21834571f932fe90664e68168acea78bd26699e933d80","v":"01319d9790599eb2"}[0m
+[  49.946] [0;32mI (807386) run: mesh task: {"t":"cc","i":4101,"o":"mv","r":1,"w":4,"n":4,"M":"139d94eea3249609436b5571b7e91adf6d0b7b634aae94f41d00241d0b76dac6","v":"01319d9790599eb2"}[0m
+[  51.581] [0;32mI (808767) run: mesh task: {"t":"cc","i":4200,"o":"mv","r":0,"w":4,"n":4,"M":"a1fcc734636fa46039f8a4f3c33459c9a658816e3062a03f68717d059655e455","v":"57a7f5a6a11be7f1"}[0m
+[  51.581] [0;32mI (808970) run: mesh task: {"t":"cc","i":4201,"o":"mv","r":1,"w":4,"n":4,"M":"81386ad9315951586556f4d5a5a25a2c5000b63449a486ba26f12341705d207d","v":"57a7f5a6a11be7f1"}[0m
+[  52.883] [0;32mI (810322) run: mesh task: {"t":"cc","i":4300,"o":"mv","r":0,"w":4,"n":4,"M":"4344a212b2a7af4f5b3e174441d57c9f35d0b5e3236fc9718887b6f47ddf51b1","v":"092a7960b0aa64af"}[0m
+[  53.196] [0;32mI (810526) run: mesh task: {"t":"cc","i":4301,"o":"mv","r":1,"w":4,"n":4,"M":"bb0d7822f71fcb263a24f82bf4ebfa269b4b425913b304856fc5c133d77f2840","v":"092a7960b0aa64af"}[0m
+[  54.478] [0;32mI (811918) run: mesh task: {"t":"cc","i":4400,"o":"mv","r":0,"w":4,"n":4,"M":"a7f38ef2962c658a080ec3722ed3491d945add3b319a365ffe5b8e0f5391a361","v":"f237b56be20d4193"}[0m
+[  54.786] [0;32mI (812121) run: mesh task: {"t":"cc","i":4401,"o":"mv","r":1,"w":4,"n":4,"M":"f97e4ae86cbac22327aea2ae2a609e56d75306e0ee3e5aa5f5a655512732ac97","v":"f237b56be20d4193"}[0m
+[  56.378] [0;32mI (813508) run: mesh task: {"t":"cc","i":4500,"o":"mv","r":0,"w":4,"n":4,"M":"2290eac561b970f76fcca2231ddea43710aa2b80caa0c2da022e5d17e3604686","v":"6649d35eb341c491"}[0m
+[  56.378] [0;32mI (813709) run: mesh task: {"t":"cc","i":4501,"o":"mv","r":1,"w":4,"n":4,"M":"f84d0fbdac288c26d14334f21024ce416f366174cdaa0d3b058df0aea0e4d10f","v":"6649d35eb341c491"}[0m
+[  57.700] [0;32mI (815086) run: mesh task: {"t":"cc","i":4600,"o":"mv","r":0,"w":4,"n":4,"M":"d4d71411704e9813aa073e8d484baae01000e85026c05fcf2afba8d145c28eb3","v":"866bccc4fd057119"}[0m
+[  58.012] [0;32mI (815291) run: mesh task: {"t":"cc","i":4601,"o":"mv","r":1,"w":4,"n":4,"M":"1192937f19e097d7d3b595c44f762403759fd774ad6a1ae22d4f1e99aadf63a6","v":"866bccc4fd057119"}[0m
+[  58.362] [0;32mI (815646) enow: [ENOW] tx_ok=174 tx_fail=0 rx=174 drop_unknown=0 drop_frag=0 tx_toobig=0 rxq_full=0 trunc=0[0m
+[  58.690] [0;32mI (815922) run: [0m
+[  58.690] [0;32mI (815922) run: unit B  t= 815.0 s  tick 800[0m
+[  58.690] [0;32mI (815922) run:   L    173489 steps/s     34699 sym/s  h=0.0462  H1=0.4151 dH=0.0001[0m
+[  58.690] [0;32mI (815927) run:   R    364217 steps/s     72844 sym/s  h=1.0865  H1=3.6471 dH=1.2193[0m
+[  58.690] [0;32mI (815935) run:   cut x[ -0.50  25.00] y[ -0.50  25.00] z[ 24.50  25.50]  g=0.05[0m
+[  58.690] [0;32mI (815943) run:   L n=28870642 blk=220   R n=60761169 blk=463[0m
+[  58.690] [0;32mI (815950) run:   link: sent=1804416 got=1766297 rej=11 gap=333 age=31215us max=128138us ivavg=458us ivp50<0.8ms ivslow=643/1766296[0m
+[  58.690] [0;32mI (815962) run:   coupled pair: g=2.00 resid=1.328e-05 peer=live[0m
+[  58.690] [0;32mI (815969) run:   heap int 199587  psram 4187680[0m
+[  59.350] [0;32mI (816684) run: mesh task: {"t":"cc","i":4700,"o":"mv","r":0,"w":4,"n":4,"M":"56a011bf203e16f49bedb86f36c66881e2ede4a2d575e70567e0d71e91db1863","v":"ad7b80a51c26f908"}[0m
+[  59.667] [0;32mI (816889) run: mesh task: {"t":"cc","i":4701,"o":"mv","r":1,"w":4,"n":4,"M":"bdb1bdf20e116e08c1b07b43bb8fa6e078332702ef53fa29652b1b031a98b3cb","v":"ad7b80a51c26f908"}[0m
+[  60.956] [0;32mI (818286) run: mesh task: {"t":"cc","i":4800,"o":"mv","r":0,"w":4,"n":4,"M":"6929ab1d413c209a56cb2f518b7769324508c72ece7ca06d360f1bc8fd568ee6","v":"ebfedcc5ee4be9b6"}[0m
+[  61.260] [0;32mI (818488) run: mesh task: {"t":"cc","i":4801,"o":"mv","r":1,"w":4,"n":4,"M":"d62bd5af44117ed62ab1d5632521bd271f25d3462fc837231f89ca3ad77f8d39","v":"ebfedcc5ee4be9b6"}[0m
+[  62.551] [0;32mI (819882) run: mesh task: {"t":"cc","i":4900,"o":"mv","r":0,"w":4,"n":4,"M":"7aa9e38ceeeae9a3e8dc1903b429cdb29b1414d2a4e846dbceccdaffcfb5f929","v":"c10665e6397143c1"}[0m
+[  62.864] [0;32mI (820084) run: mesh task: {"t":"cc","i":4901,"o":"mv","r":1,"w":4,"n":4,"M":"dbc8c5f471876cd47a9a697ee65db1057b9df6b20940c84f060a82b11156e9d8","v":"c10665e6397143c1"}[0m
+[  64.140] [0;32mI (821471) run: mesh task: {"t":"cc","i":4000,"o":"mv","r":0,"w":4,"n":4,"M":"75ff1d52bbe9e2a2c7bb186cfcf403aaa3c764d463e95c22eee38c65dd2bb260","v":"87131f953a08e081"}[0m
+[  64.443] [0;32mI (821674) run: mesh task: {"t":"cc","i":4001,"o":"mv","r":1,"w":4,"n":4,"M":"0e8e3b9bbe845bd01888a4e0e2e97ea3309e7b8144ab5c39b78d99bad5a90bcc","v":"87131f953a08e081"}[0m
+[  64.443] [0;32mI (821882) run: mesh task: {"t":"cc","i":4002,"o":"mv","r":2,"w":4,"n":4,"M":"848d58ed7a7c3e81e043bd4cdfec824dd465e055a894b85ba67f262eb2e3be2c","v":"87131f953a08e081","d":1}[0m
+[  66.071] [0;32mI (823254) run: mesh task: {"t":"cc","i":4100,"o":"mv","r":0,"w":4,"n":4,"M":"05fd6cc6ac054ba72839dae8f6460b8e65104e69b822c4e0d47a28b531bfa02b","v":"01319d9790599eb2"}[0m
+[  66.071] [0;32mI (823456) run: mesh task: {"t":"cc","i":4101,"o":"mv","r":1,"w":4,"n":4,"M":"06d014147b8825310d993d3d60ca87a183f6167dc937e7fba434fda56cd49d46","v":"01319d9790599eb2"}[0m
+[  66.383] [0;32mI (823658) run: mesh task: {"t":"cc","i":4102,"o":"mv","r":2,"w":4,"n":4,"M":"0ccd80da279c70d835d21834571f932fe90664e68168acea78bd26699e933d80","v":"01319d9790599eb2","d":1}[0m
+[  67.646] [0;32mI (825034) run: mesh task: {"t":"cc","i":4200,"o":"mv","r":0,"w":4,"n":4,"M":"c2c0239e9585f7680e9a5511e0c65966fcb04ca81720b9c4a9f1d6c9bc4da83c","v":"57a7f5a6a11be7f1"}[0m
+[  67.957] [0;32mI (825234) run: mesh task: {"t":"cc","i":4201,"o":"mv","r":1,"w":4,"n":4,"M":"df2da396cddbace92b5e4fe2e25f0063a99934c61942e66cbe71a62dd9f93c19","v":"57a7f5a6a11be7f1"}[0m
+[  68.307] [0;32mI (825441) run: mesh task: {"t":"cc","i":4202,"o":"mv","r":2,"w":4,"n":4,"M":"a1fcc734636fa46039f8a4f3c33459c9a658816e3062a03f68717d059655e455","v":"57a7f5a6a11be7f1","d":1}[0m
+[  68.308] [0;32mI (825646) enow: [ENOW] tx_ok=186 tx_fail=0 rx=189 drop_unknown=0 drop_frag=0 tx_toobig=0 rxq_full=0 trunc=0[0m
+[  68.965] [0;32mI (826028) run: [0m
+[  68.965] [0;32mI (826028) run: unit B  t= 825.1 s  tick 810[0m
+[  68.965] [0;32mI (826028) run:   L    172627 steps/s     34524 sym/s  h=0.0439  H1=0.5877 dH=0.0001[0m
+[  68.965] [0;32mI (826032) run:   R    356509 steps/s     71302 sym/s  h=1.0871  H1=3.6460 dH=1.2184[0m
+[  68.965] [0;32mI (826041) run:   cut x[ -0.50  24.36] y[ -0.50  24.35] z[ 25.00  30.90]  g=0.05[0m
+[  68.966] [0;32mI (826049) run:   L n=29229056 blk=223   R n=61511411 blk=469[0m
+[  68.966] [0;32mI (826056) run:   link: sent=1826816 got=1788272 rej=11 gap=336 age=74687us max=128138us ivavg=458us ivp50<0.8ms ivslow=650/1788271[0m
+[  68.966] [0;32mI (826068) run:   coupled pair: g=2.00 resid=1.328e-05 peer=live[0m
+[  68.966] [0;32mI (826075) run:   heap int 199587  psram 4187680[0m
+[  69.592] [0;32mI (826823) run: mesh task: {"t":"cc","i":4300,"o":"mv","r":0,"w":4,"n":4,"M":"cb6ccc026e2f93787c58364e8eb0ff09d046297c332b8e6ca149acb5243f7b22","v":"092a7960b0aa64af"}[0m
+[  69.592] [0;32mI (827032) run: mesh task: {"t":"cc","i":4301,"o":"mv","r":1,"w":4,"n":4,"M":"77c9d60144781bd7ded7e0e7b3167d87657b8c67f0353b05e72f0a3f59a0d680","v":"092a7960b0aa64af"}[0m
+[  69.899] [0;32mI (827232) run: mesh task: {"t":"cc","i":4302,"o":"mv","r":2,"w":4,"n":4,"M":"4344a212b2a7af4f5b3e174441d57c9f35d0b5e3236fc9718887b6f47ddf51b1","v":"092a7960b0aa64af","d":1}[0m
+[  71.187] [0;32mI (828626) run: mesh task: {"t":"cc","i":4400,"o":"mv","r":0,"w":4,"n":4,"M":"5668d2fcbf9e08f1e85fe4363346f3d55161b3a574e71219071fc6cd7ff09a2b","v":"f237b56be20d4193"}[0m
+[  71.501] [0;32mI (828831) run: mesh task: {"t":"cc","i":4401,"o":"mv","r":1,"w":4,"n":4,"M":"518bbbe7d67f5c991fa0df2dfb7e553942f92996bca42446f73cc733d3920936","v":"f237b56be20d4193"}[0m
+[  71.815] [0;32mI (829037) run: mesh task: {"t":"cc","i":4402,"o":"mv","r":2,"w":4,"n":4,"M":"a7f38ef2962c658a080ec3722ed3491d945add3b319a365ffe5b8e0f5391a361","v":"f237b56be20d4193","d":1}[0m
+[  73.143] [0;32mI (830426) run: mesh task: {"t":"cc","i":4500,"o":"mv","r":0,"w":4,"n":4,"M":"4cc4c5dc174a55c80e550f632b987a2db20ff57dc7967888fec0c97125ebbbee","v":"6649d35eb341c491"}[0m
+[  73.453] [0;32mI (830632) run: mesh task: {"t":"cc","i":4501,"o":"mv","r":1,"w":4,"n":4,"M":"d5bd24e94a6f1b2f617792c0f2372a0a5e8c35f4030a4a52035f9397bd758a89","v":"6649d35eb341c491"}[0m
+[  73.453] [0;32mI (830836) run: mesh task: {"t":"cc","i":4502,"o":"mv","r":2,"w":4,"n":4,"M":"2290eac561b970f76fcca2231ddea43710aa2b80caa0c2da022e5d17e3604686","v":"6649d35eb341c491","d":1}[0m
+[  75.047] [0;32mI (832231) run: mesh task: {"t":"cc","i":4600,"o":"mv","r":0,"w":4,"n":4,"M":"982b9494c6bc984f8059e747412031ccaa52f92ca007a4bc28a73318e096b9c0","v":"866bccc4fd057119"}[0m
+[  75.047] [0;32mI (832431) run: mesh task: {"t":"cc","i":4601,"o":"mv","r":1,"w":4,"n":4,"M":"3cac7f6ea983ffb529ae5737072b7914659fef1586aabb04025475b9651dd4e4","v":"866bccc4fd057119"}[0m
+[  75.358] [0;32mI (832636) run: mesh task: {"t":"cc","i":4602,"o":"mv","r":2,"w":4,"n":4,"M":"d4d71411704e9813aa073e8d484baae01000e85026c05fcf2afba8d145c28eb3","v":"866bccc4fd057119","d":1}[0m
+[  76.647] [0;32mI (834034) run: mesh task: {"t":"cc","i":4700,"o":"mv","r":0,"w":4,"n":4,"M":"ef80657d326bbfd1762af59bb1ee2a224db6a251bb97d3e16a959348092d7cec","v":"ad7b80a51c26f908"}[0m
+[  76.956] [0;32mI (834235) run: mesh task: {"t":"cc","i":4701,"o":"mv","r":1,"w":4,"n":4,"M":"6711ac33edc4571425c3c2c584c93e5f9537425119de1324fd3c43d688ae9b68","v":"ad7b80a51c26f908"}[0m
+[  77.268] [0;32mI (834436) run: mesh task: {"t":"cc","i":4702,"o":"mv","r":2,"w":4,"n":4,"M":"56a011bf203e16f49bedb86f36c66881e2ede4a2d575e70567e0d71e91db1863","v":"ad7b80a51c26f908","d":1}[0m
+[  78.257] [0;32mI (835646) enow: [ENOW] tx_ok=196 tx_fail=0 rx=204 drop_unknown=0 drop_frag=0 tx_toobig=0 rxq_full=0 trunc=0[0m
+[  78.592] [0;32mI (835831) run: mesh task: {"t":"cc","i":4800,"o":"mv","r":0,"w":4,"n":4,"M":"fc18808b3e67c24f82e58930f1cd153d6aebbb166d3f09c64c956d47233c9093","v":"ebfedcc5ee4be9b6"}[0m
+[  78.592] [0;32mI (836031) run: mesh task: {"t":"cc","i":4801,"o":"mv","r":1,"w":4,"n":4,"M":"6d022a9202d55e3cd3d7a612999b53f5da0e0c18613d96a7e96bae72da1afe44","v":"ebfedcc5ee4be9b6"}[0m
+[  78.908] [0;32mI (836135) run: [0m
+[  78.908] [0;32mI (836135) run: unit B  t= 835.2 s  tick 820[0m
+[  78.908] [0;32mI (836136) run:   L    179436 steps/s     35887 sym/s  h=0.0401  H1=0.9784 dH=0.0001[0m
+[  78.908] [0;32mI (836140) run:   R    359915 steps/s     71983 sym/s  h=1.0872  H1=3.6450 dH=1.2178[0m
+[  78.909] [0;32mI (836148) run:   cut x[ -0.50  18.15] y[ -0.50  18.14] z[ 25.00  41.12]  g=0.05[0m
+[  78.909] [0;32mI (836156) run:   L n=29588404 blk=225   R n=62260999 blk=475[0m
+[  78.909] [0;32mI (836163) run:   link: sent=1849276 got=1810168 rej=11 gap=339 age=31545us max=128138us ivavg=458us ivp50<0.8ms ivslow=659/1810167[0m
+[  78.909] [0;32mI (836175) run:   coupled pair: g=2.00 resid=6.397e-06 peer=live[0m
+[  78.909] [0;32mI (836182) run:   heap int 199587  psram 4187680[0m
+[  78.909] [0;32mI (836237) run: mesh task: {"t":"cc","i":4802,"o":"mv","r":2,"w":4,"n":4,"M":"6929ab1d413c209a56cb2f518b7769324508c72ece7ca06d360f1bc8fd568ee6","v":"ebfedcc5ee4be9b6","d":1}[0m
+[  80.192] [0;32mI (837631) run: mesh task: {"t":"cc","i":4900,"o":"mv","r":0,"w":4,"n":4,"M":"198a01336c5c6681572dc87981f5ea5fba8b32e3409fc558979d335c8e230889","v":"c10665e6397143c1"}[0m
+[  80.505] [0;32mI (837838) run: mesh task: {"t":"cc","i":4901,"o":"mv","r":1,"w":4,"n":4,"M":"611fe259828e832291af507b3234e344e07ae1e064498174372fa7a34192f0a0","v":"c10665e6397143c1"}[0m
+[  80.819] [0;32mI (838042) run: mesh task: {"t":"cc","i":4902,"o":"mv","r":2,"w":4,"n":4,"M":"7aa9e38ceeeae9a3e8dc1903b429cdb29b1414d2a4e846dbceccdaffcfb5f929","v":"c10665e6397143c1","d":1}[0m
+[  82.103] [0;32mI (839434) run: mesh task: {"t":"cc","i":4000,"o":"mv","r":0,"w":4,"n":4,"M":"75ff1d52bbe9e2a2c7bb186cfcf403aaa3c764d463e95c22eee38c65dd2bb260","v":"87131f953a08e081"}[0m
+[  82.456] [0;32mI (839636) run: mesh task: {"t":"cc","i":4001,"o":"mv","r":1,"w":4,"n":4,"M":"0e8e3b9bbe845bd01888a4e0e2e97ea3309e7b8144ab5c39b78d99bad5a90bcc","v":"87131f953a08e081"}[0m
+[  82.456] [0;32mI (839842) run: mesh task: {"t":"cc","i":4002,"o":"mv","r":2,"w":4,"n":4,"M":"848d58ed7a7c3e81e043bd4cdfec824dd465e055a894b85ba67f262eb2e3be2c","v":"87131f953a08e081","d":1}[0m
+[  84.095] [0;32mI (841220) run: mesh task: {"t":"cc","i":4100,"o":"mv","r":0,"w":4,"n":4,"M":"05fd6cc6ac054ba72839dae8f6460b8e65104e69b822c4e0d47a28b531bfa02b","v":"01319d9790599eb2"}[0m
+[  84.095] [0;32mI (841425) run: mesh task: {"t":"cc","i":4101,"o":"mv","r":1,"w":4,"n":4,"M":"06d014147b8825310d993d3d60ca87a183f6167dc937e7fba434fda56cd49d46","v":"01319d9790599eb2"}[0m
+[  84.402] [0;32mI (841626) run: mesh task: {"t":"cc","i":4102,"o":"mv","r":2,"w":4,"n":4,"M":"0ccd80da279c70d835d21834571f932fe90664e68168acea78bd26699e933d80","v":"01319d9790599eb2","d":1}[0m
+[  85.680] [0;32mI (843011) run: mesh task: {"t":"cc","i":4200,"o":"mv","r":0,"w":4,"n":4,"M":"c2c0239e9585f7680e9a5511e0c65966fcb04ca81720b9c4a9f1d6c9bc4da83c","v":"57a7f5a6a11be7f1"}[0m
+[  86.030] [0;32mI (843215) run: mesh task: {"t":"cc","i":4201,"o":"mv","r":1,"w":4,"n":4,"M":"df2da396cddbace92b5e4fe2e25f0063a99934c61942e66cbe71a62dd9f93c19","v":"57a7f5a6a11be7f1"}[0m
+[  86.030] [0;32mI (843418) run: mesh task: {"t":"cc","i":4202,"o":"mv","r":2,"w":4,"n":4,"M":"a1fcc734636fa46039f8a4f3c33459c9a658816e3062a03f68717d059655e455","v":"57a7f5a6a11be7f1","d":1}[0m
+[  87.672] [0;32mI (844800) run: mesh task: {"t":"cc","i":4300,"o":"mv","r":0,"w":4,"n":4,"M":"cb6ccc026e2f93787c58364e8eb0ff09d046297c332b8e6ca149acb5243f7b22","v":"092a7960b0aa64af"}[0m
+[  87.672] [0;32mI (845005) run: mesh task: {"t":"cc","i":4301,"o":"mv","r":1,"w":4,"n":4,"M":"77c9d60144781bd7ded7e0e7b3167d87657b8c67f0353b05e72f0a3f59a0d680","v":"092a7960b0aa64af"}[0m
+[  87.986] [0;32mI (845209) run: mesh task: {"t":"cc","i":4302,"o":"mv","r":2,"w":4,"n":4,"M":"4344a212b2a7af4f5b3e174441d57c9f35d0b5e3236fc9718887b6f47ddf51b1","v":"092a7960b0aa64af","d":1}[0m
+[  88.307] [0;32mI (845646) enow: [ENOW] tx_ok=208 tx_fail=0 rx=222 drop_unknown=0 drop_frag=0 tx_toobig=0 rxq_full=0 trunc=0[0m
+[  88.957] [0;32mI (846242) run: [0m
+[  88.957] [0;32mI (846242) run: unit B  t= 845.4 s  tick 830[0m
+[  88.957] [0;32mI (846242) run:   L    183973 steps/s     36796 sym/s  h=0.0372  H1=1.1556 dH=0.0001[0m
+[  88.958] [0;32mI (846247) run:   R    390893 steps/s     78179 sym/s  h=1.0875  H1=3.6448 dH=1.2176[0m
+[  88.958] [0;32mI (846255) run:   cut x[ -0.50   7.15] y[ -0.50   7.13] z[ 25.00  43.25]  g=0.05[0m
+[  88.958] [0;32mI (846263) run:   L n=29946547 blk=228   R n=63015811 blk=480[0m
+[  88.958] [0;32mI (846270) run:   link: sent=1871660 got=1832240 rej=11 gap=343 age=31035us max=128138us ivavg=458us ivp50<0.8ms ivslow=667/1832239[0m
+[  88.958] [0;32mI (846282) run:   coupled pair: g=2.00 resid=6.397e-06 peer=live[0m
+[  88.958] [0;32mI (846289) run:   heap int 199587  psram 4187680[0m
+[  89.278] [0;32mI (846607) run: mesh task: {"t":"cc","i":4400,"o":"mv","r":0,"w":4,"n":4,"M":"5668d2fcbf9e08f1e85fe4363346f3d55161b3a574e71219071fc6cd7ff09a2b","v":"f237b56be20d4193"}[0m
+[  89.623] [0;32mI (846810) run: mesh task: {"t":"cc","i":4401,"o":"mv","r":1,"w":4,"n":4,"M":"518bbbe7d67f5c991fa0df2dfb7e553942f92996bca42446f73cc733d3920936","v":"f237b56be20d4193"}[0m
+[  89.623] [0;32mI (847011) run: mesh task: {"t":"cc","i":4402,"o":"mv","r":2,"w":4,"n":4,"M":"a7f38ef2962c658a080ec3722ed3491d945add3b319a365ffe5b8e0f5391a361","v":"f237b56be20d4193","d":1}[0m
+[  91.266] [0;32mI (848403) run: mesh task: {"t":"cc","i":4500,"o":"mv","r":0,"w":4,"n":4,"M":"4cc4c5dc174a55c80e550f632b987a2db20ff57dc7967888fec0c97125ebbbee","v":"6649d35eb341c491"}[0m
+[  91.266] [0;32mI (848601) run: mesh task: {"t":"cc","i":4501,"o":"mv","r":1,"w":4,"n":4,"M":"d5bd24e94a6f1b2f617792c0f2372a0a5e8c35f4030a4a52035f9397bd758a89","v":"6649d35eb341c491"}[0m
+[  91.581] [0;32mI (848807) run: mesh task: {"t":"cc","i":4502,"o":"mv","r":2,"w":4,"n":4,"M":"2290eac561b970f76fcca2231ddea43710aa2b80caa0c2da022e5d17e3604686","v":"6649d35eb341c491","d":1}[0m
+[  92.868] [0;32mI (850199) run: mesh task: {"t":"cc","i":4600,"o":"mv","r":0,"w":4,"n":4,"M":"982b9494c6bc984f8059e747412031ccaa52f92ca007a4bc28a73318e096b9c0","v":"866bccc4fd057119"}[0m
+[  93.171] [0;32mI (850404) run: mesh task: {"t":"cc","i":4601,"o":"mv","r":1,"w":4,"n":4,"M":"3cac7f6ea983ffb529ae5737072b7914659fef1586aabb04025475b9651dd4e4","v":"866bccc4fd057119"}[0m
+[  93.171] [0;32mI (850609) run: mesh task: {"t":"cc","i":4602,"o":"mv","r":2,"w":4,"n":4,"M":"d4d71411704e9813aa073e8d484baae01000e85026c05fcf2afba8d145c28eb3","v":"866bccc4fd057119","d":1}[0m
+[  94.768] [0;32mI (852004) run: mesh task: {"t":"cc","i":4700,"o":"mv","r":0,"w":4,"n":4,"M":"ef80657d326bbfd1762af59bb1ee2a224db6a251bb97d3e16a959348092d7cec","v":"ad7b80a51c26f908"}[0m
+[  94.768] [0;32mI (852207) run: mesh task: {"t":"cc","i":4701,"o":"mv","r":1,"w":4,"n":4,"M":"6711ac33edc4571425c3c2c584c93e5f9537425119de1324fd3c43d688ae9b68","v":"ad7b80a51c26f908"}[0m
+[  95.081] [0;32mI (852412) run: mesh task: {"t":"cc","i":4702,"o":"mv","r":2,"w":4,"n":4,"M":"56a011bf203e16f49bedb86f36c66881e2ede4a2d575e70567e0d71e91db1863","v":"ad7b80a51c26f908","d":1}[0m
+[  96.409] [0;32mI (853796) run: mesh task: {"t":"cc","i":4800,"o":"mv","r":0,"w":4,"n":4,"M":"fc18808b3e67c24f82e58930f1cd153d6aebbb166d3f09c64c956d47233c9093","v":"ebfedcc5ee4be9b6"}[0m
+[  96.720] [0;32mI (853999) run: mesh task: {"t":"cc","i":4801,"o":"mv","r":1,"w":4,"n":4,"M":"6d022a9202d55e3cd3d7a612999b53f5da0e0c18613d96a7e96bae72da1afe44","v":"ebfedcc5ee4be9b6"}[0m
+[  97.032] [0;32mI (854204) run: mesh task: {"t":"cc","i":4802,"o":"mv","r":2,"w":4,"n":4,"M":"6929ab1d413c209a56cb2f518b7769324508c72ece7ca06d360f1bc8fd568ee6","v":"ebfedcc5ee4be9b6","d":1}[0m
+[  98.311] [0;32mI (855571) run: mesh task: {"t":"cc","i":4900,"o":"mv","r":0,"w":4,"n":4,"M":"198a01336c5c6681572dc87981f5ea5fba8b32e3409fc558979d335c8e230889","v":"c10665e6397143c1"}[0m
+[  98.311] [0;32mI (855646) enow: [ENOW] tx_ok=219 tx_fail=0 rx=238 drop_unknown=0 drop_frag=0 tx_toobig=0 rxq_full=0 trunc=0[0m
+[  98.648] [0;32mI (855778) run: mesh task: {"t":"cc","i":4901,"o":"mv","r":1,"w":4,"n":4,"M":"611fe259828e832291af507b3234e344e07ae1e064498174372fa7a34192f0a0","v":"c10665e6397143c1"}[0m
+[  98.648] [0;32mI (855983) run: mesh task: {"t":"cc","i":4902,"o":"mv","r":2,"w":4,"n":4,"M":"7aa9e38ceeeae9a3e8dc1903b429cdb29b1414d2a4e846dbceccdaffcfb5f929","v":"c10665e6397143c1","d":1}[0m
+[  98.957] [0;32mI (856349) run: [0m
+[  98.957] [0;32mI (856349) run: unit B  t= 855.5 s  tick 840[0m
+[  98.957] [0;32mI (856349) run:   L    167582 steps/s     33516 sym/s  h=0.0378  H1=1.4769 dH=0.0001[0m
+[  98.957] [0;32mI (856354) run:   R    351450 steps/s     70290 sym/s  h=1.0870  H1=3.6445 dH=1.2172[0m
+[  98.958] [0;32mI (856362) run:   cut x[ -0.50   5.51] y[ -0.50   5.49] z[ 25.00  39.69]  g=0.05[0m
+[  98.958] [0;32mI (856370) run:   L n=30306126 blk=231   R n=63765117 blk=486[0m
+[  98.958] [0;32mI (856377) run:   link: sent=1894133 got=1854238 rej=11 gap=347 age=31297us max=128138us ivavg=458us ivp50<0.8ms ivslow=675/1854237[0m
+[  98.958] [0;32mI (856389) run:   coupled pair: g=2.00 resid=6.397e-06 peer=live[0m
+[  98.958] [0;32mI (856396) run:   heap int 199587  psram 4187680[0m
+[ 100.250] [0;32mI (857378) run: mesh task: {"t":"cc","i":4000,"o":"mv","r":0,"w":4,"n":4,"M":"848d58ed7a7c3e81e043bd4cdfec824dd465e055a894b85ba67f262eb2e3be2c","v":"87131f953a08e081"}[0m
+[ 100.250] [0;32mI (857583) run: mesh task: {"t":"cc","i":4001,"o":"mv","r":1,"w":4,"n":4,"M":"931b9488390f9a51f8cb623bc2e400ff05125be5ed3f14a35e1bbfe8889bc9f8","v":"87131f953a08e081"}[0m
+[ 100.551] [0;32mI (857790) run: mesh task: {"t":"cc","i":4002,"o":"mv","r":2,"w":4,"n":4,"M":"a1a9d023f793f6211162072aa5dc7fa235b0d76631f970dc15b759b15e53d5c4","v":"87131f953a08e081"}[0m
+[ 100.551] [0;32mI (857990) run: mesh task: {"t":"cc","i":4003,"o":"mv","r":3,"w":4,"n":4,"M":"b0370bcdb626520029eaac0a88d4fe45664e52f676a4cd15cd44f36b340be190","v":"87131f953a08e081","d":1}[0m
+[ 102.199] [0;32mI (859378) run: mesh task: {"t":"cc","i":4100,"o":"mv","r":0,"w":4,"n":4,"M":"0ccd80da279c70d835d21834571f932fe90664e68168acea78bd26699e933d80","v":"01319d9790599eb2"}[0m
+[ 102.199] [0;32mI (859583) run: mesh task: {"t":"cc","i":4101,"o":"mv","r":1,"w":4,"n":4,"M":"139d94eea3249609436b5571b7e91adf6d0b7b634aae94f41d00241d0b76dac6","v":"01319d9790599eb2"}[0m
+[ 102.510] [0;32mI (859786) run: mesh task: {"t":"cc","i":4102,"o":"mv","r":2,"w":4,"n":4,"M":"1a6da9021ebbbb3a510492ae18c2a280f10191e013f47cfec13421d1784a781b","v":"01319d9790599eb2"}[0m
+[ 102.811] [0;32mI (859988) run: mesh task: {"t":"cc","i":4103,"o":"mv","r":3,"w":4,"n":4,"M":"213dbd169a43e06b5e9dcfeb798c2a307506a85ddd2b650865771f85e51e1570","v":"01319d9790599eb2","d":1}[0m
+[ 104.105] [0;32mI (861380) run: mesh task: {"t":"cc","i":4200,"o":"mv","r":0,"w":4,"n":4,"M":"a1fcc734636fa46039f8a4f3c33459c9a658816e3062a03f68717d059655e455","v":"57a7f5a6a11be7f1"}[0m
+[ 104.454] [0;32mI (861583) run: mesh task: {"t":"cc","i":4201,"o":"mv","r":1,"w":4,"n":4,"M":"81386ad9315951586556f4d5a5a25a2c5000b63449a486ba26f12341705d207d","v":"57a7f5a6a11be7f1"}[0m
+[ 104.454] [0;32mI (861786) run: mesh task: {"t":"cc","i":4202,"o":"mv","r":2,"w":4,"n":4,"M":"60740e7eff34fe4190b444c688105a8ff999eafa62e66d35e562c96e4a655c96","v":"57a7f5a6a11be7f1"}[0m
+[ 104.766] [0;32mI (861990) run: mesh task: {"t":"cc","i":4203,"o":"mv","r":3,"w":4,"n":4,"M":"3fb0b214cd1eab39bc1294a86a7e5af2a3411fcf7c2853b0a3e26faa246d98af","v":"57a7f5a6a11be7f1","d":1}[0m
+[ 106.054] [0;32mI (863384) run: mesh task: {"t":"cc","i":4300,"o":"mv","r":0,"w":4,"n":4,"M":"4344a212b2a7af4f5b3e174441d57c9f35d0b5e3236fc9718887b6f47ddf51b1","v":"092a7960b0aa64af"}[0m
+[ 106.404] [0;32mI (863592) run: mesh task: {"t":"cc","i":4301,"o":"mv","r":1,"w":4,"n":4,"M":"bb0d7822f71fcb263a24f82bf4ebfa269b4b425913b304856fc5c133d77f2840","v":"092a7960b0aa64af"}[0m
+[ 106.405] [0;32mI (863791) run: mesh task: {"t":"cc","i":4302,"o":"mv","r":2,"w":4,"n":4,"M":"32e54e323ba6e6fd190ad921a81077bc00d5cec003f73f8a5703cb72312efec0","v":"092a7960b0aa64af"}[0m
+[ 106.713] [0;32mI (863994) run: mesh task: {"t":"cc","i":4303,"o":"mv","r":3,"w":4,"n":4,"M":"aaae2442801e02e3f7e1ba175b35f54366505b36f42c7a8f3e41d5b18aced54f","v":"092a7960b0aa64af","d":1}[0m
+[ 108.018] [0;32mI (865349) run: mesh task: {"t":"cc","i":4400,"o":"mv","r":0,"w":4,"n":4,"M":"a7f38ef2962c658a080ec3722ed3491d945add3b319a365ffe5b8e0f5391a361","v":"f237b56be20d4193"}[0m
+[ 108.370] [0;32mI (865551) run: mesh task: {"t":"cc","i":4401,"o":"mv","r":1,"w":4,"n":4,"M":"f97e4ae86cbac22327aea2ae2a609e56d75306e0ee3e5aa5f5a655512732ac97","v":"f237b56be20d4193"}[0m
+[ 108.370] [0;32mI (865647) enow: [ENOW] tx_ok=234 tx_fail=0 rx=258 drop_unknown=0 drop_frag=0 tx_toobig=0 rxq_full=0 trunc=0[0m
+[ 108.370] [0;32mI (865756) run: mesh task: {"t":"cc","i":4402,"o":"mv","r":2,"w":4,"n":4,"M":"4b1806de43481ecb474e81ea25edf38f1a5b3076aaf17eebecf11c93fac4b5cd","v":"f237b56be20d4193"}[0m
+[ 108.685] [0;32mI (865962) run: mesh task: {"t":"cc","i":4403,"o":"mv","r":3,"w":4,"n":4,"M":"9ca3c2c519d67b6466ee6126217a48d75d545a0c67a4a331e43ce3c6ce65bf03","v":"f237b56be20d4193","d":1}[0m
+[ 109.331] [0;32mI (866456) run: [0m
+[ 109.331] [0;32mI (866456) run: unit B  t= 865.6 s  tick 850[0m
+[ 109.331] [0;32mI (866456) run:   L    179525 steps/s     35905 sym/s  h=0.0400  H1=1.5205 dH=0.0001[0m
+[ 109.331] [0;32mI (866461) run:   R    358322 steps/s     71664 sym/s  h=1.0884  H1=3.6446 dH=1.2173[0m
+[ 109.331] [0;32mI (866469) run:   cut x[ -0.50  13.21] y[ -0.50  13.18] z[ 25.00  32.04]  g=0.05[0m
+[ 109.331] [0;32mI (866477) run:   L n=30666672 blk=233   R n=64514256 blk=492[0m
+[ 109.331] [0;32mI (866484) run:   link: sent=1916667 got=1876411 rej=11 gap=350 age=31277us max=128138us ivavg=458us ivp50<0.8ms ivslow=682/1876410[0m
+[ 109.331] [0;32mI (866496) run:   coupled pair: g=2.00 resid=6.397e-06 peer=live[0m
+[ 109.331] [0;32mI (866503) run:   heap int 199587  psram 4187680[0m
+[ 109.964] [0;32mI (867349) run: mesh task: {"t":"cc","i":4500,"o":"mv","r":0,"w":4,"n":4,"M":"2290eac561b970f76fcca2231ddea43710aa2b80caa0c2da022e5d17e3604686","v":"6649d35eb341c491"}[0m
+[ 110.275] [0;32mI (867554) run: mesh task: {"t":"cc","i":4501,"o":"mv","r":1,"w":4,"n":4,"M":"f84d0fbdac288c26d14334f21024ce416f366174cdaa0d3b058df0aea0e4d10f","v":"6649d35eb341c491"}[0m
+[ 110.578] [0;32mI (867759) run: mesh task: {"t":"cc","i":4502,"o":"mv","r":2,"w":4,"n":4,"M":"ce1934a6f697a75532c9c7b2026af84bcdc29768d0b4578d08ec84545e685ba7","v":"6649d35eb341c491"}[0m
+[ 110.578] [0;32mI (867964) run: mesh task: {"t":"cc","i":4503,"o":"mv","r":3,"w":4,"n":4,"M":"a3e5598f4115c28494405a81f4a122642c5dcd5cd3bea1df0c4b17fa1bece630","v":"6649d35eb341c491","d":1}[0m
+[ 112.171] [0;32mI (869349) run: mesh task: {"t":"cc","i":4600,"o":"mv","r":0,"w":4,"n":4,"M":"d4d71411704e9813aa073e8d484baae01000e85026c05fcf2afba8d145c28eb3","v":"866bccc4fd057119"}[0m
+[ 112.171] [0;32mI (869555) run: mesh task: {"t":"cc","i":4601,"o":"mv","r":1,"w":4,"n":4,"M":"1192937f19e097d7d3b595c44f762403759fd774ad6a1ae22d4f1e99aadf63a6","v":"866bccc4fd057119"}[0m
+[ 112.484] [0;32mI (869760) run: mesh task: {"t":"cc","i":4602,"o":"mv","r":2,"w":4,"n":4,"M":"4e3e12fcc363979bfd63ecfb56a19d17db3ec6983423d5e62fa39452100b3899","v":"866bccc4fd057119"}[0m
+[ 112.796] [0;32mI (869965) run: mesh task: {"t":"cc","i":4603,"o":"mv","r":3,"w":4,"n":4,"M":"8aea926a6cf5975f272044415dcc163a40ecb5bcbacd90f931f70a1a75280d8c","v":"866bccc4fd057119","d":1}[0m
+[ 114.066] [0;32mI (871345) run: mesh task: {"t":"cc","i":4700,"o":"mv","r":0,"w":4,"n":4,"M":"56a011bf203e16f49bedb86f36c66881e2ede4a2d575e70567e0d71e91db1863","v":"ad7b80a51c26f908"}[0m
+[ 114.421] [0;32mI (871549) run: mesh task: {"t":"cc","i":4701,"o":"mv","r":1,"w":4,"n":4,"M":"bdb1bdf20e116e08c1b07b43bb8fa6e078332702ef53fa29652b1b031a98b3cb","v":"ad7b80a51c26f908"}[0m
+[ 114.421] [0;32mI (871750) run: mesh task: {"t":"cc","i":4702,"o":"mv","r":2,"w":4,"n":4,"M":"24d16a34fbd5c51ce7733e174067e53f0d79695309400d5c62765ed9a3464f42","v":"ad7b80a51c26f908"}[0m
+[ 114.739] [0;32mI (871961) run: mesh task: {"t":"cc","i":4703,"o":"mv","r":3,"w":4,"n":4,"M":"8be21676e9a81c3f0d4500ebc53023ada2b0aba4231e20805fc1a2af2c03eaaa","v":"ad7b80a51c26f908","d":1}[0m
+[ 116.010] [0;32mI (873343) run: mesh task: {"t":"cc","i":4800,"o":"mv","r":0,"w":4,"n":4,"M":"6929ab1d413c209a56cb2f518b7769324508c72ece7ca06d360f1bc8fd568ee6","v":"ebfedcc5ee4be9b6"}[0m
+[ 116.315] [0;32mI (873550) run: mesh task: {"t":"cc","i":4801,"o":"mv","r":1,"w":4,"n":4,"M":"d62bd5af44117ed62ab1d5632521bd271f25d3462fc837231f89ca3ad77f8d39","v":"ebfedcc5ee4be9b6"}[0m
+[ 116.315] [0;32mI (873754) run: mesh task: {"t":"cc","i":4802,"o":"mv","r":2,"w":4,"n":4,"M":"433c005046e6dd12fe887b84bebc112bf933df5e9105cdca090378bbb1a88b8c","v":"ebfedcc5ee4be9b6"}[0m
+[ 116.628] [0;32mI (873956) run: mesh task: {"t":"cc","i":4803,"o":"mv","r":3,"w":4,"n":4,"M":"b03e2ae249bb3b5dd26e21a558666520d350eb76f2426480f26e273c8bd189df","v":"ebfedcc5ee4be9b6","d":1}[0m
+[ 117.910] [0;32mI (875349) run: mesh task: {"t":"cc","i":4900,"o":"mv","r":0,"w":4,"n":4,"M":"7aa9e38ceeeae9a3e8dc1903b429cdb29b1414d2a4e846dbceccdaffcfb5f929","v":"c10665e6397143c1"}[0m
+[ 118.259] [0;32mI (875556) run: mesh task: {"t":"cc","i":4901,"o":"mv","r":1,"w":4,"n":4,"M":"dbc8c5f471876cd47a9a697ee65db1057b9df6b20940c84f060a82b11156e9d8","v":"c10665e6397143c1"}[0m
+[ 118.259] [0;32mI (875648) enow: [ENOW] tx_ok=249 tx_fail=0 rx=278 drop_unknown=0 drop_frag=0 tx_toobig=0 rxq_full=0 trunc=0[0m
+[ 118.581] [0;32mI (875759) run: mesh task: {"t":"cc","i":4902,"o":"mv","r":2,"w":4,"n":4,"M":"3cf6a85cf415eff60c58b9f918a094585c26d8a16d8949d23d392a6352e8da87","v":"c10665e6397143c1"}[0m
+[ 118.581] [0;32mI (875964) run: mesh task: {"t":"cc","i":4903,"o":"mv","r":3,"w":4,"n":4,"M":"9e158ac476b273279e070a834ad477ab3cafba90d1d2cb467468d206947acb36","v":"c10665e6397143c1","d":1}[0m
+[ 119.223] [0;32mI (876563) run: [0m
+[ 119.223] [0;32mI (876563) run: unit B  t= 875.7 s  tick 860[0m
+[ 119.223] [0;32mI (876564) run:   L    180998 steps/s     36200 sym/s  h=0.0413  H1=1.4959 dH=0.0001[0m
+[ 119.223] [0;32mI (876568) run:   R    382733 steps/s     76546 sym/s  h=1.0869  H1=3.6447 dH=1.2172[0m
+[ 119.223] [0;32mI (876576) run:   cut x[ -0.50  12.94] y[ -0.50  12.92] z[ 24.50  25.50]  g=0.05[0m
+[ 119.223] [0;32mI (876584) run:   L n=31024690 blk=236   R n=65267222 blk=497[0m
+[ 119.223] [0;32mI (876591) run:   link: sent=1939044 got=1898599 rej=11 gap=354 age=31551us max=128138us ivavg=458us ivp50<0.8ms ivslow=689/1898598[0m
+[ 119.223] [0;32mI (876603) run:   coupled pair: g=2.00 resid=6.397e-06 peer=live[0m
+[ 119.223] [0;32mI (876610) run:   heap int 199587  psram 4187680[0m
+[ 120.170] [0;32mI (877355) run: mesh task: {"t":"cc","i":4000,"o":"mv","r":0,"w":4,"n":4,"M":"848d58ed7a7c3e81e043bd4cdfec824dd465e055a894b85ba67f262eb2e3be2c","v":"87131f953a08e081"}[0m
+[ 120.170] [0;32mI (877556) run: mesh task: {"t":"cc","i":4001,"o":"mv","r":1,"w":4,"n":4,"M":"931b9488390f9a51f8cb623bc2e400ff05125be5ed3f14a35e1bbfe8889bc9f8","v":"87131f953a08e081"}[0m
+[ 120.485] [0;32mI (877761) run: mesh task: {"t":"cc","i":4002,"o":"mv","r":2,"w":4,"n":4,"M":"a1a9d023f793f6211162072aa5dc7fa235b0d76631f970dc15b759b15e53d5c4","v":"87131f953a08e081"}[0m
+[ 120.793] [0;32mI (877967) run: mesh task: {"t":"cc","i":4003,"o":"mv","r":3,"w":4,"n":4,"M":"b0370bcdb626520029eaac0a88d4fe45664e52f676a4cd15cd44f36b340be190","v":"87131f953a08e081","d":1}[0m
+[ 122.086] [0;32mI (879360) run: mesh task: {"t":"cc","i":4100,"o":"mv","r":0,"w":4,"n":4,"M":"0ccd80da279c70d835d21834571f932fe90664e68168acea78bd26699e933d80","v":"01319d9790599eb2"}[0m
+[ 122.387] [0;32mI (879565) run: mesh task: {"t":"cc","i":4101,"o":"mv","r":1,"w":4,"n":4,"M":"139d94eea3249609436b5571b7e91adf6d0b7b634aae94f41d00241d0b76dac6","v":"01319d9790599eb2"}[0m
+[ 122.387] [0;32mI (879771) run: mesh task: {"t":"cc","i":4102,"o":"mv","r":2,"w":4,"n":4,"M":"1a6da9021ebbbb3a510492ae18c2a280f10191e013f47cfec13421d1784a781b","v":"01319d9790599eb2"}[0m
+[ 122.695] [0;32mI (879972) run: mesh task: {"t":"cc","i":4103,"o":"mv","r":3,"w":4,"n":4,"M":"213dbd169a43e06b5e9dcfeb798c2a307506a85ddd2b650865771f85e51e1570","v":"01319d9790599eb2","d":1}[0m
+[ 123.963] [0;32mI (881349) run: mesh task: {"t":"cc","i":4200,"o":"mv","r":0,"w":4,"n":4,"M":"a1fcc734636fa46039f8a4f3c33459c9a658816e3062a03f68717d059655e455","v":"57a7f5a6a11be7f1"}[0m
+[ 124.284] [0;32mI (881559) run: mesh task: {"t":"cc","i":4201,"o":"mv","r":1,"w":4,"n":4,"M":"81386ad9315951586556f4d5a5a25a2c5000b63449a486ba26f12341705d207d","v":"57a7f5a6a11be7f1"}[0m
+[ 124.633] [0;32mI (881760) run: mesh task: {"t":"cc","i":4202,"o":"mv","r":2,"w":4,"n":4,"M":"60740e7eff34fe4190b444c688105a8ff999eafa62e66d35e562c96e4a655c96","v":"57a7f5a6a11be7f1"}[0m
+[ 124.633] [0;32mI (881966) run: mesh task: {"t":"cc","i":4203,"o":"mv","r":3,"w":4,"n":4,"M":"3fb0b214cd1eab39bc1294a86a7e5af2a3411fcf7c2853b0a3e26faa246d98af","v":"57a7f5a6a11be7f1","d":1}[0m
+[ 125.917] [0;32mI (883356) run: mesh task: {"t":"cc","i":4300,"o":"mv","r":0,"w":4,"n":4,"M":"4344a212b2a7af4f5b3e174441d57c9f35d0b5e3236fc9718887b6f47ddf51b1","v":"092a7960b0aa64af"}[0m
+[ 126.231] [0;32mI (883560) run: mesh task: {"t":"cc","i":4301,"o":"mv","r":1,"w":4,"n":4,"M":"bb0d7822f71fcb263a24f82bf4ebfa269b4b425913b304856fc5c133d77f2840","v":"092a7960b0aa64af"}[0m
+[ 126.578] [0;32mI (883761) run: mesh task: {"t":"cc","i":4302,"o":"mv","r":2,"w":4,"n":4,"M":"32e54e323ba6e6fd190ad921a81077bc00d5cec003f73f8a5703cb72312efec0","v":"092a7960b0aa64af"}[0m
+[ 126.578] [0;32mI (883963) run: mesh task: {"t":"cc","i":4303,"o":"mv","r":3,"w":4,"n":4,"M":"aaae2442801e02e3f7e1ba175b35f54366505b36f42c7a8f3e41d5b18aced54f","v":"092a7960b0aa64af","d":1}[0m
+[ 128.205] [0;32mI (885358) run: mesh task: {"t":"cc","i":4400,"o":"mv","r":0,"w":4,"n":4,"M":"a7f38ef2962c658a080ec3722ed3491d945add3b319a365ffe5b8e0f5391a361","v":"f237b56be20d4193"}[0m
+[ 128.205] [0;32mI (885561) run: mesh task: {"t":"cc","i":4401,"o":"mv","r":1,"w":4,"n":4,"M":"f97e4ae86cbac22327aea2ae2a609e56d75306e0ee3e5aa5f5a655512732ac97","v":"f237b56be20d4193"}[0m
+[ 128.205] [0;32mI (885649) enow: [ENOW] tx_ok=264 tx_fail=0 rx=298 drop_unknown=0 drop_frag=0 tx_toobig=0 rxq_full=0 trunc=0[0m
+[ 128.531] [0;32mI (885764) run: mesh task: {"t":"cc","i":4402,"o":"mv","r":2,"w":4,"n":4,"M":"4b1806de43481ecb474e81ea25edf38f1a5b3076aaf17eebecf11c93fac4b5cd","v":"f237b56be20d4193"}[0m
+[ 128.531] [0;32mI (885969) run: mesh task: {"t":"cc","i":4403,"o":"mv","r":3,"w":4,"n":4,"M":"9ca3c2c519d67b6466ee6126217a48d75d545a0c67a4a331e43ce3c6ce65bf03","v":"f237b56be20d4193","d":1}[0m
+[ 129.499] [0;32mI (886670) run: [0m
+[ 129.499] [0;32mI (886670) run: unit B  t= 885.8 s  tick 870[0m
+[ 129.499] [0;32mI (886671) run:   L    182802 steps/s     36560 sym/s  h=0.0430  H1=1.6199 dH=0.0001[0m
+[ 129.499] [0;32mI (886675) run:   R    386271 steps/s     77254 sym/s  h=1.0883  H1=3.6451 dH=1.2174[0m
+[ 129.499] [0;32mI (886683) run:   cut x[ -0.50   6.89] y[ -0.50   6.89] z[ 24.50  25.50]  g=0.05[0m
+[ 129.499] [0;32mI (886691) run:   L n=31382575 blk=239   R n=66015507 blk=503[0m
+[ 129.499] [0;32mI (886698) run:   link: sent=1961411 got=1920637 rej=11 gap=358 age=31480us max=128138us ivavg=458us ivp50<0.8ms ivslow=699/1920636[0m
+[ 129.499] [0;32mI (886710) run:   coupled pair: g=2.00 resid=6.397e-06 peer=live[0m
+[ 129.499] [0;32mI (886717) run:   heap int 199587  psram 4187680[0m
+[ 130.138] [0;32mI (887371) run: mesh task: {"t":"cc","i":4500,"o":"mv","r":0,"w":4,"n":4,"M":"2290eac561b970f76fcca2231ddea43710aa2b80caa0c2da022e5d17e3604686","v":"6649d35eb341c491"}[0m
+[ 130.138] [0;32mI (887577) run: mesh task: {"t":"cc","i":4501,"o":"mv","r":1,"w":4,"n":4,"M":"f84d0fbdac288c26d14334f21024ce416f366174cdaa0d3b058df0aea0e4d10f","v":"6649d35eb341c491"}[0m
+[ 130.444] [0;32mI (887780) run: mesh task: {"t":"cc","i":4502,"o":"mv","r":2,"w":4,"n":4,"M":"ce1934a6f697a75532c9c7b2026af84bcdc29768d0b4578d08ec84545e685ba7","v":"6649d35eb341c491"}[0m
+[ 130.759] [0;32mI (887985) run: mesh task: {"t":"cc","i":4503,"o":"mv","r":3,"w":4,"n":4,"M":"a3e5598f4115c28494405a81f4a122642c5dcd5cd3bea1df0c4b17fa1bece630","v":"6649d35eb341c491","d":1}[0m
+[ 131.731] [0;33mW (888762) run: ===== phase 3  g=0.05  T=512  1734 control steps =====[0m
+[ 131.731] [0;33mW (888763) run:   settled  x[ -0.50  11.28]  y[ -0.50  11.26]  z[ 24.73  28.60][0m
+[ 131.731] [0;33mW (888767) run:   diam  12.3371  drift   0.0529  errf 0.2100  err 0.3864  CLAMPED[0m
+[ 131.731] [0;33mW (888775) run:   h  closed 0.0430   open(R) 1.0878[0m
+[ 131.731] [0;33mW (888784) run: --- run 4158 phase 0: g=0.05 T=1 for 40 s ---[0m
+[ 131.731] [0;32mI (888787) run: autorun: run 4158/unbounded[0m
+[ 131.731] [0;32mI (888792) run: [0m
+[ 131.731] [0;32mI (888794) run: unit B  t= 887.9 s  tick 872[0m
+[ 131.731] [0;32mI (888799) run:   L    181127 steps/s     36226 sym/s  h=0.0430  H1=1.6837 dH=0.0001[0m
+[ 131.731] [0;32mI (888807) run:   R    384666 steps/s     76932 sym/s  h=1.0878  H1=3.6452 dH=1.2175[0m
+[ 131.731] [0;32mI (888816) run:   cut x[ -5.00   5.00] y[ -5.00   5.00] z[ 20.00  30.00]  g=0.05[0m
+[ 131.731] [0;32mI (888824) run:   L n=31455903 blk=239   R n=66174463 blk=504[0m
+[ 131.731] [0;32mI (888831) run:   link: sent=1965994 got=1925151 rej=11 gap=359 age=48855us max=128138us ivavg=458us ivp50<0.8ms ivslow=702/1925150[0m
+[ 131.731] [0;32mI (888843) run:   coupled pair: g=2.00 resid=6.397e-06 peer=live[0m
+[ 131.731] [0;32mI (888850) run:   heap int 199587  psram 4187680[0m
+[ 132.047] [0;32mI (889382) run: mesh task: {"t":"cc","i":4600,"o":"mv","r":0,"w":4,"n":4,"M":"d4d71411704e9813aa073e8d484baae01000e85026c05fcf2afba8d145c28eb3","v":"866bccc4fd057119"}[0m
+[ 132.353] [0;32mI (889587) run: mesh task: {"t":"cc","i":4601,"o":"mv","r":1,"w":4,"n":4,"M":"1192937f19e097d7d3b595c44f762403759fd774ad6a1ae22d4f1e99aadf63a6","v":"866bccc4fd057119"}[0m
+[ 132.354] [0;32mI (889792) run: mesh task: {"t":"cc","i":4602,"o":"mv","r":2,"w":4,"n":4,"M":"4e3e12fcc363979bfd63ecfb56a19d17db3ec6983423d5e62fa39452100b3899","v":"866bccc4fd057119"}[0m
+[ 132.674] [0;32mI (889883) run: [0m
+[ 132.674] [0;32mI (889883) run: unit B  t= 889.0 s  tick 873[0m
+[ 132.674] [0;32mI (889883) run:   L    154885 steps/s     30977 sym/s  h=0.0422  H1=0.5414 dH=0.0031[0m
+[ 132.674] [0;32mI (889888) run:   R    358712 steps/s     71742 sym/s  h=1.0884  H1=3.6499 dH=1.2244[0m
+[ 132.674] [0;32mI (889896) run:   cut x[ -2.73   8.73] y[ -2.73   8.73] z[ 21.70  28.30]  g=0.05[0m
+[ 132.674] [0;32mI (889904) run:   L n=31490906 blk=240   R n=66251963 blk=505[0m
+[ 132.674] [0;32mI (889911) run:   link: sent=1968182 got=1927401 rej=11 gap=362 age=31187us max=128138us ivavg=458us ivp50<0.8ms ivslow=704/1927400[0m
+[ 132.674] [0;32mI (889923) run:   coupled pair: g=2.00 resid=2.861e-06 peer=live[0m
+[ 132.674] [0;32mI (889930) run:   heap int 199587  psram 4187680[0m
+[ 132.674] [0;32mI (890002) run: mesh task: {"t":"cc","i":4603,"o":"mv","r":3,"w":4,"n":4,"M":"8aea926a6cf5975f272044415dcc163a40ecb5bcbacd90f931f70a1a75280d8c","v":"866bccc4fd057119","d":1}[0m
+[ 133.991] [0;32mI (891376) run: mesh task: {"t":"cc","i":4700,"o":"mv","r":0,"w":4,"n":4,"M":"56a011bf203e16f49bedb86f36c66881e2ede4a2d575e70567e0d71e91db1863","v":"ad7b80a51c26f908"}[0m
+[ 134.307] [0;32mI (891583) run: mesh task: {"t":"cc","i":4701,"o":"mv","r":1,"w":4,"n":4,"M":"bdb1bdf20e116e08c1b07b43bb8fa6e078332702ef53fa29652b1b031a98b3cb","v":"ad7b80a51c26f908"}[0m
+[ 134.658] [0;32mI (891784) run: mesh task: {"t":"cc","i":4702,"o":"mv","r":2,"w":4,"n":4,"M":"24d16a34fbd5c51ce7733e174067e53f0d79695309400d5c62765ed9a3464f42","v":"ad7b80a51c26f908"}[0m
+[ 134.658] [0;32mI (891988) run: mesh task: {"t":"cc","i":4703,"o":"mv","r":3,"w":4,"n":4,"M":"8be21676e9a81c3f0d4500ebc53023ada2b0aba4231e20805fc1a2af2c03eaaa","v":"ad7b80a51c26f908","d":1}[0m
+[ 135.943] [0;32mI (893382) run: mesh task: {"t":"cc","i":4800,"o":"mv","r":0,"w":4,"n":4,"M":"6929ab1d413c209a56cb2f518b7769324508c72ece7ca06d360f1bc8fd568ee6","v":"ebfedcc5ee4be9b6"}[0m
+[ 136.255] [0;32mI (893587) run: mesh task: {"t":"cc","i":4801,"o":"mv","r":1,"w":4,"n":4,"M":"d62bd5af44117ed62ab1d5632521bd271f25d3462fc837231f89ca3ad77f8d39","v":"ebfedcc5ee4be9b6"}[0m
+[ 136.610] [0;32mI (893792) run: mesh task: {"t":"cc","i":4802,"o":"mv","r":2,"w":4,"n":4,"M":"433c005046e6dd12fe887b84bebc112bf933df5e9105cdca090378bbb1a88b8c","v":"ebfedcc5ee4be9b6"}[0m
+[ 136.610] [0;32mI (893994) run: mesh task: {"t":"cc","i":4803,"o":"mv","r":3,"w":4,"n":4,"M":"b03e2ae249bb3b5dd26e21a558666520d350eb76f2426480f26e273c8bd189df","v":"ebfedcc5ee4be9b6","d":1}[0m
+[ 138.205] [0;32mI (895350) run: mesh task: {"t":"cc","i":4900,"o":"mv","r":0,"w":4,"n":4,"M":"7aa9e38ceeeae9a3e8dc1903b429cdb29b1414d2a4e846dbceccdaffcfb5f929","v":"c10665e6397143c1"}[0m
+[ 138.205] [0;32mI (895552) run: mesh task: {"t":"cc","i":4901,"o":"mv","r":1,"w":4,"n":4,"M":"dbc8c5f471876cd47a9a697ee65db1057b9df6b20940c84f060a82b11156e9d8","v":"c10665e6397143c1"}[0m
+[ 138.205] [0;32mI (895649) enow: [ENOW] tx_ok=279 tx_fail=0 rx=318 drop_unknown=0 drop_frag=0 tx_toobig=0 rxq_full=0 trunc=0[0m
+[ 138.523] [0;32mI (895757) run: mesh task: {"t":"cc","i":4902,"o":"mv","r":2,"w":4,"n":4,"M":"3cf6a85cf415eff60c58b9f918a094585c26d8a16d8949d23d392a6352e8da87","v":"c10665e6397143c1"}[0m
+[ 138.523] [0;32mI (895962) run: mesh task: {"t":"cc","i":4903,"o":"mv","r":3,"w":4,"n":4,"M":"9e158ac476b273279e070a834ad477ab3cafba90d1d2cb467468d206947acb36","v":"c10665e6397143c1","d":1}[0m
+[ 139.804] [0;32mI (896979) run: [0m
+[ 139.805] [0;32mI (896980) run: unit B  t= 896.1 s  tick 880[0m
+[ 139.805] [0;32mI (896980) run:   L    170295 steps/s     34059 sym/s  h=0.0495  H1=1.3391 dH=0.0043[0m
+[ 139.805] [0;32mI (896985) run:   R    363650 steps/s     72730 sym/s  h=1.0885  H1=3.6496 dH=1.2212[0m
+[ 139.805] [0;32mI (896993) run:   cut x[ -0.50   8.47] y[ -0.50   8.47] z[ 25.00  26.90]  g=0.05[0m
+[ 139.805] [0;32mI (897001) run:   L n=31741737 blk=242   R n=66777448 blk=509[0m
+[ 139.805] [0;32mI (897008) run:   link: sent=1983859 got=1942778 rej=11 gap=365 age=31310us max=128138us ivavg=458us ivp50<0.8ms ivslow=710/1942777[0m
+[ 139.805] [0;32mI (897020) run:   coupled pair: g=2.00 resid=2.861e-06 peer=live[0m
+[ 139.805] [0;32mI (897027) run:   heap int 199587  psram 4187680[0m
+[ 140.119] [0;32mI (897353) run: mesh task: {"t":"cc","i":4000,"o":"mv","r":0,"w":4,"n":4,"M":"75ff1d52bbe9e2a2c7bb186cfcf403aaa3c764d463e95c22eee38c65dd2bb260","v":"87131f953a08e081"}[0m
+[ 140.119] [0;32mI (897558) run: mesh task: {"t":"cc","i":4001,"o":"mv","r":1,"w":4,"n":4,"M":"0e8e3b9bbe845bd01888a4e0e2e97ea3309e7b8144ab5c39b78d99bad5a90bcc","v":"87131f953a08e081"}[0m
+[ 140.434] [0;32mI (897763) run: mesh task: {"t":"cc","i":4002,"o":"mv","r":2,"w":4,"n":4,"M":"848d58ed7a7c3e81e043bd4cdfec824dd465e055a894b85ba67f262eb2e3be2c","v":"87131f953a08e081","y":3000}[0m
+[ 143.676] [0;32mI (900770) run: mesh task: {"t":"cc","i":4100,"o":"mv","r":0,"w":4,"n":4,"M":"05fd6cc6ac054ba72839dae8f6460b8e65104e69b822c4e0d47a28b531bfa02b","v":"01319d9790599eb2"}[0m
+[ 143.677] [0;32mI (900776) run: mesh task: {"t":"cc","i":4101,"o":"mv","r":1,"w":4,"n":4,"M":"06d014147b8825310d993d3d60ca87a183f6167dc937e7fba434fda56cd49d46","v":"01319d9790599eb2"}[0m
+[ 143.677] [0;32mI (900791) run: mesh task: {"t":"cc","i":4102,"o":"mv","r":2,"w":4,"n":4,"M":"0ccd80da279c70d835d21834571f932fe90664e68168acea78bd26699e933d80","v":"01319d9790599eb2","y":3000}[0m
+[ 146.615] [0;32mI (903808) run: mesh task: {"t":"cc","i":4200,"o":"mv","r":0,"w":4,"n":4,"M":"c2c0239e9585f7680e9a5511e0c65966fcb04ca81720b9c4a9f1d6c9bc4da83c","v":"57a7f5a6a11be7f1"}[0m
+[ 146.615] [0;32mI (903814) run: mesh task: {"t":"cc","i":4201,"o":"mv","r":1,"w":4,"n":4,"M":"df2da396cddbace92b5e4fe2e25f0063a99934c61942e66cbe71a62dd9f93c19","v":"57a7f5a6a11be7f1"}[0m
+[ 146.615] [0;32mI (903829) run: mesh task: {"t":"cc","i":4202,"o":"mv","r":2,"w":4,"n":4,"M":"a1fcc734636fa46039f8a4f3c33459c9a658816e3062a03f68717d059655e455","v":"57a7f5a6a11be7f1","y":3000}[0m
+[ 148.258] [0;32mI (905649) enow: [ENOW] tx_ok=288 tx_fail=0 rx=332 drop_unknown=0 drop_frag=0 tx_toobig=0 rxq_full=0 trunc=0[0m
+[ 149.548] [0;32mI (906846) run: mesh task: {"t":"cc","i":4300,"o":"mv","r":0,"w":4,"n":4,"M":"cb6ccc026e2f93787c58364e8eb0ff09d046297c332b8e6ca149acb5243f7b22","v":"092a7960b0aa64af"}[0m
+[ 149.549] [0;32mI (906852) run: mesh task: {"t":"cc","i":4301,"o":"mv","r":1,"w":4,"n":4,"M":"77c9d60144781bd7ded7e0e7b3167d87657b8c67f0353b05e72f0a3f59a0d680","v":"092a7960b0aa64af"}[0m
+[ 149.549] [0;32mI (906867) run: mesh task: {"t":"cc","i":4302,"o":"mv","r":2,"w":4,"n":4,"M":"4344a212b2a7af4f5b3e174441d57c9f35d0b5e3236fc9718887b6f47ddf51b1","v":"092a7960b0aa64af","y":3000}[0m
+[ 149.852] [0;32mI (907082) run: [0m
+[ 149.853] [0;32mI (907082) run: unit B  t= 906.2 s  tick 890[0m
+[ 149.853] [0;32mI (907082) run:   L    180429 steps/s     36086 sym/s  h=0.0515  H1=1.1786 dH=0.0042[0m
+[ 149.853] [0;32mI (907087) run:   R    350927 steps/s     70185 sym/s  h=1.0888  H1=3.6480 dH=1.2201[0m
+[ 149.853] [0;32mI (907095) run:   cut x[ -0.50   8.60] y[ -0.50   8.60] z[ 25.00  27.00]  g=0.05[0m
+[ 149.853] [0;32mI (907103) run:   L n=32102239 blk=244   R n=67525077 blk=515[0m
+[ 149.853] [0;32mI (907110) run:   link: sent=2006390 got=1964945 rej=11 gap=368 age=31188us max=128138us ivavg=458us ivp50<0.8ms ivslow=718/1964944[0m
+[ 149.853] [0;32mI (907122) run:   coupled pair: g=2.00 resid=2.861e-06 peer=live[0m
+[ 149.853] [0;32mI (907129) run:   heap int 199587  psram 4187680[0m
+[ 152.744] [0;32mI (909884) run: mesh task: {"t":"cc","i":4400,"o":"mv","r":0,"w":4,"n":4,"M":"5668d2fcbf9e08f1e85fe4363346f3d55161b3a574e71219071fc6cd7ff09a2b","v":"f237b56be20d4193"}[0m
+[ 152.744] [0;32mI (909890) run: mesh task: {"t":"cc","i":4401,"o":"mv","r":1,"w":4,"n":4,"M":"518bbbe7d67f5c991fa0df2dfb7e553942f92996bca42446f73cc733d3920936","v":"f237b56be20d4193"}[0m
+[ 152.744] [0;32mI (909905) run: mesh task: {"t":"cc","i":4402,"o":"mv","r":2,"w":4,"n":4,"M":"a7f38ef2962c658a080ec3722ed3491d945add3b319a365ffe5b8e0f5391a361","v":"f237b56be20d4193","y":3000}[0m
+[ 155.623] [0;32mI (912922) run: mesh task: {"t":"cc","i":4500,"o":"mv","r":0,"w":4,"n":4,"M":"4cc4c5dc174a55c80e550f632b987a2db20ff57dc7967888fec0c97125ebbbee","v":"6649d35eb341c491"}[0m
+[ 155.623] [0;32mI (912927) run: mesh task: {"t":"cc","i":4501,"o":"mv","r":1,"w":4,"n":4,"M":"d5bd24e94a6f1b2f617792c0f2372a0a5e8c35f4030a4a52035f9397bd758a89","v":"6649d35eb341c491"}[0m
+[ 155.623] [0;32mI (912943) run: mesh task: {"t":"cc","i":4502,"o":"mv","r":2,"w":4,"n":4,"M":"2290eac561b970f76fcca2231ddea43710aa2b80caa0c2da022e5d17e3604686","v":"6649d35eb341c491","y":3000}[0m
+[ 158.526] [0;32mI (915649) enow: [ENOW] tx_ok=297 tx_fail=0 rx=341 drop_unknown=0 drop_frag=0 tx_toobig=0 rxq_full=0 trunc=0[0m
+[ 158.869] [0;32mI (915960) run: mesh task: {"t":"cc","i":4600,"o":"mv","r":0,"w":4,"n":4,"M":"982b9494c6bc984f8059e747412031ccaa52f92ca007a4bc28a73318e096b9c0","v":"866bccc4fd057119"}[0m
+[ 158.869] [0;32mI (915965) run: mesh task: {"t":"cc","i":4601,"o":"mv","r":1,"w":4,"n":4,"M":"3cac7f6ea983ffb529ae5737072b7914659fef1586aabb04025475b9651dd4e4","v":"866bccc4fd057119"}[0m
+[ 158.870] [0;32mI (915981) run: mesh task: {"t":"cc","i":4602,"o":"mv","r":2,"w":4,"n":4,"M":"d4d71411704e9813aa073e8d484baae01000e85026c05fcf2afba8d145c28eb3","v":"866bccc4fd057119","y":3000}[0m
+[ 159.847] [0;32mI (917183) run: [0m
+[ 159.847] [0;32mI (917184) run: unit B  t= 916.3 s  tick 900[0m
+[ 159.847] [0;32mI (917184) run:   L    183075 steps/s     36615 sym/s  h=0.0528  H1=1.1120 dH=0.0042[0m
+[ 159.847] [0;32mI (917189) run:   R    389710 steps/s     77942 sym/s  h=1.0862  H1=3.6466 dH=1.2190[0m
+[ 159.847] [0;32mI (917197) run:   cut x[ -0.50   8.47] y[ -0.50   8.47] z[ 25.00  26.90]  g=0.05[0m
+[ 159.847] [0;32mI (917205) run:   L n=32461163 blk=247   R n=68278361 blk=520[0m
+[ 159.848] [0;32mI (917212) run:   link: sent=2028823 got=1986995 rej=11 gap=372 age=31384us max=128138us ivavg=458us ivp50<0.8ms ivslow=726/1986994[0m
+[ 159.848] [0;32mI (917224) run:   coupled pair: g=2.00 resid=2.861e-06 peer=live[0m
+[ 159.848] [0;32mI (917231) run:   heap int 199587  psram 4187680[0m
+[ 161.804] [0;32mI (918998) run: mesh task: {"t":"cc","i":4700,"o":"mv","r":0,"w":4,"n":4,"M":"ef80657d326bbfd1762af59bb1ee2a224db6a251bb97d3e16a959348092d7cec","v":"ad7b80a51c26f908"}[0m
+[ 161.804] [0;32mI (919004) run: mesh task: {"t":"cc","i":4701,"o":"mv","r":1,"w":4,"n":4,"M":"6711ac33edc4571425c3c2c584c93e5f9537425119de1324fd3c43d688ae9b68","v":"ad7b80a51c26f908"}[0m
+[ 161.805] [0;32mI (919019) run: mesh task: {"t":"cc","i":4702,"o":"mv","r":2,"w":4,"n":4,"M":"56a011bf203e16f49bedb86f36c66881e2ede4a2d575e70567e0d71e91db1863","v":"ad7b80a51c26f908","y":3000}[0m
+[ 164.684] [0;32mI (922036) run: mesh task: {"t":"cc","i":4800,"o":"mv","r":0,"w":4,"n":4,"M":"fc18808b3e67c24f82e58930f1cd153d6aebbb166d3f09c64c956d47233c9093","v":"ebfedcc5ee4be9b6"}[0m
+[ 164.685] [0;32mI (922042) run: mesh task: {"t":"cc","i":4801,"o":"mv","r":1,"w":4,"n":4,"M":"6d022a9202d55e3cd3d7a612999b53f5da0e0c18613d96a7e96bae72da1afe44","v":"ebfedcc5ee4be9b6"}[0m
+[ 164.685] [0;32mI (922057) run: mesh task: {"t":"cc","i":4802,"o":"mv","r":2,"w":4,"n":4,"M":"6929ab1d413c209a56cb2f518b7769324508c72ece7ca06d360f1bc8fd568ee6","v":"ebfedcc5ee4be9b6","y":3000}[0m
+[ 167.881] [0;32mI (925074) run: mesh task: {"t":"cc","i":4900,"o":"mv","r":0,"w":4,"n":4,"M":"198a01336c5c6681572dc87981f5ea5fba8b32e3409fc558979d335c8e230889","v":"c10665e6397143c1"}[0m
+[ 167.881] [0;32mI (925080) run: mesh task: {"t":"cc","i":4901,"o":"mv","r":1,"w":4,"n":4,"M":"611fe259828e832291af507b3234e344e07ae1e064498174372fa7a34192f0a0","v":"c10665e6397143c1"}[0m
+[ 167.881] [0;32mI (925095) run: mesh task: {"t":"cc","i":4902,"o":"mv","r":2,"w":4,"n":4,"M":"7aa9e38ceeeae9a3e8dc1903b429cdb29b1414d2a4e846dbceccdaffcfb5f929","v":"c10665e6397143c1","y":3000}[0m
+[ 168.530] [0;32mI (925650) enow: [ENOW] tx_ok=309 tx_fail=0 rx=350 drop_unknown=0 drop_frag=0 tx_toobig=0 rxq_full=0 trunc=0[0m
+[ 170.161] [0;32mI (927286) run: [0m
+[ 170.161] [0;32mI (927287) run: unit B  t= 926.4 s  tick 910[0m
+[ 170.161] [0;32mI (927287) run:   L    183435 steps/s     36687 sym/s  h=0.0534  H1=1.0737 dH=0.0042[0m
+[ 170.161] [0;32mI (927292) run:   R    391486 steps/s     78296 sym/s  h=1.0865  H1=3.6464 dH=1.2187[0m
+[ 170.162] [0;32mI (927300) run:   cut x[ -0.50   8.73] y[ -0.50   8.73] z[ 25.00  27.10]  g=0.05[0m
+[ 170.162] [0;32mI (927308) run:   L n=32819353 blk=250   R n=69026972 blk=526[0m
+[ 170.162] [0;32mI (927315) run:   link: sent=2051210 got=2009322 rej=11 gap=375 age=31085us max=128138us ivavg=458us ivp50<0.8ms ivslow=732/2009321[0m
+[ 170.162] [0;32mI (927327) run:   coupled pair: g=2.00 resid=2.861e-06 peer=live[0m
+[ 170.162] [0;32mI (927334) run:   heap int 199587  psram 4187680[0m
+[ 170.815] [0;32mI (928112) run: mesh task: {"t":"cc","i":4000,"o":"mv","r":0,"w":4,"n":4,"M":"75ff1d52bbe9e2a2c7bb186cfcf403aaa3c764d463e95c22eee38c65dd2bb260","v":"87131f953a08e081"}[0m
+[ 170.815] [0;32mI (928118) run: mesh task: {"t":"cc","i":4001,"o":"mv","r":1,"w":4,"n":4,"M":"0e8e3b9bbe845bd01888a4e0e2e97ea3309e7b8144ab5c39b78d99bad5a90bcc","v":"87131f953a08e081"}[0m
+[ 170.815] [0;32mI (928133) run: mesh task: {"t":"cc","i":4002,"o":"mv","r":2,"w":4,"n":4,"M":"848d58ed7a7c3e81e043bd4cdfec824dd465e055a894b85ba67f262eb2e3be2c","v":"87131f953a08e081","y":3000}[0m
+[ 172.125] [0;33mW (929376) run: ===== phase 0  g=0.05  T=1  701 control steps =====[0m
+[ 172.125] [0;33mW (929377) run:   settled  x[ -0.50   8.60]  y[ -0.50   8.60]  z[ 25.00  27.00][0m
+[ 172.125] [0;33mW (929380) run:   diam   0.2684  drift   0.2850  errf 0.3890  err 0.3890  CLAMPED[0m
+[ 172.125] [0;33mW (929389) run:   h  closed 0.0534   open(R) 1.0863[0m
+[ 172.125] [0;33mW (929398) run: --- phase 1: g=0.05 T=8 for 100 s ---[0m
+[ 172.125] [0;32mI (929400) run: [0m
+[ 172.125] [0;32mI (929402) run: unit B  t= 928.5 s  tick 912[0m
+[ 172.125] [0;32mI (929407) run:   L    182229 steps/s     36445 sym/s  h=0.0534  H1=1.0683 dH=0.0043[0m
+[ 172.125] [0;32mI (929416) run:   R    389643 steps/s     77929 sym/s  h=1.0863  H1=3.6457 dH=1.2182[0m
+[ 172.125] [0;32mI (929424) run:   cut x[ -5.00   5.00] y[ -5.00   5.00] z[ 20.00  30.00]  g=0.05[0m
+[ 172.125] [0;32mI (929432) run:   L n=32893253 blk=250   R n=69184322 blk=527[0m
+[ 172.125] [0;32mI (929439) run:   link: sent=2055829 got=2013500 rej=11 gap=376 age=43205us max=128138us ivavg=458us ivp50<0.8ms ivslow=737/2013499[0m
+[ 172.125] [0;32mI (929451) run:   coupled pair: g=2.00 resid=3.568e-06 peer=live[0m
+[ 172.125] [0;32mI (929458) run:   heap int 199587  psram 4187680[0m
+[ 173.427] [0;32mI (930491) run: [0m
+[ 173.428] [0;32mI (930491) run: unit B  t= 929.6 s  tick 913[0m
+[ 173.428] [0;32mI (930491) run:   L    156864 steps/s     31374 sym/s  h=0.0560  H1=0.6956 dH=0.0024[0m
+[ 173.428] [0;32mI (930496) run:   R    364790 steps/s     72958 sym/s  h=1.0856  H1=3.6508 dH=-0.4206[0m
+[ 173.428] [0;32mI (930504) run:   cut x[ -2.73   9.25] y[ -2.73   9.25] z[ 21.70  28.31]  g=0.05[0m
+[ 173.428] [0;32mI (930512) run:   L n=32928421 blk=251   R n=69263208 blk=528[0m
+[ 173.428] [0;32mI (930519) run:   link: sent=2058027 got=2015764 rej=11 gap=379 age=31191us max=128138us ivavg=458us ivp50<0.8ms ivslow=739/2015763[0m
+[ 173.428] [0;32mI (930531) run:   coupled pair: g=2.00 resid=5.136e-06 peer=live[0m
+[ 173.428] [0;32mI (930538) run:   heap int 199587  psram 4187680[0m
+[ 173.743] [0;32mI (931150) run: mesh task: {"t":"cc","i":4100,"o":"mv","r":0,"w":4,"n":4,"M":"05fd6cc6ac054ba72839dae8f6460b8e65104e69b822c4e0d47a28b531bfa02b","v":"01319d9790599eb2"}[0m
+[ 173.743] [0;32mI (931156) run: mesh task: {"t":"cc","i":4101,"o":"mv","r":1,"w":4,"n":4,"M":"06d014147b8825310d993d3d60ca87a183f6167dc937e7fba434fda56cd49d46","v":"01319d9790599eb2"}[0m
+[ 173.744] [0;32mI (931171) run: mesh task: {"t":"cc","i":4102,"o":"mv","r":2,"w":4,"n":4,"M":"0ccd80da279c70d835d21834571f932fe90664e68168acea78bd26699e933d80","v":"01319d9790599eb2","y":3000}[0m
+[ 176.997] [0;32mI (934188) run: mesh task: {"t":"cc","i":4200,"o":"mv","r":0,"w":4,"n":4,"M":"c2c0239e9585f7680e9a5511e0c65966fcb04ca81720b9c4a9f1d6c9bc4da83c","v":"57a7f5a6a11be7f1"}[0m
+[ 176.997] [0;32mI (934194) run: mesh task: {"t":"cc","i":4201,"o":"mv","r":1,"w":4,"n":4,"M":"df2da396cddbace92b5e4fe2e25f0063a99934c61942e66cbe71a62dd9f93c19","v":"57a7f5a6a11be7f1"}[0m
+[ 176.997] [0;32mI (934209) run: mesh task: {"t":"cc","i":4202,"o":"mv","r":2,"w":4,"n":4,"M":"a1fcc734636fa46039f8a4f3c33459c9a658816e3062a03f68717d059655e455","v":"57a7f5a6a11be7f1","y":3000}[0m
+[ 178.313] [0;32mI (935650) enow: [ENOW] tx_ok=318 tx_fail=0 rx=361 drop_unknown=0 drop_frag=0 tx_toobig=0 rxq_full=0 trunc=0[0m
+[ 179.927] [0;32mI (937226) run: mesh task: {"t":"cc","i":4300,"o":"mv","r":0,"w":4,"n":4,"M":"cb6ccc026e2f93787c58364e8eb0ff09d046297c332b8e6ca149acb5243f7b22","v":"092a7960b0aa64af"}[0m
+[ 179.927] [0;32mI (937232) run: mesh task: {"t":"cc","i":4301,"o":"mv","r":1,"w":4,"n":4,"M":"77c9d60144781bd7ded7e0e7b3167d87657b8c67f0353b05e72f0a3f59a0d680","v":"092a7960b0aa64af"}[0m
+[ 179.927] [0;32mI (937247) run: mesh task: {"t":"cc","i":4302,"o":"mv","r":2,"w":4,"n":4,"M":"4344a212b2a7af4f5b3e174441d57c9f35d0b5e3236fc9718887b6f47ddf51b1","v":"092a7960b0aa64af","y":3000}[0m
+[ 180.253] [0;32mI (937589) run: [0m
+[ 180.254] [0;32mI (937590) run: unit B  t= 936.7 s  tick 920[0m
+[ 180.254] [0;32mI (937590) run:   L    170055 steps/s     34011 sym/s  h=0.0774  H1=2.6092 dH=0.0048[0m
+[ 180.254] [0;32mI (937594) run:   R    349288 steps/s     69858 sym/s  h=1.0871  H1=3.6496 dH=1.0547[0m
+[ 180.254] [0;32mI (937603) run:   cut x[ -0.50   8.48] y[ -0.50   8.51] z[ 25.00  27.01]  g=0.05[0m
+[ 180.254] [0;32mI (937611) run:   L n=33181322 blk=253   R n=69788372 blk=532[0m
+[ 180.254] [0;32mI (937617) run:   link: sent=2073833 got=2031126 rej=11 gap=382 age=32075us max=128138us ivavg=458us ivp50<0.8ms ivslow=745/2031125[0m
+[ 180.254] [0;32mI (937630) run:   coupled pair: g=2.00 resid=5.136e-06 peer=live[0m
+[ 180.254] [0;32mI (937636) run:   heap int 199587  psram 4187680[0m
+[ 183.180] [0;32mI (940264) run: mesh task: {"t":"cc","i":4400,"o":"mv","r":0,"w":4,"n":4,"M":"5668d2fcbf9e08f1e85fe4363346f3d55161b3a574e71219071fc6cd7ff09a2b","v":"f237b56be20d4193"}[0m
+[ 183.180] [0;32mI (940270) run: mesh task: {"t":"cc","i":4401,"o":"mv","r":1,"w":4,"n":4,"M":"518bbbe7d67f5c991fa0df2dfb7e553942f92996bca42446f73cc733d3920936","v":"f237b56be20d4193"}[0m
+[ 183.181] [0;32mI (940285) run: mesh task: {"t":"cc","i":4402,"o":"mv","r":2,"w":4,"n":4,"M":"a7f38ef2962c658a080ec3722ed3491d945add3b319a365ffe5b8e0f5391a361","v":"f237b56be20d4193","y":3000}[0m
+[ 186.109] [0;32mI (943302) run: mesh task: {"t":"cc","i":4500,"o":"mv","r":0,"w":4,"n":4,"M":"4cc4c5dc174a55c80e550f632b987a2db20ff57dc7967888fec0c97125ebbbee","v":"6649d35eb341c491"}[0m
+[ 186.109] [0;32mI (943308) run: mesh task: {"t":"cc","i":4501,"o":"mv","r":1,"w":4,"n":4,"M":"d5bd24e94a6f1b2f617792c0f2372a0a5e8c35f4030a4a52035f9397bd758a89","v":"6649d35eb341c491"}[0m
+[ 186.109] [0;32mI (943323) run: mesh task: {"t":"cc","i":4502,"o":"mv","r":2,"w":4,"n":4,"M":"2290eac561b970f76fcca2231ddea43710aa2b80caa0c2da022e5d17e3604686","v":"6649d35eb341c491","y":3000}[0m
+[ 188.366] [0;32mI (945650) enow: [ENOW] tx_ok=327 tx_fail=0 rx=371 drop_unknown=0 drop_frag=0 tx_toobig=0 rxq_full=0 trunc=0[0m
+[ 188.988] [0;32mI (946340) run: mesh task: {"t":"cc","i":4600,"o":"mv","r":0,"w":4,"n":4,"M":"982b9494c6bc984f8059e747412031ccaa52f92ca007a4bc28a73318e096b9c0","v":"866bccc4fd057119"}[0m
+[ 188.988] [0;32mI (946346) run: mesh task: {"t":"cc","i":4601,"o":"mv","r":1,"w":4,"n":4,"M":"3cac7f6ea983ffb529ae5737072b7914659fef1586aabb04025475b9651dd4e4","v":"866bccc4fd057119"}[0m
+[ 188.988] [0;32mI (946361) run: mesh task: {"t":"cc","i":4602,"o":"mv","r":2,"w":4,"n":4,"M":"d4d71411704e9813aa073e8d484baae01000e85026c05fcf2afba8d145c28eb3","v":"866bccc4fd057119","y":3000}[0m
+[ 190.626] [0;32mI (947697) run: [0m
+[ 190.627] [0;32mI (947698) run: unit B  t= 946.8 s  tick 930[0m
+[ 190.627] [0;32mI (947698) run:   L    182164 steps/s     36433 sym/s  h=0.0928  H1=2.7397 dH=0.0058[0m
+[ 190.627] [0;32mI (947702) run:   R    366431 steps/s     73285 sym/s  h=1.0881  H1=3.6479 dH=1.1764[0m
+[ 190.627] [0;32mI (947711) run:   cut x[ -0.50   8.45] y[ -0.50   8.56] z[ 25.00  27.01]  g=0.05[0m
+[ 190.627] [0;32mI (947719) run:   L n=33544359 blk=255   R n=70539232 blk=538[0m
+[ 190.627] [0;32mI (947726) run:   link: sent=2096523 got=2053300 rej=11 gap=385 age=31919us max=128138us ivavg=458us ivp50<0.8ms ivslow=752/2053299[0m
+[ 190.627] [0;32mI (947738) run:   coupled pair: g=2.00 resid=5.136e-06 peer=live[0m
+[ 190.627] [0;32mI (947744) run:   heap int 199587  psram 4187680[0m
+[ 192.235] [0;32mI (949378) run: mesh task: {"t":"cc","i":4700,"o":"mv","r":0,"w":4,"n":4,"M":"ef80657d326bbfd1762af59bb1ee2a224db6a251bb97d3e16a959348092d7cec","v":"ad7b80a51c26f908"}[0m
+[ 192.235] [0;32mI (949384) run: mesh task: {"t":"cc","i":4701,"o":"mv","r":1,"w":4,"n":4,"M":"6711ac33edc4571425c3c2c584c93e5f9537425119de1324fd3c43d688ae9b68","v":"ad7b80a51c26f908"}[0m
+[ 192.235] [0;32mI (949399) run: mesh task: {"t":"cc","i":4702,"o":"mv","r":2,"w":4,"n":4,"M":"56a011bf203e16f49bedb86f36c66881e2ede4a2d575e70567e0d71e91db1863","v":"ad7b80a51c26f908","y":3000}[0m
+[ 195.116] [0;32mI (952416) run: mesh task: {"t":"cc","i":4800,"o":"mv","r":0,"w":4,"n":4,"M":"fc18808b3e67c24f82e58930f1cd153d6aebbb166d3f09c64c956d47233c9093","v":"ebfedcc5ee4be9b6"}[0m
+[ 195.116] [0;32mI (952421) run: mesh task: {"t":"cc","i":4801,"o":"mv","r":1,"w":4,"n":4,"M":"6d022a9202d55e3cd3d7a612999b53f5da0e0c18613d96a7e96bae72da1afe44","v":"ebfedcc5ee4be9b6"}[0m
+[ 195.116] [0;32mI (952437) run: mesh task: {"t":"cc","i":4802,"o":"mv","r":2,"w":4,"n":4,"M":"6929ab1d413c209a56cb2f518b7769324508c72ece7ca06d360f1bc8fd568ee6","v":"ebfedcc5ee4be9b6","y":3000}[0m
+[ 198.373] [0;32mI (955454) run: mesh task: {"t":"cc","i":4900,"o":"mv","r":0,"w":4,"n":4,"M":"198a01336c5c6681572dc87981f5ea5fba8b32e3409fc558979d335c8e230889","v":"c10665e6397143c1"}[0m
+[ 198.373] [0;32mI (955460) run: mesh task: {"t":"cc","i":4901,"o":"mv","r":1,"w":4,"n":4,"M":"611fe259828e832291af507b3234e344e07ae1e064498174372fa7a34192f0a0","v":"c10665e6397143c1"}[0m
+[ 198.373] [0;32mI (955475) run: mesh task: {"t":"cc","i":4902,"o":"mv","r":2,"w":4,"n":4,"M":"7aa9e38ceeeae9a3e8dc1903b429cdb29b1414d2a4e846dbceccdaffcfb5f929","v":"c10665e6397143c1","y":3000}[0m
+[ 198.373] [0;32mI (955651) enow: [ENOW] tx_ok=339 tx_fail=0 rx=380 drop_unknown=0 drop_frag=0 tx_toobig=0 rxq_full=0 trunc=0[0m
+[ 200.633] [0;32mI (957805) run: [0m
+[ 200.633] [0;32mI (957806) run: unit B  t= 956.9 s  tick 940[0m
+[ 200.633] [0;32mI (957806) run:   L    183948 steps/s     36790 sym/s  h=0.1042  H1=2.7415 dH=0.0060[0m
+[ 200.633] [0;32mI (957810) run:   R    390324 steps/s     78065 sym/s  h=1.0871  H1=3.6465 dH=1.2005[0m
+[ 200.633] [0;32mI (957819) run:   cut x[ -0.50   8.45] y[ -0.50   8.45] z[ 25.00  27.01]  g=0.05[0m
+[ 200.633] [0;32mI (957827) run:   L n=33905219 blk=258   R n=71294217 blk=543[0m
+[ 200.633] [0;32mI (957834) run:   link: sent=2119077 got=2075383 rej=11 gap=389 age=31850us max=128138us ivavg=458us ivp50<0.8ms ivslow=760/2075382[0m
+[ 200.633] [0;32mI (957846) run:   coupled pair: g=2.00 resid=5.136e-06 peer=live[0m
+[ 200.633] [0;32mI (957852) run:   heap int 199587  psram 4187680[0m
+[ 201.266] [0;32mI (958492) run: mesh task: {"t":"cc","i":4000,"o":"mv","r":0,"w":4,"n":4,"M":"848d58ed7a7c3e81e043bd4cdfec824dd465e055a894b85ba67f262eb2e3be2c","v":"87131f953a08e081"}[0m
+[ 201.266] [0;32mI (958498) run: mesh task: {"t":"cc","i":4001,"o":"mv","r":1,"w":4,"n":4,"M":"931b9488390f9a51f8cb623bc2e400ff05125be5ed3f14a35e1bbfe8889bc9f8","v":"87131f953a08e081"}[0m
+[ 201.267] [0;32mI (958513) run: mesh task: {"t":"cc","i":4002,"o":"mv","r":2,"w":4,"n":4,"M":"a1a9d023f793f6211162072aa5dc7fa235b0d76631f970dc15b759b15e53d5c4","v":"87131f953a08e081"}[0m
+[ 201.267] [0;32mI (958529) run: mesh task: {"t":"cc","i":4003,"o":"mv","r":3,"w":4,"n":4,"M":"b0370bcdb626520029eaac0a88d4fe45664e52f676a4cd15cd44f36b340be190","v":"87131f953a08e081","y":3000}[0m
+[ 204.210] [0;32mI (961546) run: mesh task: {"t":"cc","i":4100,"o":"mv","r":0,"w":4,"n":4,"M":"0ccd80da279c70d835d21834571f932fe90664e68168acea78bd26699e933d80","v":"01319d9790599eb2"}[0m
+[ 204.210] [0;32mI (961552) run: mesh task: {"t":"cc","i":4101,"o":"mv","r":1,"w":4,"n":4,"M":"139d94eea3249609436b5571b7e91adf6d0b7b634aae94f41d00241d0b76dac6","v":"01319d9790599eb2"}[0m
+[ 204.211] [0;32mI (961567) run: mesh task: {"t":"cc","i":4102,"o":"mv","r":2,"w":4,"n":4,"M":"1a6da9021ebbbb3a510492ae18c2a280f10191e013f47cfec13421d1784a781b","v":"01319d9790599eb2"}[0m
+[ 204.211] [0;32mI (961583) run: mesh task: {"t":"cc","i":4103,"o":"mv","r":3,"w":4,"n":4,"M":"213dbd169a43e06b5e9dcfeb798c2a307506a85ddd2b650865771f85e51e1570","v":"01319d9790599eb2","y":3000}[0m
+[ 207.479] [0;32mI (964600) run: mesh task: {"t":"cc","i":4200,"o":"mv","r":0,"w":4,"n":4,"M":"a1fcc734636fa46039f8a4f3c33459c9a658816e3062a03f68717d059655e455","v":"57a7f5a6a11be7f1"}[0m
+[ 207.479] [0;32mI (964606) run: mesh task: {"t":"cc","i":4201,"o":"mv","r":1,"w":4,"n":4,"M":"81386ad9315951586556f4d5a5a25a2c5000b63449a486ba26f12341705d207d","v":"57a7f5a6a11be7f1"}[0m
+[ 207.479] [0;32mI (964621) run: mesh task: {"t":"cc","i":4202,"o":"mv","r":2,"w":4,"n":4,"M":"60740e7eff34fe4190b444c688105a8ff999eafa62e66d35e562c96e4a655c96","v":"57a7f5a6a11be7f1"}[0m
+[ 207.480] [0;32mI (964637) run: mesh task: {"t":"cc","i":4203,"o":"mv","r":3,"w":4,"n":4,"M":"3fb0b214cd1eab39bc1294a86a7e5af2a3411fcf7c2853b0a3e26faa246d98af","v":"57a7f5a6a11be7f1","y":3000}[0m
+[ 208.422] [0;32mI (965651) enow: [ENOW] tx_ok=351 tx_fail=0 rx=392 drop_unknown=0 drop_frag=0 tx_toobig=0 rxq_full=0 trunc=0[0m
+[ 210.371] [0;32mI (967654) run: mesh task: {"t":"cc","i":4300,"o":"mv","r":0,"w":4,"n":4,"M":"4344a212b2a7af4f5b3e174441d57c9f35d0b5e3236fc9718887b6f47ddf51b1","v":"092a7960b0aa64af"}[0m
+[ 210.372] [0;32mI (967660) run: mesh task: {"t":"cc","i":4301,"o":"mv","r":1,"w":4,"n":4,"M":"bb0d7822f71fcb263a24f82bf4ebfa269b4b425913b304856fc5c133d77f2840","v":"092a7960b0aa64af"}[0m
+[ 210.372] [0;32mI (967675) run: mesh task: {"t":"cc","i":4302,"o":"mv","r":2,"w":4,"n":4,"M":"32e54e323ba6e6fd190ad921a81077bc00d5cec003f73f8a5703cb72312efec0","v":"092a7960b0aa64af"}[0m
+[ 210.372] [0;32mI (967691) run: mesh task: {"t":"cc","i":4303,"o":"mv","r":3,"w":4,"n":4,"M":"aaae2442801e02e3f7e1ba175b35f54366505b36f42c7a8f3e41d5b18aced54f","v":"092a7960b0aa64af","y":3000}[0m
+[ 210.684] [0;32mI (967913) run: [0m
+[ 210.684] [0;32mI (967914) run: unit B  t= 967.0 s  tick 950[0m
+[ 210.684] [0;32mI (967914) run:   L    183105 steps/s     36621 sym/s  h=0.1089  H1=2.7490 dH=0.0061[0m
+[ 210.685] [0;32mI (967918) run:   R    371230 steps/s     74246 sym/s  h=1.0877  H1=3.6464 dH=1.2091[0m
+[ 210.685] [0;32mI (967927) run:   cut x[ -0.50   8.53] y[ -0.50   8.55] z[ 25.00  27.00]  g=0.05[0m
+[ 210.685] [0;32mI (967935) run:   L n=34265207 blk=261   R n=72036737 blk=549[0m
+[ 210.685] [0;32mI (967942) run:   link: sent=2141576 got=2097640 rej=11 gap=393 age=32108us max=128138us ivavg=458us ivp50<0.8ms ivslow=767/2097639[0m
+[ 210.685] [0;32mI (967954) run:   coupled pair: g=2.00 resid=5.136e-06 peer=live[0m
+[ 210.685] [0;32mI (967960) run:   heap int 199587  psram 4187680[0m
+[ 213.588] [0;32mI (970708) run: mesh task: {"t":"cc","i":4400,"o":"mv","r":0,"w":4,"n":4,"M":"a7f38ef2962c658a080ec3722ed3491d945add3b319a365ffe5b8e0f5391a361","v":"f237b56be20d4193"}[0m
+[ 213.588] [0;32mI (970714) run: mesh task: {"t":"cc","i":4401,"o":"mv","r":1,"w":4,"n":4,"M":"f97e4ae86cbac22327aea2ae2a609e56d75306e0ee3e5aa5f5a655512732ac97","v":"f237b56be20d4193"}[0m
+[ 213.588] [0;32mI (970729) run: mesh task: {"t":"cc","i":4402,"o":"mv","r":2,"w":4,"n":4,"M":"4b1806de43481ecb474e81ea25edf38f1a5b3076aaf17eebecf11c93fac4b5cd","v":"f237b56be20d4193"}[0m
+[ 213.588] [0;32mI (970745) run: mesh task: {"t":"cc","i":4403,"o":"mv","r":3,"w":4,"n":4,"M":"9ca3c2c519d67b6466ee6126217a48d75d545a0c67a4a331e43ce3c6ce65bf03","v":"f237b56be20d4193","y":3000}[0m
+[ 216.481] [0;32mI (973762) run: mesh task: {"t":"cc","i":4500,"o":"mv","r":0,"w":4,"n":4,"M":"2290eac561b970f76fcca2231ddea43710aa2b80caa0c2da022e5d17e3604686","v":"6649d35eb341c491"}[0m
+[ 216.482] [0;32mI (973768) run: mesh task: {"t":"cc","i":4501,"o":"mv","r":1,"w":4,"n":4,"M":"f84d0fbdac288c26d14334f21024ce416f366174cdaa0d3b058df0aea0e4d10f","v":"6649d35eb341c491"}[0m
+[ 216.482] [0;32mI (973783) run: mesh task: {"t":"cc","i":4502,"o":"mv","r":2,"w":4,"n":4,"M":"ce1934a6f697a75532c9c7b2026af84bcdc29768d0b4578d08ec84545e685ba7","v":"6649d35eb341c491"}[0m
+[ 216.482] [0;32mI (973799) run: mesh task: {"t":"cc","i":4503,"o":"mv","r":3,"w":4,"n":4,"M":"a3e5598f4115c28494405a81f4a122642c5dcd5cd3bea1df0c4b17fa1bece630","v":"6649d35eb341c491","y":3000}[0m
+[ 218.490] [0;32mI (975651) enow: [ENOW] tx_ok=363 tx_fail=0 rx=408 drop_unknown=0 drop_frag=0 tx_toobig=0 rxq_full=0 trunc=0[0m
+[ 219.483] [0;32mI (976816) run: mesh task: {"t":"cc","i":4600,"o":"mv","r":0,"w":4,"n":4,"M":"d4d71411704e9813aa073e8d484baae01000e85026c05fcf2afba8d145c28eb3","v":"866bccc4fd057119"}[0m
+[ 219.484] [0;32mI (976822) run: mesh task: {"t":"cc","i":4601,"o":"mv","r":1,"w":4,"n":4,"M":"1192937f19e097d7d3b595c44f762403759fd774ad6a1ae22d4f1e99aadf63a6","v":"866bccc4fd057119"}[0m
+[ 219.484] [0;32mI (976837) run: mesh task: {"t":"cc","i":4602,"o":"mv","r":2,"w":4,"n":4,"M":"4e3e12fcc363979bfd63ecfb56a19d17db3ec6983423d5e62fa39452100b3899","v":"866bccc4fd057119"}[0m
+[ 219.484] [0;32mI (976853) run: mesh task: {"t":"cc","i":4603,"o":"mv","r":3,"w":4,"n":4,"M":"8aea926a6cf5975f272044415dcc163a40ecb5bcbacd90f931f70a1a75280d8c","v":"866bccc4fd057119","y":3000}[0m
+[ 220.810] [0;32mI (978022) run: [0m
+[ 220.811] [0;32mI (978023) run: unit B  t= 977.1 s  tick 960[0m
+[ 220.811] [0;32mI (978023) run:   L    170544 steps/s     34108 sym/s  h=0.1108  H1=2.7514 dH=0.0062[0m
+[ 220.811] [0;32mI (978027) run:   R    363815 steps/s     72763 sym/s  h=1.0876  H1=3.6449 dH=1.2124[0m
+[ 220.811] [0;32mI (978036) run:   cut x[ -0.50   8.45] y[ -0.50   8.45] z[ 25.00  27.01]  g=0.05[0m
+[ 220.811] [0;32mI (978044) run:   L n=34625362 blk=264   R n=72783345 blk=555[0m
+[ 220.811] [0;32mI (978051) run:   link: sent=2164086 got=2119739 rej=12 gap=397 age=31954us max=128138us ivavg=458us ivp50<0.8ms ivslow=775/2119738[0m
+[ 220.811] [0;32mI (978063) run:   coupled pair: g=2.00 resid=5.136e-06 peer=live[0m
+[ 220.811] [0;32mI (978069) run:   heap int 199587  psram 4187680[0m
+[ 222.535] [0;32mI (979870) run: mesh task: {"t":"cc","i":4700,"o":"mv","r":0,"w":4,"n":4,"M":"56a011bf203e16f49bedb86f36c66881e2ede4a2d575e70567e0d71e91db1863","v":"ad7b80a51c26f908"}[0m
+[ 222.536] [0;32mI (979876) run: mesh task: {"t":"cc","i":4701,"o":"mv","r":1,"w":4,"n":4,"M":"bdb1bdf20e116e08c1b07b43bb8fa6e078332702ef53fa29652b1b031a98b3cb","v":"ad7b80a51c26f908"}[0m
+[ 222.536] [0;32mI (979891) run: mesh task: {"t":"cc","i":4702,"o":"mv","r":2,"w":4,"n":4,"M":"24d16a34fbd5c51ce7733e174067e53f0d79695309400d5c62765ed9a3464f42","v":"ad7b80a51c26f908"}[0m
+[ 222.536] [0;32mI (979907) run: mesh task: {"t":"cc","i":4703,"o":"mv","r":3,"w":4,"n":4,"M":"8be21676e9a81c3f0d4500ebc53023ada2b0aba4231e20805fc1a2af2c03eaaa","v":"ad7b80a51c26f908","y":3000}[0m
+[ 225.590] [0;32mI (982924) run: mesh task: {"t":"cc","i":4800,"o":"mv","r":0,"w":4,"n":4,"M":"6929ab1d413c209a56cb2f518b7769324508c72ece7ca06d360f1bc8fd568ee6","v":"ebfedcc5ee4be9b6"}[0m
+[ 225.590] [0;32mI (982929) run: mesh task: {"t":"cc","i":4801,"o":"mv","r":1,"w":4,"n":4,"M":"d62bd5af44117ed62ab1d5632521bd271f25d3462fc837231f89ca3ad77f8d39","v":"ebfedcc5ee4be9b6"}[0m
+[ 225.590] [0;32mI (982945) run: mesh task: {"t":"cc","i":4802,"o":"mv","r":2,"w":4,"n":4,"M":"433c005046e6dd12fe887b84bebc112bf933df5e9105cdca090378bbb1a88b8c","v":"ebfedcc5ee4be9b6"}[0m
+[ 225.590] [0;32mI (982961) run: mesh task: {"t":"cc","i":4803,"o":"mv","r":3,"w":4,"n":4,"M":"b03e2ae249bb3b5dd26e21a558666520d350eb76f2426480f26e273c8bd189df","v":"ebfedcc5ee4be9b6","y":3000}[0m
+[ 228.318] [0;32mI (985651) enow: [ENOW] tx_ok=375 tx_fail=0 rx=420 drop_unknown=0 drop_frag=0 tx_toobig=0 rxq_full=0 trunc=0[0m
+[ 228.644] [0;32mI (985978) run: mesh task: {"t":"cc","i":4900,"o":"mv","r":0,"w":4,"n":4,"M":"7aa9e38ceeeae9a3e8dc1903b429cdb29b1414d2a4e846dbceccdaffcfb5f929","v":"c10665e6397143c1"}[0m
+[ 228.644] [0;32mI (985983) run: mesh task: {"t":"cc","i":4901,"o":"mv","r":1,"w":4,"n":4,"M":"dbc8c5f471876cd47a9a697ee65db1057b9df6b20940c84f060a82b11156e9d8","v":"c10665e6397143c1"}[0m
+[ 228.644] [0;32mI (985999) run: mesh task: {"t":"cc","i":4902,"o":"mv","r":2,"w":4,"n":4,"M":"3cf6a85cf415eff60c58b9f918a094585c26d8a16d8949d23d392a6352e8da87","v":"c10665e6397143c1"}[0m
+[ 228.645] [0;32mI (986015) run: mesh task: {"t":"cc","i":4903,"o":"mv","r":3,"w":4,"n":4,"M":"9e158ac476b273279e070a834ad477ab3cafba90d1d2cb467468d206947acb36","v":"c10665e6397143c1","y":3000}[0m
+[ 231.020] [0;32mI (988130) run: [0m
+[ 231.020] [0;32mI (988131) run: unit B  t= 987.2 s  tick 970[0m
+[ 231.020] [0;32mI (988131) run:   L    183001 steps/s     36600 sym/s  h=0.1114  H1=2.7486 dH=0.0062[0m
+[ 231.020] [0;32mI (988136) run:   R    388376 steps/s     77674 sym/s  h=1.0877  H1=3.6448 dH=1.2144[0m
+[ 231.020] [0;32mI (988144) run:   cut x[ -0.50   8.45] y[ -0.50   8.48] z[ 25.00  27.01]  g=0.05[0m
+[ 231.020] [0;32mI (988152) run:   L n=34987315 blk=266   R n=73531392 blk=561[0m
+[ 231.021] [0;32mI (988159) run:   link: sent=2186708 got=2141760 rej=12 gap=400 age=32084us max=128138us ivavg=458us ivp50<0.8ms ivslow=782/2141759[0m
+[ 231.021] [0;32mI (988171) run:   coupled pair: g=2.00 resid=5.136e-06 peer=live[0m
+[ 231.021] [0;32mI (988178) run:   heap int 199587  psram 4187680[0m
+[ 231.692] [0;32mI (989031) run: mesh task: {"t":"cc","i":4000,"o":"mv","r":0,"w":4,"n":4,"M":"848d58ed7a7c3e81e043bd4cdfec824dd465e055a894b85ba67f262eb2e3be2c","v":"87131f953a08e081"}[0m
+[ 231.693] [0;32mI (989037) run: mesh task: {"t":"cc","i":4001,"o":"mv","r":1,"w":4,"n":4,"M":"931b9488390f9a51f8cb623bc2e400ff05125be5ed3f14a35e1bbfe8889bc9f8","v":"87131f953a08e081"}[0m
+[ 231.693] [0;32mI (989052) run: mesh task: {"t":"cc","i":4002,"o":"mv","r":2,"w":4,"n":4,"M":"a1a9d023f793f6211162072aa5dc7fa235b0d76631f970dc15b759b15e53d5c4","v":"87131f953a08e081"}[0m
+[ 231.693] [0;32mI (989068) run: mesh task: {"t":"cc","i":4003,"o":"mv","r":3,"w":4,"n":4,"M":"b0370bcdb626520029eaac0a88d4fe45664e52f676a4cd15cd44f36b340be190","v":"87131f953a08e081","y":3000}[0m
+[ 234.749] [0;32mI (992085) run: mesh task: {"t":"cc","i":4100,"o":"mv","r":0,"w":4,"n":4,"M":"0ccd80da279c70d835d21834571f932fe90664e68168acea78bd26699e933d80","v":"01319d9790599eb2"}[0m
+[ 234.749] [0;32mI (992091) run: mesh task: {"t":"cc","i":4101,"o":"mv","r":1,"w":4,"n":4,"M":"139d94eea3249609436b5571b7e91adf6d0b7b634aae94f41d00241d0b76dac6","v":"01319d9790599eb2"}[0m
+[ 234.750] [0;32mI (992106) run: mesh task: {"t":"cc","i":4102,"o":"mv","r":2,"w":4,"n":4,"M":"1a6da9021ebbbb3a510492ae18c2a280f10191e013f47cfec13421d1784a781b","v":"01319d9790599eb2"}[0m
+[ 234.750] [0;32mI (992122) run: mesh task: {"t":"cc","i":4103,"o":"mv","r":3,"w":4,"n":4,"M":"213dbd169a43e06b5e9dcfeb798c2a307506a85ddd2b650865771f85e51e1570","v":"01319d9790599eb2","y":3000}[0m
+[ 237.809] [0;32mI (995139) run: mesh task: {"t":"cc","i":4200,"o":"mv","r":0,"w":4,"n":4,"M":"a1fcc734636fa46039f8a4f3c33459c9a658816e3062a03f68717d059655e455","v":"57a7f5a6a11be7f1"}[0m
+[ 237.809] [0;32mI (995145) run: mesh task: {"t":"cc","i":4201,"o":"mv","r":1,"w":4,"n":4,"M":"81386ad9315951586556f4d5a5a25a2c5000b63449a486ba26f12341705d207d","v":"57a7f5a6a11be7f1"}[0m
+[ 237.809] [0;32mI (995160) run: mesh task: {"t":"cc","i":4202,"o":"mv","r":2,"w":4,"n":4,"M":"60740e7eff34fe4190b444c688105a8ff999eafa62e66d35e562c96e4a655c96","v":"57a7f5a6a11be7f1"}[0m
+[ 237.809] [0;32mI (995176) run: mesh task: {"t":"cc","i":4203,"o":"mv","r":3,"w":4,"n":4,"M":"3fb0b214cd1eab39bc1294a86a7e5af2a3411fcf7c2853b0a3e26faa246d98af","v":"57a7f5a6a11be7f1","y":3000}[0m
+[ 238.497] [0;32mI (995651) enow: [ENOW] tx_ok=391 tx_fail=0 rx=432 drop_unknown=0 drop_frag=0 tx_toobig=0 rxq_full=0 trunc=0[0m
+[ 240.926] [0;32mI (998193) run: mesh task: {"t":"cc","i":4300,"o":"mv","r":0,"w":4,"n":4,"M":"4344a212b2a7af4f5b3e174441d57c9f35d0b5e3236fc9718887b6f47ddf51b1","v":"092a7960b0aa64af"}[0m
+[ 240.926] [0;32mI (998199) run: mesh task: {"t":"cc","i":4301,"o":"mv","r":1,"w":4,"n":4,"M":"bb0d7822f71fcb263a24f82bf4ebfa269b4b425913b304856fc5c133d77f2840","v":"092a7960b0aa64af"}[0m
+[ 240.926] [0;32mI (998214) run: mesh task: {"t":"cc","i":4302,"o":"mv","r":2,"w":4,"n":4,"M":"32e54e323ba6e6fd190ad921a81077bc00d5cec003f73f8a5703cb72312efec0","v":"092a7960b0aa64af"}[0m
+[ 240.927] [0;32mI (998230) run: mesh task: {"t":"cc","i":4303,"o":"mv","r":3,"w":4,"n":4,"M":"aaae2442801e02e3f7e1ba175b35f54366505b36f42c7a8f3e41d5b18aced54f","v":"092a7960b0aa64af","y":3000}[0m
+[ 240.927] [0;32mI (998238) run: [0m
+[ 240.927] [0;32mI (998248) run: unit B  t= 997.3 s  tick 980[0m
+[ 240.927] [0;32mI (998253) run:   L    183603 steps/s     36721 sym/s  h=0.1116  H1=2.7527 dH=0.0062[0m
+[ 240.927] [0;32mI (998261) run:   R    374116 steps/s     74823 sym/s  h=1.0859  H1=3.6446 dH=1.2154[0m
+[ 240.927] [0;32mI (998270) run:   cut x[ -0.50   8.55] y[ -0.50   8.53] z[ 25.00  27.01]  g=0.05[0m
+[ 240.927] [0;32mI (998278) run:   L n=35348217 blk=269   R n=74278088 blk=566[0m
+[ 240.927] [0;32mI (998284) run:   link: sent=2209264 got=2163841 rej=12 gap=404 age=39091us max=128138us ivavg=458us ivp50<0.8ms ivslow=790/2163840[0m
+[ 240.927] [0;32mI (998297) run:   coupled pair: g=2.00 resid=5.136e-06 peer=live[0m
+[ 240.927] [0;32mI (998303) run:   heap int 199587  psram 4187680[0m
+[ 243.970] [0;32mI (1001247) run: mesh task: {"t":"cc","i":4400,"o":"mv","r":0,"w":4,"n":4,"M":"a7f38ef2962c658a080ec3722ed3491d945add3b319a365ffe5b8e0f5391a361","v":"f237b56be20d4193"}[0m
+[ 243.971] [0;32mI (1001253) run: mesh task: {"t":"cc","i":4401,"o":"mv","r":1,"w":4,"n":4,"M":"f97e4ae86cbac22327aea2ae2a609e56d75306e0ee3e5aa5f5a655512732ac97","v":"f237b56be20d4193"}[0m
+[ 243.971] [0;32mI (1001268) run: mesh task: {"t":"cc","i":4402,"o":"mv","r":2,"w":4,"n":4,"M":"4b1806de43481ecb474e81ea25edf38f1a5b3076aaf17eebecf11c93fac4b5cd","v":"f237b56be20d4193"}[0m
+[ 243.971] [0;32mI (1001284) run: mesh task: {"t":"cc","i":4403,"o":"mv","r":3,"w":4,"n":4,"M":"9ca3c2c519d67b6466ee6126217a48d75d545a0c67a4a331e43ce3c6ce65bf03","v":"f237b56be20d4193","y":3000}[0m
+[ 247.026] [0;32mI (1004301) run: mesh task: {"t":"cc","i":4500,"o":"mv","r":0,"w":4,"n":4,"M":"2290eac561b970f76fcca2231ddea43710aa2b80caa0c2da022e5d17e3604686","v":"6649d35eb341c491"}[0m
+[ 247.027] [0;32mI (1004307) run: mesh task: {"t":"cc","i":4501,"o":"mv","r":1,"w":4,"n":4,"M":"f84d0fbdac288c26d14334f21024ce416f366174cdaa0d3b058df0aea0e4d10f","v":"6649d35eb341c491"}[0m
+[ 247.027] [0;32mI (1004322) run: mesh task: {"t":"cc","i":4502,"o":"mv","r":2,"w":4,"n":4,"M":"ce1934a6f697a75532c9c7b2026af84bcdc29768d0b4578d08ec84545e685ba7","v":"6649d35eb341c491"}[0m
+[ 247.027] [0;32mI (1004338) run: mesh task: {"t":"cc","i":4503,"o":"mv","r":3,"w":4,"n":4,"M":"a3e5598f4115c28494405a81f4a122642c5dcd5cd3bea1df0c4b17fa1bece630","v":"6649d35eb341c491","y":3000}[0m
+[ 248.362] [0;32mI (1005651) enow: [ENOW] tx_ok=403 tx_fail=0 rx=445 drop_unknown=0 drop_frag=0 tx_toobig=0 rxq_full=0 trunc=0[0m
+[ 250.022] [0;32mI (1007355) run: mesh task: {"t":"cc","i":4600,"o":"mv","r":0,"w":4,"n":4,"M":"d4d71411704e9813aa073e8d484baae01000e85026c05fcf2afba8d145c28eb3","v":"866bccc4fd057119"}[0m
+[ 250.023] [0;32mI (1007361) run: mesh task: {"t":"cc","i":4601,"o":"mv","r":1,"w":4,"n":4,"M":"1192937f19e097d7d3b595c44f762403759fd774ad6a1ae22d4f1e99aadf63a6","v":"866bccc4fd057119"}[0m
+[ 250.023] [0;32mI (1007376) run: mesh task: {"t":"cc","i":4602,"o":"mv","r":2,"w":4,"n":4,"M":"4e3e12fcc363979bfd63ecfb56a19d17db3ec6983423d5e62fa39452100b3899","v":"866bccc4fd057119"}[0m
+[ 250.023] [0;32mI (1007392) run: mesh task: {"t":"cc","i":4603,"o":"mv","r":3,"w":4,"n":4,"M":"8aea926a6cf5975f272044415dcc163a40ecb5bcbacd90f931f70a1a75280d8c","v":"866bccc4fd057119","y":3000}[0m
+[ 251.034] [0;32mI (1008365) run: [0m
+[ 251.035] [0;32mI (1008366) run: unit B  t=1007.5 s  tick 990[0m
+[ 251.035] [0;32mI (1008366) run:   L    181728 steps/s     36346 sym/s  h=0.1116  H1=2.7511 dH=0.0062[0m
+[ 251.035] [0;32mI (1008371) run:   R    348316 steps/s     69664 sym/s  h=1.0866  H1=3.6447 dH=1.2163[0m
+[ 251.035] [0;32mI (1008379) run:   cut x[ -0.50   8.45] y[ -0.50   8.47] z[ 25.00  27.00]  g=0.05[0m
+[ 251.035] [0;32mI (1008387) run:   L n=35708240 blk=272   R n=75024629 blk=572[0m
+[ 251.035] [0;32mI (1008394) run:   link: sent=2231765 got=2186077 rej=12 gap=408 age=32502us max=128138us ivavg=458us ivp50<0.8ms ivslow=798/2186076[0m
+[ 251.035] [0;32mI (1008406) run:   coupled pair: g=2.00 resid=5.136e-06 peer=live[0m
+[ 251.035] [0;32mI (1008413) run:   heap int 199587  psram 4187680[0m
+[ 253.072] [0;32mI (1010409) run: mesh task: {"t":"cc","i":4700,"o":"mv","r":0,"w":4,"n":4,"M":"56a011bf203e16f49bedb86f36c66881e2ede4a2d575e70567e0d71e91db1863","v":"ad7b80a51c26f908"}[0m
+[ 253.072] [0;32mI (1010415) run: mesh task: {"t":"cc","i":4701,"o":"mv","r":1,"w":4,"n":4,"M":"bdb1bdf20e116e08c1b07b43bb8fa6e078332702ef53fa29652b1b031a98b3cb","v":"ad7b80a51c26f908"}[0m
+[ 253.072] [0;32mI (1010430) run: mesh task: {"t":"cc","i":4702,"o":"mv","r":2,"w":4,"n":4,"M":"24d16a34fbd5c51ce7733e174067e53f0d79695309400d5c62765ed9a3464f42","v":"ad7b80a51c26f908"}[0m
+[ 253.072] [0;32mI (1010446) run: mesh task: {"t":"cc","i":4703,"o":"mv","r":3,"w":4,"n":4,"M":"8be21676e9a81c3f0d4500ebc53023ada2b0aba4231e20805fc1a2af2c03eaaa","v":"ad7b80a51c26f908","y":3000}[0m
+[ 256.194] [0;32mI (1013463) run: mesh task: {"t":"cc","i":4800,"o":"mv","r":0,"w":4,"n":4,"M":"6929ab1d413c209a56cb2f518b7769324508c72ece7ca06d360f1bc8fd568ee6","v":"ebfedcc5ee4be9b6"}[0m
+[ 256.194] [0;32mI (1013469) run: mesh task: {"t":"cc","i":4801,"o":"mv","r":1,"w":4,"n":4,"M":"d62bd5af44117ed62ab1d5632521bd271f25d3462fc837231f89ca3ad77f8d39","v":"ebfedcc5ee4be9b6"}[0m
+[ 256.194] [0;32mI (1013484) run: mesh task: {"t":"cc","i":4802,"o":"mv","r":2,"w":4,"n":4,"M":"433c005046e6dd12fe887b84bebc112bf933df5e9105cdca090378bbb1a88b8c","v":"ebfedcc5ee4be9b6"}[0m
+[ 256.194] [0;32mI (1013500) run: mesh task: {"t":"cc","i":4803,"o":"mv","r":3,"w":4,"n":4,"M":"b03e2ae249bb3b5dd26e21a558666520d350eb76f2426480f26e273c8bd189df","v":"ebfedcc5ee4be9b6","y":3000}[0m
+[ 258.266] [0;32mI (1015651) enow: [ENOW] tx_ok=415 tx_fail=0 rx=460 drop_unknown=0 drop_frag=0 tx_toobig=0 rxq_full=0 trunc=0[0m
+[ 259.286] [0;32mI (1016517) run: mesh task: {"t":"cc","i":4900,"o":"mv","r":0,"w":4,"n":4,"M":"7aa9e38ceeeae9a3e8dc1903b429cdb29b1414d2a4e846dbceccdaffcfb5f929","v":"c10665e6397143c1"}[0m
+[ 259.286] [0;32mI (1016523) run: mesh task: {"t":"cc","i":4901,"o":"mv","r":1,"w":4,"n":4,"M":"dbc8c5f471876cd47a9a697ee65db1057b9df6b20940c84f060a82b11156e9d8","v":"c10665e6397143c1"}[0m
+[ 259.287] [0;32mI (1016538) run: mesh task: {"t":"cc","i":4902,"o":"mv","r":2,"w":4,"n":4,"M":"3cf6a85cf415eff60c58b9f918a094585c26d8a16d8949d23d392a6352e8da87","v":"c10665e6397143c1"}[0m
+[ 259.287] [0;32mI (1016554) run: mesh task: {"t":"cc","i":4903,"o":"mv","r":3,"w":4,"n":4,"M":"9e158ac476b273279e070a834ad477ab3cafba90d1d2cb467468d206947acb36","v":"c10665e6397143c1","y":3000}[0m
+[ 261.309] [0;32mI (1018476) run: [0m
+[ 261.310] [0;32mI (1018477) run: unit B  t=1017.6 s  tick 1000[0m
+[ 261.310] [0;32mI (1018477) run:   L    170619 steps/s     34124 sym/s  h=0.1117  H1=2.7515 dH=0.0062[0m
+[ 261.310] [0;32mI (1018482) run:   R    363286 steps/s     72657 sym/s  h=1.0865  H1=3.6447 dH=1.2167[0m
+[ 261.310] [0;32mI (1018490) run:   cut x[ -0.50   8.45] y[ -0.50   8.54] z[ 25.00  27.01]  g=0.05[0m
+[ 261.310] [0;32mI (1018498) run:   L n=36068595 blk=275   R n=75771361 blk=578[0m
+[ 261.310] [0;32mI (1018505) run:   link: sent=2254288 got=2208182 rej=12 gap=412 age=32498us max=128138us ivavg=458us ivp50<0.8ms ivslow=806/2208181[0m
+[ 261.310] [0;32mI (1018517) run:   coupled pair: g=2.00 resid=5.136e-06 peer=live[0m
+[ 261.310] [0;32mI (1018524) run:   heap int 199587  psram 4187680[0m
+[ 262.279] [0;32mI (1019571) run: mesh task: {"t":"cc","i":4000,"o":"mv","r":0,"w":4,"n":4,"M":"75ff1d52bbe9e2a2c7bb186cfcf403aaa3c764d463e95c22eee38c65dd2bb260","v":"87131f953a08e081"}[0m
+[ 262.280] [0;32mI (1019577) run: mesh task: {"t":"cc","i":4001,"o":"mv","r":1,"w":4,"n":4,"M":"0e8e3b9bbe845bd01888a4e0e2e97ea3309e7b8144ab5c39b78d99bad5a90bcc","v":"87131f953a08e081","f":1}[0m
+[ 262.280] [0;32mI (1019593) run: mesh task: {"t":"cc","i":4002,"o":"mv","r":2,"w":4,"n":4,"M":"848d58ed7a7c3e81e043bd4cdfec824dd465e055a894b85ba67f262eb2e3be2c","v":"87131f953a08e081"}[0m
+[ 268.372] [0;32mI (1025651) enow: [ENOW] tx_ok=423 tx_fail=0 rx=463 drop_unknown=0 drop_frag=0 tx_toobig=0 rxq_full=0 trunc=0[0m
+[ 271.298] [0;32mI (1028585) run: [0m
+[ 271.298] [0;32mI (1028586) run: unit B  t=1027.7 s  tick 1010[0m
+[ 271.298] [0;32mI (1028586) run:   L    184472 steps/s     36894 sym/s  h=0.1119  H1=2.7519 dH=0.0064[0m
+[ 271.298] [0;32mI (1028591) run:   R    390414 steps/s     78083 sym/s  h=1.0875  H1=3.6450 dH=1.2173[0m
+[ 271.299] [0;32mI (1028599) run:   cut x[ -0.50   8.55] y[ -0.50   8.51] z[ 25.00  26.99]  g=0.05[0m
+[ 271.299] [0;32mI (1028607) run:   L n=36432301 blk=277   R n=76533006 blk=583[0m
+[ 271.299] [0;32mI (1028614) run:   link: sent=2277019 got=2230158 rej=12 gap=415 age=32664us max=128138us ivavg=458us ivp50<0.8ms ivslow=814/2230157[0m
+[ 271.299] [0;32mI (1028626) run:   coupled pair: g=2.00 resid=1.418e-05 peer=live[0m
+[ 271.299] [0;32mI (1028633) run:   heap int 199587  psram 4187680[0m
+[ 272.590] [0;33mW (1029677) run: ===== phase 1  g=0.05  T=8  1744 control steps =====[0m
+[ 272.590] [0;33mW (1029677) run:   settled  x[ -0.50   8.50]  y[ -0.50   8.51]  z[ 25.00  27.01][0m
+[ 272.590] [0;33mW (1029681) run:   diam   0.1692  drift   0.0341  errf 0.1888  err 0.3889  CLAMPED[0m
+[ 272.590] [0;33mW (1029689) run:   h  closed 0.1128   open(R) 1.0870[0m
+[ 272.591] [0;33mW (1029699) run: --- phase 2: g=0.05 T=64 for 100 s ---[0m
+[ 272.591] [0;32mI (1029701) run: [0m
+[ 272.591] [0;32mI (1029704) run: unit B  t=1028.8 s  tick 1011[0m
+[ 272.591] [0;32mI (1029709) run:   L    157721 steps/s     31544 sym/s  h=0.1128  H1=2.7519 dH=0.0064[0m
+[ 272.591] [0;32mI (1029717) run:   R    354494 steps/s     70899 sym/s  h=1.0870  H1=3.6452 dH=1.2174[0m
+[ 272.591] [0;32mI (1029726) run:   cut x[ -5.00   5.00] y[ -5.00   5.00] z[ 20.00  30.00]  g=0.05[0m
+[ 272.591] [0;32mI (1029734) run:   L n=36466434 blk=278   R n=76612924 blk=584[0m
+[ 272.591] [0;32mI (1029741) run:   link: sent=2279153 got=2232229 rej=12 gap=417 age=43962us max=128138us ivavg=458us ivp50<0.8ms ivslow=818/2232228[0m
+[ 272.591] [0;32mI (1029753) run:   coupled pair: g=2.00 resid=1.418e-05 peer=live[0m
+[ 272.591] [0;32mI (1029760) run:   heap int 199587  psram 4187680[0m
+[ 272.900] [0;32mI (1030179) run: mesh task: {"t":"cc","i":4100,"o":"mv","r":0,"w":4,"n":4,"M":"05fd6cc6ac054ba72839dae8f6460b8e65104e69b822c4e0d47a28b531bfa02b","v":"01319d9790599eb2"}[0m
+[ 273.204] [0;32mI (1030382) run: mesh task: {"t":"cc","i":4101,"o":"mv","r":1,"w":4,"n":4,"M":"06d014147b8825310d993d3d60ca87a183f6167dc937e7fba434fda56cd49d46","v":"01319d9790599eb2","f":1}[0m
+[ 273.205] [0;32mI (1030587) run: mesh task: {"t":"cc","i":4102,"o":"mv","r":2,"w":4,"n":4,"M":"0ccd80da279c70d835d21834571f932fe90664e68168acea78bd26699e933d80","v":"01319d9790599eb2"}[0m
+[ 273.511] [0;32mI (1030793) run: [0m
+[ 273.511] [0;32mI (1030793) run: unit B  t=1029.9 s  tick 1012[0m
+[ 273.511] [0;32mI (1030793) run:   L    165218 steps/s     33044 sym/s  h=0.1128  H1=0.7819 dH=0.0023[0m
+[ 273.511] [0;32mI (1030798) run:   R    359828 steps/s     71966 sym/s  h=1.0877  H1=3.6504 dH=1.2242[0m
+[ 273.512] [0;32mI (1030807) run:   cut x[ -2.60   9.72] y[ -2.60   9.72] z[ 21.79  28.21]  g=0.05[0m
+[ 273.512] [0;32mI (1030815) run:   L n=36503639 blk=278   R n=76690774 blk=585[0m
+[ 273.512] [0;32mI (1030821) run:   link: sent=2281478 got=2234599 rej=12 gap=419 age=31751us max=128138us ivavg=458us ivp50<0.8ms ivslow=819/2234598[0m
+[ 273.512] [0;32mI (1030834) run:   coupled pair: g=2.00 resid=2.861e-06 peer=live[0m
+[ 273.512] [0;32mI (1030841) run:   heap int 199587  psram 4187680[0m
+[ 278.317] [0;32mI (1035652) enow: [ENOW] tx_ok=426 tx_fail=0 rx=466 drop_unknown=0 drop_frag=0 tx_toobig=0 rxq_full=0 trunc=0[0m
+[ 281.558] [0;32mI (1038895) run: [0m
+[ 281.558] [0;32mI (1038895) run: unit B  t=1038.0 s  tick 1020[0m
+[ 281.558] [0;32mI (1038895) run:   L    182727 steps/s     36545 sym/s  h=0.0900  H1=1.3286 dH=0.0004[0m
+[ 281.558] [0;32mI (1038900) run:   R    389776 steps/s     77956 sym/s  h=1.0875  H1=3.6513 dH=1.2215[0m
+[ 281.558] [0;32mI (1038908) run:   cut x[ -0.50  11.97] y[ -0.50  11.96] z[ 25.00  29.54]  g=0.05[0m
+[ 281.558] [0;32mI (1038917) run:   L n=36792319 blk=280   R n=77302065 blk=589[0m
+[ 281.558] [0;32mI (1038923) run:   link: sent=2299520 got=2252112 rej=12 gap=422 age=31837us max=128138us ivavg=458us ivp50<0.8ms ivslow=826/2252111[0m
+[ 281.558] [0;32mI (1038936) run:   coupled pair: g=2.00 resid=2.861e-06 peer=live[0m
+[ 281.558] [0;32mI (1038942) run:   heap int 199587  psram 4187680[0m
+[ 285.726] [0;32mI (1042851) run: mesh task: {"t":"cc","i":4200,"o":"mv","r":0,"w":4,"n":4,"M":"c2c0239e9585f7680e9a5511e0c65966fcb04ca81720b9c4a9f1d6c9bc4da83c","v":"57a7f5a6a11be7f1"}[0m
+[ 285.726] [0;32mI (1043056) run: mesh task: {"t":"cc","i":4201,"o":"mv","r":1,"w":4,"n":4,"M":"df2da396cddbace92b5e4fe2e25f0063a99934c61942e66cbe71a62dd9f93c19","v":"57a7f5a6a11be7f1","f":1}[0m
+[ 286.033] [0;32mI (1043255) run: mesh task: {"t":"cc","i":4202,"o":"mv","r":2,"w":4,"n":4,"M":"a1fcc734636fa46039f8a4f3c33459c9a658816e3062a03f68717d059655e455","v":"57a7f5a6a11be7f1"}[0m
+[ 288.265] [0;32mI (1045653) enow: [ENOW] tx_ok=429 tx_fail=0 rx=469 drop_unknown=0 drop_frag=0 tx_toobig=0 rxq_full=0 trunc=0[0m
+[ 291.771] [0;32mI (1049003) run: [0m
+[ 291.771] [0;32mI (1049003) run: unit B  t=1048.1 s  tick 1030[0m
+[ 291.771] [0;32mI (1049003) run:   L    183086 steps/s     36618 sym/s  h=0.0688  H1=1.7350 dH=0.0004[0m
+[ 291.771] [0;32mI (1049008) run:   R    367771 steps/s     73554 sym/s  h=1.0881  H1=3.6482 dH=1.2201[0m
+[ 291.771] [0;32mI (1049016) run:   cut x[ -0.50   8.38] y[ -0.50   8.37] z[ 25.00  26.80]  g=0.05[0m
+[ 291.771] [0;32mI (1049025) run:   L n=37152806 blk=283   R n=78059049 blk=595[0m
+[ 291.772] [0;32mI (1049031) run:   link: sent=2322051 got=2274196 rej=12 gap=426 age=31888us max=128138us ivavg=458us ivp50<0.8ms ivslow=833/2274195[0m
+[ 291.772] [0;32mI (1049044) run:   coupled pair: g=2.00 resid=2.861e-06 peer=live[0m
+[ 291.772] [0;32mI (1049050) run:   heap int 199587  psram 4187680[0m
+[ 298.212] [0;32mI (1055507) run: mesh task: {"t":"cc","i":4300,"o":"mv","r":0,"w":4,"n":4,"M":"cb6ccc026e2f93787c58364e8eb0ff09d046297c332b8e6ca149acb5243f7b22","v":"092a7960b0aa64af"}[0m
+[ 298.212] [0;32mI (1055654) enow: [ENOW] tx_ok=430 tx_fail=0 rx=470 drop_unknown=0 drop_frag=0 tx_toobig=0 rxq_full=0 trunc=0[0m
+[ 298.526] [0;32mI (1055710) run: mesh task: {"t":"cc","i":4301,"o":"mv","r":1,"w":4,"n":4,"M":"77c9d60144781bd7ded7e0e7b3167d87657b8c67f0353b05e72f0a3f59a0d680","v":"092a7960b0aa64af","f":1}[0m
+[ 298.526] [0;32mI (1055912) run: mesh task: {"t":"cc","i":4302,"o":"mv","r":2,"w":4,"n":4,"M":"4344a212b2a7af4f5b3e174441d57c9f35d0b5e3236fc9718887b6f47ddf51b1","v":"092a7960b0aa64af"}[0m
+[ 301.722] [0;32mI (1059111) run: [0m
+[ 301.722] [0;32mI (1059111) run: unit B  t=1058.2 s  tick 1040[0m
+[ 301.722] [0;32mI (1059112) run:   L    170917 steps/s     34183 sym/s  h=0.0794  H1=1.9773 dH=0.0006[0m
+[ 301.722] [0;32mI (1059116) run:   R    363779 steps/s     72756 sym/s  h=1.0874  H1=3.6465 dH=1.2189[0m
+[ 301.722] [0;32mI (1059125) run:   cut x[ -0.50   8.58] y[ -0.50   8.58] z[ 25.00  27.07]  g=0.05[0m
+[ 301.722] [0;32mI (1059133) run:   L n=37514122 blk=286   R n=78816635 blk=601[0m
+[ 301.722] [0;32mI (1059140) run:   link: sent=2344633 got=2296146 rej=12 gap=430 age=31864us max=128138us ivavg=458us ivp50<0.8ms ivslow=841/2296145[0m
+[ 301.722] [0;32mI (1059152) run:   coupled pair: g=2.00 resid=2.861e-06 peer=live[0m
+[ 301.723] [0;32mI (1059159) run:   heap int 199587  psram 4187680[0m
+[ 308.477] [0;32mI (1065655) enow: [ENOW] tx_ok=432 tx_fail=0 rx=472 drop_unknown=0 drop_frag=0 tx_toobig=0 rxq_full=0 trunc=0[0m
+[ 311.019] [0;32mI (1068200) run: mesh task: {"t":"cc","i":4400,"o":"mv","r":0,"w":4,"n":4,"M":"5668d2fcbf9e08f1e85fe4363346f3d55161b3a574e71219071fc6cd7ff09a2b","v":"f237b56be20d4193"}[0m
+[ 311.019] [0;32mI (1068401) run: mesh task: {"t":"cc","i":4401,"o":"mv","r":1,"w":4,"n":4,"M":"518bbbe7d67f5c991fa0df2dfb7e553942f92996bca42446f73cc733d3920936","v":"f237b56be20d4193","f":1}[0m
+[ 311.330] [0;32mI (1068606) run: mesh task: {"t":"cc","i":4402,"o":"mv","r":2,"w":4,"n":4,"M":"a7f38ef2962c658a080ec3722ed3491d945add3b319a365ffe5b8e0f5391a361","v":"f237b56be20d4193"}[0m
+[ 311.993] [0;32mI (1069219) run: [0m
+[ 311.993] [0;32mI (1069219) run: unit B  t=1068.3 s  tick 1050[0m
+[ 311.993] [0;32mI (1069220) run:   L    181212 steps/s     36242 sym/s  h=0.0904  H1=2.3573 dH=0.0010[0m
+[ 311.994] [0;32mI (1069224) run:   R    361088 steps/s     72217 sym/s  h=1.0867  H1=3.6462 dH=1.2184[0m
+[ 311.994] [0;32mI (1069233) run:   cut x[ -0.50   8.52] y[ -0.50   8.49] z[ 25.00  27.00]  g=0.05[0m
+[ 311.994] [0;32mI (1069241) run:   L n=37876692 blk=288   R n=79572697 blk=607[0m
+[ 311.994] [0;32mI (1069248) run:   link: sent=2367294 got=2318157 rej=12 gap=433 age=32357us max=128138us ivavg=458us ivp50<0.8ms ivslow=848/2318156[0m
+[ 311.994] [0;32mI (1069260) run:   coupled pair: g=2.00 resid=2.861e-06 peer=live[0m
+[ 311.994] [0;32mI (1069267) run:   heap int 199587  psram 4187680[0m
+[ 318.430] [0;32mI (1075656) enow: [ENOW] tx_ok=435 tx_fail=0 rx=475 drop_unknown=0 drop_frag=0 tx_toobig=0 rxq_full=0 trunc=0[0m
+[ 321.938] [0;32mI (1079327) run: [0m
+[ 321.939] [0;32mI (1079327) run: unit B  t=1078.4 s  tick 1060[0m
+[ 321.939] [0;32mI (1079328) run:   L    184531 steps/s     36906 sym/s  h=0.1014  H1=2.4984 dH=0.0017[0m
+[ 321.939] [0;32mI (1079333) run:   R    390538 steps/s     78107 sym/s  h=1.0870  H1=3.6449 dH=1.2176[0m
+[ 321.939] [0;32mI (1079341) run:   cut x[ -0.50   8.47] y[ -0.50   8.48] z[ 25.00  27.00]  g=0.05[0m
+[ 321.939] [0;32mI (1079349) run:   L n=38238081 blk=291   R n=80336620 blk=612[0m
+[ 321.939] [0;32mI (1079356) run:   link: sent=2389881 got=2340079 rej=12 gap=437 age=32466us max=128138us ivavg=458us ivp50<0.8ms ivslow=856/2340078[0m
+[ 321.939] [0;32mI (1079368) run:   coupled pair: g=2.00 resid=2.861e-06 peer=live[0m
+[ 321.939] [0;32mI (1079375) run:   heap int 199587  psram 4187680[0m
+[ 323.535] [0;32mI (1080862) run: mesh task: {"t":"cc","i":4500,"o":"mv","r":0,"w":4,"n":4,"M":"4cc4c5dc174a55c80e550f632b987a2db20ff57dc7967888fec0c97125ebbbee","v":"6649d35eb341c491"}[0m
+[ 323.885] [0;32mI (1081065) run: mesh task: {"t":"cc","i":4501,"o":"mv","r":1,"w":4,"n":4,"M":"d5bd24e94a6f1b2f617792c0f2372a0a5e8c35f4030a4a52035f9397bd758a89","v":"6649d35eb341c491","f":1}[0m
+[ 323.885] [0;32mI (1081269) run: mesh task: {"t":"cc","i":4502,"o":"mv","r":2,"w":4,"n":4,"M":"2290eac561b970f76fcca2231ddea43710aa2b80caa0c2da022e5d17e3604686","v":"6649d35eb341c491"}[0m
+[ 328.378] [0;32mI (1085657) enow: [ENOW] tx_ok=438 tx_fail=0 rx=478 drop_unknown=0 drop_frag=0 tx_toobig=0 rxq_full=0 trunc=0[0m
+[ 332.252] [0;32mI (1089436) run: [0m
+[ 332.253] [0;32mI (1089437) run: unit B  t=1088.5 s  tick 1070[0m
+[ 332.253] [0;32mI (1089437) run:   L    184038 steps/s     36809 sym/s  h=0.1071  H1=2.5701 dH=0.0021[0m
+[ 332.253] [0;32mI (1089442) run:   R    391391 steps/s     78278 sym/s  h=1.0866  H1=3.6446 dH=1.2174[0m
+[ 332.253] [0;32mI (1089450) run:   cut x[ -0.50   8.50] y[ -0.50   8.48] z[ 25.00  27.00]  g=0.05[0m
+[ 332.253] [0;32mI (1089458) run:   L n=38599198 blk=294   R n=81094444 blk=618[0m
+[ 332.253] [0;32mI (1089465) run:   link: sent=2412450 got=2362276 rej=12 gap=441 age=32410us max=128138us ivavg=458us ivp50<0.8ms ivslow=863/2362275[0m
+[ 332.253] [0;32mI (1089477) run:   coupled pair: g=2.00 resid=2.861e-06 peer=live[0m
+[ 332.253] [0;32mI (1089484) run:   heap int 199587  psram 4187680[0m
+[ 336.119] [0;32mI (1093556) run: mesh task: {"t":"cc","i":4600,"o":"mv","r":0,"w":4,"n":4,"M":"982b9494c6bc984f8059e747412031ccaa52f92ca007a4bc28a73318e096b9c0","v":"866bccc4fd057119"}[0m
+[ 336.434] [0;32mI (1093761) run: mesh task: {"t":"cc","i":4601,"o":"mv","r":1,"w":4,"n":4,"M":"3cac7f6ea983ffb529ae5737072b7914659fef1586aabb04025475b9651dd4e4","v":"866bccc4fd057119","f":1}[0m
+[ 336.746] [0;32mI (1093966) run: mesh task: {"t":"cc","i":4602,"o":"mv","r":2,"w":4,"n":4,"M":"d4d71411704e9813aa073e8d484baae01000e85026c05fcf2afba8d145c28eb3","v":"866bccc4fd057119"}[0m
+[ 338.377] [0;32mI (1095658) enow: [ENOW] tx_ok=441 tx_fail=0 rx=481 drop_unknown=0 drop_frag=0 tx_toobig=0 rxq_full=0 trunc=0[0m
+[ 342.207] [0;32mI (1099545) run: [0m
+[ 342.208] [0;32mI (1099546) run: unit B  t=1098.7 s  tick 1080[0m
+[ 342.208] [0;32mI (1099546) run:   L    170877 steps/s     34175 sym/s  h=0.1090  H1=2.6171 dH=0.0023[0m
+[ 342.208] [0;32mI (1099551) run:   R    364357 steps/s     72871 sym/s  h=1.0866  H1=3.6446 dH=1.2173[0m
+[ 342.208] [0;32mI (1099559) run:   cut x[ -0.50   8.50] y[ -0.50   8.49] z[ 25.00  26.99]  g=0.05[0m
+[ 342.208] [0;32mI (1099567) run:   L n=38960173 blk=297   R n=81852242 blk=624[0m
+[ 342.208] [0;32mI (1099574) run:   link: sent=2435011 got=2384307 rej=12 gap=445 age=32509us max=128138us ivavg=458us ivp50<0.8ms ivslow=871/2384306[0m
+[ 342.208] [0;32mI (1099586) run:   coupled pair: g=2.00 resid=2.861e-06 peer=live[0m
+[ 342.208] [0;32mI (1099593) run:   heap int 199587  psram 4187680[0m
+[ 348.326] [0;32mI (1105658) enow: [ENOW] tx_ok=441 tx_fail=0 rx=481 drop_unknown=0 drop_frag=0 tx_toobig=0 rxq_full=0 trunc=0[0m
+[ 348.981] [0;32mI (1106212) run: mesh task: {"t":"cc","i":4700,"o":"mv","r":0,"w":4,"n":4,"M":"ef80657d326bbfd1762af59bb1ee2a224db6a251bb97d3e16a959348092d7cec","v":"ad7b80a51c26f908"}[0m
+[ 348.981] [0;32mI (1106417) run: mesh task: {"t":"cc","i":4701,"o":"mv","r":1,"w":4,"n":4,"M":"6711ac33edc4571425c3c2c584c93e5f9537425119de1324fd3c43d688ae9b68","v":"ad7b80a51c26f908","f":1}[0m
+[ 349.293] [0;32mI (1106624) run: mesh task: {"t":"cc","i":4702,"o":"mv","r":2,"w":4,"n":4,"M":"56a011bf203e16f49bedb86f36c66881e2ede4a2d575e70567e0d71e91db1863","v":"ad7b80a51c26f908"}[0m
+[ 352.534] [0;32mI (1109654) run: [0m
+[ 352.535] [0;32mI (1109655) run: unit B  t=1108.8 s  tick 1090[0m
+[ 352.535] [0;32mI (1109655) run:   L    173001 steps/s     34599 sym/s  h=0.1069  H1=2.6469 dH=0.0025[0m
+[ 352.535] [0;32mI (1109660) run:   R    364178 steps/s     72836 sym/s  h=1.0881  H1=3.6449 dH=1.2174[0m
+[ 352.535] [0;32mI (1109668) run:   cut x[ -0.50   8.53] y[ -0.50   8.50] z[ 25.00  27.01]  g=0.05[0m
+[ 352.535] [0;32mI (1109676) run:   L n=39321600 blk=300   R n=82610078 blk=630[0m
+[ 352.535] [0;32mI (1109683) run:   link: sent=2457600 got=2406262 rej=12 gap=448 age=86216us max=128138us ivavg=458us ivp50<0.8ms ivslow=878/2406261[0m
+[ 352.535] [0;32mI (1109695) run:   coupled pair: g=2.00 resid=2.861e-06 peer=live[0m
+[ 352.535] [0;32mI (1109702) run:   heap int 199587  psram 4187680[0m
+[ 358.323] [0;32mI (1115659) enow: [ENOW] tx_ok=444 tx_fail=0 rx=484 drop_unknown=0 drop_frag=0 tx_toobig=0 rxq_full=0 trunc=0[0m
+[ 361.524] [0;32mI (1118853) run: mesh task: {"t":"cc","i":4800,"o":"mv","r":0,"w":4,"n":4,"M":"fc18808b3e67c24f82e58930f1cd153d6aebbb166d3f09c64c956d47233c9093","v":"ebfedcc5ee4be9b6"}[0m
+[ 361.876] [0;32mI (1119055) run: mesh task: {"t":"cc","i":4801,"o":"mv","r":1,"w":4,"n":4,"M":"6d022a9202d55e3cd3d7a612999b53f5da0e0c18613d96a7e96bae72da1afe44","v":"ebfedcc5ee4be9b6","f":1}[0m
+[ 361.876] [0;32mI (1119260) run: mesh task: {"t":"cc","i":4802,"o":"mv","r":2,"w":4,"n":4,"M":"6929ab1d413c209a56cb2f518b7769324508c72ece7ca06d360f1bc8fd568ee6","v":"ebfedcc5ee4be9b6"}[0m
+[ 362.536] [0;32mI (1119763) run: [0m
+[ 362.537] [0;32mI (1119764) run: unit B  t=1118.9 s  tick 1100[0m
+[ 362.537] [0;32mI (1119764) run:   L    181136 steps/s     36227 sym/s  h=0.1082  H1=2.6679 dH=0.0026[0m
+[ 362.537] [0;32mI (1119769) run:   R    358523 steps/s     71706 sym/s  h=1.0879  H1=3.6448 dH=1.2173[0m
+[ 362.537] [0;32mI (1119777) run:   cut x[ -0.50   8.51] y[ -0.50   8.49] z[ 25.00  26.99]  g=0.05[0m
+[ 362.537] [0;32mI (1119785) run:   L n=39684834 blk=302   R n=83368337 blk=636[0m
+[ 362.537] [0;32mI (1119792) run:   link: sent=2480303 got=2428419 rej=12 gap=451 age=38709us max=128138us ivavg=458us ivp50<0.8ms ivslow=884/2428418[0m
+[ 362.537] [0;32mI (1119804) run:   coupled pair: g=2.00 resid=2.861e-06 peer=live[0m
+[ 362.537] [0;32mI (1119811) run:   heap int 199587  psram 4187680[0m
+[ 368.273] [0;32mI (1125660) enow: [ENOW] tx_ok=447 tx_fail=0 rx=487 drop_unknown=0 drop_frag=0 tx_toobig=0 rxq_full=0 trunc=0[0m
+[ 372.799] [0;33mW (1129882) run: ===== phase 2  g=0.05  T=64  1748 control steps =====[0m
+[ 372.799] [0;33mW (1129882) run:   settled  x[ -0.50   8.50]  y[ -0.50   8.49]  z[ 25.00  27.01][0m
+[ 372.799] [0;33mW (1129886) run:   diam   0.0846  drift   0.0082  errf 0.1723  err 0.3888  CLAMPED[0m
+[ 372.799] [0;33mW (1129895) run:   h  closed 0.1082   open(R) 1.0875[0m
+[ 372.799] [0;33mW (1129904) run: --- phase 3: g=0.05 T=512 for 100 s ---[0m
+[ 372.800] [0;32mI (1129906) run: [0m
+[ 372.800] [0;32mI (1129909) run: unit B  t=1129.0 s  tick 1110[0m
+[ 372.800] [0;32mI (1129914) run:   L    184397 steps/s     36879 sym/s  h=0.1082  H1=2.6833 dH=0.0029[0m
+[ 372.800] [0;32mI (1129922) run:   R    390793 steps/s     78159 sym/s  h=1.0875  H1=3.6451 dH=1.2175[0m
+[ 372.800] [0;32mI (1129931) run:   cut x[ -5.00   5.00] y[ -5.00   5.00] z[ 20.00  30.00]  g=0.05[0m
+[ 372.800] [0;32mI (1129939) run:   L n=40046733 blk=305   R n=84135708 blk=641[0m
+[ 372.800] [0;32mI (1129946) run:   link: sent=2502921 got=2450311 rej=12 gap=454 age=44104us max=128138us ivavg=458us ivp50<0.8ms ivslow=893/2450309[0m
+[ 372.800] [0;32mI (1129958) run:   coupled pair: g=2.00 resid=1.352e-05 peer=live[0m
+[ 372.800] [0;32mI (1129965) run:   heap int 199587  psram 4187680[0m
+[ 373.768] [0;32mI (1130997) run: [0m
+[ 373.768] [0;32mI (1130998) run: unit B  t=1130.1 s  tick 1111[0m
+[ 373.768] [0;32mI (1130998) run:   L    166847 steps/s     33369 sym/s  h=0.1082  H1=0.7946 dH=0.0019[0m
+[ 373.768] [0;32mI (1131003) run:   R    367407 steps/s     73481 sym/s  h=1.0872  H1=3.6506 dH=1.2245[0m
+[ 373.768] [0;32mI (1131011) run:   cut x[ -2.60   9.79] y[ -2.60   9.78] z[ 21.79  28.22]  g=0.05[0m
+[ 373.768] [0;32mI (1131020) run:   L n=40084305 blk=305   R n=84215257 blk=642[0m
+[ 373.768] [0;32mI (1131026) run:   link: sent=2505270 got=2452522 rej=12 gap=456 age=31989us max=128138us ivavg=458us ivp50<0.8ms ivslow=895/2452521[0m
+[ 373.768] [0;32mI (1131039) run:   coupled pair: g=2.00 resid=6.106e-06 peer=live[0m
+[ 373.768] [0;32mI (1131045) run:   heap int 199587  psram 4187680[0m
+[ 374.075] [0;32mI (1131512) run: mesh task: {"t":"cc","i":4900,"o":"mv","r":0,"w":4,"n":4,"M":"198a01336c5c6681572dc87981f5ea5fba8b32e3409fc558979d335c8e230889","v":"c10665e6397143c1"}[0m
+[ 374.388] [0;32mI (1131717) run: mesh task: {"t":"cc","i":4901,"o":"mv","r":1,"w":4,"n":4,"M":"611fe259828e832291af507b3234e344e07ae1e064498174372fa7a34192f0a0","v":"c10665e6397143c1","f":1}[0m
+[ 374.690] [0;32mI (1131921) run: mesh task: {"t":"cc","i":4902,"o":"mv","r":2,"w":4,"n":4,"M":"7aa9e38ceeeae9a3e8dc1903b429cdb29b1414d2a4e846dbceccdaffcfb5f929","v":"c10665e6397143c1"}[0m
+[ 378.219] [0;32mI (1135661) enow: [ENOW] tx_ok=450 tx_fail=0 rx=490 drop_unknown=0 drop_frag=0 tx_toobig=0 rxq_full=0 trunc=0[0m
+[ 383.032] [0;32mI (1140096) run: [0m
+[ 383.032] [0;32mI (1140097) run: unit B  t=1139.2 s  tick 1120[0m
+[ 383.032] [0;32mI (1140097) run:   L    174436 steps/s     34888 sym/s  h=0.0761  H1=0.8502 dH=0.0003[0m
+[ 383.033] [0;32mI (1140102) run:   R    388298 steps/s     77660 sym/s  h=1.0887  H1=3.6510 dH=1.2217[0m
+[ 383.033] [0;32mI (1140110) run:   cut x[ -0.50  25.00] y[ -0.50  25.00] z[ 24.50  25.50]  g=0.05[0m
+[ 383.033] [0;32mI (1140119) run:   L n=40405133 blk=308   R n=84895284 blk=647[0m
+[ 383.033] [0;32mI (1140125) run:   link: sent=2525321 got=2472302 rej=12 gap=460 age=31708us max=128138us ivavg=458us ivp50<0.8ms ivslow=902/2472301[0m
+[ 383.033] [0;32mI (1140138) run:   coupled pair: g=2.00 resid=6.106e-06 peer=live[0m
+[ 383.033] [0;32mI (1140144) run:   heap int 199587  psram 4187680[0m
+[ 386.882] [0;32mI (1144212) run: mesh task: {"t":"cc","i":4000,"o":"mv","r":0,"w":4,"n":4,"M":"75ff1d52bbe9e2a2c7bb186cfcf403aaa3c764d463e95c22eee38c65dd2bb260","v":"87131f953a08e081"}[0m
+[ 387.188] [0;32mI (1144418) run: mesh task: {"t":"cc","i":4001,"o":"mv","r":1,"w":4,"n":4,"M":"0e8e3b9bbe845bd01888a4e0e2e97ea3309e7b8144ab5c39b78d99bad5a90bcc","v":"87131f953a08e081","f":1}[0m
+[ 387.189] [0;32mI (1144625) run: mesh task: {"t":"cc","i":4002,"o":"mv","r":2,"w":4,"n":4,"M":"848d58ed7a7c3e81e043bd4cdfec824dd465e055a894b85ba67f262eb2e3be2c","v":"87131f953a08e081"}[0m
+[ 388.487] [0;32mI (1145662) enow: [ENOW] tx_ok=453 tx_fail=0 rx=493 drop_unknown=0 drop_frag=0 tx_toobig=0 rxq_full=0 trunc=0[0m
+[ 392.972] [0;32mI (1150199) run: [0m
+[ 392.972] [0;32mI (1150200) run: unit B  t=1149.3 s  tick 1130[0m
+[ 392.972] [0;32mI (1150200) run:   L    170729 steps/s     34145 sym/s  h=0.0524  H1=0.5200 dH=0.0001[0m
+[ 392.972] [0;32mI (1150205) run:   R    362894 steps/s     72579 sym/s  h=1.0890  H1=3.6476 dH=1.2199[0m
+[ 392.972] [0;32mI (1150213) run:   cut x[ -0.50  25.00] y[ -0.50  25.00] z[ 24.50  25.50]  g=0.05[0m
+[ 392.972] [0;32mI (1150221) run:   L n=40763392 blk=311   R n=85650439 blk=653[0m
+[ 392.972] [0;32mI (1150228) run:   link: sent=2547712 got=2494266 rej=12 gap=463 age=86071us max=128138us ivavg=458us ivp50<0.8ms ivslow=909/2494265[0m
+[ 392.972] [0;32mI (1150241) run:   coupled pair: g=2.00 resid=6.106e-06 peer=live[0m
+[ 392.972] [0;32mI (1150247) run:   heap int 199587  psram 4187680[0m
+[ 398.439] [0;32mI (1155662) enow: [ENOW] tx_ok=453 tx_fail=0 rx=493 drop_unknown=0 drop_frag=0 tx_toobig=0 rxq_full=0 trunc=0[0m
+[ 399.727] [0;32mI (1156852) run: mesh task: {"t":"cc","i":4100,"o":"mv","r":0,"w":4,"n":4,"M":"05fd6cc6ac054ba72839dae8f6460b8e65104e69b822c4e0d47a28b531bfa02b","v":"01319d9790599eb2"}[0m
+[ 399.728] [0;32mI (1157055) run: mesh task: {"t":"cc","i":4101,"o":"mv","r":1,"w":4,"n":4,"M":"06d014147b8825310d993d3d60ca87a183f6167dc937e7fba434fda56cd49d46","v":"01319d9790599eb2","f":1}[0m
+[ 400.039] [0;32mI (1157259) run: mesh task: {"t":"cc","i":4102,"o":"mv","r":2,"w":4,"n":4,"M":"0ccd80da279c70d835d21834571f932fe90664e68168acea78bd26699e933d80","v":"01319d9790599eb2"}[0m
+[ 402.913] [0;32mI (1160301) run: [0m
+[ 402.914] [0;32mI (1160302) run: unit B  t=1159.4 s  tick 1140[0m
+[ 402.914] [0;32mI (1160302) run:   L    180394 steps/s     36079 sym/s  h=0.0448  H1=0.3820 dH=0.0001[0m
+[ 402.914] [0;32mI (1160307) run:   R    365654 steps/s     73131 sym/s  h=1.0862  H1=3.6464 dH=1.2189[0m
+[ 402.914] [0;32mI (1160315) run:   cut x[ -0.50  25.00] y[ -0.50  25.00] z[ 24.50  25.50]  g=0.05[0m
+[ 402.914] [0;32mI (1160324) run:   L n=41123487 blk=313   R n=86406355 blk=659[0m
+[ 402.914] [0;32mI (1160330) run:   link: sent=2570218 got=2516494 rej=12 gap=466 age=31581us max=128138us ivavg=458us ivp50<0.8ms ivslow=915/2516493[0m
+[ 402.914] [0;32mI (1160343) run:   coupled pair: g=2.00 resid=6.106e-06 peer=live[0m
+[ 402.914] [0;32mI (1160349) run:   heap int 199587  psram 4187680[0m
+[ 408.382] [0;32mI (1165663) enow: [ENOW] tx_ok=456 tx_fail=0 rx=496 drop_unknown=0 drop_frag=0 tx_toobig=0 rxq_full=0 trunc=0[0m
+[ 412.250] [0;32mI (1169525) run: mesh task: {"t":"cc","i":4200,"o":"mv","r":0,"w":4,"n":4,"M":"c2c0239e9585f7680e9a5511e0c65966fcb04ca81720b9c4a9f1d6c9bc4da83c","v":"57a7f5a6a11be7f1"}[0m
+[ 412.605] [0;32mI (1169730) run: mesh task: {"t":"cc","i":4201,"o":"mv","r":1,"w":4,"n":4,"M":"df2da396cddbace92b5e4fe2e25f0063a99934c61942e66cbe71a62dd9f93c19","v":"57a7f5a6a11be7f1","f":1}[0m
+[ 412.605] [0;32mI (1169935) run: mesh task: {"t":"cc","i":4202,"o":"mv","r":2,"w":4,"n":4,"M":"a1fcc734636fa46039f8a4f3c33459c9a658816e3062a03f68717d059655e455","v":"57a7f5a6a11be7f1"}[0m
+[ 413.236] [0;32mI (1170405) run: [0m
+[ 413.236] [0;32mI (1170405) run: unit B  t=1169.5 s  tick 1150[0m
+[ 413.236] [0;32mI (1170405) run:   L    182450 steps/s     36490 sym/s  h=0.0401  H1=0.7709 dH=0.0001[0m
+[ 413.236] [0;32mI (1170410) run:   R    382184 steps/s     76437 sym/s  h=1.0862  H1=3.6458 dH=1.2182[0m
+[ 413.236] [0;32mI (1170419) run:   cut x[ -0.50  23.12] y[ -0.50  23.10] z[ 25.00  35.07]  g=0.05[0m
+[ 413.236] [0;32mI (1170427) run:   L n=41480447 blk=316   R n=87162880 blk=665[0m
+[ 413.236] [0;32mI (1170434) run:   link: sent=2592528 got=2538120 rej=12 gap=470 age=32036us max=128138us ivavg=458us ivp50<0.8ms ivslow=924/2538119[0m
+[ 413.237] [0;32mI (1170446) run:   coupled pair: g=2.00 resid=7.922e-06 peer=live[0m
+[ 413.237] [0;32mI (1170453) run:   heap int 199587  psram 4187680[0m
+[ 418.386] [0;32mI (1175664) enow: [ENOW] tx_ok=459 tx_fail=0 rx=499 drop_unknown=0 drop_frag=0 tx_toobig=0 rxq_full=0 trunc=0[0m
+[ 423.228] [0;32mI (1180511) run: [0m
+[ 423.228] [0;32mI (1180511) run: unit B  t=1179.6 s  tick 1160[0m
+[ 423.228] [0;32mI (1180511) run:   L    171640 steps/s     34328 sym/s  h=0.0372  H1=1.0220 dH=0.0001[0m
+[ 423.229] [0;32mI (1180516) run:   R    387059 steps/s     77412 sym/s  h=1.0875  H1=3.6450 dH=1.2177[0m
+[ 423.229] [0;32mI (1180524) run:   cut x[ -0.50  15.32] y[ -0.50  15.29] z[ 25.00  42.46]  g=0.05[0m
+[ 423.229] [0;32mI (1180533) run:   L n=41838671 blk=319   R n=87920146 blk=670[0m
+[ 423.229] [0;32mI (1180539) run:   link: sent=2614917 got=2560236 rej=12 gap=474 age=31871us max=128138us ivavg=458us ivp50<0.8ms ivslow=932/2560235[0m
+[ 423.229] [0;32mI (1180552) run:   coupled pair: g=2.00 resid=7.922e-06 peer=live[0m
+[ 423.229] [0;32mI (1180558) run:   heap int 199587  psram 4187680[0m
+[ 424.866] [0;32mI (1182195) run: mesh task: {"t":"cc","i":4300,"o":"mv","r":0,"w":4,"n":4,"M":"cb6ccc026e2f93787c58364e8eb0ff09d046297c332b8e6ca149acb5243f7b22","v":"092a7960b0aa64af"}[0m
+[ 425.169] [0;32mI (1182398) run: mesh task: {"t":"cc","i":4301,"o":"mv","r":1,"w":4,"n":4,"M":"77c9d60144781bd7ded7e0e7b3167d87657b8c67f0353b05e72f0a3f59a0d680","v":"092a7960b0aa64af","f":1}[0m
+[ 425.169] [0;32mI (1182605) run: mesh task: {"t":"cc","i":4302,"o":"mv","r":2,"w":4,"n":4,"M":"4344a212b2a7af4f5b3e174441d57c9f35d0b5e3236fc9718887b6f47ddf51b1","v":"092a7960b0aa64af"}[0m
+[ 428.387] [0;32mI (1185665) enow: [ENOW] tx_ok=462 tx_fail=0 rx=502 drop_unknown=0 drop_frag=0 tx_toobig=0 rxq_full=0 trunc=0[0m
+[ 433.500] [0;32mI (1190617) run: [0m
+[ 433.500] [0;32mI (1190617) run: unit B  t=1189.7 s  tick 1170[0m
+[ 433.500] [0;32mI (1190617) run:   L    182777 steps/s     36555 sym/s  h=0.0410  H1=1.3156 dH=0.0001[0m
+[ 433.500] [0;32mI (1190622) run:   R    367209 steps/s     73442 sym/s  h=1.0852  H1=3.6445 dH=1.2173[0m
+[ 433.500] [0;32mI (1190630) run:   cut x[ -0.50   4.85] y[ -0.50   4.87] z[ 25.00  42.66]  g=0.05[0m
+[ 433.500] [0;32mI (1190639) run:   L n=42200201 blk=321   R n=88677195 blk=676[0m
+[ 433.500] [0;32mI (1190645) run:   link: sent=2637513 got=2582440 rej=12 gap=477 age=31724us max=128138us ivavg=458us ivp50<0.8ms ivslow=939/2582439[0m
+[ 433.500] [0;32mI (1190658) run:   coupled pair: g=2.00 resid=7.922e-06 peer=live[0m
+[ 433.500] [0;32mI (1190665) run:   heap int 199587  psram 4187680[0m
+[ 437.709] [0;32mI (1194884) run: mesh task: {"t":"cc","i":4400,"o":"mv","r":0,"w":4,"n":4,"M":"5668d2fcbf9e08f1e85fe4363346f3d55161b3a574e71219071fc6cd7ff09a2b","v":"f237b56be20d4193"}[0m
+[ 437.709] [0;32mI (1195090) run: mesh task: {"t":"cc","i":4401,"o":"mv","r":1,"w":4,"n":4,"M":"518bbbe7d67f5c991fa0df2dfb7e553942f92996bca42446f73cc733d3920936","v":"f237b56be20d4193","f":1}[0m
+[ 438.020] [0;32mI (1195294) run: mesh task: {"t":"cc","i":4402,"o":"mv","r":2,"w":4,"n":4,"M":"a7f38ef2962c658a080ec3722ed3491d945add3b319a365ffe5b8e0f5391a361","v":"f237b56be20d4193"}[0m
+[ 438.330] [0;32mI (1195666) enow: [ENOW] tx_ok=465 tx_fail=0 rx=505 drop_unknown=0 drop_frag=0 tx_toobig=0 rxq_full=0 trunc=0[0m
+[ 443.444] [0;32mI (1200725) run: [0m
+[ 443.444] [0;32mI (1200725) run: unit B  t=1199.8 s  tick 1180[0m
+[ 443.444] [0;32mI (1200725) run:   L    182203 steps/s     36441 sym/s  h=0.0376  H1=1.5233 dH=0.0001[0m
+[ 443.444] [0;32mI (1200730) run:   R    366884 steps/s     73378 sym/s  h=1.0866  H1=3.6446 dH=1.2173[0m
+[ 443.444] [0;32mI (1200738) run:   cut x[ -0.50   8.02] y[ -0.50   8.13] z[ 25.00  37.66]  g=0.05[0m
+[ 443.444] [0;32mI (1200747) run:   L n=42561108 blk=324   R n=89434557 blk=682[0m
+[ 443.444] [0;32mI (1200753) run:   link: sent=2660070 got=2604700 rej=12 gap=481 age=31854us max=128138us ivavg=458us ivp50<0.8ms ivslow=946/2604699[0m
+[ 443.444] [0;32mI (1200766) run:   coupled pair: g=2.00 resid=7.922e-06 peer=live[0m
+[ 443.444] [0;32mI (1200772) run:   heap int 199587  psram 4187680[0m
+[ 448.281] [0;32mI (1205667) enow: [ENOW] tx_ok=465 tx_fail=0 rx=505 drop_unknown=0 drop_frag=0 tx_toobig=0 rxq_full=0 trunc=0[0m
+[ 450.210] [0;32mI (1207543) run: mesh task: {"t":"cc","i":4500,"o":"mv","r":0,"w":4,"n":4,"M":"4cc4c5dc174a55c80e550f632b987a2db20ff57dc7967888fec0c97125ebbbee","v":"6649d35eb341c491"}[0m
+[ 450.517] [0;32mI (1207749) run: mesh task: {"t":"cc","i":4501,"o":"mv","r":1,"w":4,"n":4,"M":"d5bd24e94a6f1b2f617792c0f2372a0a5e8c35f4030a4a52035f9397bd758a89","v":"6649d35eb341c491","f":1}[0m
+[ 450.517] [0;32mI (1207953) run: mesh task: {"t":"cc","i":4502,"o":"mv","r":2,"w":4,"n":4,"M":"2290eac561b970f76fcca2231ddea43710aa2b80caa0c2da022e5d17e3604686","v":"6649d35eb341c491"}[0m
+[ 453.705] [0;32mI (1210833) run: [0m
+[ 453.705] [0;32mI (1210833) run: unit B  t=1209.9 s  tick 1190[0m
+[ 453.705] [0;32mI (1210833) run:   L    181241 steps/s     36248 sym/s  h=0.0390  H1=1.5345 dH=0.0001[0m
+[ 453.705] [0;32mI (1210838) run:   R    365603 steps/s     73121 sym/s  h=1.0888  H1=3.6450 dH=1.2175[0m
+[ 453.705] [0;32mI (1210847) run:   cut x[ -0.50  13.95] y[ -0.50  13.90] z[ 25.00  29.05]  g=0.05[0m
+[ 453.705] [0;32mI (1210855) run:   L n=42919747 blk=327   R n=90190554 blk=688[0m
+[ 453.705] [0;32mI (1210861) run:   link: sent=2682485 got=2626824 rej=12 gap=485 age=31746us max=128138us ivavg=458us ivp50<0.8ms ivslow=954/2626823[0m
+[ 453.705] [0;32mI (1210874) run:   coupled pair: g=2.00 resid=7.922e-06 peer=live[0m
+[ 453.705] [0;32mI (1210881) run:   heap int 199587  psram 4187680[0m
+[ 458.547] [0;32mI (1215668) enow: [ENOW] tx_ok=468 tx_fail=0 rx=508 drop_unknown=0 drop_frag=0 tx_toobig=0 rxq_full=0 trunc=0[0m
+[ 463.059] [0;32mI (1220237) run: mesh task: {"t":"cc","i":4600,"o":"mv","r":0,"w":4,"n":4,"M":"982b9494c6bc984f8059e747412031ccaa52f92ca007a4bc28a73318e096b9c0","v":"866bccc4fd057119"}[0m
+[ 463.059] [0;32mI (1220443) run: mesh task: {"t":"cc","i":4601,"o":"mv","r":1,"w":4,"n":4,"M":"3cac7f6ea983ffb529ae5737072b7914659fef1586aabb04025475b9651dd4e4","v":"866bccc4fd057119","f":1}[0m
+[ 463.368] [0;32mI (1220647) run: mesh task: {"t":"cc","i":4602,"o":"mv","r":2,"w":4,"n":4,"M":"d4d71411704e9813aa073e8d484baae01000e85026c05fcf2afba8d145c28eb3","v":"866bccc4fd057119"}[0m
+[ 463.709] [0;32mI (1220941) run: [0m
+[ 463.709] [0;32mI (1220941) run: unit B  t=1220.0 s  tick 1200[0m
+[ 463.709] [0;32mI (1220942) run:   L    170578 steps/s     34116 sym/s  h=0.0374  H1=1.5023 dH=0.0001[0m
+[ 463.710] [0;32mI (1220946) run:   R    379575 steps/s     75915 sym/s  h=1.0866  H1=3.6449 dH=1.2173[0m
+[ 463.710] [0;32mI (1220955) run:   cut x[ -0.50  11.41] y[ -0.50  11.24] z[ 24.50  25.50]  g=0.05[0m
+[ 463.710] [0;32mI (1220963) run:   L n=43278133 blk=330   R n=90951120 blk=693[0m
+[ 463.710] [0;32mI (1220970) run:   link: sent=2704884 got=2648935 rej=12 gap=489 age=32183us max=128138us ivavg=458us ivp50<0.8ms ivslow=962/2648934[0m
+[ 463.710] [0;32mI (1220982) run:   coupled pair: g=2.00 resid=7.922e-06 peer=live[0m
+[ 463.710] [0;32mI (1220989) run:   heap int 199587  psram 4187680[0m
+[ 468.501] [0;32mI (1225669) enow: [ENOW] tx_ok=471 tx_fail=0 rx=511 drop_unknown=0 drop_frag=0 tx_toobig=0 rxq_full=0 trunc=0[0m
+[ 472.684] [0;33mW (1230055) run: ===== phase 3  g=0.05  T=512  1736 control steps =====[0m
+[ 472.685] [0;33mW (1230055) run:   settled  x[ -0.50  11.25]  y[ -0.50  11.19]  z[ 24.72  28.54][0m
+[ 472.685] [0;33mW (1230060) run:   diam  12.2410  drift   0.0523  errf 0.2097  err 0.3872  CLAMPED[0m
+[ 472.685] [0;33mW (1230068) run:   h  closed 0.0426   open(R) 1.0888[0m
+[ 472.990] [0;33mW (1230104) run: --- run 4159 phase 0: g=0.05 T=1 for 40 s ---[0m
+[ 472.990] [0;32mI (1230105) run: autorun: run 4159/unbounded[0m
+[ 472.990] [0;32mI (1230105) run: [0m
+[ 472.990] [0;32mI (1230108) run: unit B  t=1229.2 s  tick 1209[0m
+[ 472.990] [0;32mI (1230113) run:   L    181311 steps/s     36262 sym/s  h=0.0426  H1=1.7214 dH=0.0001[0m
+[ 472.990] [0;32mI (1230121) run:   R    365319 steps/s     73064 sym/s  h=1.0888  H1=3.6451 dH=1.2175[0m
+[ 472.990] [0;32mI (1230130) run:   cut x[ -5.00   5.00] y[ -5.00   5.00] z[ 20.00  30.00]  g=0.05[0m
+[ 472.990] [0;32mI (1230138) run:   L n=43602780 blk=332   R n=91634372 blk=699[0m
+[ 472.990] [0;32mI (1230145) run:   link: sent=2725174 got=2669017 rej=12 gap=492 age=42972us max=128138us ivavg=458us ivp50<0.8ms ivslow=969/2669016[0m
+[ 472.990] [0;32mI (1230157) run:   coupled pair: g=2.00 resid=7.922e-06 peer=live[0m
+[ 472.990] [0;32mI (1230164) run:   heap int 199587  psram 4187680[0m
+[ 473.966] [0;32mI (1231197) run: [0m
+[ 473.967] [0;32mI (1231197) run: unit B  t=1230.3 s  tick 1210[0m
+[ 473.967] [0;32mI (1231197) run:   L    164175 steps/s     32835 sym/s  h=0.0426  H1=0.7004 dH=0.0030[0m
+[ 473.967] [0;32mI (1231202) run:   R    380843 steps/s     76168 sym/s  h=1.0888  H1=3.6531 dH=1.2267[0m
+[ 473.967] [0;32mI (1231211) run:   cut x[ -2.60   8.60] y[ -2.60   8.60] z[ 21.80  28.20]  g=0.05[0m
+[ 473.967] [0;32mI (1231219) run:   L n=43640571 blk=332   R n=91718704 blk=699[0m
+[ 473.967] [0;32mI (1231226) run:   link: sent=2727536 got=2671332 rej=12 gap=495 age=31911us max=128138us ivavg=458us ivp50<0.8ms ivslow=971/2671331[0m
+[ 473.967] [0;32mI (1231238) run:   coupled pair: g=2.00 resid=2.336e-06 peer=live[0m
+[ 473.967] [0;32mI (1231245) run:   heap int 199591  psram 4187680[0m
+[ 475.547] [0;32mI (1232930) run: mesh task: {"t":"cc","i":4700,"o":"mv","r":0,"w":4,"n":4,"M":"ef80657d326bbfd1762af59bb1ee2a224db6a251bb97d3e16a959348092d7cec","v":"ad7b80a51c26f908"}[0m
+[ 475.862] [0;32mI (1233136) run: mesh task: {"t":"cc","i":4701,"o":"mv","r":1,"w":4,"n":4,"M":"6711ac33edc4571425c3c2c584c93e5f9537425119de1324fd3c43d688ae9b68","v":"ad7b80a51c26f908","f":1}[0m
+[ 476.173] [0;32mI (1233340) run: mesh task: {"t":"cc","i":4702,"o":"mv","r":2,"w":4,"n":4,"M":"56a011bf203e16f49bedb86f36c66881e2ede4a2d575e70567e0d71e91db1863","v":"ad7b80a51c26f908"}[0m
+[ 478.442] [0;32mI (1235670) enow: [ENOW] tx_ok=474 tx_fail=0 rx=514 drop_unknown=0 drop_frag=0 tx_toobig=0 rxq_full=0 trunc=0[0m
+[ 484.232] [0;32mI (1241305) run: [0m
+[ 484.233] [0;32mI (1241305) run: unit B  t=1240.4 s  tick 1220[0m
+[ 484.233] [0;32mI (1241305) run:   L    181964 steps/s     36393 sym/s  h=0.0516  H1=1.2722 dH=0.0043[0m
+[ 484.233] [0;32mI (1241310) run:   R    366650 steps/s     73330 sym/s  h=1.0893  H1=3.6494 dH=1.2208[0m
+[ 484.233] [0;32mI (1241318) run:   cut x[ -0.50   8.47] y[ -0.50   8.47] z[ 25.00  26.90]  g=0.05[0m
+[ 484.233] [0;32mI (1241327) run:   L n=43999622 blk=335   R n=92474498 blk=705[0m
+[ 484.233] [0;32mI (1241333) run:   link: sent=2749977 got=2693307 rej=12 gap=499 age=31676us max=128138us ivavg=458us ivp50<0.8ms ivslow=979/2693306[0m
+[ 484.233] [0;32mI (1241346) run:   coupled pair: g=2.00 resid=2.336e-06 peer=live[0m
+[ 484.233] [0;32mI (1241352) run:   heap int 199591  psram 4187680[0m
+[ 488.444] [0;32mI (1245620) run: mesh task: {"t":"cc","i":4800,"o":"mv","r":0,"w":4,"n":4,"M":"fc18808b3e67c24f82e58930f1cd153d6aebbb166d3f09c64c956d47233c9093","v":"ebfedcc5ee4be9b6"}[0m
+[ 488.444] [0;32mI (1245671) enow: [ENOW] tx_ok=475 tx_fail=0 rx=515 drop_unknown=0 drop_frag=0 tx_toobig=0 rxq_full=0 trunc=0[0m
+[ 488.444] [0;32mI (1245825) run: mesh task: {"t":"cc","i":4801,"o":"mv","r":1,"w":4,"n":4,"M":"6d022a9202d55e3cd3d7a612999b53f5da0e0c18613d96a7e96bae72da1afe44","v":"ebfedcc5ee4be9b6","f":1}[0m
+[ 488.754] [0;32mI (1246029) run: mesh task: {"t":"cc","i":4802,"o":"mv","r":2,"w":4,"n":4,"M":"6929ab1d413c209a56cb2f518b7769324508c72ece7ca06d360f1bc8fd568ee6","v":"ebfedcc5ee4be9b6"}[0m
+[ 494.242] [0;32mI (1251413) run: [0m
+[ 494.242] [0;32mI (1251413) run: unit B  t=1250.5 s  tick 1230[0m
+[ 494.243] [0;32mI (1251413) run:   L    181755 steps/s     36351 sym/s  h=0.0528  H1=1.1536 dH=0.0043[0m
+[ 494.243] [0;32mI (1251418) run:   R    366520 steps/s     73304 sym/s  h=1.0877  H1=3.6478 dH=1.2200[0m
+[ 494.243] [0;32mI (1251426) run:   cut x[ -0.50   8.60] y[ -0.50   8.60] z[ 25.00  27.00]  g=0.05[0m
+[ 494.243] [0;32mI (1251435) run:   L n=44358517 blk=338   R n=93230873 blk=711[0m
+[ 494.243] [0;32mI (1251441) run:   link: sent=2772408 got=2715565 rej=12 gap=503 age=31786us max=128138us ivavg=458us ivp50<0.8ms ivslow=986/2715564[0m
+[ 494.243] [0;32mI (1251454) run:   coupled pair: g=2.00 resid=2.336e-06 peer=live[0m
+[ 494.243] [0;32mI (1251461) run:   heap int 199591  psram 4187680[0m
+[ 498.446] [0;32mI (1255672) enow: [ENOW] tx_ok=477 tx_fail=0 rx=517 drop_unknown=0 drop_frag=0 tx_toobig=0 rxq_full=0 trunc=0[0m
+[ 501.063] [0;32mI (1258293) run: mesh task: {"t":"cc","i":4900,"o":"mv","r":0,"w":4,"n":4,"M":"198a01336c5c6681572dc87981f5ea5fba8b32e3409fc558979d335c8e230889","v":"c10665e6397143c1"}[0m
+[ 501.063] [0;32mI (1258498) run: mesh task: {"t":"cc","i":4901,"o":"mv","r":1,"w":4,"n":4,"M":"611fe259828e832291af507b3234e344e07ae1e064498174372fa7a34192f0a0","v":"c10665e6397143c1","f":1}[0m
+[ 501.373] [0;32mI (1258704) run: mesh task: {"t":"cc","i":4902,"o":"mv","r":2,"w":4,"n":4,"M":"7aa9e38ceeeae9a3e8dc1903b429cdb29b1414d2a4e846dbceccdaffcfb5f929","v":"c10665e6397143c1"}[0m
+[ 504.291] [0;32mI (1261521) run: [0m
+[ 504.291] [0;32mI (1261521) run: unit B  t=1260.6 s  tick 1240[0m
+[ 504.291] [0;32mI (1261521) run:   L    169875 steps/s     33975 sym/s  h=0.0534  H1=1.0975 dH=0.0043[0m
+[ 504.291] [0;32mI (1261526) run:   R    362432 steps/s     72486 sym/s  h=1.0853  H1=3.6465 dH=1.2189[0m
+[ 504.291] [0;32mI (1261534) run:   cut x[ -0.50   8.47] y[ -0.50   8.47] z[ 25.00  26.90]  g=0.05[0m
+[ 504.291] [0;32mI (1261543) run:   L n=44717265 blk=341   R n=93987033 blk=717[0m
+[ 504.292] [0;32mI (1261549) run:   link: sent=2794830 got=2737683 rej=12 gap=507 age=31978us max=128138us ivavg=458us ivp50<0.8ms ivslow=994/2737682[0m
+[ 504.292] [0;32mI (1261562) run:   coupled pair: g=2.00 resid=2.336e-06 peer=live[0m
+[ 504.292] [0;32mI (1261569) run:   heap int 199591  psram 4187680[0m
+[ 508.441] [0;32mI (1265673) enow: [ENOW] tx_ok=480 tx_fail=0 rx=520 drop_unknown=0 drop_frag=0 tx_toobig=0 rxq_full=0 trunc=0[0m
+[ 513.586] [0;33mW (1270631) run: ===== phase 0  g=0.05  T=1  702 control steps =====[0m
+[ 513.587] [0;33mW (1270632) run:   settled  x[ -0.50   8.60]  y[ -0.50   8.60]  z[ 25.00  27.00][0m
+[ 513.587] [0;33mW (1270635) run:   diam   0.2739  drift   0.2847  errf 0.3889  err 0.3889  CLAMPED[0m
+[ 513.587] [0;33mW (1270644) run:   h  closed 0.0536   open(R) 1.0864[0m
+[ 513.587] [0;33mW (1270653) run: --- phase 1: g=0.05 T=8 for 100 s ---[0m
+[ 513.587] [0;32mI (1270655) run: [0m
+[ 513.587] [0;32mI (1270658) run: unit B  t=1269.7 s  tick 1249[0m
+[ 513.587] [0;32mI (1270663) run:   L    181999 steps/s     36400 sym/s  h=0.0536  H1=1.0679 dH=0.0045[0m
+[ 513.587] [0;32mI (1270671) run:   R    366321 steps/s     73263 sym/s  h=1.0864  H1=3.6458 dH=1.2182[0m
+[ 513.587] [0;32mI (1270680) run:   cut x[ -5.00   5.00] y[ -5.00   5.00] z[ 20.00  30.00]  g=0.05[0m
+[ 513.587] [0;32mI (1270688) run:   L n=45042499 blk=343   R n=94675069 blk=722[0m
+[ 513.587] [0;32mI (1270695) run:   link: sent=2815157 got=2757460 rej=12 gap=510 age=95102us max=128138us ivavg=458us ivp50<0.8ms ivslow=1001/2757459[0m
+[ 513.587] [0;32mI (1270707) run:   coupled pair: g=2.00 resid=2.861e-06 peer=live[0m
+[ 513.587] [0;32mI (1270714) run:   heap int 199591  psram 4187680[0m
+[ 513.587] [0;32mI (1270967) run: mesh task: {"t":"cc","i":4000,"o":"mv","r":0,"w":4,"n":4,"M":"848d58ed7a7c3e81e043bd4cdfec824dd465e055a894b85ba67f262eb2e3be2c","v":"87131f953a08e081"}[0m
+[ 513.900] [0;32mI (1271175) run: mesh task: {"t":"cc","i":4001,"o":"mv","r":1,"w":4,"n":4,"M":"931b9488390f9a51f8cb623bc2e400ff05125be5ed3f14a35e1bbfe8889bc9f8","v":"87131f953a08e081","f":1}[0m
+[ 514.251] [0;32mI (1271377) run: mesh task: {"t":"cc","i":4002,"o":"mv","r":2,"w":4,"n":4,"M":"a1a9d023f793f6211162072aa5dc7fa235b0d76631f970dc15b759b15e53d5c4","v":"87131f953a08e081"}[0m
+[ 514.252] [0;32mI (1271582) run: mesh task: {"t":"cc","i":4003,"o":"mv","r":3,"w":4,"n":4,"M":"b0370bcdb626520029eaac0a88d4fe45664e52f676a4cd15cd44f36b340be190","v":"87131f953a08e081"}[0m
+[ 514.568] [0;32mI (1271747) run: [0m
+[ 514.569] [0;32mI (1271747) run: unit B  t=1270.9 s  tick 1250[0m
+[ 514.569] [0;32mI (1271747) run:   L    166488 steps/s     33298 sym/s  h=0.0536  H1=0.7873 dH=0.0023[0m
+[ 514.569] [0;32mI (1271752) run:   R    379424 steps/s     75886 sym/s  h=1.0864  H1=3.6520 dH=1.2261[0m
+[ 514.569] [0;32mI (1271761) run:   cut x[ -2.60   9.35] y[ -2.60   9.35] z[ 21.80  28.21]  g=0.05[0m
+[ 514.569] [0;32mI (1271769) run:   L n=45079856 blk=343   R n=94757257 blk=722[0m
+[ 514.569] [0;32mI (1271775) run:   link: sent=2817491 got=2759833 rej=12 gap=511 age=32077us max=128138us ivavg=458us ivp50<0.8ms ivslow=1002/2759832[0m
+[ 514.569] [0;32mI (1271788) run:   coupled pair: g=2.00 resid=2.861e-06 peer=live[0m
+[ 514.569] [0;32mI (1271795) run:   heap int 199591  psram 4187680[0m
+[ 518.450] [0;32mI (1275674) enow: [ENOW] tx_ok=484 tx_fail=0 rx=524 drop_unknown=0 drop_frag=0 tx_toobig=0 rxq_full=0 trunc=0[0m
+[ 524.576] [0;32mI (1281855) run: [0m
+[ 524.577] [0;32mI (1281856) run: unit B  t=1281.0 s  tick 1260[0m
+[ 524.577] [0;32mI (1281856) run:   L    184307 steps/s     36861 sym/s  h=0.0805  H1=2.6896 dH=0.0053[0m
+[ 524.577] [0;32mI (1281861) run:   R    391112 steps/s     78222 sym/s  h=1.0888  H1=3.6494 dH=1.2208[0m
+[ 524.577] [0;32mI (1281869) run:   cut x[ -0.50   8.52] y[ -0.50   8.49] z[ 25.00  27.01]  g=0.05[0m
+[ 524.577] [0;32mI (1281877) run:   L n=45441132 blk=346   R n=95516416 blk=728[0m
+[ 524.577] [0;32mI (1281884) run:   link: sent=2840071 got=2781867 rej=12 gap=515 age=32522us max=128138us ivavg=458us ivp50<0.8ms ivslow=1010/2781866[0m
+[ 524.577] [0;32mI (1281896) run:   coupled pair: g=2.00 resid=2.861e-06 peer=live[0m
+[ 524.577] [0;32mI (1281903) run:   heap int 199591  psram 4187680[0m
+[ 526.505] [0;32mI (1283626) run: mesh task: {"t":"cc","i":4100,"o":"mv","r":0,"w":4,"n":4,"M":"0ccd80da279c70d835d21834571f932fe90664e68168acea78bd26699e933d80","v":"01319d9790599eb2"}[0m
+[ 526.505] [0;32mI (1283833) run: mesh task: {"t":"cc","i":4101,"o":"mv","r":1,"w":4,"n":4,"M":"139d94eea3249609436b5571b7e91adf6d0b7b634aae94f41d00241d0b76dac6","v":"01319d9790599eb2","f":1}[0m
+[ 526.806] [0;32mI (1284036) run: mesh task: {"t":"cc","i":4102,"o":"mv","r":2,"w":4,"n":4,"M":"1a6da9021ebbbb3a510492ae18c2a280f10191e013f47cfec13421d1784a781b","v":"01319d9790599eb2"}[0m
+[ 526.806] [0;32mI (1284242) run: mesh task: {"t":"cc","i":4103,"o":"mv","r":3,"w":4,"n":4,"M":"213dbd169a43e06b5e9dcfeb798c2a307506a85ddd2b650865771f85e51e1570","v":"01319d9790599eb2"}[0m
+[ 528.398] [0;32mI (1285675) enow: [ENOW] tx_ok=488 tx_fail=0 rx=528 drop_unknown=0 drop_frag=0 tx_toobig=0 rxq_full=0 trunc=0[0m
+[ 534.842] [0;32mI (1291964) run: [0m
+[ 534.842] [0;32mI (1291965) run: unit B  t=1291.1 s  tick 1270[0m
+[ 534.842] [0;32mI (1291965) run:   L    182532 steps/s     36506 sym/s  h=0.0987  H1=2.7472 dH=0.0059[0m
+[ 534.842] [0;32mI (1291970) run:   R    367657 steps/s     73530 sym/s  h=1.0874  H1=3.6478 dH=1.2200[0m
+[ 534.843] [0;32mI (1291978) run:   cut x[ -0.50   8.47] y[ -0.50   8.60] z[ 25.00  27.01]  g=0.05[0m
+[ 534.843] [0;32mI (1291986) run:   L n=45801962 blk=349   R n=96273754 blk=734[0m
+[ 534.843] [0;32mI (1291993) run:   link: sent=2862623 got=2804111 rej=12 gap=519 age=32491us max=128138us ivavg=458us ivp50<0.8ms ivslow=1017/2804110[0m
+[ 534.843] [0;32mI (1292006) run:   coupled pair: g=2.00 resid=2.861e-06 peer=live[0m
+[ 534.843] [0;32mI (1292012) run:   heap int 199591  psram 4187680[0m
+[ 538.398] [0;32mI (1295675) enow: [ENOW] tx_ok=488 tx_fail=0 rx=528 drop_unknown=0 drop_frag=0 tx_toobig=0 rxq_full=0 trunc=0[0m
+[ 539.044] [0;32mI (1296273) run: mesh task: {"t":"cc","i":4200,"o":"mv","r":0,"w":4,"n":4,"M":"a1fcc734636fa46039f8a4f3c33459c9a658816e3062a03f68717d059655e455","v":"57a7f5a6a11be7f1"}[0m
+[ 539.044] [0;32mI (1296479) run: mesh task: {"t":"cc","i":4201,"o":"mv","r":1,"w":4,"n":4,"M":"81386ad9315951586556f4d5a5a25a2c5000b63449a486ba26f12341705d207d","v":"57a7f5a6a11be7f1","f":1}[0m
+[ 539.350] [0;32mI (1296679) run: mesh task: {"t":"cc","i":4202,"o":"mv","r":2,"w":4,"n":4,"M":"60740e7eff34fe4190b444c688105a8ff999eafa62e66d35e562c96e4a655c96","v":"57a7f5a6a11be7f1"}[0m
+[ 539.657] [0;32mI (1296881) run: mesh task: {"t":"cc","i":4203,"o":"mv","r":3,"w":4,"n":4,"M":"3fb0b214cd1eab39bc1294a86a7e5af2a3411fcf7c2853b0a3e26faa246d98af","v":"57a7f5a6a11be7f1"}[0m
+[ 544.793] [0;32mI (1302073) run: [0m
+[ 544.793] [0;32mI (1302074) run: unit B  t=1301.2 s  tick 1280[0m
+[ 544.793] [0;32mI (1302074) run:   L    170703 steps/s     34141 sym/s  h=0.1067  H1=2.7433 dH=0.0060[0m
+[ 544.793] [0;32mI (1302079) run:   R    363913 steps/s     72783 sym/s  h=1.0871  H1=3.6464 dH=1.2188[0m
+[ 544.793] [0;32mI (1302087) run:   cut x[ -0.50   8.51] y[ -0.50   8.49] z[ 25.00  27.00]  g=0.05[0m
+[ 544.793] [0;32mI (1302095) run:   L n=46162381 blk=352   R n=97030919 blk=740[0m
+[ 544.793] [0;32mI (1302102) run:   link: sent=2885149 got=2826221 rej=12 gap=523 age=32401us max=128138us ivavg=458us ivp50<0.8ms ivslow=1025/2826220[0m
+[ 544.793] [0;32mI (1302115) run:   coupled pair: g=2.00 resid=2.861e-06 peer=live[0m
+[ 544.793] [0;32mI (1302121) run:   heap int 199591  psram 4187680[0m
+[ 548.341] [0;32mI (1305675) enow: [ENOW] tx_ok=492 tx_fail=0 rx=532 drop_unknown=0 drop_frag=0 tx_toobig=0 rxq_full=0 trunc=0[0m
+[ 551.561] [0;32mI (1308942) run: mesh task: {"t":"cc","i":4300,"o":"mv","r":0,"w":4,"n":4,"M":"4344a212b2a7af4f5b3e174441d57c9f35d0b5e3236fc9718887b6f47ddf51b1","v":"092a7960b0aa64af"}[0m
+[ 551.874] [0;32mI (1309147) run: mesh task: {"t":"cc","i":4301,"o":"mv","r":1,"w":4,"n":4,"M":"bb0d7822f71fcb263a24f82bf4ebfa269b4b425913b304856fc5c133d77f2840","v":"092a7960b0aa64af","f":1}[0m
+[ 552.226] [0;32mI (1309354) run: mesh task: {"t":"cc","i":4302,"o":"mv","r":2,"w":4,"n":4,"M":"32e54e323ba6e6fd190ad921a81077bc00d5cec003f73f8a5703cb72312efec0","v":"092a7960b0aa64af"}[0m
+[ 552.226] [0;32mI (1309554) run: mesh task: {"t":"cc","i":4303,"o":"mv","r":3,"w":4,"n":4,"M":"aaae2442801e02e3f7e1ba175b35f54366505b36f42c7a8f3e41d5b18aced54f","v":"092a7960b0aa64af"}[0m
+[ 554.795] [0;32mI (1312182) run: [0m
+[ 554.796] [0;32mI (1312183) run: unit B  t=1311.3 s  tick 1290[0m
+[ 554.796] [0;32mI (1312183) run:   L    181535 steps/s     36306 sym/s  h=0.1091  H1=2.7495 dH=0.0061[0m
+[ 554.796] [0;32mI (1312188) run:   R    365783 steps/s     73156 sym/s  h=1.0866  H1=3.6458 dH=1.2181[0m
+[ 554.796] [0;32mI (1312196) run:   cut x[ -0.50   8.52] y[ -0.50   8.58] z[ 25.00  27.00]  g=0.05[0m
+[ 554.796] [0;32mI (1312204) run:   L n=46523876 blk=354   R n=97785695 blk=746[0m
+[ 554.796] [0;32mI (1312211) run:   link: sent=2907743 got=2848339 rej=12 gap=526 age=32479us max=128138us ivavg=458us ivp50<0.8ms ivslow=1032/2848338[0m
+[ 554.796] [0;32mI (1312224) run:   coupled pair: g=2.00 resid=2.861e-06 peer=live[0m
+[ 554.796] [0;32mI (1312230) run:   heap int 199591  psram 4187680[0m
+[ 558.340] [0;32mI (1315676) enow: [ENOW] tx_ok=496 tx_fail=0 rx=536 drop_unknown=0 drop_frag=0 tx_toobig=0 rxq_full=0 trunc=0[0m
+[ 564.466] [0;32mI (1321590) run: mesh task: {"t":"cc","i":4400,"o":"mv","r":0,"w":4,"n":4,"M":"a7f38ef2962c658a080ec3722ed3491d945add3b319a365ffe5b8e0f5391a361","v":"f237b56be20d4193"}[0m
+[ 564.467] [0;32mI (1321795) run: mesh task: {"t":"cc","i":4401,"o":"mv","r":1,"w":4,"n":4,"M":"f97e4ae86cbac22327aea2ae2a609e56d75306e0ee3e5aa5f5a655512732ac97","v":"f237b56be20d4193","f":1}[0m
+[ 564.769] [0;32mI (1322001) run: mesh task: {"t":"cc","i":4402,"o":"mv","r":2,"w":4,"n":4,"M":"4b1806de43481ecb474e81ea25edf38f1a5b3076aaf17eebecf11c93fac4b5cd","v":"f237b56be20d4193"}[0m
+[ 564.769] [0;32mI (1322204) run: mesh task: {"t":"cc","i":4403,"o":"mv","r":3,"w":4,"n":4,"M":"9ca3c2c519d67b6466ee6126217a48d75d545a0c67a4a331e43ce3c6ce65bf03","v":"f237b56be20d4193"}[0m
+[ 565.111] [0;32mI (1322291) run: [0m
+[ 565.111] [0;32mI (1322292) run: unit B  t=1321.4 s  tick 1300[0m
+[ 565.111] [0;32mI (1322292) run:   L    183241 steps/s     36648 sym/s  h=0.1111  H1=2.7513 dH=0.0062[0m
+[ 565.111] [0;32mI (1322297) run:   R    380959 steps/s     76192 sym/s  h=1.0875  H1=3.6451 dH=1.2178[0m
+[ 565.112] [0;32mI (1322305) run:   cut x[ -0.50   8.48] y[ -0.50   8.48] z[ 25.00  27.01]  g=0.05[0m
+[ 565.112] [0;32mI (1322314) run:   L n=46885062 blk=357   R n=98547879 blk=751[0m
+[ 565.112] [0;32mI (1322320) run:   link: sent=2930317 got=2870431 rej=12 gap=530 age=32873us max=128138us ivavg=458us ivp50<0.8ms ivslow=1040/2870430[0m
+[ 565.112] [0;32mI (1322333) run:   coupled pair: g=2.00 resid=2.861e-06 peer=live[0m
+[ 565.112] [0;32mI (1322339) run:   heap int 199591  psram 4187680[0m
+[ 568.345] [0;32mI (1325677) enow: [ENOW] tx_ok=500 tx_fail=0 rx=540 drop_unknown=0 drop_frag=0 tx_toobig=0 rxq_full=0 trunc=0[0m
+[ 575.292] [0;32mI (1332400) run: [0m
+[ 575.292] [0;32mI (1332401) run: unit B  t=1331.5 s  tick 1310[0m
+[ 575.292] [0;32mI (1332401) run:   L    183838 steps/s     36768 sym/s  h=0.1117  H1=2.7493 dH=0.0062[0m
+[ 575.292] [0;32mI (1332406) run:   R    391820 steps/s     78364 sym/s  h=1.0866  H1=3.6445 dH=1.2173[0m
+[ 575.292] [0;32mI (1332414) run:   cut x[ -0.50   8.49] y[ -0.50   8.55] z[ 25.00  27.01]  g=0.05[0m
+[ 575.292] [0;32mI (1332422) run:   L n=47246016 blk=360   R n=99307068 blk=757[0m
+[ 575.292] [0;32mI (1332429) run:   link: sent=2952877 got=2892689 rej=12 gap=534 age=32900us max=128138us ivavg=458us ivp50<0.8ms ivslow=1047/2892688[0m
+[ 575.292] [0;32mI (1332442) run:   coupled pair: g=2.00 resid=2.861e-06 peer=live[0m
+[ 575.293] [0;32mI (1332448) run:   heap int 199591  psram 4187680[0m
+[ 576.984] [0;32mI (1334208) run: mesh task: {"t":"cc","i":4500,"o":"mv","r":0,"w":4,"n":4,"M":"2290eac561b970f76fcca2231ddea43710aa2b80caa0c2da022e5d17e3604686","v":"6649d35eb341c491"}[0m
+[ 576.984] [0;32mI (1334418) run: mesh task: {"t":"cc","i":4501,"o":"mv","r":1,"w":4,"n":4,"M":"f84d0fbdac288c26d14334f21024ce416f366174cdaa0d3b058df0aea0e4d10f","v":"6649d35eb341c491","f":1}[0m
+[ 577.302] [0;32mI (1334620) run: mesh task: {"t":"cc","i":4502,"o":"mv","r":2,"w":4,"n":4,"M":"ce1934a6f697a75532c9c7b2026af84bcdc29768d0b4578d08ec84545e685ba7","v":"6649d35eb341c491"}[0m
+[ 577.613] [0;32mI (1334827) run: mesh task: {"t":"cc","i":4503,"o":"mv","r":3,"w":4,"n":4,"M":"a3e5598f4115c28494405a81f4a122642c5dcd5cd3bea1df0c4b17fa1bece630","v":"6649d35eb341c491"}[0m
+[ 578.292] [0;32mI (1335678) enow: [ENOW] tx_ok=504 tx_fail=0 rx=544 drop_unknown=0 drop_frag=0 tx_toobig=0 rxq_full=0 trunc=0[0m
+[ 585.123] [0;32mI (1342509) run: [0m
+[ 585.123] [0;32mI (1342510) run: unit B  t=1341.6 s  tick 1320[0m
+[ 585.123] [0;32mI (1342510) run:   L    170334 steps/s     34067 sym/s  h=0.1117  H1=2.7519 dH=0.0062[0m
+[ 585.123] [0;32mI (1342515) run:   R    363255 steps/s     72651 sym/s  h=1.0884  H1=3.6447 dH=1.2173[0m
+[ 585.123] [0;32mI (1342523) run:   cut x[ -0.50   8.49] y[ -0.50   8.55] z[ 25.00  27.01]  g=0.05[0m
+[ 585.123] [0;32mI (1342531) run:   L n=47606600 blk=363   R n=100064192 blk=763[0m
+[ 585.123] [0;32mI (1342538) run:   link: sent=2975413 got=2914784 rej=12 gap=538 age=32462us max=128138us ivavg=458us ivp50<0.8ms ivslow=1055/2914783[0m
+[ 585.123] [0;32mI (1342551) run:   coupled pair: g=2.00 resid=2.861e-06 peer=live[0m
+[ 585.123] [0;32mI (1342557) run:   heap int 199591  psram 4187680[0m
+[ 588.518] [0;32mI (1345679) enow: [ENOW] tx_ok=504 tx_fail=0 rx=544 drop_unknown=0 drop_frag=0 tx_toobig=0 rxq_full=0 trunc=0[0m
+[ 589.532] [0;32mI (1346849) run: mesh task: {"t":"cc","i":4600,"o":"mv","r":0,"w":4,"n":4,"M":"d4d71411704e9813aa073e8d484baae01000e85026c05fcf2afba8d145c28eb3","v":"866bccc4fd057119"}[0m
+[ 589.885] [0;32mI (1347055) run: mesh task: {"t":"cc","i":4601,"o":"mv","r":1,"w":4,"n":4,"M":"1192937f19e097d7d3b595c44f762403759fd774ad6a1ae22d4f1e99aadf63a6","v":"866bccc4fd057119","f":1}[0m
+[ 589.885] [0;32mI (1347261) run: mesh task: {"t":"cc","i":4602,"o":"mv","r":2,"w":4,"n":4,"M":"4e3e12fcc363979bfd63ecfb56a19d17db3ec6983423d5e62fa39452100b3899","v":"866bccc4fd057119"}[0m
+[ 590.197] [0;32mI (1347468) run: mesh task: {"t":"cc","i":4603,"o":"mv","r":3,"w":4,"n":4,"M":"8aea926a6cf5975f272044415dcc163a40ecb5bcbacd90f931f70a1a75280d8c","v":"866bccc4fd057119"}[0m
+[ 595.283] [0;32mI (1352618) run: [0m
+[ 595.283] [0;32mI (1352619) run: unit B  t=1351.7 s  tick 1330[0m
+[ 595.283] [0;32mI (1352619) run:   L    181775 steps/s     36355 sym/s  h=0.1119  H1=2.7516 dH=0.0062[0m
+[ 595.283] [0;32mI (1352624) run:   R    366615 steps/s     73323 sym/s  h=1.0882  H1=3.6449 dH=1.2175[0m
+[ 595.283] [0;32mI (1352632) run:   cut x[ -0.50   8.55] y[ -0.50   8.43] z[ 25.00  27.01]  g=0.05[0m
+[ 595.284] [0;32mI (1352640) run:   L n=47969517 blk=365   R n=100821930 blk=769[0m
+[ 595.284] [0;32mI (1352647) run:   link: sent=2998095 got=2936988 rej=12 gap=541 age=32570us max=128138us ivavg=458us ivp50<0.8ms ivslow=1062/2936987[0m
+[ 595.284] [0;32mI (1352660) run:   coupled pair: g=2.00 resid=2.861e-06 peer=live[0m
+[ 595.284] [0;32mI (1352666) run:   heap int 199591  psram 4187680[0m
+[ 598.349] [0;32mI (1355679) enow: [ENOW] tx_ok=508 tx_fail=0 rx=548 drop_unknown=0 drop_frag=0 tx_toobig=0 rxq_full=0 trunc=0[0m
+[ 602.082] [0;32mI (1359517) run: mesh task: {"t":"cc","i":4700,"o":"mv","r":0,"w":4,"n":4,"M":"56a011bf203e16f49bedb86f36c66881e2ede4a2d575e70567e0d71e91db1863","v":"ad7b80a51c26f908"}[0m
+[ 602.394] [0;32mI (1359723) run: mesh task: {"t":"cc","i":4701,"o":"mv","r":1,"w":4,"n":4,"M":"bdb1bdf20e116e08c1b07b43bb8fa6e078332702ef53fa29652b1b031a98b3cb","v":"ad7b80a51c26f908","f":1}[0m
+[ 602.702] [0;32mI (1359939) run: mesh task: {"t":"cc","i":4702,"o":"mv","r":2,"w":4,"n":4,"M":"24d16a34fbd5c51ce7733e174067e53f0d79695309400d5c62765ed9a3464f42","v":"ad7b80a51c26f908"}[0m
+[ 602.702] [0;32mI (1360137) run: mesh task: {"t":"cc","i":4703,"o":"mv","r":3,"w":4,"n":4,"M":"8be21676e9a81c3f0d4500ebc53023ada2b0aba4231e20805fc1a2af2c03eaaa","v":"ad7b80a51c26f908"}[0m
+[ 605.401] [0;32mI (1362727) run: [0m
+[ 605.402] [0;32mI (1362728) run: unit B  t=1361.8 s  tick 1340[0m
+[ 605.402] [0;32mI (1362728) run:   L    183783 steps/s     36757 sym/s  h=0.1121  H1=2.7521 dH=0.0063[0m
+[ 605.402] [0;32mI (1362733) run:   R    383813 steps/s     76762 sym/s  h=1.0861  H1=3.6450 dH=1.2173[0m
+[ 605.402] [0;32mI (1362741) run:   cut x[ -0.50   8.45] y[ -0.50   8.55] z[ 25.00  27.00]  g=0.05[0m
+[ 605.402] [0;32mI (1362750) run:   L n=48330728 blk=368   R n=101580800 blk=775[0m
+[ 605.402] [0;32mI (1362757) run:   link: sent=3020671 got=2959081 rej=12 gap=545 age=32853us max=128138us ivavg=458us ivp50<0.8ms ivslow=1070/2959080[0m
+[ 605.402] [0;32mI (1362769) run:   coupled pair: g=2.00 resid=2.861e-06 peer=live[0m
+[ 605.402] [0;32mI (1362776) run:   heap int 199591  psram 4187680[0m
+[ 608.419] [0;32mI (1365680) enow: [ENOW] tx_ok=512 tx_fail=0 rx=552 drop_unknown=0 drop_frag=0 tx_toobig=0 rxq_full=0 trunc=0[0m
+[ 613.549] [0;33mW (1370839) run: ===== phase 1  g=0.05  T=8  1747 control steps =====[0m
+[ 613.549] [0;33mW (1370840) run:   settled  x[ -0.50   8.50]  y[ -0.50   8.51]  z[ 25.00  27.01][0m
+[ 613.549] [0;33mW (1370844) run:   diam   0.1692  drift   0.0342  errf 0.1889  err 0.3891  CLAMPED[0m
+[ 613.549] [0;33mW (1370852) run:   h  closed 0.1121   open(R) 1.0879[0m
+[ 613.549] [0;33mW (1370862) run: --- phase 2: g=0.05 T=64 for 100 s ---[0m
+[ 613.549] [0;32mI (1370864) run: [0m
+[ 613.549] [0;32mI (1370867) run: unit B  t=1369.9 s  tick 1348[0m
+[ 613.549] [0;32mI (1370872) run:   L    184014 steps/s     36803 sym/s  h=0.1121  H1=2.7527 dH=0.0064[0m
+[ 613.549] [0;32mI (1370880) run:   R    391468 steps/s     78294 sym/s  h=1.0879  H1=3.6451 dH=1.2174[0m
+[ 613.549] [0;32mI (1370889) run:   cut x[ -5.00   5.00] y[ -5.00   5.00] z[ 20.00  30.00]  g=0.05[0m
+[ 613.550] [0;32mI (1370897) run:   L n=48620932 blk=370   R n=102195078 blk=779[0m
+[ 613.550] [0;32mI (1370904) run:   link: sent=3038809 got=2976601 rej=12 gap=548 age=43953us max=128138us ivavg=458us ivp50<0.8ms ivslow=1079/2976600[0m
+[ 613.550] [0;32mI (1370916) run:   coupled pair: g=2.00 resid=9.772e-06 peer=live[0m
+[ 613.550] [0;32mI (1370923) run:   heap int 199591  psram 4187680[0m
+[ 614.569] [0;32mI (1371956) run: [0m
+[ 614.570] [0;32mI (1371956) run: unit B  t=1371.1 s  tick 1349[0m
+[ 614.570] [0;32mI (1371956) run:   L    156692 steps/s     31338 sym/s  h=0.1135  H1=0.7013 dH=0.0024[0m
+[ 614.570] [0;32mI (1371961) run:   R    364480 steps/s     72896 sym/s  h=1.0881  H1=3.6508 dH=1.2239[0m
+[ 614.570] [0;32mI (1371969) run:   cut x[ -2.73   9.48] y[ -2.73   9.48] z[ 21.69  28.31]  g=0.05[0m
+[ 614.570] [0;32mI (1371978) run:   L n=48656216 blk=371   R n=102273967 blk=780[0m
+[ 614.570] [0;32mI (1371984) run:   link: sent=3041014 got=2978753 rej=12 gap=551 age=32044us max=128138us ivavg=458us ivp50<0.8ms ivslow=1082/2978752[0m
+[ 614.570] [0;32mI (1371997) run:   coupled pair: g=2.00 resid=2.336e-06 peer=live[0m
+[ 614.570] [0;32mI (1372004) run:   heap int 199591  psram 4187680[0m
+[ 614.900] [0;32mI (1372170) run: mesh task: {"t":"cc","i":4800,"o":"mv","r":0,"w":4,"n":4,"M":"6929ab1d413c209a56cb2f518b7769324508c72ece7ca06d360f1bc8fd568ee6","v":"ebfedcc5ee4be9b6"}[0m
+[ 615.208] [0;32mI (1372378) run: mesh task: {"t":"cc","i":4801,"o":"mv","r":1,"w":4,"n":4,"M":"d62bd5af44117ed62ab1d5632521bd271f25d3462fc837231f89ca3ad77f8d39","v":"ebfedcc5ee4be9b6","f":1}[0m
+[ 615.209] [0;32mI (1372584) run: mesh task: {"t":"cc","i":4802,"o":"mv","r":2,"w":4,"n":4,"M":"433c005046e6dd12fe887b84bebc112bf933df5e9105cdca090378bbb1a88b8c","v":"ebfedcc5ee4be9b6"}[0m
+[ 615.534] [0;32mI (1372803) run: mesh task: {"t":"cc","i":4803,"o":"mv","r":3,"w":4,"n":4,"M":"b03e2ae249bb3b5dd26e21a558666520d350eb76f2426480f26e273c8bd189df","v":"ebfedcc5ee4be9b6"}[0m
+[ 615.868] [0;32mI (1373037) run: [0m
+[ 615.869] [0;32mI (1373037) run: unit B  t=1372.1 s  tick 1350[0m
+[ 615.869] [0;32mI (1373037) run:   L    173029 steps/s     34606 sym/s  h=0.1135  H1=1.4181 dH=0.0014[0m
+[ 615.869] [0;32mI (1373042) run:   R    380308 steps/s     76062 sym/s  h=1.0881  H1=3.6541 dH=1.2241[0m
+[ 615.869] [0;32mI (1373051) run:   cut x[ -0.50  13.00] y[ -0.50  13.00] z[ 23.48  26.57]  g=0.05[0m
+[ 615.869] [0;32mI (1373059) run:   L n=48693625 blk=371   R n=102356189 blk=780[0m
+[ 615.869] [0;32mI (1373066) run:   link: sent=3043352 got=2981093 rej=12 gap=552 age=32090us max=128138us ivavg=458us ivp50<0.8ms ivslow=1083/2981092[0m
+[ 615.869] [0;32mI (1373078) run:   coupled pair: g=2.00 resid=2.336e-06 peer=live[0m
+[ 615.869] [0;32mI (1373085) run:   heap int 199591  psram 4187680[0m
+[ 618.241] [0;32mI (1375681) enow: [ENOW] tx_ok=516 tx_fail=0 rx=556 drop_unknown=0 drop_frag=0 tx_toobig=0 rxq_full=0 trunc=0[0m
+[ 626.057] [0;32mI (1383145) run: [0m
+[ 626.058] [0;32mI (1383145) run: unit B  t=1382.3 s  tick 1360[0m
+[ 626.058] [0;32mI (1383145) run:   L    172706 steps/s     34541 sym/s  h=0.0765  H1=1.4521 dH=0.0004[0m
+[ 626.058] [0;32mI (1383150) run:   R    388154 steps/s     77631 sym/s  h=1.0884  H1=3.6485 dH=1.2202[0m
+[ 626.058] [0;32mI (1383158) run:   cut x[ -0.50   7.35] y[ -0.50   7.34] z[ 25.00  28.14]  g=0.05[0m
+[ 626.058] [0;32mI (1383167) run:   L n=49053120 blk=374   R n=103114064 blk=786[0m
+[ 626.058] [0;32mI (1383174) run:   link: sent=3065820 got=3002974 rej=12 gap=556 age=32124us max=128138us ivavg=458us ivp50<0.8ms ivslow=1091/3002973[0m
+[ 626.058] [0;32mI (1383186) run:   coupled pair: g=2.00 resid=2.336e-06 peer=live[0m
+[ 626.058] [0;32mI (1383193) run:   heap int 199591  psram 4187680[0m
+[ 627.385] [0;32mI (1384820) run: mesh task: {"t":"cc","i":4900,"o":"mv","r":0,"w":4,"n":4,"M":"7aa9e38ceeeae9a3e8dc1903b429cdb29b1414d2a4e846dbceccdaffcfb5f929","v":"c10665e6397143c1"}[0m
+[ 627.702] [0;32mI (1385030) run: mesh task: {"t":"cc","i":4901,"o":"mv","r":1,"w":4,"n":4,"M":"dbc8c5f471876cd47a9a697ee65db1057b9df6b20940c84f060a82b11156e9d8","v":"c10665e6397143c1","f":1}[0m
+[ 628.005] [0;32mI (1385237) run: mesh task: {"t":"cc","i":4902,"o":"mv","r":2,"w":4,"n":4,"M":"3cf6a85cf415eff60c58b9f918a094585c26d8a16d8949d23d392a6352e8da87","v":"c10665e6397143c1"}[0m
+[ 628.005] [0;32mI (1385440) run: mesh task: {"t":"cc","i":4903,"o":"mv","r":3,"w":4,"n":4,"M":"9e158ac476b273279e070a834ad477ab3cafba90d1d2cb467468d206947acb36","v":"c10665e6397143c1"}[0m
+[ 628.361] [0;32mI (1385682) enow: [ENOW] tx_ok=520 tx_fail=0 rx=560 drop_unknown=0 drop_frag=0 tx_toobig=0 rxq_full=0 trunc=0[0m
+[ 635.866] [0;32mI (1393253) run: [0m
+[ 635.867] [0;32mI (1393253) run: unit B  t=1392.4 s  tick 1370[0m
+[ 635.867] [0;32mI (1393253) run:   L    171575 steps/s     34314 sym/s  h=0.0729  H1=1.7380 dH=0.0004[0m
+[ 635.867] [0;32mI (1393258) run:   R    363863 steps/s     72773 sym/s  h=1.0874  H1=3.6476 dH=1.2197[0m
+[ 635.867] [0;32mI (1393266) run:   cut x[ -0.50   8.35] y[ -0.50   8.36] z[ 25.00  27.26]  g=0.05[0m
+[ 635.867] [0;32mI (1393275) run:   L n=49414144 blk=377   R n=103870713 blk=792[0m
+[ 635.867] [0;32mI (1393281) run:   link: sent=3088384 got=3024873 rej=12 gap=559 age=88012us max=128138us ivavg=458us ivp50<0.8ms ivslow=1098/3024872[0m
+[ 635.867] [0;32mI (1393294) run:   coupled pair: g=2.00 resid=2.336e-06 peer=live[0m
+[ 635.867] [0;32mI (1393301) run:   heap int 199591  psram 4187680[0m
+[ 638.243] [0;32mI (1395683) enow: [ENOW] tx_ok=520 tx_fail=0 rx=560 drop_unknown=0 drop_frag=0 tx_toobig=0 rxq_full=0 trunc=0[0m
+[ 640.299] [0;32mI (1397458) run: mesh task: {"t":"cc","i":4000,"o":"mv","r":0,"w":4,"n":4,"M":"848d58ed7a7c3e81e043bd4cdfec824dd465e055a894b85ba67f262eb2e3be2c","v":"87131f953a08e081"}[0m
+[ 640.300] [0;32mI (1397673) run: mesh task: {"t":"cc","i":4001,"o":"mv","r":1,"w":4,"n":4,"M":"931b9488390f9a51f8cb623bc2e400ff05125be5ed3f14a35e1bbfe8889bc9f8","v":"87131f953a08e081","f":1}[0m
+[ 640.610] [0;32mI (1397871) run: mesh task: {"t":"cc","i":4002,"o":"mv","r":2,"w":4,"n":4,"M":"a1a9d023f793f6211162072aa5dc7fa235b0d76631f970dc15b759b15e53d5c4","v":"87131f953a08e081"}[0m
+[ 640.921] [0;32mI (1398081) run: mesh task: {"t":"cc","i":4003,"o":"mv","r":3,"w":4,"n":4,"M":"b0370bcdb626520029eaac0a88d4fe45664e52f676a4cd15cd44f36b340be190","v":"87131f953a08e081"}[0m
+[ 646.309] [0;32mI (1403361) run: [0m
+[ 646.310] [0;32mI (1403361) run: unit B  t=1402.5 s  tick 1380[0m
+[ 646.310] [0;32mI (1403361) run:   L    183165 steps/s     36633 sym/s  h=0.0808  H1=2.0766 dH=0.0007[0m
+[ 646.310] [0;32mI (1403366) run:   R    366894 steps/s     73379 sym/s  h=1.0874  H1=3.6463 dH=1.2189[0m
+[ 646.310] [0;32mI (1403375) run:   cut x[ -0.50   8.53] y[ -0.50   8.52] z[ 25.00  27.05]  g=0.05[0m
+[ 646.310] [0;32mI (1403383) run:   L n=49777578 blk=379   R n=104628466 blk=798[0m
+[ 646.310] [0;32mI (1403390) run:   link: sent=3111099 got=3046898 rej=12 gap=562 age=32095us max=128138us ivavg=458us ivp50<0.8ms ivslow=1105/3046897[0m
+[ 646.310] [0;32mI (1403402) run:   coupled pair: g=2.00 resid=2.336e-06 peer=live[0m
+[ 646.310] [0;32mI (1403409) run:   heap int 199591  psram 4187680[0m
+[ 648.356] [0;32mI (1405684) enow: [ENOW] tx_ok=524 tx_fail=0 rx=564 drop_unknown=0 drop_frag=0 tx_toobig=0 rxq_full=0 trunc=0[0m
+[ 652.797] [0;32mI (1410126) run: mesh task: {"t":"cc","i":4100,"o":"mv","r":0,"w":4,"n":4,"M":"0ccd80da279c70d835d21834571f932fe90664e68168acea78bd26699e933d80","v":"01319d9790599eb2"}[0m
+[ 653.111] [0;32mI (1410337) run: mesh task: {"t":"cc","i":4101,"o":"mv","r":1,"w":4,"n":4,"M":"139d94eea3249609436b5571b7e91adf6d0b7b634aae94f41d00241d0b76dac6","v":"01319d9790599eb2","f":1}[0m
+[ 653.111] [0;32mI (1410545) run: mesh task: {"t":"cc","i":4102,"o":"mv","r":2,"w":4,"n":4,"M":"1a6da9021ebbbb3a510492ae18c2a280f10191e013f47cfec13421d1784a781b","v":"01319d9790599eb2"}[0m
+[ 653.428] [0;32mI (1410755) run: mesh task: {"t":"cc","i":4103,"o":"mv","r":3,"w":4,"n":4,"M":"213dbd169a43e06b5e9dcfeb798c2a307506a85ddd2b650865771f85e51e1570","v":"01319d9790599eb2"}[0m
+[ 656.200] [0;32mI (1413469) run: [0m
+[ 656.200] [0;32mI (1413469) run: unit B  t=1412.6 s  tick 1390[0m
+[ 656.200] [0;32mI (1413470) run:   L    182622 steps/s     36524 sym/s  h=0.0966  H1=2.4166 dH=0.0013[0m
+[ 656.200] [0;32mI (1413474) run:   R    366122 steps/s     73225 sym/s  h=1.0865  H1=3.6456 dH=1.2180[0m
+[ 656.200] [0;32mI (1413483) run:   cut x[ -0.50   8.50] y[ -0.50   8.48] z[ 25.00  27.01]  g=0.05[0m
+[ 656.201] [0;32mI (1413491) run:   L n=50138945 blk=382   R n=105385701 blk=804[0m
+[ 656.201] [0;32mI (1413498) run:   link: sent=3133685 got=3069000 rej=12 gap=566 age=32337us max=128138us ivavg=458us ivp50<0.8ms ivslow=1112/3068999[0m
+[ 656.201] [0;32mI (1413510) run:   coupled pair: g=2.00 resid=2.336e-06 peer=live[0m
+[ 656.201] [0;32mI (1413517) run:   heap int 199591  psram 4187680[0m
+[ 658.528] [0;32mI (1415685) enow: [ENOW] tx_ok=528 tx_fail=0 rx=568 drop_unknown=0 drop_frag=0 tx_toobig=0 rxq_full=0 trunc=0[0m
+[ 665.395] [0;32mI (1422776) run: mesh task: {"t":"cc","i":4200,"o":"mv","r":0,"w":4,"n":4,"M":"a1fcc734636fa46039f8a4f3c33459c9a658816e3062a03f68717d059655e455","v":"57a7f5a6a11be7f1"}[0m
+[ 665.725] [0;32mI (1422983) run: mesh task: {"t":"cc","i":4201,"o":"mv","r":1,"w":4,"n":4,"M":"81386ad9315951586556f4d5a5a25a2c5000b63449a486ba26f12341705d207d","v":"57a7f5a6a11be7f1","f":1}[0m
+[ 666.070] [0;32mI (1423191) run: mesh task: {"t":"cc","i":4202,"o":"mv","r":2,"w":4,"n":4,"M":"60740e7eff34fe4190b444c688105a8ff999eafa62e66d35e562c96e4a655c96","v":"57a7f5a6a11be7f1"}[0m
+[ 666.070] [0;32mI (1423395) run: mesh task: {"t":"cc","i":4203,"o":"mv","r":3,"w":4,"n":4,"M":"3fb0b214cd1eab39bc1294a86a7e5af2a3411fcf7c2853b0a3e26faa246d98af","v":"57a7f5a6a11be7f1"}[0m
+[ 666.416] [0;32mI (1423578) run: [0m
+[ 666.417] [0;32mI (1423579) run: unit B  t=1422.7 s  tick 1400[0m
+[ 666.417] [0;32mI (1423579) run:   L    182993 steps/s     36599 sym/s  h=0.1046  H1=2.5236 dH=0.0018[0m
+[ 666.417] [0;32mI (1423584) run:   R    381289 steps/s     76257 sym/s  h=1.0881  H1=3.6451 dH=1.2178[0m
+[ 666.419] [0;32mI (1423592) run:   cut x[ -0.50   8.48] y[ -0.50   8.49] z[ 25.00  27.02]  g=0.05[0m
+[ 666.419] [0;32mI (1423600) run:   L n=50500496 blk=385   R n=106147848 blk=809[0m
+[ 666.419] [0;32mI (1423607) run:   link: sent=3156281 got=3090846 rej=12 gap=570 age=32645us max=128138us ivavg=458us ivp50<0.8ms ivslow=1120/3090845[0m
+[ 666.420] [0;32mI (1423620) run:   coupled pair: g=2.00 resid=2.336e-06 peer=live[0m
+[ 666.420] [0;32mI (1423626) run:   heap int 199591  psram 4187680[0m
+[ 668.408] [0;32mI (1425686) enow: [ENOW] tx_ok=532 tx_fail=0 rx=572 drop_unknown=0 drop_frag=0 tx_toobig=0 rxq_full=0 trunc=0[0m
+[ 676.527] [0;32mI (1433687) run: [0m
+[ 676.527] [0;32mI (1433688) run: unit B  t=1432.8 s  tick 1410[0m
+[ 676.527] [0;32mI (1433688) run:   L    171934 steps/s     34387 sym/s  h=0.1075  H1=2.5848 dH=0.0021[0m
+[ 676.527] [0;32mI (1433693) run:   R    388179 steps/s     77637 sym/s  h=1.0865  H1=3.6446 dH=1.2173[0m
+[ 676.527] [0;32mI (1433701) run:   cut x[ -0.50   8.46] y[ -0.50   8.50] z[ 25.00  27.01]  g=0.05[0m
+[ 676.527] [0;32mI (1433709) run:   L n=50861840 blk=388   R n=106907131 blk=815[0m
+[ 676.527] [0;32mI (1433716) run:   link: sent=3178865 got=3112930 rej=12 gap=574 age=32702us max=128138us ivavg=458us ivp50<0.8ms ivslow=1128/3112929[0m
+[ 676.527] [0;32mI (1433729) run:   coupled pair: g=2.00 resid=2.336e-06 peer=live[0m
+[ 676.527] [0;32mI (1433735) run:   heap int 199591  psram 4187680[0m
+[ 678.214] [0;32mI (1435437) run: mesh task: {"t":"cc","i":4300,"o":"mv","r":0,"w":4,"n":4,"M":"4344a212b2a7af4f5b3e174441d57c9f35d0b5e3236fc9718887b6f47ddf51b1","v":"092a7960b0aa64af"}[0m
+[ 678.215] [0;32mI (1435648) run: mesh task: {"t":"cc","i":4301,"o":"mv","r":1,"w":4,"n":4,"M":"bb0d7822f71fcb263a24f82bf4ebfa269b4b425913b304856fc5c133d77f2840","v":"092a7960b0aa64af","f":1}[0m
+[ 678.531] [0;32mI (1435687) enow: [ENOW] tx_ok=534 tx_fail=0 rx=574 drop_unknown=0 drop_frag=0 tx_toobig=0 rxq_full=0 trunc=0[0m
+[ 678.532] [0;32mI (1435855) run: mesh task: {"t":"cc","i":4302,"o":"mv","r":2,"w":4,"n":4,"M":"32e54e323ba6e6fd190ad921a81077bc00d5cec003f73f8a5703cb72312efec0","v":"092a7960b0aa64af"}[0m
+[ 678.841] [0;32mI (1436061) run: mesh task: {"t":"cc","i":4303,"o":"mv","r":3,"w":4,"n":4,"M":"aaae2442801e02e3f7e1ba175b35f54366505b36f42c7a8f3e41d5b18aced54f","v":"092a7960b0aa64af"}[0m
+[ 686.643] [0;32mI (1443796) run: [0m
+[ 686.643] [0;32mI (1443797) run: unit B  t=1442.9 s  tick 1420[0m
+[ 686.643] [0;32mI (1443797) run:   L    182867 steps/s     36573 sym/s  h=0.1081  H1=2.6257 dH=0.0023[0m
+[ 686.643] [0;32mI (1443802) run:   R    367169 steps/s     73434 sym/s  h=1.0882  H1=3.6447 dH=1.2173[0m
+[ 686.643] [0;32mI (1443810) run:   cut x[ -0.50   8.48] y[ -0.50   8.49] z[ 25.00  27.00]  g=0.05[0m
+[ 686.643] [0;32mI (1443818) run:   L n=51225404 blk=390   R n=107665118 blk=821[0m
+[ 686.644] [0;32mI (1443825) run:   link: sent=3201588 got=3135112 rej=12 gap=577 age=32496us max=128138us ivavg=458us ivp50<0.8ms ivslow=1135/3135111[0m
+[ 686.644] [0;32mI (1443838) run:   coupled pair: g=2.00 resid=2.336e-06 peer=live[0m
+[ 686.644] [0;32mI (1443844) run:   heap int 199591  psram 4187680[0m
+[ 688.306] [0;32mI (1445687) enow: [ENOW] tx_ok=536 tx_fail=0 rx=576 drop_unknown=0 drop_frag=0 tx_toobig=0 rxq_full=0 trunc=0[0m
+[ 690.951] [0;32mI (1448068) run: mesh task: {"t":"cc","i":4400,"o":"mv","r":0,"w":4,"n":4,"M":"a7f38ef2962c658a080ec3722ed3491d945add3b319a365ffe5b8e0f5391a361","v":"f237b56be20d4193"}[0m
+[ 690.951] [0;32mI (1448272) run: mesh task: {"t":"cc","i":4401,"o":"mv","r":1,"w":4,"n":4,"M":"f97e4ae86cbac22327aea2ae2a609e56d75306e0ee3e5aa5f5a655512732ac97","v":"f237b56be20d4193","f":1}[0m
+[ 691.254] [0;32mI (1448480) run: mesh task: {"t":"cc","i":4402,"o":"mv","r":2,"w":4,"n":4,"M":"4b1806de43481ecb474e81ea25edf38f1a5b3076aaf17eebecf11c93fac4b5cd","v":"f237b56be20d4193"}[0m
+[ 691.254] [0;32mI (1448688) run: mesh task: {"t":"cc","i":4403,"o":"mv","r":3,"w":4,"n":4,"M":"9ca3c2c519d67b6466ee6126217a48d75d545a0c67a4a331e43ce3c6ce65bf03","v":"f237b56be20d4193"}[0m
+[ 696.685] [0;32mI (1453905) run: [0m
+[ 696.686] [0;32mI (1453906) run: unit B  t=1453.0 s  tick 1430[0m
+[ 696.686] [0;32mI (1453906) run:   L    182327 steps/s     36465 sym/s  h=0.1069  H1=2.6538 dH=0.0025[0m
+[ 696.686] [0;32mI (1453911) run:   R    366822 steps/s     73364 sym/s  h=1.0884  H1=3.6449 dH=1.2174[0m
+[ 696.686] [0;32mI (1453919) run:   cut x[ -0.50   8.49] y[ -0.50   8.48] z[ 25.00  27.01]  g=0.05[0m
+[ 696.686] [0;32mI (1453927) run:   L n=51584738 blk=393   R n=108418959 blk=827[0m
+[ 696.686] [0;32mI (1453934) run:   link: sent=3224047 got=3157076 rej=12 gap=581 age=32871us max=128138us ivavg=458us ivp50<0.8ms ivslow=1142/3157075[0m
+[ 696.687] [0;32mI (1453947) run:   coupled pair: g=2.00 resid=2.336e-06 peer=live[0m
+[ 696.687] [0;32mI (1453953) run:   heap int 199591  psram 4187680[0m
+[ 698.369] [0;32mI (1455688) enow: [ENOW] tx_ok=540 tx_fail=0 rx=580 drop_unknown=0 drop_frag=0 tx_toobig=0 rxq_full=0 trunc=0[0m
+[ 703.419] [0;32mI (1460696) run: mesh task: {"t":"cc","i":4500,"o":"mv","r":0,"w":4,"n":4,"M":"2290eac561b970f76fcca2231ddea43710aa2b80caa0c2da022e5d17e3604686","v":"6649d35eb341c491"}[0m
+[ 703.734] [0;32mI (1460902) run: mesh task: {"t":"cc","i":4501,"o":"mv","r":1,"w":4,"n":4,"M":"f84d0fbdac288c26d14334f21024ce416f366174cdaa0d3b058df0aea0e4d10f","v":"6649d35eb341c491","f":1}[0m
+[ 703.735] [0;32mI (1461108) run: mesh task: {"t":"cc","i":4502,"o":"mv","r":2,"w":4,"n":4,"M":"ce1934a6f697a75532c9c7b2026af84bcdc29768d0b4578d08ec84545e685ba7","v":"6649d35eb341c491"}[0m
+[ 704.042] [0;32mI (1461318) run: mesh task: {"t":"cc","i":4503,"o":"mv","r":3,"w":4,"n":4,"M":"a3e5598f4115c28494405a81f4a122642c5dcd5cd3bea1df0c4b17fa1bece630","v":"6649d35eb341c491"}[0m
+[ 706.746] [0;32mI (1464014) run: [0m
+[ 706.746] [0;32mI (1464015) run: unit B  t=1463.1 s  tick 1440[0m
+[ 706.746] [0;32mI (1464015) run:   L    184153 steps/s     36831 sym/s  h=0.1081  H1=2.6708 dH=0.0026[0m
+[ 706.747] [0;32mI (1464020) run:   R    390593 steps/s     78119 sym/s  h=1.0880  H1=3.6449 dH=1.2173[0m
+[ 706.747] [0;32mI (1464028) run:   cut x[ -0.50   8.50] y[ -0.50   8.49] z[ 25.00  27.00]  g=0.05[0m
+[ 706.747] [0;32mI (1464036) run:   L n=51946065 blk=396   R n=109181015 blk=832[0m
+[ 706.747] [0;32mI (1464043) run:   link: sent=3246630 got=3179023 rej=12 gap=585 age=32820us max=128138us ivavg=458us ivp50<0.8ms ivslow=1150/3179022[0m
+[ 706.747] [0;32mI (1464056) run:   coupled pair: g=2.00 resid=2.336e-06 peer=live[0m
+[ 706.747] [0;32mI (1464062) run:   heap int 199591  psram 4187680[0m
+[ 708.413] [0;32mI (1465689) enow: [ENOW] tx_ok=544 tx_fail=0 rx=584 drop_unknown=0 drop_frag=0 tx_toobig=0 rxq_full=0 trunc=0[0m
+[ 713.832] [0;33mW (1471123) run: ===== phase 2  g=0.05  T=64  1747 control steps =====[0m
+[ 713.833] [0;33mW (1471124) run:   settled  x[ -0.50   8.50]  y[ -0.50   8.49]  z[ 25.00  27.01][0m
+[ 713.833] [0;33mW (1471128) run:   diam   0.0845  drift   0.0081  errf 0.1722  err 0.3888  CLAMPED[0m
+[ 713.833] [0;33mW (1471137) run:   h  closed 0.1090   open(R) 1.0890[0m
+[ 713.833] [0;33mW (1471146) run: --- phase 3: g=0.05 T=512 for 100 s ---[0m
+[ 713.833] [0;32mI (1471148) run: [0m
+[ 713.833] [0;32mI (1471151) run: unit B  t=1470.2 s  tick 1447[0m
+[ 713.833] [0;32mI (1471156) run:   L    171959 steps/s     34392 sym/s  h=0.1090  H1=2.6829 dH=0.0029[0m
+[ 713.833] [0;32mI (1471164) run:   R    363021 steps/s     72604 sym/s  h=1.0890  H1=3.6451 dH=1.2175[0m
+[ 713.833] [0;32mI (1471173) run:   cut x[ -5.00   5.00] y[ -5.00   5.00] z[ 20.00  30.00]  g=0.05[0m
+[ 713.833] [0;32mI (1471181) run:   L n=52199604 blk=398   R n=109713688 blk=837[0m
+[ 713.833] [0;32mI (1471188) run:   link: sent=3262476 got=3194246 rej=12 gap=588 age=44179us max=128138us ivavg=458us ivp50<0.8ms ivslow=1158/3194245[0m
+[ 713.833] [0;32mI (1471200) run:   coupled pair: g=2.00 resid=4.370e-06 peer=live[0m
+[ 713.833] [0;32mI (1471207) run:   heap int 199591  psram 4187680[0m
+[ 714.855] [0;32mI (1472241) run: [0m
+[ 714.855] [0;32mI (1472241) run: unit B  t=1471.3 s  tick 1448[0m
+[ 714.856] [0;32mI (1472241) run:   L    167413 steps/s     33483 sym/s  h=0.1090  H1=0.8002 dH=0.0023[0m
+[ 714.856] [0;32mI (1472246) run:   R    389219 steps/s     77844 sym/s  h=1.0890  H1=3.6530 dH=1.2274[0m
+[ 714.856] [0;32mI (1472255) run:   cut x[ -2.60   9.77] y[ -2.60   9.77] z[ 21.79  28.22]  g=0.05[0m
+[ 714.856] [0;32mI (1472263) run:   L n=52237338 blk=398   R n=109798154 blk=837[0m
+[ 714.856] [0;32mI (1472270) run:   link: sent=3264834 got=3196609 rej=12 gap=590 age=31982us max=128138us ivavg=458us ivp50<0.8ms ivslow=1159/3196608[0m
+[ 714.856] [0;32mI (1472282) run:   coupled pair: g=2.00 resid=1.049e-05 peer=live[0m
+[ 714.856] [0;32mI (1472289) run:   heap int 199591  psram 4187680[0m
+[ 716.181] [0;32mI (1473348) run: mesh task: {"t":"cc","i":4600,"o":"mv","r":0,"w":4,"n":4,"M":"d4d71411704e9813aa073e8d484baae01000e85026c05fcf2afba8d145c28eb3","v":"866bccc4fd057119"}[0m
+[ 716.181] [0;32mI (1473556) run: mesh task: {"t":"cc","i":4601,"o":"mv","r":1,"w":4,"n":4,"M":"1192937f19e097d7d3b595c44f762403759fd774ad6a1ae22d4f1e99aadf63a6","v":"866bccc4fd057119","f":1}[0m
+[ 716.504] [0;32mI (1473769) run: mesh task: {"t":"cc","i":4602,"o":"mv","r":2,"w":4,"n":4,"M":"4e3e12fcc363979bfd63ecfb56a19d17db3ec6983423d5e62fa39452100b3899","v":"866bccc4fd057119"}[0m
+[ 716.824] [0;32mI (1473974) run: mesh task: {"t":"cc","i":4603,"o":"mv","r":3,"w":4,"n":4,"M":"8aea926a6cf5975f272044415dcc163a40ecb5bcbacd90f931f70a1a75280d8c","v":"866bccc4fd057119"}[0m
+[ 717.154] [0;32mI (1474325) run: [0m
+[ 717.155] [0;32mI (1474325) run: unit B  t=1473.4 s  tick 1450[0m
+[ 717.155] [0;32mI (1474326) run:   L    170618 steps/s     34124 sym/s  h=0.1026  H1=1.5592 dH=0.0010[0m
+[ 717.155] [0;32mI (1474330) run:   R    377362 steps/s     75472 sym/s  h=1.0893  H1=3.6518 dH=1.2229[0m
+[ 717.155] [0;32mI (1474339) run:   cut x[ -0.50  18.49] y[ -0.50  18.48] z[ 24.50  25.50]  g=0.05[0m
+[ 717.155] [0;32mI (1474347) run:   L n=52309081 blk=399   R n=109953263 blk=838[0m
+[ 717.155] [0;32mI (1474354) run:   link: sent=3269318 got=3200868 rej=12 gap=592 age=32084us max=128138us ivavg=458us ivp50<0.8ms ivslow=1163/3200867[0m
+[ 717.155] [0;32mI (1474366) run:   coupled pair: g=2.00 resid=1.049e-05 peer=live[0m
+[ 717.155] [0;32mI (1474373) run:   heap int 199591  psram 4187680[0m
+[ 718.477] [0;32mI (1475690) enow: [ENOW] tx_ok=548 tx_fail=0 rx=588 drop_unknown=0 drop_frag=0 tx_toobig=0 rxq_full=0 trunc=0[0m
+[ 727.327] [0;32mI (1484433) run: [0m
+[ 727.327] [0;32mI (1484433) run: unit B  t=1483.5 s  tick 1460[0m
+[ 727.327] [0;32mI (1484433) run:   L    182612 steps/s     36522 sym/s  h=0.0731  H1=0.7055 dH=0.0002[0m
+[ 727.327] [0;32mI (1484438) run:   R    390254 steps/s     78051 sym/s  h=1.0880  H1=3.6486 dH=1.2204[0m
+[ 727.327] [0;32mI (1484446) run:   cut x[ -0.50  25.00] y[ -0.50  25.00] z[ 24.50  25.50]  g=0.05[0m
+[ 727.327] [0;32mI (1484455) run:   L n=52669832 blk=401   R n=110711130 blk=844[0m
+[ 727.328] [0;32mI (1484461) run:   link: sent=3291865 got=3222958 rej=12 gap=595 age=31777us max=128138us ivavg=458us ivp50<0.8ms ivslow=1170/3222957[0m
+[ 727.328] [0;32mI (1484474) run:   coupled pair: g=2.00 resid=1.049e-05 peer=live[0m
+[ 727.328] [0;32mI (1484481) run:   heap int 199591  psram 4187680[0m
+[ 728.305] [0;32mI (1485691) enow: [ENOW] tx_ok=548 tx_fail=0 rx=588 drop_unknown=0 drop_frag=0 tx_toobig=0 rxq_full=0 trunc=0[0m
+[ 728.606] [0;32mI (1485981) run: mesh task: {"t":"cc","i":4700,"o":"mv","r":0,"w":4,"n":4,"M":"56a011bf203e16f49bedb86f36c66881e2ede4a2d575e70567e0d71e91db1863","v":"ad7b80a51c26f908"}[0m
+[ 728.931] [0;32mI (1486192) run: mesh task: {"t":"cc","i":4701,"o":"mv","r":1,"w":4,"n":4,"M":"bdb1bdf20e116e08c1b07b43bb8fa6e078332702ef53fa29652b1b031a98b3cb","v":"ad7b80a51c26f908","f":1}[0m
+[ 729.233] [0;32mI (1486402) run: mesh task: {"t":"cc","i":4702,"o":"mv","r":2,"w":4,"n":4,"M":"24d16a34fbd5c51ce7733e174067e53f0d79695309400d5c62765ed9a3464f42","v":"ad7b80a51c26f908"}[0m
+[ 729.233] [0;32mI (1486612) run: mesh task: {"t":"cc","i":4703,"o":"mv","r":3,"w":4,"n":4,"M":"8be21676e9a81c3f0d4500ebc53023ada2b0aba4231e20805fc1a2af2c03eaaa","v":"ad7b80a51c26f908"}[0m
+[ 737.449] [0;32mI (1494541) run: [0m
+[ 737.450] [0;32mI (1494541) run: unit B  t=1493.6 s  tick 1470[0m
+[ 737.450] [0;32mI (1494541) run:   L    181052 steps/s     36210 sym/s  h=0.0511  H1=0.4668 dH=0.0001[0m
+[ 737.450] [0;32mI (1494546) run:   R    366286 steps/s     73257 sym/s  h=1.0882  H1=3.6476 dH=1.2198[0m
+[ 737.450] [0;32mI (1494554) run:   cut x[ -0.50  25.00] y[ -0.50  25.00] z[ 24.50  25.50]  g=0.05[0m
+[ 737.450] [0;32mI (1494563) run:   L n=53027464 blk=404   R n=111465464 blk=850[0m
+[ 737.450] [0;32mI (1494570) run:   link: sent=3314217 got=3245076 rej=12 gap=599 age=32154us max=128138us ivavg=458us ivp50<0.8ms ivslow=1177/3245075[0m
+[ 737.450] [0;32mI (1494582) run:   coupled pair: g=2.00 resid=1.049e-05 peer=live[0m
+[ 737.450] [0;32mI (1494589) run:   heap int 199591  psram 4187680[0m
+[ 738.488] [0;32mI (1495692) enow: [ENOW] tx_ok=552 tx_fail=0 rx=592 drop_unknown=0 drop_frag=0 tx_toobig=0 rxq_full=0 trunc=0[0m
+[ 741.543] [0;32mI (1498659) run: mesh task: {"t":"cc","i":4800,"o":"mv","r":0,"w":4,"n":4,"M":"6929ab1d413c209a56cb2f518b7769324508c72ece7ca06d360f1bc8fd568ee6","v":"ebfedcc5ee4be9b6"}[0m
+[ 741.543] [0;32mI (1498861) run: mesh task: {"t":"cc","i":4801,"o":"mv","r":1,"w":4,"n":4,"M":"d62bd5af44117ed62ab1d5632521bd271f25d3462fc837231f89ca3ad77f8d39","v":"ebfedcc5ee4be9b6","f":1}[0m
+[ 741.892] [0;32mI (1499063) run: mesh task: {"t":"cc","i":4802,"o":"mv","r":2,"w":4,"n":4,"M":"433c005046e6dd12fe887b84bebc112bf933df5e9105cdca090378bbb1a88b8c","v":"ebfedcc5ee4be9b6"}[0m
+[ 741.892] [0;32mI (1499269) run: mesh task: {"t":"cc","i":4803,"o":"mv","r":3,"w":4,"n":4,"M":"b03e2ae249bb3b5dd26e21a558666520d350eb76f2426480f26e273c8bd189df","v":"ebfedcc5ee4be9b6"}[0m
+[ 747.319] [0;32mI (1504647) run: [0m
+[ 747.319] [0;32mI (1504647) run: unit B  t=1503.8 s  tick 1480[0m
+[ 747.319] [0;32mI (1504647) run:   L    182091 steps/s     36418 sym/s  h=0.0418  H1=0.3546 dH=0.0001[0m
+[ 747.319] [0;32mI (1504652) run:   R    366332 steps/s     73266 sym/s  h=1.0870  H1=3.6462 dH=1.2187[0m
+[ 747.320] [0;32mI (1504660) run:   cut x[ -0.50  25.00] y[ -0.50  25.00] z[ 24.50  25.50]  g=0.05[0m
+[ 747.320] [0;32mI (1504669) run:   L n=53385509 blk=407   R n=112220439 blk=856[0m
+[ 747.320] [0;32mI (1504676) run:   link: sent=3336595 got=3267058 rej=12 gap=603 age=32150us max=128138us ivavg=458us ivp50<0.8ms ivslow=1185/3267057[0m
+[ 747.320] [0;32mI (1504688) run:   coupled pair: g=2.00 resid=1.049e-05 peer=live[0m
+[ 747.320] [0;32mI (1504695) run:   heap int 199591  psram 4187680[0m
+[ 748.311] [0;32mI (1505693) enow: [ENOW] tx_ok=556 tx_fail=0 rx=596 drop_unknown=0 drop_frag=0 tx_toobig=0 rxq_full=0 trunc=0[0m
+[ 754.133] [0;32mI (1511298) run: mesh task: {"t":"cc","i":4900,"o":"mv","r":0,"w":4,"n":4,"M":"7aa9e38ceeeae9a3e8dc1903b429cdb29b1414d2a4e846dbceccdaffcfb5f929","v":"c10665e6397143c1"}[0m
+[ 754.134] [0;32mI (1511508) run: mesh task: {"t":"cc","i":4901,"o":"mv","r":1,"w":4,"n":4,"M":"dbc8c5f471876cd47a9a697ee65db1057b9df6b20940c84f060a82b11156e9d8","v":"c10665e6397143c1","f":1}[0m
+[ 754.445] [0;32mI (1511708) run: mesh task: {"t":"cc","i":4902,"o":"mv","r":2,"w":4,"n":4,"M":"3cf6a85cf415eff60c58b9f918a094585c26d8a16d8949d23d392a6352e8da87","v":"c10665e6397143c1"}[0m
+[ 754.761] [0;32mI (1511913) run: mesh task: {"t":"cc","i":4903,"o":"mv","r":3,"w":4,"n":4,"M":"9e158ac476b273279e070a834ad477ab3cafba90d1d2cb467468d206947acb36","v":"c10665e6397143c1"}[0m
+[ 757.485] [0;32mI (1514755) run: [0m
+[ 757.486] [0;32mI (1514755) run: unit B  t=1513.9 s  tick 1490[0m
+[ 757.486] [0;32mI (1514755) run:   L    171162 steps/s     34232 sym/s  h=0.0402  H1=0.8879 dH=0.0001[0m
+[ 757.486] [0;32mI (1514760) run:   R    385997 steps/s     77199 sym/s  h=1.0858  H1=3.6454 dH=1.2180[0m
+[ 757.486] [0;32mI (1514768) run:   cut x[ -0.50  21.24] y[ -0.50  21.23] z[ 25.00  38.28]  g=0.05[0m
+[ 757.486] [0;32mI (1514777) run:   L n=53744623 blk=410   R n=112980637 blk=861[0m
+[ 757.486] [0;32mI (1514784) run:   link: sent=3359039 got=3288642 rej=12 gap=607 age=31914us max=128138us ivavg=458us ivp50<0.8ms ivslow=1195/3288641[0m
+[ 757.486] [0;32mI (1514796) run:   coupled pair: g=2.00 resid=2.861e-06 peer=live[0m
+[ 757.486] [0;32mI (1514803) run:   heap int 199591  psram 4187680[0m
+[ 758.531] [0;32mI (1515694) enow: [ENOW] tx_ok=560 tx_fail=0 rx=600 drop_unknown=0 drop_frag=0 tx_toobig=0 rxq_full=0 trunc=0[0m

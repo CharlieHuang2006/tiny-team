@@ -1,0 +1,12 @@
+{
+ "name": "06-non-utf8-bytes",
+ "note": "payload is bytes: 0x80 0xff 0x00 are preserved",
+ "events": [
+  {
+   "at": 1500,
+   "frame": "BB1|6|1700000000000|0|0|0|1|gP8A/g==\n"
+  }
+ ],
+ "records": 1,
+ "sha256": "91dbefa05e3c544e249ff8e41769472267c3cf6d5989b7cb901ceebc1af40f54"
+}

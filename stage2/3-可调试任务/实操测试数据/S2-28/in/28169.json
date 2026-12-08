@@ -1,0 +1,49 @@
+{
+ "task_id": 28169,
+ "entry": "is_palindrome",
+ "src": "def is_palindrome(s):\n    s = s.replace(' ', '').lower()\n    return s == s[::-1]\n",
+ "cases": [
+  {
+   "case_id": 0,
+   "args": [
+    ""
+   ],
+   "expect": true
+  },
+  {
+   "case_id": 1,
+   "args": [
+    "a"
+   ],
+   "expect": true
+  },
+  {
+   "case_id": 2,
+   "args": [
+    "Ab a"
+   ],
+   "expect": true
+  },
+  {
+   "case_id": 3,
+   "args": [
+    "abc"
+   ],
+   "expect": false
+  },
+  {
+   "case_id": 4,
+   "args": [
+    "ab ba"
+   ],
+   "expect": true
+  },
+  {
+   "case_id": 5,
+   "args": [
+    "A b C"
+   ],
+   "expect": false
+  }
+ ]
+}

@@ -1,0 +1,161 @@
+===
+提交任务后，按上面的 spec 写出 visible.json，格式如下：
+```
+{
+  "entry": "clamp_list",
+  "visible_cases": [
+    {
+      "case_id": 0,
+      "args": [
+        [],
+        0,
+        10
+      ],
+      "expect": []
+    },
+    {
+      "case_id": 1,
+      "args": [
+        [
+         5
+        ],
+        0,
+        10
+      ],
+      "expect": [
+        5
+      ]
+    }
+  ]
+}
+```
+
+## 7. 解题建议（来自首版题库）
+
+- 每题至少 5 个用例，**必须有边界**：空输入、0、负数、单元素、全相同、最后一段。
+- 想清楚"什么算对"：`True` 不等于 `1`，`[1]` 不等于 `(1,)`（沙箱按类型严格比）。
+- 用例不要依赖 `repr`：判的是值，不是打印。
+- 不要考浮点、大整数（|x| ≥ 2**31 会被拒）、文件、网络、随机数、时间。
+- 死循环会被判 `TIMEOUT`（200 ms），爆内存判 `MEMORY`（256 KiB 堆），抛异常判 `ERROR`——
+  这些不是你该故意交的，但 debug 任务时它们就是"这块代码有 bug"的证据。
+
+### 解题建议
+
+1. **每个参数的类型、长度或取值范围**；
+2. **特殊情形会不会出现**：空、重复元素、连续空格、首尾空格、负数、零、超长。
+
+用例要盖住这些范围的**两端**（最小 / 最大、空 / 满、负 / 正各来一条）。不写清，两种都说得通的
+实现就会互相判错，谁也说不清是谁错。
+
+```json
+{
+  "entry": "clamp_list",
+  "visible_cases": [
+    {
+      "case_id": 0,
+      "args": [
+        [],
+        0,
+        10
+      ],
+      "expect": []
+    },
+    {
+      "case_id": 1,
+      "args": [
+        [
+         5
+        ],
+        0,
+        10
+      ],
+      "expect": [
+        5
+      ]
+    }
+  ]
+}
+```
+```
+REJECT case_id: the board calls the first def in src ('clamp_list'); entry='clamp_list' would never run.  Rename or reorder.
+```
+
+把 `clamp_list` 整个挪到 `_helper` 前面（函数体里的调用不用改），同一份 JSON 就过：`OK 1 cases`。
+
+## 8. 其他建议
+
+- 提供用例，供参考。
+- 将问题的思路和代码块放在同一个文件中，便于阅读和理解。
+
+```json
+{
+  "entry": "clamp_list",
+  "visible_cases": [
+    {
+      "case_id": 0,
+      "args": [
+        [],
+        0,
+        10
+      ],
+      "expect": []
+    },
+    {
+      "case_id": 1,
+      "args": [
+        [
+         5
+        ],
+        0,
+        10
+      ],
+      "expect": [
+        5
+      ]
+    }
+  ]
+}
+```
+
+### 其他建议
+
+1. **每个参数的类型、长度或取值范围**；
+2. **特殊情形会不会出现**：空、重复元素、连续空格、首尾空格、负数、零、超长。
+
+用例要盖住这些范围的**两端**（最小 / 最大、空 / 满、负 / 正各来一条）。不写清，两种都说得通的
+实现就会互相判错，谁也说不清是谁错。
+
+```json
+{
+  "entry": "clamp_list",
+  "visible_cases": [
+    {
+      "case_id": 0,
+      "args": [
+        [],
+        0,
+        10
+      ],
+      "expect": []
+    },
+    {
+      "case_id": 1,
+      "args": [
+        [
+         5
+        ],
+        0,
+        10
+      ],
+      "expect": [
+        5
+      ]
+    }
+  ]
+}
+```
+```
+REJECT case_id: the board calls the first def in src ('clamp_list'); entry='clamp_list' would never run.  Rename or reorder.
+```
+
+把 `clamp_list` 整个挪到 `_helper` 前面（函数体里的调

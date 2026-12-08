@@ -1,0 +1,49 @@
+{
+ "task_id": 28046,
+ "entry": "count_vowels",
+ "src": "def count_vowels(s):\n    n = 0\n    ...\n",
+ "cases": [
+  {
+   "case_id": 0,
+   "args": [
+    ""
+   ],
+   "expect": 0
+  },
+  {
+   "case_id": 1,
+   "args": [
+    "aeiou"
+   ],
+   "expect": 5
+  },
+  {
+   "case_id": 2,
+   "args": [
+    "AEIOU"
+   ],
+   "expect": 5
+  },
+  {
+   "case_id": 3,
+   "args": [
+    "xyz"
+   ],
+   "expect": 0
+  },
+  {
+   "case_id": 4,
+   "args": [
+    "Hello World"
+   ],
+   "expect": 3
+  },
+  {
+   "case_id": 5,
+   "args": [
+    "Programming"
+   ],
+   "expect": 3
+  }
+ ]
+}

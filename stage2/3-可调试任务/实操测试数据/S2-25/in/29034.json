@@ -1,0 +1,63 @@
+{
+ "task_id": 29034,
+ "entry": "int_to_roman",
+ "src": "def int_to_roman(n):\n    syms = ['M', 'CM', 'D', 'CD', 'C', 'XC', 'L', 'XL', 'X', 'IX', 'V', 'IV', 'I']\n    vals = [1000, 900, 500, 400, 100, 90, 50, 40, 10, 9, 5, 4, 1]\n    out = []\n    i = 0\n    while i < 13:\n        while n >= vals[i]:\n            n -= vals[i]\n            out.append(syms[i])\n        i += 1\n    return ''.join(out)\n",
+ "cases": [
+  {
+   "case_id": 0,
+   "args": [
+    1
+   ],
+   "expect": "I"
+  },
+  {
+   "case_id": 1,
+   "args": [
+    4
+   ],
+   "expect": "IV"
+  },
+  {
+   "case_id": 2,
+   "args": [
+    9
+   ],
+   "expect": "IX"
+  },
+  {
+   "case_id": 3,
+   "args": [
+    40
+   ],
+   "expect": "XL"
+  },
+  {
+   "case_id": 4,
+   "args": [
+    58
+   ],
+   "expect": "LVIII"
+  },
+  {
+   "case_id": 5,
+   "args": [
+    1994
+   ],
+   "expect": "MCMXCIV"
+  },
+  {
+   "case_id": 6,
+   "args": [
+    3999
+   ],
+   "expect": "MMMCMXCIX"
+  },
+  {
+   "case_id": 7,
+   "args": [
+    444
+   ],
+   "expect": "CDXLIV"
+  }
+ ]
+}

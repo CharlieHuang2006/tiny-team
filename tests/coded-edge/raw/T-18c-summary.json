@@ -1,0 +1,57 @@
+{
+ "cells": [
+  {
+   "child": "/dev/cu.usbmodem-A",
+   "copies": [
+    1
+   ],
+   "decoded_ok": 5,
+   "encoding": "parity",
+   "false_accept": 0,
+   "file": "raw/T-18c-A-parity.jsonl",
+   "matched_expect": 5,
+   "recovered_median_s": 5.72,
+   "runs": 5
+  },
+  {
+   "child": "/dev/cu.usbmodem-A",
+   "copies": [
+    1
+   ],
+   "decoded_ok": 5,
+   "encoding": "vandermonde",
+   "false_accept": 0,
+   "file": "raw/T-18c-A-vandermonde.jsonl",
+   "matched_expect": 5,
+   "recovered_median_s": 5.7,
+   "runs": 5
+  },
+  {
+   "child": "/dev/cu.usbmodem-B",
+   "copies": [
+    1
+   ],
+   "decoded_ok": 5,
+   "encoding": "parity",
+   "false_accept": 0,
+   "file": "raw/T-18c-B-parity.jsonl",
+   "matched_expect": 5,
+   "recovered_median_s": 5.56,
+   "runs": 5
+  },
+  {
+   "child": "/dev/cu.usbmodem-B",
+   "copies": [
+    1
+   ],
+   "decoded_ok": 5,
+   "encoding": "vandermonde",
+   "false_accept": 0,
+   "file": "raw/T-18c-B-vandermonde.jsonl",
+   "matched_expect": 5,
+   "recovered_median_s": 5.69,
+   "runs": 5
+  }
+ ],
+ "trials": []
+}

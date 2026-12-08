@@ -1,0 +1,969 @@
+# boot capture port=/dev/cu.usbmodem-B seconds=40 mac=02:00:00:00:00:03 (no bytes sent)
+  0.549 ESP-ROM:esp32s3-20210327
+  0.549 Build:Mar 27 2021
+  0.549 rst:0x1 (POWERON),boot:0x2b (SPI_FAST_FLASH_BOOT)
+  0.549 SPIWP:0xee
+  0.549 mode:DIO, clock div:1
+  0.549 load:0x3fce2810,len:0x1828
+  0.549 load:0x403c8700,len:0x4
+  0.549 load:0x403c8704,len:0xce8
+  0.549 load:0x0;32mI (27) boot: ESP-IDF v5.3.6-23-gc54ee794c20 2nd stage bootloader[0m
+  0.549 [0;32mI (27) boot: compile time Nov 27 2026 09:43:04[0m
+  0.549 [0;32mI (27) boot: Multicore bootloader[0m
+  0.549 [0;32mI (31) boot: chip revision: v0.2[0m
+  0.549 [0;32mI (35) boot: efuse block revision: v1.4[0m
+  0.549 [0;32mI (40) boot.esp32s3: Boot SPI Speed : 80MHz[0m
+  0.549 [0;32mI (44) boot.esp32s3: SPI Mode       : DIO[0m
+  0.549 [0;32mI (49) boot.esp32s3: SPI Flash Size : 16MB[0m
+  0.549 [0;32mI (54) boot: Enabling RNG early entropy source...[0m
+  0.549 [0;32mI (59) boot: Partition Table:[0m
+  0.549 [0;32mI (63) boot: ## Label            Usage          Type ST Offset   Length[0m
+  0.549 [0;32mI (70) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+  0.549 [0;32mI (78) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+  0.549 [0;32mI (85) boot:  2 factory          factory app      00 00 00010000 00100000[0m
+  0.549 [0;32mI (93) boot: End of partition table[0m
+  0.549 [0;32mI (97) esp_image: segment 0: paddr=00010020 vaddr=3c0c0020 size=26438h (156728) map[0m
+  0.549 [0;32mI (134) esp_image: segment 1: paddr=00036460 vaddr=3fc9cf00 size=057c8h ( 22472) load[0m
+  0.549 [0;32mI (139) esp_image: segment 2: paddr=0003bc30 vaddr=40374000 size=043e8h ( 17384) load[0m
+  0.549 [0;32mI (144) esp_image: segment 3: paddr=00040020 vaddr=42000020 size=b3638h (734776) map[0m
+  0.549 [0;32mI (282) esp_image: segment 4: paddr=000f3660 vaddr=403783e8 size=14a10h ( 84496) load[0m
+  0.549 [0;32mI (311) boot: Loaded app from partition at offset 0x10000[0m
+  0.549 [0;32mI (312) boot: Disabling RNG early entropy source...[0m
+  0.549 [0;32mI (324) octal_psram: vendor id    : 0x0d (AP)[0m
+  0.549 [0;32mI (324) octal_psram: dev id       : 0x02 (generation 3)[0m
+  0.549 [0;32mI (324) octal_psram: density      : 0x03 (64 Mbit)[0m
+  0.549 [0;32mI (329) octal_psram: good-die     : 0x01 (Pass)[0m
+  0.549 [0;32mI (334) octal_psram: Latency      : 0x01 (Fixed)[0m
+  0.549 [0;32mI (339) octal_psram: VCC          : 0x01 (3V)[0m
+  0.549 [0;32mI (345) octal_psram: SRF          : 0x01 (Fast Refresh)[0m
+  0.549 [0;32mI (350) octal_psram: BurstType    : 0x01 (Hybrid Wrap)[0m
+  0.549 [0;32mI (356) octal_psram: BurstLen     : 0x01 (32 Byte)[0m
+  0.549 [0;32mI (362) octal_psram: Readlatency  : 0x02 (10 cycles@Fixed)[0m
+  0.549 [0;32mI (368) octal_psram: DriveStrength: 0x00 (1/1)[0m
+  0.549 [0;32mI (374) MSPI Timing: PSRAM timing tuning index: 4[0m
+  0.549 [0;32mI (378) esp_psram: Found 8MB PSRAM device[0m
+  0.549 [0;32mI (383) esp_psram: Speed: 80MHz[0m
+  0.549 [0;32mI (387) cpu_start: Multicore app[0m
+  1.066 [0;32mI (837) esp_psram: SPI SRAM memory test OK[0m
+  1.066 [0;32mI (845) cpu_start: Pro cpu start user code[0m
+  1.066 [0;32mI (845) cpu_start: cpu freq: 240000000 Hz[0m
+  1.066 [0;32mI (846) app_init: Application information:[0m
+  1.066 [0;32mI (848) app_init: Project name:     chaos_bench[0m
+  1.066 [0;32mI (854) app_init: App version:      dcf00ba[0m
+  1.066 [0;32mI (858) app_init: Compile time:     Nov 28 2026 06:39:01[0m
+  1.066 [0;32mI (864) app_init: ELF file SHA256:  5d83fdbaf...[0m
+  1.066 [0;32mI (870) app_init: ESP-IDF:          v5.3.6-23-gc54ee794c20[0m
+  1.066 [0;32mI (876) efuse_init: Min chip rev:     v0.0[0m
+  1.066 [0;32mI (881) efuse_init: Max chip rev:     v0.99 [0m
+  1.066 [0;32mI (886) efuse_init: Chip rev:         v0.2[0m
+  1.066 [0;32mI (891) heap_init: Initializing. RAM available for dynamic allocation:[0m
+  1.066 [0;32mI (898) heap_init: At 3FCB18C0 len 00037E50 (223 KiB): RAM[0m
+  1.066 [0;32mI (904) heap_init: At 3FCE9710 len 00005724 (21 KiB): RAM[0m
+  1.066 [0;32mI (910) heap_init: At 3FCF0000 len 00008000 (32 KiB): DRAM[0m
+  1.066 [0;32mI (916) heap_init: At 600FE000 len 00001FE8 (7 KiB): RTCRAM[0m
+  1.066 [0;32mI (922) esp_psram: Adding pool of 8192K of PSRAM memory to heap allocator[0m
+  1.066 [0;32mI (931) spi_flash: detected chip: generic[0m
+  1.066 [0;32mI (934) spi_flash: flash io: dio[0m
+  1.066 [0;32mI (939) sleep: Configure to isolate all GPIO pins in sleep state[0m
+  1.066 [0;32mI (945) sleep: Enable automatic switching of GPIO sleep configuration[0m
+  1.066 [0;32mI (953) main_task: Started on CPU0[0m
+  1.066 [0;32mI (957) esp_psram: Reserving pool of 32K of internal memory for DMA/internal allocations[0m
+  1.066 [0;32mI (965) main_task: Calling app_main()[0m
+  5.236 [0;32mI (4970) run: ===== chaos-run  unit B =====[0m
+  5.236 [0;32mI (4970) run: ESP32-S3  2 core(s)  240 MHz[0m
+  5.236 [0;32mI (4970) run: MAC 02:00:00:00:00:03[0m
+  5.236 [0;33mW (4993) run: --- record from the last power cycle: complete runs 4104, boots 160, stopped at phase 2/4 ---[0m
+  5.236 [0;33mW (4993) run:   ph0  g=0.05 T=1   diam  0.2688 drift  0.2850 err 0.3890 errf 0.3890 CLAMPED[0m
+  5.236 [0;33mW (5001) run:        x[ -8.60   0.50] y[ -8.60   0.50] z[ 25.00  27.00]  h 0.0537/1.0882[0m
+  5.236 [0;33mW (5010) run:   ph1  g=0.05 T=8   diam  0.1700 drift  0.0349 err 0.3888 errf 0.1893 CLAMPED[0m
+  5.236 [0;33mW (5019) run:        x[ -0.50   8.50] y[ -0.50   8.51] z[ 25.00  27.01]  h 0.1128/1.0883[0m
+  5.236 [0;33mW (5028) run: --- resuming run 4105 at phase 2, phases 0..1 are in the record ---[0m
+  5.236 [0;32mI (5036) gpio: GPIO[17]| InputEn: 1| OutputEn: 1| OpenDrain: 1| Pullup: 1| Pulldown: 0| Intr:0 [0m
+  5.236 [0;32mI (5045) gpio: GPIO[18]| InputEn: 1| OutputEn: 1| OpenDrain: 1| Pullup: 1| Pulldown: 0| Intr:0 [0m
+  5.236 [0;32mI (5258) oled: 400000 Hz: 24/24 transfers ok[0m
+  5.770 [0;32mI (5283) oled: ssd1306 at 0x3c  scl=18 sda=17  400000 Hz[0m
+  5.770 [0;32mI (5428) run: couple link up: uart1 tx=8 rx=9 2000000 baud g=2.00 every 16 sym[0m
+  5.770 [0;32mI (5429) run: engine L on core 0, engine R on core 1, block 131072[0m
+  5.770 [0;32mI (5434) pp: pp rom version: e7ae62f[0m
+  5.770 [0;32mI (5437) net80211: net80211 rom version: e7ae62f[0m
+  5.770 I (5443) wifi:wifi driver task: 3fcc5c90, prio:23, stack:6656, core=0
+  5.770 I (5458) wifi:wifi firmware version: d7c8292
+  5.770 I (5458) wifi:wifi certification version: v7.0
+  5.770 I (5458) wifi:config NVS flash: enabled
+  5.770 I (5460) wifi:config nano formating: disabled
+  5.770 I (5464) wifi:Init data frame dynamic rx buffer num: 32
+  5.770 I (5469) wifi:Init static rx mgmt buffer num: 5
+  5.770 I (5473) wifi:Init management short buffer num: 32
+  5.770 I (5477) wifi:Init dynamic tx buffer num: 32
+  5.770 I (5481) wifi:Init static tx FG buffer num: 2
+  5.770 I (5486) wifi:Init static rx buffer size: 1600
+  5.770 I (5490) wifi:Init static rx buffer num: 10
+  5.770 I (5494) wifi:Init dynamic rx buffer num: 32
+  5.770 [0;32mI (5498) wifi_init: rx ba win: 6[0m
+  5.770 [0;32mI (5502) wifi_init: accept mbox: 6[0m
+  5.770 [0;32mI (5506) wifi_init: tcpip mbox: 32[0m
+  5.770 [0;32mI (5510) wifi_init: udp mbox: 6[0m
+  5.770 [0;32mI (5513) wifi_init: tcp mbox: 6[0m
+  5.770 [0;32mI (5517) wifi_init: tcp tx win: 5760[0m
+  5.770 [0;32mI (5522) wifi_init: tcp rx win: 5760[0m
+  5.770 [0;32mI (5526) wifi_init: tcp mss: 1440[0m
+  5.770 [0;32mI (5530) wifi_init: WiFi IRAM OP enabled[0m
+  5.770 [0;32mI (5534) wifi_init: WiFi RX IRAM OP enabled[0m
+  5.770 I (5539) wifi:Set ps type: 0, coexist: 0
+  5.770 
+  5.770 [0;32mI (5543) phy_init: phy_version 712,87e8c20e,Apr 13 2026,18:51:10[0m
+  5.770 I (5591) wifi:mode : sta (02:00:00:00:00:03)
+  5.770 I (5591) wifi:enable tsf
+  5.770 I (5594) wifi:mode : sta (02:00:00:00:00:03) + softAP (02:00:00:00:00:08)
+  5.770 I (5598) wifi:Total power save buffer number: 16
+  5.770 I (5598) wifi:Init max length of beacon: 752/752
+  5.770 I (5602) wifi:Init max length of beacon: 752/752
+  5.770 I (5608) mesh: <nvs>read layer:0, err:0x1102
+  5.770 I (5610) mesh: <nvs>read assoc:0, err:0x1102
+  5.770 I (5614) wifi:Set ps type: 0, coexist: 0
+  5.771 
+  5.771 I (5625) wifi:Total power save buffer number: 16
+  5.771 [0;32mI (5684) mesh: esp_mesh_set_config 返回: ESP_OK (0x0)[0m
+  5.771 I (5690) wifi:mode : sta (02:00:00:00:00:03)
+  5.771 I (5692) mesh: <MESH_NWK_LOOK_FOR_NETWORK>need_scan:0x1, need_scan_router:0x0, look_for_nwk_count:1
+  5.771 [0;32mI (5693) mesh: mesh started[0m
+  5.771 [0;32mI (5696) mesh: esp_mesh_start 返回: ESP_OK (0x0)[0m
+  5.771 I (5696) mesh: [IO]disable self-organizing<stop reconnect>
+  5.771 [0;33mW (5707) mesh: T-14b self_organized=0[0m
+  5.771 [0;32mI (5712) mesh: T-14b scan_start -> ESP_OK[0m
+  5.771 [0;32mI (5716) mesh: T-14b scan_done: ERROR, ap_count=20[0m
+  5.771 [0;33mW (5721) mesh: T-14b root AP not seen, rescan[0m
+  6.300 
+  6.300 ***ERROR*** A stack overflow in task sys_evt has been detected.
+  6.300 
+  6.300 
+  6.300 Backtrace: 0x40375e56:0x3fcc2220 0x4037f3f5:0x3fcc2240 0x4038036e:0x3fcc2260 0x403817ef:0x3fcc22e0 0x40380434:0x3fcc2300 0x4038042a:0xf15d7bd7 |<-CORRUPTED
+  6.300 
+  6.300 
+  6.300 
+  6.300 
+  6.300 ELF file SHA256: 5d83fdbaf
+  6.300 
+  6.300 Rebooting...
+  6.300 ESP-ROM:esp32s3-20210327
+  6.300 Build:Mar 27 2021
+  6.300 rst:0xc (RTC_SW_CPU_RST),boot:0x2b (SPI_FAST_FLASH_BOOT)
+  6.300 Saved PC:0x40375e04
+  6.300 SPIWP:0xee
+  6.300 mode:DIO, clock div:1
+  6.300 load:0x3fce2810,len:0x1828
+  6.300 load:0x403c8700,len:0x4
+  6.300 load:0x403c8704,len:0xce8
+  6.300 load:0x403cb700,len:0x2eb8
+  6.300 entry 0x403c8918
+  6.300 [0;32mI (31) boot: ESP-IDF v5.3.6-23-gc54ee794c20 2nd stage bootloader[0m
+  6.300 [0;32mI (31) boot: compile time Nov 27 2026 09:43:04[0m
+  6.300 [0;32mI (32) boot: Multicore bootloader[0m
+  6.300 [0;32mI (36) boot: chip revision: v0.2[0m
+  6.300 [0;32mI (40) boot: efuse block revision: v1.4[0m
+  6.300 [0;32mI (44) boot.esp32s3: Boot SPI Speed : 80MHz[0m
+  6.300 [0;32mI (49) boot.esp32s3: SPI Mode       : DIO[0m
+  6.300 [0;32mI (54) boot.esp32s3: SPI Flash Size : 16MB[0m
+  6.300 [0;32mI (58) boot: Enabling RNG early entropy source...[0m
+  6.300 [0;32mI (64) boot: Partition Table:[0m
+  6.300 [0;32mI (67) boot: ## Label            Usage          Type ST Offset   Length[0m
+  6.300 [0;32mI (75) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+  6.300 [0;32mI (82) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+  6.300 [0;32mI (90) boot:  2 factory          factory app      00 00 00010000 00100000[0m
+  6.300 [0;32mI (97) boot: End of partition table[0m
+  6.300 [0;32mI (101) esp_image: segment 0: paddr=00010020 vaddr=3c0c0020 size=26438h (156728) map[0m
+  6.300 [0;32mI (138) esp_image: segment 1: paddr=00036460 vaddr=3fc9cf00 size=057c8h ( 22472) load[0m
+  6.300 [0;32mI (144) esp_image: segment 2: paddr=0003bc30 vaddr=40374000 size=043e8h ( 17384) load[0m
+  6.300 [0;32mI (148) esp_image: segment 3: paddr=00040020 vaddr=42000020 size=b3638h (734776) map[0m
+  6.300 [0;32mI (287) esp_image: segment 4: paddr=000f3660 vaddr=403783e8 size=14a10h ( 84496) load[0m
+  6.300 [0;32mI (316) boot: Loaded app from partition at offset 0x10000[0m
+  6.300 [0;32mI (316) boot: Disabling RNG early entropy source...[0m
+  6.300 [0;32mI (328) octal_psram: vendor id    : 0x0d (AP)[0m
+  6.300 [0;32mI (328) octal_psram: dev id       : 0x02 (generation 3)[0m
+  6.300 [0;32mI (329) octal_psram: density      : 0x03 (64 Mbit)[0m
+  6.300 [0;32mI (333) octal_psram: good-die     : 0x01 (Pass)[0m
+  6.300 [0;32mI (339) octal_psram: Latency      : 0x01 (Fixed)[0m
+  6.300 [0;32mI (344) octal_psram: VCC          : 0x01 (3V)[0m
+  6.300 [0;32mI (349) octal_psram: SRF          : 0x01 (Fast Refresh)[0m
+  6.300 [0;32mI (355) octal_psram: BurstType    : 0x01 (Hybrid Wrap)[0m
+  6.300 [0;32mI (361) octal_psram: BurstLen     : 0x01 (32 Byte)[0m
+  6.300 [0;32mI (366) octal_psram: Readlatency  : 0x02 (10 cycles@Fixed)[0m
+  6.300 [0;32mI (372) octal_psram: DriveStrength: 0x00 (1/1)[0m
+  6.300 [0;32mI (378) MSPI Timing: PSRAM timing tuning index: 4[0m
+  6.300 [0;32mI (383) esp_psram: Found 8MB PSRAM device[0m
+  6.300 [0;32mI (388) esp_psram: Speed: 80MHz[0m
+  6.300 [0;32mI (391) cpu_start: Multicore app[0m
+  6.820 [0;32mI (841) esp_psram: SPI SRAM memory test OK[0m
+  6.820 [0;32mI (850) cpu_start: Pro cpu start user code[0m
+  6.820 [0;32mI (850) cpu_start: cpu freq: 240000000 Hz[0m
+  6.820 [0;32mI (850) app_init: Application information:[0m
+  6.820 [0;32mI (853) app_init: Project name:     chaos_bench[0m
+  6.820 [0;32mI (858) app_init: App version:      dcf00ba[0m
+  6.820 [0;32mI (863) app_init: Compile time:     Nov 28 2026 06:39:01[0m
+  6.820 [0;32mI (869) app_init: ELF file SHA256:  5d83fdbaf...[0m
+  6.820 [0;32mI (874) app_init: ESP-IDF:          v5.3.6-23-gc54ee794c20[0m
+  6.820 [0;32mI (880) efuse_init: Min chip rev:     v0.0[0m
+  6.820 [0;32mI (885) efuse_init: Max chip rev:     v0.99 [0m
+  6.820 [0;32mI (890) efuse_init: Chip rev:         v0.2[0m
+  6.820 [0;32mI (895) heap_init: Initializing. RAM available for dynamic allocation:[0m
+  6.820 [0;32mI (902) heap_init: At 3FCB18C0 len 00037E50 (223 KiB): RAM[0m
+  6.820 [0;32mI (908) heap_init: At 3FCE9710 len 00005724 (21 KiB): RAM[0m
+  6.820 [0;32mI (914) heap_init: At 3FCF0000 len 00008000 (32 KiB): DRAM[0m
+  6.820 [0;32mI (921) heap_init: At 600FE000 len 00001FE8 (7 KiB): RTCRAM[0m
+  6.820 [0;32mI (927) esp_psram: Adding pool of 8192K of PSRAM memory to heap allocator[0m
+  6.820 [0;32mI (935) spi_flash: detected chip: generic[0m
+  6.820 [0;32mI (939) spi_flash: flash io: dio[0m
+  6.820 [0;32mI (943) sleep: Configure to isolate all GPIO pins in sleep state[0m
+  6.820 [0;32mI (950) sleep: Enable automatic switching of GPIO sleep configuration[0m
+  6.820 [0;32mI (957) main_task: Started on CPU0[0m
+  6.820 [0;32mI (961) esp_psram: Reserving pool of 32K of internal memory for DMA/internal allocations[0m
+  6.820 [0;32mI (969) main_task: Calling app_main()[0m
+ 10.961 [0;32mI (4974) run: ===== chaos-run  unit B =====[0m
+ 10.961 [0;32mI (4974) run: ESP32-S3  2 core(s)  240 MHz[0m
+ 10.961 [0;32mI (4974) run: MAC 02:00:00:00:00:03[0m
+ 10.961 [0;33mW (4997) run: --- record from the last power cycle: complete runs 4104, boots 160, stopped at phase 2/4 ---[0m
+ 10.961 [0;33mW (4997) run:   ph0  g=0.05 T=1   diam  0.2688 drift  0.2850 err 0.3890 errf 0.3890 CLAMPED[0m
+ 10.961 [0;33mW (5005) run:        x[ -8.60   0.50] y[ -8.60   0.50] z[ 25.00  27.00]  h 0.0537/1.0882[0m
+ 10.961 [0;33mW (5014) run:   ph1  g=0.05 T=8   diam  0.1700 drift  0.0349 err 0.3888 errf 0.1893 CLAMPED[0m
+ 10.961 [0;33mW (5023) run:        x[ -0.50   8.50] y[ -0.50   8.51] z[ 25.00  27.01]  h 0.1128/1.0883[0m
+ 10.961 [0;33mW (5032) run: --- resuming run 4105 at phase 2, phases 0..1 are in the record ---[0m
+ 10.961 [0;32mI (5040) gpio: GPIO[17]| InputEn: 1| OutputEn: 1| OpenDrain: 1| Pullup: 1| Pulldown: 0| Intr:0 [0m
+ 10.961 [0;32mI (5049) gpio: GPIO[18]| InputEn: 1| OutputEn: 1| OpenDrain: 1| Pullup: 1| Pulldown: 0| Intr:0 [0m
+ 11.464 [0;32mI (5262) oled: 400000 Hz: 24/24 transfers ok[0m
+ 11.464 [0;32mI (5287) oled: ssd1306 at 0x3c  scl=18 sda=17  400000 Hz[0m
+ 11.464 [0;32mI (5432) run: couple link up: uart1 tx=8 rx=9 2000000 baud g=2.00 every 16 sym[0m
+ 11.464 [0;32mI (5433) run: engine L on core 0, engine R on core 1, block 131072[0m
+ 11.464 [0;32mI (5438) pp: pp rom version: e7ae62f[0m
+ 11.464 [0;32mI (5441) net80211: net80211 rom version: e7ae62f[0m
+ 11.464 I (5447) wifi:wifi driver task: 3fcc5c90, prio:23, stack:6656, core=0
+ 11.464 I (5462) wifi:wifi firmware version: d7c8292
+ 11.464 I (5462) wifi:wifi certification version: v7.0
+ 11.464 I (5462) wifi:config NVS flash: enabled
+ 11.464 I (5464) wifi:config nano formating: disabled
+ 11.464 I (5468) wifi:Init data frame dynamic rx buffer num: 32
+ 11.464 I (5473) wifi:Init static rx mgmt buffer num: 5
+ 11.464 I (5477) wifi:Init management short buffer num: 32
+ 11.464 I (5481) wifi:Init dynamic tx buffer num: 32
+ 11.464 I (5485) wifi:Init static tx FG buffer num: 2
+ 11.464 I (5490) wifi:Init static rx buffer size: 1600
+ 11.464 I (5494) wifi:Init static rx buffer num: 10
+ 11.464 I (5498) wifi:Init dynamic rx buffer num: 32
+ 11.464 [0;32mI (5502) wifi_init: rx ba win: 6[0m
+ 11.464 [0;32mI (5506) wifi_init: accept mbox: 6[0m
+ 11.464 [0;32mI (5510) wifi_init: tcpip mbox: 32[0m
+ 11.464 [0;32mI (5514) wifi_init: udp mbox: 6[0m
+ 11.464 [0;32mI (5517) wifi_init: tcp mbox: 6[0m
+ 11.464 [0;32mI (5521) wifi_init: tcp tx win: 5760[0m
+ 11.464 [0;32mI (5526) wifi_init: tcp rx win: 5760[0m
+ 11.464 [0;32mI (5530) wifi_init: tcp mss: 1440[0m
+ 11.464 [0;32mI (5534) wifi_init: WiFi IRAM OP enabled[0m
+ 11.464 [0;32mI (5538) wifi_init: WiFi RX IRAM OP enabled[0m
+ 11.464 I (5543) wifi:Set ps type: 0, coexist: 0
+ 11.464 
+ 11.464 [0;32mI (5547) phy_init: phy_version 712,87e8c20e,Apr 13 2026,18:51:10[0m
+ 11.464 I (5592) wifi:mode : sta (02:00:00:00:00:03)
+ 11.464 I (5593) wifi:enable tsf
+ 11.464 I (5596) wifi:mode : sta (02:00:00:00:00:03) + softAP (02:00:00:00:00:08)
+ 11.464 I (5600) wifi:Total power save buffer number: 16
+ 11.464 I (5600) wifi:Init max length of beacon: 752/752
+ 11.464 I (5603) wifi:Init max length of beacon: 752/752
+ 11.464 I (5610) mesh: <nvs>read layer:0, err:0x1102
+ 11.464 I (5612) mesh: <nvs>read assoc:0, err:0x1102
+ 11.464 I (5616) wifi:Set ps type: 0, coexist: 0
+ 11.464 
+ 11.464 I (5627) wifi:Total power save buffer number: 16
+ 11.974 [0;32mI (5686) mesh: esp_mesh_set_config 返回: ESP_OK (0x0)[0m
+ 11.974 I (5692) wifi:mode : sta (02:00:00:00:00:03)
+ 11.974 I (5694) mesh: <MESH_NWK_LOOK_FOR_NETWORK>need_scan:0x1, need_scan_router:0x0, look_for_nwk_count:1
+ 11.974 [0;32mI (5696) mesh: mesh started[0m
+ 11.974 [0;32mI (5698) mesh: esp_mesh_start 返回: ESP_OK (0x0)[0m
+ 11.974 I (5698) mesh: [IO]disable self-organizing<stop reconnect>
+ 11.974 [0;33mW (5708) mesh: T-14b self_organized=0[0m
+ 11.974 [0;32mI (5713) mesh: T-14b scan_start -> ESP_OK[0m
+ 11.974 [0;
+ 11.974 ***ERROR*** A stack overflow in task sys_evt has been detected.
+ 11.974 
+ 11.974 
+ 11.974 Backtrace: 0x40375e56:0x3fcc1e30 0x4037f3f5:0x3fcc1e50 0x4038036e:0x3fcc1e70 0x403817ef:0x3fcc1ef0 0x40380434:0x3fcc1f10 0x4038042a:0xa5a5a5a5 |<-CORRUPTED
+ 11.974 
+ 11.974 
+ 11.974 
+ 11.974 
+ 11.974 ELF file SHA256: 5d83fdbaf
+ 11.974 
+ 11.974 Rebooting...
+ 11.974 ESP-ROM:esp32s3-20210327
+ 11.974 Build:Mar 27 2021
+ 11.974 rst:0xc (RTC_SW_CPU_RST),boot:0x2b (SPI_FAST_FLASH_BOOT)
+ 11.974 Saved PC:0x40375e04
+ 11.974 SPIWP:0xee
+ 11.974 mode:DIO, clock div:1
+ 11.974 load:0x3fce2810,len:0x1828
+ 11.974 load:0x403c8700,len:0x4
+ 11.974 load:0x403c8704,len:0xce8
+ 11.974 load:0x403cb700,len:0x2eb8
+ 11.974 entry 0x403c8918
+ 11.974 [0;32mI (31) boot: ESP-IDF v5.3.6-23-gc54ee794c20 2nd stage bootloader[0m
+ 11.974 [0;32mI (31) boot: compile time Nov 27 2026 09:43:04[0m
+ 11.974 [0;32mI (32) boot: Multicore bootloader[0m
+ 11.974 [0;32mI (36) boot: chip revision: v0.2[0m
+ 11.974 [0;32mI (40) boot: efuse block revision: v1.4[0m
+ 11.974 [0;32mI (44) boot.esp32s3: Boot SPI Speed : 80MHz[0m
+ 11.974 [0;32mI (49) boot.esp32s3: SPI Mode       : DIO[0m
+ 11.974 [0;32mI (54) boot.esp32s3: SPI Flash Size : 16MB[0m
+ 11.974 [0;32mI (58) boot: Enabling RNG early entropy source...[0m
+ 11.974 [0;32mI (64) boot: Partition Table:[0m
+ 11.974 [0;32mI (67) boot: ## Label            Usage          Type ST Offset   Length[0m
+ 11.974 [0;32mI (75) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+ 11.974 [0;32mI (82) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+ 11.974 [0;32mI (90) boot:  2 factory          factory app      00 00 00010000 00100000[0m
+ 11.974 [0;32mI (97) boot: End of partition table[0m
+ 11.974 [0;32mI (101) esp_image: segment 0: paddr=00010020 vaddr=3c0c0020 size=26438h (156728) map[0m
+ 11.974 [0;32mI (138) esp_image: segment 1: paddr=00036460 vaddr=3fc9cf00 size=057c8h ( 22472) load[0m
+ 11.974 [0;32mI (144) esp_image: segment 2: paddr=0003bc30 vaddr=40374000 size=043e8h ( 17384) load[0m
+ 11.974 [0;32mI (148) esp_image: segment 3: paddr=00040020 vaddr=42000020 size=b3638h (734776) map[0m
+ 11.974 [0;32mI (287) esp_image: segment 4: paddr=000f3660 vaddr=403783e8 size=14a10h ( 84496) load[0m
+ 11.974 [0;32mI (316) boot: Loaded app from partition at offset 0x10000[0m
+ 11.974 [0;32mI (316) boot: Disabling RNG early entropy source...[0m
+ 11.974 [0;32mI (328) octal_psram: vendor id    : 0x0d (AP)[0m
+ 11.974 [0;32mI (328) octal_psram: dev id       : 0x02 (generation 3)[0m
+ 11.974 [0;32mI (329) octal_psram: density      : 0x03 (64 Mbit)[0m
+ 11.974 [0;32mI (333) octal_psram: good-die     : 0x01 (Pass)[0m
+ 11.974 [0;32mI (339) octal_psram: Latency      : 0x01 (Fixed)[0m
+ 11.974 [0;32mI (344) octal_psram: VCC          : 0x01 (3V)[0m
+ 11.974 [0;32mI (349) octal_psram: SRF          : 0x01 (Fast Refresh)[0m
+ 11.974 [0;32mI (355) octal_psram: BurstType    : 0x01 (Hybrid Wrap)[0m
+ 11.974 [0;32mI (361) octal_psram: BurstLen     : 0x01 (32 Byte)[0m
+ 11.974 [0;32mI (366) octal_psram: Readlatency  : 0x02 (10 cycles@Fixed)[0m
+ 11.974 [0;32mI (372) octal_psram: DriveStrength: 0x00 (1/1)[0m
+ 11.974 [0;32mI (378) MSPI Timing: PSRAM timing tuning index: 4[0m
+ 11.974 [0;32mI (383) esp_psram: Found 8MB PSRAM device[0m
+ 11.974 [0;32mI (388) esp_psram: Speed: 80MHz[0m
+ 11.974 [0;32mI (391) cpu_start: Multicore app[0m
+ 12.531 [0;32mI (841) esp_psram: SPI SRAM memory test OK[0m
+ 13.089 [0;32mI (850) cpu_start: Pro cpu start user code[0m
+ 13.089 [0;32mI (850) cpu_start: cpu freq: 240000000 Hz[0m
+ 13.089 [0;32mI (850) app_init: Application information:[0m
+ 13.089 [0;32mI (853) app_init: Project name:     chaos_bench[0m
+ 13.089 [0;32mI (858) app_init: App version:      dcf00ba[0m
+ 13.089 [0;32mI (863) app_init: Compile time:     Nov 28 2026 06:39:01[0m
+ 13.089 [0;32mI (869) app_init: ELF file SHA256:  5d83fdbaf...[0m
+ 13.089 [0;32mI (874) app_init: ESP-IDF:          v5.3.6-23-gc54ee794c20[0m
+ 13.089 [0;32mI (880) efuse_init: Min chip rev:     v0.0[0m
+ 13.089 [0;32mI (885) efuse_init: Max chip rev:     v0.99 [0m
+ 13.089 [0;32mI (890) efuse_init: Chip rev:         v0.2[0m
+ 13.089 [0;32mI (895) heap_init: Initializing. RAM available for dynamic allocation:[0m
+ 13.089 [0;32mI (902) heap_init: At 3FCB18C0 len 00037E50 (223 KiB): RAM[0m
+ 13.089 [0;32mI (908) heap_init: At 3FCE9710 len 00005724 (21 KiB): RAM[0m
+ 13.089 [0;32mI (914) heap_init: At 3FCF0000 len 00008000 (32 KiB): DRAM[0m
+ 13.089 [0;32mI (921) heap_init: At 600FE000 len 00001FE8 (7 KiB): RTCRAM[0m
+ 13.089 [0;32mI (927) esp_psram: Adding pool of 8192K of PSRAM memory to heap allocator[0m
+ 13.089 [0;32mI (935) spi_flash: detected chip: generic[0m
+ 13.089 [0;32mI (939) spi_flash: flash io: dio[0m
+ 13.089 [0;32mI (943) sleep: Configure to isolate all GPIO pins in sleep state[0m
+ 13.089 [0;32mI (950) sleep: Enable automatic switching of GPIO sleep configuration[0m
+ 13.089 [0;32mI (957) main_task: Started on CPU0[0m
+ 13.089 [0;32mI (961) esp_psram: Reserving pool of 32K of internal memory for DMA/internal allocations[0m
+ 13.089 [0;32mI (969) main_task: Calling app_main()[0m
+ 16.750 [0;32mI (4974) run: ===== chaos-run  unit B =====[0m
+ 16.750 [0;32mI (4974) run: ESP32-S3  2 core(s)  240 MHz[0m
+ 16.750 [0;32mI (4974) run: MAC 02:00:00:00:00:03[0m
+ 16.750 [0;33mW (4997) run: --- record from the last power cycle: complete runs 4104, boots 160, stopped at phase 2/4 ---[0m
+ 16.750 [0;33mW (4997) run:   ph0  g=0.05 T=1   diam  0.2688 drift  0.2850 err 0.3890 errf 0.3890 CLAMPED[0m
+ 16.750 [0;33mW (5005) run:        x[ -8.60   0.50] y[ -8.60   0.50] z[ 25.00  27.00]  h 0.0537/1.0882[0m
+ 16.750 [0;33mW (5014) run:   ph1  g=0.05 T=8   diam  0.1700 drift  0.0349 err 0.3888 errf 0.1893 CLAMPED[0m
+ 16.750 [0;33mW (5023) run:        x[ -0.50   8.50] y[ -0.50   8.51] z[ 25.00  27.01]  h 0.1128/1.0883[0m
+ 16.750 [0;33mW (5032) run: --- resuming run 4105 at phase 2, phases 0..1 are in the record ---[0m
+ 16.750 [0;32mI (5040) gpio: GPIO[17]| InputEn: 1| OutputEn: 1| OpenDrain: 1| Pullup: 1| Pulldown: 0| Intr:0 [0m
+ 16.750 [0;32mI (5049) gpio: GPIO[18]| InputEn: 1| OutputEn: 1| OpenDrain: 1| Pullup: 1| Pulldown: 0| Intr:0 [0m
+ 17.265 [0;32mI (5262) oled: 400000 Hz: 24/24 transfers ok[0m
+ 17.265 [0;32mI (5287) oled: ssd1306 at 0x3c  scl=18 sda=17  400000 Hz[0m
+ 17.265 [0;32mI (5432) run: couple link up: uart1 tx=8 rx=9 2000000 baud g=2.00 every 16 sym[0m
+ 17.265 [0;32mI (5433) run: engine L on core 0, engine R on core 1, block 131072[0m
+ 17.265 [0;32mI (5438) pp: pp rom version: e7ae62f[0m
+ 17.265 [0;32mI (5441) net80211: net80211 rom version: e7ae62f[0m
+ 17.265 I (5447) wifi:wifi driver task: 3fcc5c90, prio:23, stack:6656, core=0
+ 17.265 I (5462) wifi:wifi firmware version: d7c8292
+ 17.265 I (5462) wifi:wifi certification version: v7.0
+ 17.265 I (5462) wifi:config NVS flash: enabled
+ 17.265 I (5464) wifi:config nano formating: disabled
+ 17.265 I (5468) wifi:Init data frame dynamic rx buffer num: 32
+ 17.265 I (5473) wifi:Init static rx mgmt buffer num: 5
+ 17.265 I (5477) wifi:Init management short buffer num: 32
+ 17.265 I (5481) wifi:Init dynamic tx buffer num: 32
+ 17.265 I (5485) wifi:Init static tx FG buffer num: 2
+ 17.265 I (5490) wifi:Init static rx buffer size: 1600
+ 17.265 I (5494) wifi:Init static rx buffer num: 10
+ 17.265 I (5498) wifi:Init dynamic rx buffer num: 32
+ 17.265 [0;32mI (5502) wifi_init: rx ba win: 6[0m
+ 17.265 [0;32mI (5506) wifi_init: accept mbox: 6[0m
+ 17.265 [0;32mI (5510) wifi_init: tcpip mbox: 32[0m
+ 17.265 [0;32mI (5514) wifi_init: udp mbox: 6[0m
+ 17.265 [0;32mI (5517) wifi_init: tcp mbox: 6[0m
+ 17.265 [0;32mI (5521) wifi_init: tcp tx win: 5760[0m
+ 17.265 [0;32mI (5526) wifi_init: tcp rx win: 5760[0m
+ 17.265 [0;32mI (5530) wifi_init: tcp mss: 1440[0m
+ 17.265 [0;32mI (5534) wifi_init: WiFi IRAM OP enabled[0m
+ 17.265 [0;32mI (5538) wifi_init: WiFi RX IRAM OP enabled[0m
+ 17.265 I (5543) wifi:Set ps type: 0, coexist: 0
+ 17.265 
+ 17.265 [0;32mI (5547) phy_init: phy_version 712,87e8c20e,Apr 13 2026,18:51:10[0m
+ 17.265 I (5595) wifi:mode : sta (02:00:00:00:00:03)
+ 17.265 I (5596) wifi:enable tsf
+ 17.266 I (5598) wifi:mode : sta (02:00:00:00:00:03) + softAP (02:00:00:00:00:08)
+ 17.266 I (5602) wifi:Total power save buffer number: 16
+ 17.266 I (5603) wifi:Init max length of beacon: 752/752
+ 17.266 I (5606) wifi:Init max length of beacon: 752/752
+ 17.266 I (5613) mesh: <nvs>read layer:0, err:0x1102
+ 17.266 I (5615) mesh: <nvs>read assoc:0, err:0x1102
+ 17.266 I (5619) wifi:Set ps type: 0, coexist: 0
+ 17.266 
+ 17.266 I (5630) wifi:Total power save buffer number: 16
+ 17.775 [0;32mI (5689) mesh: esp_mesh_set_config 返回: ESP_OK (0x0)[0m
+ 17.775 I (5695) wifi:mode : sta (02:00:00:00:00:03)
+ 17.775 I (5697) mesh: <MESH_NWK_LOOK_FOR_NETWORK>need_scan:0x1, need_scan_router:0x0, look_for_nwk_count:1
+ 17.775 [0;32mI (5698) mesh: mesh started[0m
+ 17.775 [0;32mI (5701) mesh: esp_mesh_start 返回: ESP_OK (0x0)[0m
+ 17.775 I (5701) mesh: [IO]disable self-organizing<stop reconnect>
+ 17.775 [0;33mW (5711) mesh: T-14b self_organized=0[0m
+ 17.775 [0;32mI (5716) mesh: T-14b scan_start -> ESP_OK[0m
+ 17.775 [0;32mI (5720) mesh: T-14b scan_done: ERROR, ap_count=20[0m
+ 17.775 [
+ 17.775 ***ERROR*** A stack overflow in task sys_evt has been detected.
+ 17.775 
+ 17.775 
+ 17.775 Backtrace: 0x40375e56:0x3fcc1e30 0x4037f3f5:0x3fcc1e50 0x4038036e:0x3fcc1e70 0x403817ef:0x3fcc1ef0 0x40380434:0x3fcc1f10 0x4038042a:0xa5a5a5a5 |<-CORRUPTED
+ 17.775 
+ 17.775 
+ 17.775 
+ 17.775 
+ 17.775 ELF file SHA256: 5d83fdbaf
+ 17.775 
+ 17.775 Rebooting...
+ 17.775 ���ESP-ROM:esp32s3-20210327
+ 17.775 Build:Mar 27 2021
+ 17.775 rst:0xc (RTC_SW_CPU_RST),boot:0x2b (SPI_FAST_FLASH_BOOT)
+ 17.775 Saved PC:0x40375e04
+ 17.775 SPIWP:0xee
+ 17.775 mode:DIO, clock div:1
+ 17.775 load:0x3fce2810,len:0x1828
+ 17.775 load:0x403c8700,len:0x4
+ 17.775 load:0x403c8704,len:0xce8
+ 17.775 load:0x403cb700,len:0x2eb8
+ 17.775 entry 0x403c8918
+ 17.775 [0;32mI (31) boot: ESP-IDF v5.3.6-23-gc54ee794c20 2nd stage bootloader[0m
+ 17.775 [0;32mI (31) boot: compile time Nov 27 2026 09:43:04[0m
+ 17.775 [0;32mI (32) boot: Multicore bootloader[0m
+ 17.775 [0;32mI (36) boot: chip revision: v0.2[0m
+ 17.775 [0;32mI (40) boot: efuse block revision: v1.4[0m
+ 17.775 [0;32mI (44) boot.esp32s3: Boot SPI Speed : 80MHz[0m
+ 17.775 [0;32mI (49) boot.esp32s3: SPI Mode       : DIO[0m
+ 17.775 [0;32mI (54) boot.esp32s3: SPI Flash Size : 16MB[0m
+ 17.775 [0;32mI (58) boot: Enabling RNG early entropy source...[0m
+ 17.775 [0;32mI (64) boot: Partition Table:[0m
+ 17.775 [0;32mI (67) boot: ## Label            Usage          Type ST Offset   Length[0m
+ 17.775 [0;32mI (75) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+ 17.775 [0;32mI (82) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+ 17.775 [0;32mI (90) boot:  2 factory          factory app      00 00 00010000 00100000[0m
+ 17.775 [0;32mI (97) boot: End of partition table[0m
+ 17.775 [0;32mI (101) esp_image: segment 0: paddr=00010020 vaddr=3c0c0020 size=26438h (156728) map[0m
+ 17.775 [0;32mI (138) esp_image: segment 1: paddr=00036460 vaddr=3fc9cf00 size=057c8h ( 22472) load[0m
+ 17.775 [0;32mI (144) esp_image: segment 2: paddr=0003bc30 vaddr=40374000 size=043e8h ( 17384) load[0m
+ 17.775 [0;32mI (148) esp_image: segment 3: paddr=00040020 vaddr=42000020 size=b3638h (734776) map[0m
+ 17.775 [0;32mI (287) esp_image: segment 4: paddr=000f3660 vaddr=403783e8 size=14a10h ( 84496) load[0m
+ 17.775 [0;32mI (316) boot: Loaded app from partition at offset 0x10000[0m
+ 17.775 [0;32mI (316) boot: Disabling RNG early entropy source...[0m
+ 17.775 [0;32mI (328) octal_psram: vendor id    : 0x0d (AP)[0m
+ 17.775 [0;32mI (328) octal_psram: dev id       : 0x02 (generation 3)[0m
+ 17.775 [0;32mI (329) octal_psram: density      : 0x03 (64 Mbit)[0m
+ 17.775 [0;32mI (333) octal_psram: good-die     : 0x01 (Pass)[0m
+ 17.775 [0;32mI (339) octal_psram: Latency      : 0x01 (Fixed)[0m
+ 17.775 [0;32mI (344) octal_psram: VCC          : 0x01 (3V)[0m
+ 17.775 [0;32mI (349) octal_psram: SRF          : 0x01 (Fast Refresh)[0m
+ 17.775 [0;32mI (355) octal_psram: BurstType    : 0x01 (Hybrid Wrap)[0m
+ 17.775 [0;32mI (361) octal_psram: BurstLen     : 0x01 (32 Byte)[0m
+ 17.775 [0;32mI (366) octal_psram: Readlatency  : 0x02 (10 cycles@Fixed)[0m
+ 17.775 [0;32mI (372) octal_psram: DriveStrength: 0x00 (1/1)[0m
+ 17.775 [0;32mI (378) MSPI Timing: PSRAM timing tuning index: 4[0m
+ 17.775 [0;32mI (383) esp_psram: Found 8MB PSRAM device[0m
+ 17.775 [0;32mI (388) esp_psram: Speed: 80MHz[0m
+ 17.775 [0;32mI (391) cpu_start: Multicore app[0m
+ 18.328 [0;32mI (841) esp_psram: SPI SRAM memory test OK[0m
+ 18.876 [0;32mI (850) cpu_start: Pro cpu start user code[0m
+ 18.876 [0;32mI (850) cpu_start: cpu freq: 240000000 Hz[0m
+ 18.876 [0;32mI (850) app_init: Application information:[0m
+ 18.876 [0;32mI (853) app_init: Project name:     chaos_bench[0m
+ 18.876 [0;32mI (858) app_init: App version:      dcf00ba[0m
+ 18.876 [0;32mI (863) app_init: Compile time:     Nov 28 2026 06:39:01[0m
+ 18.876 [0;32mI (869) app_init: ELF file SHA256:  5d83fdbaf...[0m
+ 18.876 [0;32mI (874) app_init: ESP-IDF:          v5.3.6-23-gc54ee794c20[0m
+ 18.876 [0;32mI (880) efuse_init: Min chip rev:     v0.0[0m
+ 18.876 [0;32mI (885) efuse_init: Max chip rev:     v0.99 [0m
+ 18.876 [0;32mI (890) efuse_init: Chip rev:         v0.2[0m
+ 18.876 [0;32mI (895) heap_init: Initializing. RAM available for dynamic allocation:[0m
+ 18.876 [0;32mI (902) heap_init: At 3FCB18C0 len 00037E50 (223 KiB): RAM[0m
+ 18.876 [0;32mI (908) heap_init: At 3FCE9710 len 00005724 (21 KiB): RAM[0m
+ 18.876 [0;32mI (914) heap_init: At 3FCF0000 len 00008000 (32 KiB): DRAM[0m
+ 18.876 [0;32mI (921) heap_init: At 600FE000 len 00001FE8 (7 KiB): RTCRAM[0m
+ 18.876 [0;32mI (927) esp_psram: Adding pool of 8192K of PSRAM memory to heap allocator[0m
+ 18.876 [0;32mI (935) spi_flash: detected chip: generic[0m
+ 18.876 [0;32mI (939) spi_flash: flash io: dio[0m
+ 18.876 [0;32mI (943) sleep: Configure to isolate all GPIO pins in sleep state[0m
+ 18.876 [0;32mI (950) sleep: Enable automatic switching of GPIO sleep configuration[0m
+ 18.876 [0;32mI (957) main_task: Started on CPU0[0m
+ 18.876 [0;32mI (961) esp_psram: Reserving pool of 32K of internal memory for DMA/internal allocations[0m
+ 18.876 [0;32mI (969) main_task: Calling app_main()[0m
+ 22.556 [0;32mI (4974) run: ===== chaos-run  unit B =====[0m
+ 22.556 [0;32mI (4974) run: ESP32-S3  2 core(s)  240 MHz[0m
+ 22.556 [0;32mI (4974) run: MAC 02:00:00:00:00:03[0m
+ 22.556 [0;33mW (4997) run: --- record from the last power cycle: complete runs 4104, boots 160, stopped at phase 2/4 ---[0m
+ 22.556 [0;33mW (4997) run:   ph0  g=0.05 T=1   diam  0.2688 drift  0.2850 err 0.3890 errf 0.3890 CLAMPED[0m
+ 22.556 [0;33mW (5005) run:        x[ -8.60   0.50] y[ -8.60   0.50] z[ 25.00  27.00]  h 0.0537/1.0882[0m
+ 22.556 [0;33mW (5014) run:   ph1  g=0.05 T=8   diam  0.1700 drift  0.0349 err 0.3888 errf 0.1893 CLAMPED[0m
+ 22.556 [0;33mW (5023) run:        x[ -0.50   8.50] y[ -0.50   8.51] z[ 25.00  27.01]  h 0.1128/1.0883[0m
+ 22.556 [0;33mW (5032) run: --- resuming run 4105 at phase 2, phases 0..1 are in the record ---[0m
+ 22.556 [0;32mI (5040) gpio: GPIO[17]| InputEn: 1| OutputEn: 1| OpenDrain: 1| Pullup: 1| Pulldown: 0| Intr:0 [0m
+ 22.556 [0;32mI (5049) gpio: GPIO[18]| InputEn: 1| OutputEn: 1| OpenDrain: 1| Pullup: 1| Pulldown: 0| Intr:0 [0m
+ 23.063 [0;32mI (5262) oled: 400000 Hz: 24/24 transfers ok[0m
+ 23.063 [0;32mI (5287) oled: ssd1306 at 0x3c  scl=18 sda=17  400000 Hz[0m
+ 23.063 [0;32mI (5432) run: couple link up: uart1 tx=8 rx=9 2000000 baud g=2.00 every 16 sym[0m
+ 23.063 [0;32mI (5433) run: engine L on core 0, engine R on core 1, block 131072[0m
+ 23.063 [0;32mI (5438) pp: pp rom version: e7ae62f[0m
+ 23.063 [0;32mI (5441) net80211: net80211 rom version: e7ae62f[0m
+ 23.063 I (5447) wifi:wifi driver task: 3fcc5c90, prio:23, stack:6656, core=0
+ 23.063 I (5462) wifi:wifi firmware version: d7c8292
+ 23.063 I (5462) wifi:wifi certification version: v7.0
+ 23.063 I (5462) wifi:config NVS flash: enabled
+ 23.063 I (5464) wifi:config nano formating: disabled
+ 23.063 I (5468) wifi:Init data frame dynamic rx buffer num: 32
+ 23.063 I (5473) wifi:Init static rx mgmt buffer num: 5
+ 23.063 I (5477) wifi:Init management short buffer num: 32
+ 23.063 I (5481) wifi:Init dynamic tx buffer num: 32
+ 23.063 I (5485) wifi:Init static tx FG buffer num: 2
+ 23.063 I (5490) wifi:Init static rx buffer size: 1600
+ 23.063 I (5494) wifi:Init static rx buffer num: 10
+ 23.063 I (5498) wifi:Init dynamic rx buffer num: 32
+ 23.063 [0;32mI (5502) wifi_init: rx ba win: 6[0m
+ 23.063 [0;32mI (5506) wifi_init: accept mbox: 6[0m
+ 23.063 [0;32mI (5510) wifi_init: tcpip mbox: 32[0m
+ 23.063 [0;32mI (5514) wifi_init: udp mbox: 6[0m
+ 23.063 [0;32mI (5517) wifi_init: tcp mbox: 6[0m
+ 23.063 [0;32mI (5521) wifi_init: tcp tx win: 5760[0m
+ 23.063 [0;32mI (5526) wifi_init: tcp rx win: 5760[0m
+ 23.063 [0;32mI (5530) wifi_init: tcp mss: 1440[0m
+ 23.063 [0;32mI (5534) wifi_init: WiFi IRAM OP enabled[0m
+ 23.063 [0;32mI (5538) wifi_init: WiFi RX IRAM OP enabled[0m
+ 23.063 I (5543) wifi:Set ps type: 0, coexist: 0
+ 23.063 
+ 23.063 [0;32mI (5547) phy_init: phy_version 712,87e8c20e,Apr 13 2026,18:51:10[0m
+ 23.063 I (5592) wifi:mode : sta (02:00:00:00:00:03)
+ 23.063 I (5593) wifi:enable tsf
+ 23.063 I (5595) wifi:mode : sta (02:00:00:00:00:03) + softAP (02:00:00:00:00:08)
+ 23.063 I (5599) wifi:Total power save buffer number: 16
+ 23.063 I (5600) wifi:Init max length of beacon: 752/752
+ 23.063 I (5603) wifi:Init max length of beacon: 752/752
+ 23.063 I (5610) mesh: <nvs>read layer:0, err:0x1102
+ 23.063 I (5611) mesh: <nvs>read assoc:0, err:0x1102
+ 23.063 I (5615) wifi:Set ps type: 0, coexist: 0
+ 23.063 
+ 23.063 I (5626) wifi:Total power save buffer number: 16
+ 23.570 [0;32mI (5686) mesh: esp_mesh_set_config 返回: ESP_OK (0x0)[0m
+ 23.570 I (5691) wifi:mode : sta (02:00:00:00:00:03)
+ 23.570 I (5693) mesh: <MESH_NWK_LOOK_FOR_NETWORK>need_scan:0x1, need_scan_router:0x0, look_for_nwk_count:1
+ 23.570 [0;32mI (5694) mesh: mesh started[0m
+ 23.570 [0;32mI (5697) mesh: esp_mesh_start 返回: ESP_OK (0x0)[0m
+ 23.570 I (5697) mesh: [IO]disable self-organizing<stop reconnect>
+ 23.570 [0;33mW (5708) mesh: T-14b self_organized=0[0m
+ 23.570 [0;32mI (5713) mesh: T-14b scan_start -> ESP_OK[0m
+ 23.570 [0;32mI (5717) mesh: T-14b sc
+ 23.570 ***ERROR*** A stack overflow in task sys_evt has been detected.
+ 23.570 
+ 23.570 
+ 23.570 Backtrace: 0x40375e56:0x3fcc1e30 0x4037f3f5:0x3fcc1e50 0x4038036e:0x3fcc1e70 0x403817ef:0x3fcc1ef0 0x40380434:0x3fcc1f10 0x4038042a:0xa5a5a5a5 |<-CORRUPTED
+ 23.570 
+ 23.570 
+ 23.570 
+ 23.570 
+ 23.570 ELF file SHA256: 5d83fdbaf
+ 23.570 
+ 23.570 Rebooting...
+ 23.570 ESP-ROM:esp32s3-20210327
+ 23.570 Build:Mar 27 2021
+ 23.570 rst:0xc (RTC_SW_CPU_RST),boot:0x2b (SPI_FAST_FLASH_BOOT)
+ 23.570 Saved PC:0x40375e04
+ 23.570 SPIWP:0xee
+ 23.570 mode:DIO, clock div:1
+ 23.570 load:0x3fce2810,len:0x1828
+ 23.570 load:0x403c8700,len:0x4
+ 23.570 load:0x403c8704,len:0xce8
+ 23.570 load:0x403cb700,len:0x2eb8
+ 23.570 entry 0x403c8918
+ 23.570 [0;32mI (31) boot: ESP-IDF v5.3.6-23-gc54ee794c20 2nd stage bootloader[0m
+ 23.570 [0;32mI (31) boot: compile time Nov 27 2026 09:43:04[0m
+ 23.570 [0;32mI (32) boot: Multicore bootloader[0m
+ 23.570 [0;32mI (36) boot: chip revision: v0.2[0m
+ 23.570 [0;32mI (40) boot: efuse block revision: v1.4[0m
+ 23.570 [0;32mI (44) boot.esp32s3: Boot SPI Speed : 80MHz[0m
+ 23.570 [0;32mI (49) boot.esp32s3: SPI Mode       : DIO[0m
+ 23.570 [0;32mI (54) boot.esp32s3: SPI Flash Size : 16MB[0m
+ 23.570 [0;32mI (58) boot: Enabling RNG early entropy source...[0m
+ 23.570 [0;32mI (64) boot: Partition Table:[0m
+ 23.570 [0;32mI (67) boot: ## Label            Usage          Type ST Offset   Length[0m
+ 23.570 [0;32mI (75) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+ 23.570 [0;32mI (82) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+ 23.570 [0;32mI (90) boot:  2 factory          factory app      00 00 00010000 00100000[0m
+ 23.570 [0;32mI (97) boot: End of partition table[0m
+ 23.570 [0;32mI (101) esp_image: segment 0: paddr=00010020 vaddr=3c0c0020 size=26438h (156728) map[0m
+ 23.570 [0;32mI (138) esp_image: segment 1: paddr=00036460 vaddr=3fc9cf00 size=057c8h ( 22472) load[0m
+ 23.570 [0;32mI (144) esp_image: segment 2: paddr=0003bc30 vaddr=40374000 size=043e8h ( 17384) load[0m
+ 23.570 [0;32mI (148) esp_image: segment 3: paddr=00040020 vaddr=42000020 size=b3638h (734776) map[0m
+ 23.570 [0;32mI (287) esp_image: segment 4: paddr=000f3660 vaddr=403783e8 size=14a10h ( 84496) load[0m
+ 23.570 [0;32mI (316) boot: Loaded app from partition at offset 0x10000[0m
+ 23.570 [0;32mI (316) boot: Disabling RNG early entropy source...[0m
+ 23.570 [0;32mI (328) octal_psram: vendor id    : 0x0d (AP)[0m
+ 23.570 [0;32mI (328) octal_psram: dev id       : 0x02 (generation 3)[0m
+ 23.570 [0;32mI (329) octal_psram: density      : 0x03 (64 Mbit)[0m
+ 23.570 [0;32mI (333) octal_psram: good-die     : 0x01 (Pass)[0m
+ 23.570 [0;32mI (339) octal_psram: Latency      : 0x01 (Fixed)[0m
+ 23.570 [0;32mI (344) octal_psram: VCC          : 0x01 (3V)[0m
+ 23.570 [0;32mI (349) octal_psram: SRF          : 0x01 (Fast Refresh)[0m
+ 23.570 [0;32mI (355) octal_psram: BurstType    : 0x01 (Hybrid Wrap)[0m
+ 23.570 [0;32mI (361) octal_psram: BurstLen     : 0x01 (32 Byte)[0m
+ 23.570 [0;32mI (366) octal_psram: Readlatency  : 0x02 (10 cycles@Fixed)[0m
+ 23.570 [0;32mI (372) octal_psram: DriveStrength: 0x00 (1/1)[0m
+ 23.570 [0;32mI (378) MSPI Timing: PSRAM timing tuning index: 4[0m
+ 23.570 [0;32mI (383) esp_psram: Found 8MB PSRAM device[0m
+ 23.570 [0;32mI (388) esp_psram: Speed: 80MHz[0m
+ 23.570 [0;32mI (391) cpu_start: Multicore app[0m
+ 24.124 [0;32mI (841) esp_psram: SPI SRAM memory test OK[0m
+ 24.670 [0;32mI (850) cpu_start: Pro cpu start user code[0m
+ 24.670 [0;32mI (850) cpu_start: cpu freq: 240000000 Hz[0m
+ 24.670 [0;32mI (850) app_init: Application information:[0m
+ 24.670 [0;32mI (853) app_init: Project name:     chaos_bench[0m
+ 24.670 [0;32mI (858) app_init: App version:      dcf00ba[0m
+ 24.670 [0;32mI (863) app_init: Compile time:     Nov 28 2026 06:39:01[0m
+ 24.670 [0;32mI (869) app_init: ELF file SHA256:  5d83fdbaf...[0m
+ 24.670 [0;32mI (874) app_init: ESP-IDF:          v5.3.6-23-gc54ee794c20[0m
+ 24.670 [0;32mI (880) efuse_init: Min chip rev:     v0.0[0m
+ 24.670 [0;32mI (885) efuse_init: Max chip rev:     v0.99 [0m
+ 24.670 [0;32mI (890) efuse_init: Chip rev:         v0.2[0m
+ 24.670 [0;32mI (895) heap_init: Initializing. RAM available for dynamic allocation:[0m
+ 24.670 [0;32mI (902) heap_init: At 3FCB18C0 len 00037E50 (223 KiB): RAM[0m
+ 24.670 [0;32mI (908) heap_init: At 3FCE9710 len 00005724 (21 KiB): RAM[0m
+ 24.670 [0;32mI (914) heap_init: At 3FCF0000 len 00008000 (32 KiB): DRAM[0m
+ 24.670 [0;32mI (921) heap_init: At 600FE000 len 00001FE8 (7 KiB): RTCRAM[0m
+ 24.670 [0;32mI (927) esp_psram: Adding pool of 8192K of PSRAM memory to heap allocator[0m
+ 24.670 [0;32mI (935) spi_flash: detected chip: generic[0m
+ 24.670 [0;32mI (939) spi_flash: flash io: dio[0m
+ 24.670 [0;32mI (943) sleep: Configure to isolate all GPIO pins in sleep state[0m
+ 24.670 [0;32mI (950) sleep: Enable automatic switching of GPIO sleep configuration[0m
+ 24.670 [0;32mI (957) main_task: Started on CPU0[0m
+ 24.670 [0;32mI (961) esp_psram: Reserving pool of 32K of internal memory for DMA/internal allocations[0m
+ 24.670 [0;32mI (969) main_task: Calling app_main()[0m
+ 28.294 [0;32mI (4974) run: ===== chaos-run  unit B =====[0m
+ 28.294 [0;32mI (4974) run: ESP32-S3  2 core(s)  240 MHz[0m
+ 28.294 [0;32mI (4974) run: MAC 02:00:00:00:00:03[0m
+ 28.294 [0;33mW (4997) run: --- record from the last power cycle: complete runs 4104, boots 160, stopped at phase 2/4 ---[0m
+ 28.294 [0;33mW (4997) run:   ph0  g=0.05 T=1   diam  0.2688 drift  0.2850 err 0.3890 errf 0.3890 CLAMPED[0m
+ 28.294 [0;33mW (5005) run:        x[ -8.60   0.50] y[ -8.60   0.50] z[ 25.00  27.00]  h 0.0537/1.0882[0m
+ 28.294 [0;33mW (5014) run:   ph1  g=0.05 T=8   diam  0.1700 drift  0.0349 err 0.3888 errf 0.1893 CLAMPED[0m
+ 28.294 [0;33mW (5023) run:        x[ -0.50   8.50] y[ -0.50   8.51] z[ 25.00  27.01]  h 0.1128/1.0883[0m
+ 28.294 [0;33mW (5032) run: --- resuming run 4105 at phase 2, phases 0..1 are in the record ---[0m
+ 28.294 [0;32mI (5040) gpio: GPIO[17]| InputEn: 1| OutputEn: 1| OpenDrain: 1| Pullup: 1| Pulldown: 0| Intr:0 [0m
+ 28.294 [0;32mI (5049) gpio: GPIO[18]| InputEn: 1| OutputEn: 1| OpenDrain: 1| Pullup: 1| Pulldown: 0| Intr:0 [0m
+ 28.798 [0;32mI (5262) oled: 400000 Hz: 24/24 transfers ok[0m
+ 28.798 [0;32mI (5287) oled: ssd1306 at 0x3c  scl=18 sda=17  400000 Hz[0m
+ 28.798 [0;32mI (5432) run: couple link up: uart1 tx=8 rx=9 2000000 baud g=2.00 every 16 sym[0m
+ 28.798 [0;32mI (5433) run: engine L on core 0, engine R on core 1, block 131072[0m
+ 28.798 [0;32mI (5438) pp: pp rom version: e7ae62f[0m
+ 28.798 [0;32mI (5441) net80211: net80211 rom version: e7ae62f[0m
+ 28.798 I (5447) wifi:wifi driver task: 3fcc5c90, prio:23, stack:6656, core=0
+ 28.798 I (5462) wifi:wifi firmware version: d7c8292
+ 28.798 I (5462) wifi:wifi certification version: v7.0
+ 28.798 I (5462) wifi:config NVS flash: enabled
+ 28.798 I (5464) wifi:config nano formating: disabled
+ 28.798 I (5468) wifi:Init data frame dynamic rx buffer num: 32
+ 28.798 I (5473) wifi:Init static rx mgmt buffer num: 5
+ 28.798 I (5477) wifi:Init management short buffer num: 32
+ 28.798 I (5481) wifi:Init dynamic tx buffer num: 32
+ 28.798 I (5485) wifi:Init static tx FG buffer num: 2
+ 28.798 I (5490) wifi:Init static rx buffer size: 1600
+ 28.798 I (5494) wifi:Init static rx buffer num: 10
+ 28.798 I (5498) wifi:Init dynamic rx buffer num: 32
+ 28.798 [0;32mI (5502) wifi_init: rx ba win: 6[0m
+ 28.798 [0;32mI (5506) wifi_init: accept mbox: 6[0m
+ 28.798 [0;32mI (5510) wifi_init: tcpip mbox: 32[0m
+ 28.798 [0;32mI (5514) wifi_init: udp mbox: 6[0m
+ 28.798 [0;32mI (5517) wifi_init: tcp mbox: 6[0m
+ 28.798 [0;32mI (5521) wifi_init: tcp tx win: 5760[0m
+ 28.798 [0;32mI (5526) wifi_init: tcp rx win: 5760[0m
+ 28.798 [0;32mI (5530) wifi_init: tcp mss: 1440[0m
+ 28.798 [0;32mI (5534) wifi_init: WiFi IRAM OP enabled[0m
+ 28.798 [0;32mI (5538) wifi_init: WiFi RX IRAM OP enabled[0m
+ 28.798 I (5543) wifi:Set ps type: 0, coexist: 0
+ 28.798 
+ 28.798 [0;32mI (5547) phy_init: phy_version 712,87e8c20e,Apr 13 2026,18:51:10[0m
+ 28.798 I (5592) wifi:mode : sta (02:00:00:00:00:03)
+ 28.798 I (5592) wifi:enable tsf
+ 28.798 I (5595) wifi:mode : sta (02:00:00:00:00:03) + softAP (02:00:00:00:00:08)
+ 28.798 I (5599) wifi:Total power save buffer number: 16
+ 28.798 I (5600) wifi:Init max length of beacon: 752/752
+ 28.798 I (5603) wifi:Init max length of beacon: 752/752
+ 28.798 I (5610) mesh: <nvs>read layer:0, err:0x1102
+ 28.798 I (5611) mesh: <nvs>read assoc:0, err:0x1102
+ 28.798 I (5615) wifi:Set ps type: 0, coexist: 0
+ 28.798 
+ 28.798 I (5626) wifi:Total power save buffer number: 16
+ 29.348 [0;32mI (5686) mesh: esp_mesh_set_config 返回: ESP_OK (0x0)[0m
+ 29.348 I (5691) wifi:mode : sta (02:00:00:00:00:03)
+ 29.348 I (5693) mesh: <MESH_NWK_LOOK_FOR_NETWORK>need_scan:0x1, need_scan_router:0x0, look_for_nwk_count:1
+ 29.348 [0;32mI (5694) mesh: mesh started[0m
+ 29.348 [0;32mI (5697) mesh: esp_mesh_start 返回: ESP_OK (0x0)[0m
+ 29.348 I (5697) mesh: [IO]disable self-organizing<stop reconnect>
+ 29.348 [0;33mW (5708) mesh: T-14b self_organized=0[0m
+ 29.348 [0;32mI (5713) mesh: T-14b scan_start -> ESP_OK[0m
+ 29.348 [0;32mI (5717) mesh: T-14b scan_done: ERROR, ap_count=20[0m
+ 29.348 [0;33mW (5722) mesh: T-14b root AP not seen, rescan[0m
+ 29.348 
+ 29.348 ***ERROR*** A stack overflow in task sys_evt has been detected.
+ 29.348 
+ 29.348 
+ 29.348 Backtrace: 0x40375e56:0x3fcc2220 0x4037f3f5:0x3fcc2240 0x4038036e:0x3fcc2260 0x403817ef:0x3fcc22e0 0x40380434:0x3fcc2300 0x4038042a:0xf15d7bd7 |<-CORRUPTED
+ 29.348 
+ 29.348 
+ 29.348 
+ 29.348 
+ 29.348 ELF file SHA256: 5d83fdbaf
+ 29.348 
+ 29.348 Rebooting...
+ 29.348 ���ESP-ROM:esp32s3-20210327
+ 29.348 Build:Mar 27 2021
+ 29.348 rst:0xc (RTC_SW_CPU_RST),boot:0x2b (SPI_FAST_FLASH_BOOT)
+ 29.348 Saved PC:0x40375e04
+ 29.348 SPIWP:0xee
+ 29.348 mode:DIO, clock div:1
+ 29.348 load:0x3fce2810,len:0x1828
+ 29.348 load:0x403c8700,len:0x4
+ 29.348 load:0x403c8704,len:0xce8
+ 29.348 load:0x403cb700,len:0x2eb8
+ 29.348 entry 0x403c8918
+ 29.348 [0;32mI (31) boot: ESP-IDF v5.3.6-23-gc54ee794c20 2nd stage bootloader[0m
+ 29.348 [0;32mI (31) boot: compile time Nov 27 2026 09:43:04[0m
+ 29.348 [0;32mI (32) boot: Multicore bootloader[0m
+ 29.348 [0;32mI (36) boot: chip revision: v0.2[0m
+ 29.348 [0;32mI (40) boot: efuse block revision: v1.4[0m
+ 29.348 [0;32mI (44) boot.esp32s3: Boot SPI Speed : 80MHz[0m
+ 29.348 [0;32mI (49) boot.esp32s3: SPI Mode       : DIO[0m
+ 29.348 [0;32mI (54) boot.esp32s3: SPI Flash Size : 16MB[0m
+ 29.348 [0;32mI (58) boot: Enabling RNG early entropy source...[0m
+ 29.348 [0;32mI (64) boot: Partition Table:[0m
+ 29.348 [0;32mI (67) boot: ## Label            Usage          Type ST Offset   Length[0m
+ 29.348 [0;32mI (75) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+ 29.348 [0;32mI (82) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+ 29.348 [0;32mI (90) boot:  2 factory          factory app      00 00 00010000 00100000[0m
+ 29.348 [0;32mI (97) boot: End of partition table[0m
+ 29.348 [0;32mI (101) esp_image: segment 0: paddr=00010020 vaddr=3c0c0020 size=26438h (156728) map[0m
+ 29.348 [0;32mI (138) esp_image: segment 1: paddr=00036460 vaddr=3fc9cf00 size=057c8h ( 22472) load[0m
+ 29.348 [0;32mI (144) esp_image: segment 2: paddr=0003bc30 vaddr=40374000 size=043e8h ( 17384) load[0m
+ 29.348 [0;32mI (148) esp_image: segment 3: paddr=00040020 vaddr=42000020 size=b3638h (734776) map[0m
+ 29.348 [0;32mI (287) esp_image: segment 4: paddr=000f3660 vaddr=403783e8 size=14a10h ( 84496) load[0m
+ 29.348 [0;32mI (316) boot: Loaded app from partition at offset 0x10000[0m
+ 29.348 [0;32mI (316) boot: Disabling RNG early entropy source...[0m
+ 29.872 [0;32mI (328) octal_psram: vendor id    : 0x0d (AP)[0m
+ 29.872 [0;32mI (328) octal_psram: dev id       : 0x02 (generation 3)[0m
+ 29.872 [0;32mI (329) octal_psram: density      : 0x03 (64 Mbit)[0m
+ 29.872 [0;32mI (333) octal_psram: good-die     : 0x01 (Pass)[0m
+ 29.872 [0;32mI (339) octal_psram: Latency      : 0x01 (Fixed)[0m
+ 29.872 [0;32mI (344) octal_psram: VCC          : 0x01 (3V)[0m
+ 29.872 [0;32mI (349) octal_psram: SRF          : 0x01 (Fast Refresh)[0m
+ 29.872 [0;32mI (355) octal_psram: BurstType    : 0x01 (Hybrid Wrap)[0m
+ 29.872 [0;32mI (361) octal_psram: BurstLen     : 0x01 (32 Byte)[0m
+ 29.872 [0;32mI (366) octal_psram: Readlatency  : 0x02 (10 cycles@Fixed)[0m
+ 29.872 [0;32mI (372) octal_psram: DriveStrength: 0x00 (1/1)[0m
+ 29.872 [0;32mI (378) MSPI Timing: PSRAM timing tuning index: 4[0m
+ 29.872 [0;32mI (383) esp_psram: Found 8MB PSRAM device[0m
+ 29.872 [0;32mI (388) esp_psram: Speed: 80MHz[0m
+ 29.872 [0;32mI (391) cpu_start: Multicore app[0m
+ 29.872 [0;32mI (841) esp_psram: SPI SRAM memory test OK[0m
+ 30.426 [0;32mI (850) cpu_start: Pro cpu start user code[0m
+ 30.426 [0;32mI (850) cpu_start: cpu freq: 240000000 Hz[0m
+ 30.426 [0;32mI (850) app_init: Application information:[0m
+ 30.426 [0;32mI (853) app_init: Project name:     chaos_bench[0m
+ 30.426 [0;32mI (858) app_init: App version:      dcf00ba[0m
+ 30.426 [0;32mI (863) app_init: Compile time:     Nov 28 2026 06:39:01[0m
+ 30.426 [0;32mI (869) app_init: ELF file SHA256:  5d83fdbaf...[0m
+ 30.426 [0;32mI (874) app_init: ESP-IDF:          v5.3.6-23-gc54ee794c20[0m
+ 30.426 [0;32mI (880) efuse_init: Min chip rev:     v0.0[0m
+ 30.426 [0;32mI (885) efuse_init: Max chip rev:     v0.99 [0m
+ 30.426 [0;32mI (890) efuse_init: Chip rev:         v0.2[0m
+ 30.426 [0;32mI (895) heap_init: Initializing. RAM available for dynamic allocation:[0m
+ 30.426 [0;32mI (902) heap_init: At 3FCB18C0 len 00037E50 (223 KiB): RAM[0m
+ 30.426 [0;32mI (908) heap_init: At 3FCE9710 len 00005724 (21 KiB): RAM[0m
+ 30.426 [0;32mI (914) heap_init: At 3FCF0000 len 00008000 (32 KiB): DRAM[0m
+ 30.426 [0;32mI (921) heap_init: At 600FE000 len 00001FE8 (7 KiB): RTCRAM[0m
+ 30.426 [0;32mI (927) esp_psram: Adding pool of 8192K of PSRAM memory to heap allocator[0m
+ 30.426 [0;32mI (935) spi_flash: detected chip: generic[0m
+ 30.426 [0;32mI (939) spi_flash: flash io: dio[0m
+ 30.426 [0;32mI (943) sleep: Configure to isolate all GPIO pins in sleep state[0m
+ 30.426 [0;32mI (950) sleep: Enable automatic switching of GPIO sleep configuration[0m
+ 30.426 [0;32mI (957) main_task: Started on CPU0[0m
+ 30.426 [0;32mI (961) esp_psram: Reserving pool of 32K of internal memory for DMA/internal allocations[0m
+ 30.426 [0;32mI (969) main_task: Calling app_main()[0m
+ 34.096 [0;32mI (4974) run: ===== chaos-run  unit B =====[0m
+ 34.096 [0;32mI (4974) run: ESP32-S3  2 core(s)  240 MHz[0m
+ 34.096 [0;32mI (4974) run: MAC 02:00:00:00:00:03[0m
+ 34.096 [0;33mW (4997) run: --- record from the last power cycle: complete runs 4104, boots 160, stopped at phase 2/4 ---[0m
+ 34.096 [0;33mW (4997) run:   ph0  g=0.05 T=1   diam  0.2688 drift  0.2850 err 0.3890 errf 0.3890 CLAMPED[0m
+ 34.096 [0;33mW (5005) run:        x[ -8.60   0.50] y[ -8.60   0.50] z[ 25.00  27.00]  h 0.0537/1.0882[0m
+ 34.096 [0;33mW (5014) run:   ph1  g=0.05 T=8   diam  0.1700 drift  0.0349 err 0.3888 errf 0.1893 CLAMPED[0m
+ 34.096 [0;33mW (5023) run:        x[ -0.50   8.50] y[ -0.50   8.51] z[ 25.00  27.01]  h 0.1128/1.0883[0m
+ 34.096 [0;33mW (5032) run: --- resuming run 4105 at phase 2, phases 0..1 are in the record ---[0m
+ 34.096 [0;32mI (5040) gpio: GPIO[17]| InputEn: 1| OutputEn: 1| OpenDrain: 1| Pullup: 1| Pulldown: 0| Intr:0 [0m
+ 34.096 [0;32mI (5049) gpio: GPIO[18]| InputEn: 1| OutputEn: 1| OpenDrain: 1| Pullup: 1| Pulldown: 0| Intr:0 [0m
+ 34.601 [0;32mI (5262) oled: 400000 Hz: 24/24 transfers ok[0m
+ 34.601 [0;32mI (5287) oled: ssd1306 at 0x3c  scl=18 sda=17  400000 Hz[0m
+ 34.601 [0;32mI (5432) run: couple link up: uart1 tx=8 rx=9 2000000 baud g=2.00 every 16 sym[0m
+ 34.601 [0;32mI (5433) run: engine L on core 0, engine R on core 1, block 131072[0m
+ 34.601 [0;32mI (5438) pp: pp rom version: e7ae62f[0m
+ 34.601 [0;32mI (5441) net80211: net80211 rom version: e7ae62f[0m
+ 34.601 I (5447) wifi:wifi driver task: 3fcc5c90, prio:23, stack:6656, core=0
+ 34.601 I (5462) wifi:wifi firmware version: d7c8292
+ 34.601 I (5462) wifi:wifi certification version: v7.0
+ 34.601 I (5462) wifi:config NVS flash: enabled
+ 34.601 I (5464) wifi:config nano formating: disabled
+ 34.601 I (5468) wifi:Init data frame dynamic rx buffer num: 32
+ 34.601 I (5473) wifi:Init static rx mgmt buffer num: 5
+ 34.601 I (5477) wifi:Init management short buffer num: 32
+ 34.601 I (5481) wifi:Init dynamic tx buffer num: 32
+ 34.601 I (5485) wifi:Init static tx FG buffer num: 2
+ 34.601 I (5490) wifi:Init static rx buffer size: 1600
+ 34.601 I (5494) wifi:Init static rx buffer num: 10
+ 34.601 I (5498) wifi:Init dynamic rx buffer num: 32
+ 34.601 [0;32mI (5502) wifi_init: rx ba win: 6[0m
+ 34.601 [0;32mI (5506) wifi_init: accept mbox: 6[0m
+ 34.601 [0;32mI (5510) wifi_init: tcpip mbox: 32[0m
+ 34.601 [0;32mI (5514) wifi_init: udp mbox: 6[0m
+ 34.601 [0;32mI (5517) wifi_init: tcp mbox: 6[0m
+ 34.601 [0;32mI (5521) wifi_init: tcp tx win: 5760[0m
+ 34.601 [0;32mI (5526) wifi_init: tcp rx win: 5760[0m
+ 34.601 [0;32mI (5530) wifi_init: tcp mss: 1440[0m
+ 34.601 [0;32mI (5534) wifi_init: WiFi IRAM OP enabled[0m
+ 34.601 [0;32mI (5538) wifi_init: WiFi RX IRAM OP enabled[0m
+ 34.601 I (5543) wifi:Set ps type: 0, coexist: 0
+ 34.601 
+ 34.601 [0;32mI (5547) phy_init: phy_version 712,87e8c20e,Apr 13 2026,18:51:10[0m
+ 34.601 I (5592) wifi:mode : sta (02:00:00:00:00:03)
+ 34.601 I (5593) wifi:enable tsf
+ 34.601 I (5596) wifi:mode : sta (02:00:00:00:00:03) + softAP (02:00:00:00:00:08)
+ 34.601 I (5600) wifi:Total power save buffer number: 16
+ 34.601 I (5600) wifi:Init max length of beacon: 752/752
+ 34.601 I (5603) wifi:Init max length of beacon: 752/752
+ 34.601 I (5610) mesh: <nvs>read layer:0, err:0x1102
+ 34.602 I (5612) mesh: <nvs>read assoc:0, err:0x1102
+ 34.602 I (5616) wifi:Set ps type: 0, coexist: 0
+ 34.602 
+ 34.602 I (5627) wifi:Total power save buffer number: 16
+ 35.151 [0;32mI (5686) mesh: esp_mesh_set_config 返回: ESP_OK (0x0)[0m
+ 35.151 I (5692) wifi:mode : sta (02:00:00:00:00:03)
+ 35.151 I (5694) mesh: <MESH_NWK_LOOK_FOR_NETWORK>need_scan:0x1, need_scan_router:0x0, look_for_nwk_count:1
+ 35.151 [0;32mI (5695) mesh: mesh started[0m
+ 35.151 [0;32mI (5698) mesh: esp_mesh_start 返回: ESP_OK (0x0)[0m
+ 35.151 I (5698) mesh: [IO]disable self-organizing<stop reconnect>
+ 35.151 [0;33mW (5708) mesh: T-14b self_organized=0[0m
+ 35.151 [0;32mI (5713) mesh: T-14b scan_start -> ESP_OK[0m
+ 35.151 [0;32mI (5718) mesh: T-14b scan_done: ERROR, a
+ 35.151 ***ERROR*** A stack overflow in task sys_evt has been detected.
+ 35.151 
+ 35.151 
+ 35.151 Backtrace: 0x40375e56:0x3fcc1e30 0x4037f3f5:0x3fcc1e50 0x4038036e:0x3fcc1e70 0x403817ef:0x3fcc1ef0 0x40380434:0x3fcc1f10 0x4038042a:0xa5a5a5a5 |<-CORRUPTED
+ 35.151 
+ 35.151 
+ 35.151 
+ 35.151 
+ 35.151 ELF file SHA256: 5d83fdbaf
+ 35.151 
+ 35.151 Rebooting...
+ 35.151 ���ESP-ROM:esp32s3-20210327
+ 35.151 Build:Mar 27 2021
+ 35.151 rst:0xc (RTC_SW_CPU_RST),boot:0x2b (SPI_FAST_FLASH_BOOT)
+ 35.151 Saved PC:0x40375e04
+ 35.151 SPIWP:0xee
+ 35.151 mode:DIO, clock div:1
+ 35.151 load:0x3fce2810,len:0x1828
+ 35.151 load:0x403c8700,len:0x4
+ 35.151 load:0x403c8704,len:0xce8
+ 35.151 load:0x403cb700,len:0x2eb8
+ 35.151 entry 0x403c8918
+ 35.151 [0;32mI (31) boot: ESP-IDF v5.3.6-23-gc54ee794c20 2nd stage bootloader[0m
+ 35.151 [0;32mI (31) boot: compile time Nov 27 2026 09:43:04[0m
+ 35.151 [0;32mI (32) boot: Multicore bootloader[0m
+ 35.151 [0;32mI (36) boot: chip revision: v0.2[0m
+ 35.151 [0;32mI (40) boot: efuse block revision: v1.4[0m
+ 35.151 [0;32mI (44) boot.esp32s3: Boot SPI Speed : 80MHz[0m
+ 35.151 [0;32mI (49) boot.esp32s3: SPI Mode       : DIO[0m
+ 35.151 [0;32mI (54) boot.esp32s3: SPI Flash Size : 16MB[0m
+ 35.151 [0;32mI (58) boot: Enabling RNG early entropy source...[0m
+ 35.151 [0;32mI (64) boot: Partition Table:[0m
+ 35.151 [0;32mI (67) boot: ## Label            Usage          Type ST Offset   Length[0m
+ 35.151 [0;32mI (75) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+ 35.151 [0;32mI (82) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+ 35.151 [0;32mI (90) boot:  2 factory          factory app      00 00 00010000 00100000[0m
+ 35.151 [0;32mI (97) boot: End of partition table[0m
+ 35.151 [0;32mI (101) esp_image: segment 0: paddr=00010020 vaddr=3c0c0020 size=26438h (156728) map[0m
+ 35.151 [0;32mI (138) esp_image: segment 1: paddr=00036460 vaddr=3fc9cf00 size=057c8h ( 22472) load[0m
+ 35.151 [0;32mI (144) esp_image: segment 2: paddr=0003bc30 vaddr=40374000 size=043e8h ( 17384) load[0m
+ 35.151 [0;32mI (148) esp_image: segment 3: paddr=00040020 vaddr=42000020 size=b3638h (734776) map[0m
+ 35.151 [0;32mI (287) esp_image: segment 4: paddr=000f3660 vaddr=403783e8 size=14a10h ( 84496) load[0m
+ 35.151 [0;32mI (316) boot: Loaded app from partition at offset 0x10000[0m
+ 35.151 [0;32mI (316) boot: Disabling RNG early entropy source...[0m
+ 35.661 [0;32mI (328) octal_psram: vendor id    : 0x0d (AP)[0m
+ 35.661 [0;32mI (328) octal_psram: dev id       : 0x02 (generation 3)[0m
+ 35.661 [0;32mI (329) octal_psram: density      : 0x03 (64 Mbit)[0m
+ 35.661 [0;32mI (333) octal_psram: good-die     : 0x01 (Pass)[0m
+ 35.661 [0;32mI (339) octal_psram: Latency      : 0x01 (Fixed)[0m
+ 35.661 [0;32mI (344) octal_psram: VCC          : 0x01 (3V)[0m
+ 35.661 [0;32mI (349) octal_psram: SRF          : 0x01 (Fast Refresh)[0m
+ 35.661 [0;32mI (355) octal_psram: BurstType    : 0x01 (Hybrid Wrap)[0m
+ 35.661 [0;32mI (361) octal_psram: BurstLen     : 0x01 (32 Byte)[0m
+ 35.661 [0;32mI (366) octal_psram: Readlatency  : 0x02 (10 cycles@Fixed)[0m
+ 35.661 [0;32mI (372) octal_psram: DriveStrength: 0x00 (1/1)[0m
+ 35.661 [0;32mI (378) MSPI Timing: PSRAM timing tuning index: 4[0m
+ 35.661 [0;32mI (383) esp_psram: Found 8MB PSRAM device[0m
+ 35.661 [0;32mI (388) esp_psram: Speed: 80MHz[0m
+ 35.661 [0;32mI (391) cpu_start: Multicore app[0m
+ 35.661 [0;32mI (841) esp_psram: SPI SRAM memory test OK[0m
+ 36.210 [0;32mI (850) cpu_start: Pro cpu start user code[0m
+ 36.210 [0;32mI (850) cpu_start: cpu freq: 240000000 Hz[0m
+ 36.210 [0;32mI (850) app_init: Application information:[0m
+ 36.210 [0;32mI (853) app_init: Project name:     chaos_bench[0m
+ 36.210 [0;32mI (858) app_init: App version:      dcf00ba[0m
+ 36.210 [0;32mI (863) app_init: Compile time:     Nov 28 2026 06:39:01[0m
+ 36.210 [0;32mI (869) app_init: ELF file SHA256:  5d83fdbaf...[0m
+ 36.210 [0;32mI (874) app_init: ESP-IDF:          v5.3.6-23-gc54ee794c20[0m
+ 36.210 [0;32mI (880) efuse_init: Min chip rev:     v0.0[0m
+ 36.210 [0;32mI (885) efuse_init: Max chip rev:     v0.99 [0m
+ 36.210 [0;32mI (890) efuse_init: Chip rev:         v0.2[0m
+ 36.210 [0;32mI (895) heap_init: Initializing. RAM available for dynamic allocation:[0m
+ 36.210 [0;32mI (902) heap_init: At 3FCB18C0 len 00037E50 (223 KiB): RAM[0m
+ 36.210 [0;32mI (908) heap_init: At 3FCE9710 len 00005724 (21 KiB): RAM[0m
+ 36.210 [0;32mI (914) heap_init: At 3FCF0000 len 00008000 (32 KiB): DRAM[0m
+ 36.210 [0;32mI (921) heap_init: At 600FE000 len 00001FE8 (7 KiB): RTCRAM[0m
+ 36.210 [0;32mI (927) esp_psram: Adding pool of 8192K of PSRAM memory to heap allocator[0m
+ 36.210 [0;32mI (935) spi_flash: detected chip: generic[0m
+ 36.211 [0;32mI (939) spi_flash: flash io: dio[0m
+ 36.211 [0;32mI (943) sleep: Configure to isolate all GPIO pins in sleep state[0m
+ 36.211 [0;32mI (950) sleep: Enable automatic switching of GPIO sleep configuration[0m
+ 36.211 [0;32mI (957) main_task: Started on CPU0[0m
+ 36.211 [0;32mI (961) esp_psram: Reserving pool of 32K of internal memory for DMA/internal allocations[0m
+ 36.211 [0;32mI (969) main_task: Calling app_main()[0m
+ 39.893 [0;32mI (4974) run: ===== chaos-run  unit B =====[0m
+ 39.893 [0;32mI (4974) run: ESP32-S3  2 core(s)  240 MHz[0m
+ 39.893 [0;32mI (4974) run: MAC 02:00:00:00:00:03[0m
+ 39.893 [0;33mW (4997) run: --- record from the last power cycle: complete runs 4104, boots 160, stopped at phase 2/4 ---[0m
+ 39.893 [0;33mW (4997) run:   ph0  g=0.05 T=1   diam  0.2688 drift  0.2850 err 0.3890 errf 0.3890 CLAMPED[0m
+ 39.893 [0;33mW (5005) run:        x[ -8.60   0.50] y[ -8.60   0.50] z[ 25.00  27.00]  h 0.0537/1.0882[0m
+ 39.893 [0;33mW (5014) run:   ph1  g=0.05 T=8   diam  0.1700 drift  0.0349 err 0.3888 errf 0.1893 CLAMPED[0m
+ 39.893 [0;33mW (5023) run:        x[ -0.50   8.50] y[ -0.50   8.51] z[ 25.00  27.01]  h 0.1128/1.0883[0m
+ 39.893 [0;33mW (5032) run: --- resuming run 4105 at phase 2, phases 0..1 are in the record ---[0m
+ 39.893 [0;32mI (5040) gpio: GPIO[17]| InputEn: 1| OutputEn: 1| OpenDrain: 1| Pullup: 1| Pulldown: 0| Intr:0 [0m
+ 39.893 [0;32mI (5049) gpio: GPIO[18]| InputEn: 1| OutputEn: 1| OpenDrain: 1| Pullup: 1| Pulldown: 0| Intr:0 [0m

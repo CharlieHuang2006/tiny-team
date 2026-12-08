@@ -1,0 +1,13 @@
+{
+  "task_id": 2211,
+  "entry": "sum_of_squares",
+  "src": "def sum_of_squares(n):\n    total = 0\n    for i in range(n + 1):\n        total += i * i\n    return total\n",
+  "cases": [
+    {"case_id": 0, "args": [0], "expect": 0},
+    {"case_id": 1, "args": [1], "expect": 1},
+    {"case_id": 2, "args": [3], "expect": 14},
+    {"case_id": 3, "args": [5], "expect": 55},
+    {"case_id": 4, "args": [10], "expect": 385},
+    {"case_id": 5, "args": [100], "expect": 338350}
+  ]
+}

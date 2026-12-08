@@ -1,0 +1,76 @@
+# pair probe root=/dev/cu.usbserial-COORD child=/dev/cu.usbmodem-A id=4600
+>>> t=0.000 id=4600 237B
+  0.287 root  REC t=38s wave=-0.008 bal=-926510094425920 h1=1.188 L=3968 C=474 R=1550
+  0.287 root  I (45265) wifi:max connection, deauth!
+  0.287 root  [route] cc -> mesh broadcast: {"t":"cc","i":4600,"o":"mv","r":0,"w":10,"n":4,"M":"244ee71bf79a3fcb261d3bce31722a43fe53ff3f114de427edc515d23ac523eb5280f4a3e2f909c9d3e17440d76f2cc99ff3a94618c14dfcc8352a16dc3f89fb9b048e82f530a5ea545599038d89d755","v":"d7a8b80240826530"}
+  0.555 root  REC t=39s wave=-0.054 bal=-926510094425920 h1=1.173 L=4120 C=474 R=1550
+  0.817 root  I (45875) wifi:max connection, deauth!
+  1.664 root  REC t=40s wave=-0.025 bal=-926510094425920 h1=1.158 L=4280 C=474 R=1550
+  1.928 root  [0;32mI (47215) mesh: mesh event id=8[0m
+  2.220 root  I (47215) mesh: [wifi]disconnected reason:201(), continuous:2/max:12, root, vote(,)<><>
+  2.221 root  I (47515) wifi:max connection, deauth!
+  2.751 root  REC t=41s wave=-0.010 bal=-617673396283947 h1=1.158 L=4409 C=505 R=1550
+  2.752 root  I (47965) wifi:station: 02:00:00:00:00:03 leave, AID = 1, reason = 15, bss_flags is 34311266, bss:0x3ffff6bc
+  2.752 root  I (47965) wifi:new:<1,0>, old:<1,1>, ap:<1,1>, sta:<0,0>, prof:1, snd_ch_cfg:0x0
+  2.752 root  I (47975) wifi:scan in process, ignore set current channel
+  2.752 root  [0;32mI (47975) mesh: mesh event id=4[0m
+  3.044 root  I (48135) wifi:max connection, deauth!
+  3.044 root  I (48135) wifi:new:<1,1>, old:<1,0>, ap:<1,1>, sta:<0,0>, prof:1, snd_ch_cfg:0x0
+  3.045 root  I (48135) wifi:scan in process, ignore set current channel
+  3.045 root  I (48135) wifi:station: 02:00:00:00:00:02 join, AID=1, bgn, 40U
+  3.045 root  [0;32mI (48155) mesh: mesh event id=25[0m
+  3.593 root  REC t=42s wave=+0.003 bal=926510094425920 h1=1.189 L=4409 C=551 R=1656
+  4.717 root  REC t=43s wave=-0.052 bal=-926510094425920 h1=1.179 L=4557 C=559 R=1660
+  4.987 root  I (50095) mesh: [wifi]disconnected reason:201(), continuous:3/max:12, root, vote(,)<><>
+  4.987 root  [0;32mI (50095) mesh: mesh event id=8[0m
+  5.541 root  REC t=44s wave=+0.018 bal=-926510094425920 h1=1.165 L=4717 C=559 R=1660
+  6.679 root  REC t=45s wave=-0.058 bal=-926510094425920 h1=1.151 L=4877 C=559 R=1660
+  6.951 root  I (52155) wifi:station: 02:00:00:00:00:02 leave, AID = 1, reason = 15, bss_flags is 34311266, bss:0x3ffff6bc
+  6.951 root  I (52165) wifi:new:<1,0>, old:<1,1>, ap:<1,1>, sta:<0,0>, prof:1, snd_ch_cfg:0x0
+  6.951 root  I (52175) wifi:scan in process, ignore set current channel
+  6.951 root  [0;32mI (52175) mesh: mesh event id=4[0m
+  7.535 root  REC t=46s wave=-0.008 bal=-926510094425920 h1=1.138 L=5029 C=559 R=1660
+  7.837 root  [0;32mI (52965) mesh: mesh event id=8[0m
+  7.838 root  I (52965) mesh: [wifi]disconnected reason:201(), continuous:4/max:12, root, vote(,)<><>
+  7.838 root  I (53045) wifi:max connection, deauth!
+  7.838 root  I (53055) wifi:new:<1,1>, old:<1,0>, ap:<1,1>, sta:<0,0>, prof:1, snd_ch_cfg:0x0
+  7.838 root  I (53055) wifi:scan in process, ignore set current channel
+  7.838 root  I (53055) wifi:station: 02:00:00:00:00:03 join, AID=1, bgn, 40U
+  7.838 root  [0;32mI (53075) mesh: mesh event id=25[0m
+  8.701 root  REC t=47s wave=+0.044 bal=-926510094425920 h1=1.131 L=5167 C=573 R=1660
+  9.602 root  REC t=48s wave=-0.036 bal=926510094425920 h1=1.144 L=5248 C=615 R=1697
+ 10.723 root  REC t=49s wave=-0.036 bal=-926510094425920 h1=1.155 L=5308 C=630 R=1782
+ 10.723 root  I (55835) mesh: [wifi]disconnected reason:201(), continuous:5/max:12, root, vote(,)<><>
+ 10.723 root  [0;32mI (55835) mesh: mesh event id=8[0m
+ 11.597 root  REC t=50s wave=-0.019 bal=0 h1=1.173 L=5382 C=708 R=1782
+ 12.194 root  I (57185) wifi:station: 02:00:00:00:00:03 leave, AID = 1, reason = 15, bss_flags is 34311266, bss:0x3ffff6bc
+ 12.195 root  I (57185) wifi:new:<1,0>, old:<1,1>, ap:<1,1>, sta:<0,0>, prof:1, snd_ch_cfg:0x0
+ 12.195 root  I (57195) wifi:scan in process, ignore set current channel
+ 12.195 root  [0;32mI (57205) mesh: mesh event id=4[0m
+ 12.764 root  REC t=51s wave=-0.004 bal=926510094425920 h1=1.173 L=5486 C=724 R=1814
+ 13.620 root  [0;32mI (58695) mesh: mesh event id=8[0m
+ 13.620 root  I (58695) mesh: [wifi]disconnected reason:201(), continuous:6/max:12, root, vote(,)<><>
+ 13.621 root  REC t=52s wave=+0.017 bal=926510094425920 h1=1.191 L=5486 C=724 R=1974
+ 13.621 root  I (58785) wifi:new:<1,1>, old:<1,0>, ap:<1,1>, sta:<0,0>, prof:1, snd_ch_cfg:0x0
+ 13.621 root  I (58785) wifi:scan in process, ignore set current channel
+ 13.621 root  I (58785) wifi:station: 02:00:00:00:00:02 join, AID=1, bgn, 40U
+ 13.621 root  [0;32mI (58805) mesh: mesh event id=25[0m
+ 14.748 root  REC t=53s wave=+0.057 bal=926510094425920 h1=1.206 L=5486 C=724 R=2126
+ 15.616 root  REC t=54s wave=+0.016 bal=926510094425920 h1=1.220 L=5486 C=724 R=2286
+ 16.465 root  I (61565) mesh: [wifi]disconnected reason:201(), continuous:0/max:12, root, vote(,)<><>
+ 16.465 root  [0;32mI (61565) mesh: mesh event id=8[0m
+ 16.465 root  I (61645) wifi:max connection, deauth!
+ 16.759 root  REC t=55s wave=-0.024 bal=926510094425920 h1=1.231 L=5486 C=724 R=2438
+ 17.624 root  REC t=56s wave=-0.026 bal=926510094425920 h1=1.241 L=5486 C=724 R=2598
+ 17.930 root  I (62915) wifi:station: 02:00:00:00:00:02 leave, AID = 1, reason = 15, bss_flags is 34311266, bss:0x3ffff6bc
+ 17.930 root  I (62915) wifi:new:<1,0>, old:<1,1>, ap:<1,1>, sta:<0,0>, prof:1, snd_ch_cfg:0x0
+ 17.931 root  I (62925) wifi:scan in process, ignore set current channel
+ 17.931 root  [0;32mI (62935) mesh: mesh event id=4[0m
+ 18.787 root  REC t=57s wave=-0.046 bal=-926510094425920 h1=1.250 L=5579 C=777 R=2604
+ 19.387 root  I (64415) wifi:new:<1,1>, old:<1,0>, ap:<1,1>, sta:<0,0>, prof:1, snd_ch_cfg:0x0
+ 19.387 root  I (64415) wifi:scan in process, ignore set current channel
+ 19.387 root  I (64415) wifi:station: 02:00:00:00:00:02 join, AID=1, bgn, 40U
+ 19.387 root  [0;32mI (64445) mesh: mesh event id=25[0m
+ 19.388 root  I (64445) mesh: [wifi]disconnected reason:201(), continuous:1/max:12, root, vote(,)<><>
+ 19.388 root  [0;32mI (64445) mesh: mesh event id=8[0m
+ 19.695 root  REC t=58s wave=+0.033 bal=926510094425920 h1=1.257 L=5603 C=787 R=2722

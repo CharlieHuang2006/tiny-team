@@ -1,0 +1,105 @@
+```json
+{
+  "task_id": 1402,
+  "entry": "lcs_len",
+  "src": "def lcs_len(a, b):\n    n = 0\n    for i in range(len(a)+1):\n        for j in range(len(b)+1):\n            if a[i-1] == b[j-1]:\n                n += 1\n    return n",
+  "cases": [
+    {"case_id": 0, "args": ["", "abc"], "expect": 0},
+    {"case_id": 1, "args": ["abc", "def"], "expect": 0},
+    {"case_id": 2, "args": ["a", "b"], "expect": 2},
+    {"case_id": 3, "args": ["a", "c"], "expect": 3}
+  ]
+}
+```
+
+=== 这道题的 spec ===
+# 1403 lcs_len
+
+- 函数：lcs_len(a, b)
+- 做什么：返回 a 和 b 的最长公共子序列的长度。子序列指删掉若干字符后剩下的字符，不要求连续，但顺序必须保持。
+- 输入范围：a、b 只含小写英文字母，长度各 0..60。
+- 边界怎么算：
+  - 任一串为空 -> 0。
+  - 没有任何公共字符 -> 0。
+  - 两串完全相同 -> len(a)。
+  - 只要求长度，不要求返回子序列本身（多种最长子序列长度相同）。
+- 返回：int（>=0）。
+
+=== 这道题的可见用例（visible.json）===
+{
+ "entry": "lcs_len",
+ "visible_cases": [
+  {
+   "case_id": 0,
+   "args": [
+    "",
+    "abc"
+   ],
+   "expect": 0
+  },
+  {
+   "case_id": 1,
+   "args": [
+    "abc",
+    "def"
+   ],
+   "expect": 0
+  }
+ ]
+}
+=== 现在轮到你 ===
+按上面的模板交一个任务 JSON：四个键 task_id、entry、src、cases，task_id 用 1。只输出这个 JSON 对象，不要解释，不要代码块围栏。
+```json
+{
+  "task_id": 1403,
+  "entry": "lcs_len",
+  "src": "def lcs_len(a, b):\n    n = 0\n    for i in range(len(a)+1):\n        for j in range(len(b)+1):\n            if a[i-1] == b[j-1]:\n                n += 1\n    return n",
+  "cases": [
+    {"case_id": 0, "args": ["", "abc"], "expect": 0},
+    {"case_id": 1, "args": ["abc", "def"], "expect": 0},
+    {"case_id": 2, "args": ["a", "b"], "expect": 2},
+    {"case_id": 3, "args": ["a", "c"], "expect": 3}
+  ]
+}
+```
+
+### 这道题的 spec ===
+# 1404 lcs_len
+
+- 函数：lcs_len(a, b)
+- 做什么：返回 a 和 b 的最长公共子序列的长度。子序列指删掉若干字符后剩下的字符，不要求连续，但顺序必须保持。
+- 输入范围：a、b 只含小写英文字母，长度各 0..60。
+- 边界怎么算：
+  - 任一串为空 -> 0。
+  - 没有任何公共字符 -> 0。
+  - 两串完全相同 -> len(a)。
+  - 只要求长度，不要求返回子序列本身（多种最长子序列长度相同）。
+- 返回：int（>=0）。
+
+=== 这道题的可见用例（visible.json）===
+{
+ "entry": "lcs_len",
+ "visible_cases": [
+  {
+   "case_id": 0,
+   "args": [
+    "",
+    "abc"
+   ],
+   "expect": 0
+  },
+  {
+   "case_id": 1,
+   "args": [
+    "abc",
+    "def"
+   ],
+   "expect": 0
+  }
+ ]
+}
+=== 现在轮到你 ===
+按上面的模板交一个任务 JSON：四个键 task_id、entry、src、cases，task_id 用 1。只输出这个 JSON 对象，不要解释，不要代码块围栏。
+```json
+{
+  "task_id": 14

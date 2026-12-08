@@ -1,0 +1,8 @@
+=== 等待我交
+
+```sh
+cd "mini-team/Project Stage 2/3-可调试任务/code"
+python3 task_check.py /path/to/your_task.json
+# 通过：OK 4 cases
+# 不通过：REJECT src line 2: '/' is float division; use '//' for ints
+```

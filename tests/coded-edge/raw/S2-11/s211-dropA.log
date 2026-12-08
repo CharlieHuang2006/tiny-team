@@ -1,0 +1,12 @@
+[ 1 ref            c0] None         None
+[ 1 ref            c0] None         None
+[ 1 ref            c0] None         None
+{
+ "absent": 0,
+ "error": 0,
+ "mode": "dropA",
+ "out": "~/.cline/data/workspaces/chat/learning-loop/mini-team/Project Stage 2/3-可调试任务/实操测试数据/S2-11-dropA.jsonl",
+ "resets": 3,
+ "unit": "A",
+ "unlogged": 0
+}

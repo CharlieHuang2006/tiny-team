@@ -1,0 +1,207 @@
+# boot capture port=/dev/cu.usbmodem-A seconds=40 mac=02:00:00:00:00:02 (no bytes sent)
+  0.556 ESP-ROM:esp32s3-20210327
+  0.556 Build:Mar 27 2021
+  0.556 rst:0x1 (POWERON),boot:0xa (SPI_FAST_FLASH_BOOT)
+  0.556 SPIWP:0xee
+  0.556 mode:DIO, clock div:1
+  0.556 load:0x3fce2810,len:0x1828
+  0.556 load:0x403c8700,len:0x4
+  0.556 load:0x403c8704,len:0xce8
+  0.556 load:0x4�0x403c8918
+  0.556 [0;32mI (27) boot: ESP-IDF v5.3.6-23-gc54ee794c20 2nd stage bootloader[0m
+  0.556 [0;32mI (27) boot: compile time Nov 27 2026 09:19:12[0m
+  0.556 [0;32mI (27) boot: Multicore bootloader[0m
+  0.556 [0;32mI (31) boot: chip revision: v0.2[0m
+  0.556 [0;32mI (35) boot: efuse block revision: v1.3[0m
+  0.556 [0;32mI (40) boot.esp32s3: Boot SPI Speed : 80MHz[0m
+  0.556 [0;32mI (44) boot.esp32s3: SPI Mode       : DIO[0m
+  0.556 [0;32mI (49) boot.esp32s3: SPI Flash Size : 8MB[0m
+  0.556 [0;32mI (54) boot: Enabling RNG early entropy source...[0m
+  0.556 [0;32mI (59) boot: Partition Table:[0m
+  0.556 [0;32mI (63) boot: ## Label            Usage          Type ST Offset   Length[0m
+  0.556 [0;32mI (70) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+  0.556 [0;32mI (78) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+  0.556 [0;32mI (85) boot:  2 factory          factory app      00 00 00010000 00100000[0m
+  0.556 [0;32mI (93) boot: End of partition table[0m
+  0.556 [0;32mI (97) esp_image: segment 0: paddr=00010020 vaddr=3c0c0020 size=26438h (156728) map[0m
+  0.556 [0;32mI (134) esp_image: segment 1: paddr=00036460 vaddr=3fc9cf00 size=057c8h ( 22472) load[0m
+  0.556 [0;32mI (139) esp_image: segment 2: paddr=0003bc30 vaddr=40374000 size=043e8h ( 17384) load[0m
+  0.556 [0;32mI (144) esp_image: segment 3: paddr=00040020 vaddr=42000020 size=b33ech (734188) map[0m
+  0.556 [0;32mI (282) esp_image: segment 4: paddr=000f3414 vaddr=403783e8 size=14a10h ( 84496) load[0m
+  0.556 [0;32mI (311) boot: Loaded app from partition at offset 0x10000[0m
+  0.556 [0;32mI (311) boot: Disabling RNG early entropy source...[0m
+  0.556 [0;32mI (324) octal_psram: vendor id    : 0x0d (AP)[0m
+  0.556 [0;32mI (324) octal_psram: dev id       : 0x02 (generation 3)[0m
+  0.556 [0;32mI (324) octal_psram: density      : 0x03 (64 Mbit)[0m
+  0.556 [0;32mI (329) octal_psram: good-die     : 0x01 (Pass)[0m
+  0.556 [0;32mI (334) octal_psram: Latency      : 0x01 (Fixed)[0m
+  0.556 [0;32mI (339) octal_psram: VCC          : 0x01 (3V)[0m
+  0.556 [0;32mI (344) octal_psram: SRF          : 0x01 (Fast Refresh)[0m
+  0.556 [0;32mI (350) octal_psram: BurstType    : 0x01 (Hybrid Wrap)[0m
+  0.556 [0;32mI (356) octal_psram: BurstLen     : 0x01 (32 Byte)[0m
+  0.556 [0;32mI (361) octal_psram: Readlatency  : 0x02 (10 cycles@Fixed)[0m
+  0.556 [0;32mI (368) octal_psram: DriveStrength: 0x00 (1/1)[0m
+  0.556 [0;32mI (373) MSPI Timing: PSRAM timing tuning index: 5[0m
+  0.556 [0;32mI (378) esp_psram: Found 8MB PSRAM device[0m
+  0.556 [0;32mI (383) esp_psram: Speed: 80MHz[0m
+  0.556 [0;32mI (387) cpu_start: Multicore app[0m
+  1.083 [0;32mI (843) esp_psram: SPI SRAM memory test OK[0m
+  1.083 [0;32mI (852) cpu_start: Pro cpu start user code[0m
+  1.083 [0;32mI (852) cpu_start: cpu freq: 240000000 Hz[0m
+  1.083 [0;32mI (852) app_init: Application information:[0m
+  1.083 [0;32mI (855) app_init: Project name:     chaos_bench[0m
+  1.083 [0;32mI (860) app_init: App version:      dcf00ba[0m
+  1.083 [0;32mI (865) app_init: Compile time:     Nov 28 2026 06:39:01[0m
+  1.083 [0;32mI (871) app_init: ELF file SHA256:  69ebc89cb...[0m
+  1.083 [0;32mI (876) app_init: ESP-IDF:          v5.3.6-23-gc54ee794c20[0m
+  1.083 [0;32mI (882) efuse_init: Min chip rev:     v0.0[0m
+  1.083 [0;32mI (887) efuse_init: Max chip rev:     v0.99 [0m
+  1.083 [0;32mI (892) efuse_init: Chip rev:         v0.2[0m
+  1.083 [0;32mI (897) heap_init: Initializing. RAM available for dynamic allocation:[0m
+  1.083 [0;32mI (904) heap_init: At 3FCB18C0 len 00037E50 (223 KiB): RAM[0m
+  1.083 [0;32mI (910) heap_init: At 3FCE9710 len 00005724 (21 KiB): RAM[0m
+  1.083 [0;32mI (916) heap_init: At 3FCF0000 len 00008000 (32 KiB): DRAM[0m
+  1.083 [0;32mI (922) heap_init: At 600FE000 len 00001FE8 (7 KiB): RTCRAM[0m
+  1.083 [0;32mI (929) esp_psram: Adding pool of 8192K of PSRAM memory to heap allocator[0m
+  1.083 [0;32mI (937) spi_flash: detected chip: generic[0m
+  1.083 [0;32mI (941) spi_flash: flash io: dio[0m
+  1.083 [0;32mI (945) sleep: Configure to isolate all GPIO pins in sleep state[0m
+  1.083 [0;32mI (952) sleep: Enable automatic switching of GPIO sleep configuration[0m
+  1.083 [0;32mI (959) main_task: Started on CPU0[0m
+  1.083 [0;32mI (963) esp_psram: Reserving pool of 32K of internal memory for DMA/internal allocations[0m
+  1.083 [0;32mI (971) main_task: Calling app_main()[0m
+  5.245 [0;32mI (4976) run: ===== chaos-run  unit A =====[0m
+  5.245 [0;32mI (4976) run: ESP32-S3  2 core(s)  240 MHz[0m
+  5.245 [0;32mI (4976) run: MAC 02:00:00:00:00:02[0m
+  5.245 [0;33mW (4999) run: --- record from the last power cycle: complete runs 2929, boots 193, stopped at phase 2/4 ---[0m
+  5.245 [0;33mW (4999) run:   ph0  g=0.05 T=1   diam  0.2667 drift  0.2844 err 0.3886 errf 0.3886 CLAMPED[0m
+  5.245 [0;33mW (5007) run:        x[ -8.61   0.50] y[ -8.61   0.50] z[ 25.00  27.00]  h 0.0532/1.0869[0m
+  5.245 [0;33mW (5016) run:   ph1  g=0.05 T=8   diam  0.1750 drift  0.0385 err 0.3891 errf 0.1923 CLAMPED[0m
+  5.245 [0;33mW (5025) run:        x[ -0.50   8.49] y[ -0.50   8.51] z[ 25.00  27.02]  h 0.0960/1.0883[0m
+  5.245 [0;33mW (5034) run: --- resuming run 2930 at phase 2, phases 0..1 are in the record ---[0m
+  5.245 [0;32mI (5042) gpio: GPIO[17]| InputEn: 1| OutputEn: 1| OpenDrain: 1| Pullup: 1| Pulldown: 0| Intr:0 [0m
+  5.245 [0;32mI (5051) gpio: GPIO[18]| InputEn: 1| OutputEn: 1| OpenDrain: 1| Pullup: 1| Pulldown: 0| Intr:0 [0m
+  5.245 [0;32mI (5264) oled: 400000 Hz: 24/24 transfers ok[0m
+  5.785 [0;32mI (5289) oled: ssd1306 at 0x3c  scl=18 sda=17  400000 Hz[0m
+  5.785 [0;32mI (5434) run: couple link up: uart1 tx=8 rx=9 2000000 baud g=2.00 every 16 sym[0m
+  5.785 [0;32mI (5435) run: engine L on core 0, engine R on core 1, block 131072[0m
+  5.785 [0;32mI (5440) pp: pp rom version: e7ae62f[0m
+  5.785 [0;32mI (5443) net80211: net80211 rom version: e7ae62f[0m
+  5.785 I (5449) wifi:wifi driver task: 3fcc5d14, prio:23, stack:6656, core=0
+  5.785 I (5464) wifi:wifi firmware version: d7c8292
+  5.785 I (5464) wifi:wifi certification version: v7.0
+  5.785 I (5464) wifi:config NVS flash: enabled
+  5.785 I (5466) wifi:config nano formating: disabled
+  5.785 I (5470) wifi:Init data frame dynamic rx buffer num: 32
+  5.785 I (5475) wifi:Init static rx mgmt buffer num: 5
+  5.785 I (5479) wifi:Init management short buffer num: 32
+  5.785 I (5483) wifi:Init dynamic tx buffer num: 32
+  5.785 I (5488) wifi:Init static tx FG buffer num: 2
+  5.785 I (5492) wifi:Init static rx buffer size: 1600
+  5.785 I (5496) wifi:Init static rx buffer num: 10
+  5.785 I (5500) wifi:Init dynamic rx buffer num: 32
+  5.785 [0;32mI (5504) wifi_init: rx ba win: 6[0m
+  5.785 [0;32mI (5508) wifi_init: accept mbox: 6[0m
+  5.785 [0;32mI (5512) wifi_init: tcpip mbox: 32[0m
+  5.785 [0;32mI (5516) wifi_init: udp mbox: 6[0m
+  5.785 [0;32mI (5520) wifi_init: tcp mbox: 6[0m
+  5.785 [0;32mI (5523) wifi_init: tcp tx win: 5760[0m
+  5.785 [0;32mI (5528) wifi_init: tcp rx win: 5760[0m
+  5.785 [0;32mI (5532) wifi_init: tcp mss: 1440[0m
+  5.785 [0;32mI (5536) wifi_init: WiFi IRAM OP enabled[0m
+  5.785 [0;32mI (5540) wifi_init: WiFi RX IRAM OP enabled[0m
+  5.785 I (5545) wifi:Set ps type: 0, coexist: 0
+  5.785 
+  5.785 [0;32mI (5549) phy_init: phy_version 712,87e8c20e,Apr 13 2026,18:51:10[0m
+  5.785 I (5596) wifi:mode : sta (02:00:00:00:00:02)
+  5.785 I (5597) wifi:enable tsf
+  5.785 I (5599) wifi:mode : sta (02:00:00:00:00:02) + softAP (02:00:00:00:00:07)
+  5.785 I (5603) wifi:Total power save buffer number: 16
+  5.785 I (5604) wifi:Init max length of beacon: 752/752
+  5.785 I (5607) wifi:Init max length of beacon: 752/752
+  5.785 I (5614) mesh: <nvs>read layer:0, err:0x1102
+  5.785 I (5616) mesh: <nvs>read assoc:0, err:0x1102
+  5.785 I (5620) wifi:Set ps type: 0, coexist: 0
+  5.785 
+  5.785 I (5631) wifi:Total power save buffer number: 16
+  5.785 [0;32mI (5690) mesh: esp_mesh_set_config 返回: ESP_OK (0x0)[0m
+  5.785 I (5696) wifi:mode : sta (02:00:00:00:00:02)
+  5.785 I (5698) mesh: <MESH_NWK_LOOK_FOR_NETWORK>need_scan:0x1, need_scan_router:0x0, look_for_nwk_count:1
+  5.785 [0;32mI (5699) mesh: mesh started[0m
+  5.785 [0;32mI (5702) mesh: esp_mesh_start 返回: ESP_OK (0x0)[0m
+  5.785 I (5702) mesh: [IO]disable self-organizing<stop reconnect>
+  5.785 [0;33mW (5712) mesh: T-14b self_organized=0[0m
+  5.785 [0;32mI (5717) mesh: T-14b scan_start -> ESP_OK[0m
+  5.785 I (5722) mesh: <WIFI_EVENT_SCAN_DONE>status:fail, num:0, id:129
+  5.785 [0;32mI (5727) mesh: ESP-MESH 启动，角色=child(S3)，mesh_id=TMNTEA，assoc_expire=10 s，fix_root=1[0m
+  5.785 [0;32mI (5737) run: mesh child up (unit A), TinyML ready[0m
+  5.785 [0;33mW (5746) run: --- phase 2: g=0.05 T=64 for 100 s ---[0m
+  6.843 [0;32mI (6751) run: [0m
+  6.843 [0;32mI (6751) run: unit A  t=   5.8 s  tick 1[0m
+  6.843 [0;32mI (6751) run:   L    181217 steps/s     36243 sym/s  h=0.0000  H1=0.7525 dH=0.0019[0m
+  6.843 [0;32mI (6755) run:   R    497029 steps/s     99406 sym/s  h=0.0000  H1=3.6567 dH=1.2264[0m
+  6.843 [0;32mI (6763) run:   cut x[ -2.73   9.48] y[ -2.73   9.48] z[ 21.69  28.31]  g=0.05[0m
+  6.843 [0;32mI (6771) run:   L n=36437 blk=0   R n=101638 blk=0[0m
+  6.843 [0;32mI (6777) run:   link: sent=2278 got=2182 rej=0 gap=2 age=29171us max=62832us ivavg=481us ivp50<0.8ms ivslow=2/2181[0m
+  6.843 [0;32mI (6788) run:   coupled pair: g=2.00 resid=2.336e-06 peer=live[0m
+  6.843 [0;32mI (6794) run:   heap int 185419  psram 4159676[0m
+ 11.543 I (10768) mesh: 4025<scan>self-organized is disabled, users shall read out scan results by themselves.
+ 11.543 [0;32mI (10768) mesh: T-14b mesh_scan_done number=28[0m
+ 11.543 [0;32mI (10771) mesh: T-14b ap[0] ssid=ESPM_DB6718 bssid=02:00:00:00:00:06 ch=1 rssi=-19 ie=58/58 mtype=1 layer=1[0m
+ 11.543 I (10783) mesh: [IO]disable self-organizing<reconnect>
+ 11.543 [0;33mW (10787) mesh: T-14b set_parent(MESH_LEAF, layer 2) -> ERROR[0m
+ 11.543 [0;32mI (10793) mesh: T-14b ap[1] ssid=F660A-E5KH-G bssid=02:00:00:00:00:0c ch=1 rssi=-53 ie=0/58 mtype=0 layer=0[0m
+ 11.543 [0;32mI (10803) mesh: T-14b ap[2] ssid=HUMAX-E5515 bssid=02:00:00:00:00:0b ch=1 rssi=-79 ie=0/58 mtype=0 layer=0[0m
+ 11.543 [0;32mI (10814) mesh: T-14b ap[3] ssid=IODATA-83a2ea-2G bssid=02:00:00:00:00:0f ch=1 rssi=-80 ie=0/58 mtype=0 layer=0[0m
+ 11.543 [0;32mI (10825) mesh: T-14b ap[4] ssid=DIRECT-LA-EPSON-EW-M754T Series bssid=02:00:00:00:00:11 ch=1 rssi=-79 ie=0/58 mtype=0 layer=0[0m
+ 11.543 [0;32mI (10837) mesh: T-14b ap[5] ssid=ntcm1-4bb326-g bssid=02:00:00:00:00:0a ch=1 rssi=-82 ie=0/58 mtype=0 layer=0[0m
+ 11.543 [0;32mI (10847) mesh: T-14b ap[6] ssid=IPC_1DD4 bssid=02:00:00:00:00:12 ch=1 rssi=-82 ie=0/58 mtype=0 layer=0[0m
+ 11.543 [0;32mI (10857) mesh: T-14b ap[7] ssid=Buffalo-G-A820 bssid=02:00:00:00:00:09 ch=1 rssi=-76 ie=0/58 mtype=0 layer=0[0m
+ 11.543 [0;32mI (10868) mesh: T-14b ap[8] ssid=rx600k-5acb89-2 bssid=02:00:00:00:00:2a ch=1 rssi=-79 ie=0/58 mtype=0 layer=0[0m
+ 11.543 [0;32mI (10879) mesh: T-14b ap[9] ssid=Buffalo-G-F9D0 bssid=02:00:00:00:00:13 ch=4 rssi=-81 ie=0/58 mtype=0 layer=0[0m
+ 11.543 [0;32mI (10889) mesh: T-14b ap[10] ssid=Buffalo-G-F9D0 bssid=02:00:00:00:00:2b ch=4 rssi=-81 ie=0/58 mtype=0 layer=0[0m
+ 11.543 [0;32mI (10900) mesh: T-14b ap[11] ssid=NSD1K-3C40-g bssid=02:00:00:00:00:26 ch=5 rssi=-78 ie=0/58 mtype=0 layer=0[0m
+ 11.543 [0;32mI (10910) mesh: T-14b ap[12] ssid=Redmi_7F bssid=02:00:00:00:00:18 ch=6 rssi=-74 ie=0/58 mtype=0 layer=0[0m
+ 11.543 [0;32mI (10920) mesh: T-14b ap[13] ssid=round3forusaandelon2G bssid=02:00:00:00:00:16 ch=6 rssi=-60 ie=0/58 mtype=0 layer=0[0m
+ 11.543 [0;32mI (10932) mesh: T-14b ap[14] ssid=DaikinAP21289 bssid=02:00:00:00:00:17 ch=6 rssi=-76 ie=0/58 mtype=0 layer=0[0m
+ 11.543 [0;32mI (10942) mesh: T-14b ap[15] ssid=HUMAX-9D4C0 bssid=02:00:00:00:00:24 ch=6 rssi=-68 ie=0/58 mtype=0 layer=0[0m
+ 11.543 [0;32mI (10953) mesh: T-14b ap[16] ssid=Buffalo-G-E0D0 bssid=02:00:00:00:00:1b ch=9 rssi=-66 ie=0/58 mtype=0 layer=0[0m
+ 11.543 [0;32mI (10963) mesh: T-14b ap[17] ssid=Buffalo-G-E0D0-WPA3 bssid=02:00:00:00:00:1c ch=9 rssi=-66 ie=0/58 mtype=0 layer=0[0m
+ 11.543 [0;32mI (10975) mesh: T-14b ap[18] ssid= bssid=02:00:00:00:00:1d ch=9 rssi=-66 ie=0/58 mtype=0 layer=0[0m
+ 11.543 [0;32mI (10984) mesh: T-14b ap[19] ssid=6A133002-5G bssid=02:00:00:00:00:20 ch=10 rssi=-70 ie=0/58 mtype=0 layer=0[0m
+ 11.543 [0;32mI (10994) mesh: T-14b ap[20] ssid= bssid=02:00:00:00:00:2c ch=10 rssi=-69 ie=0/58 mtype=0 layer=0[0m
+ 11.543 [0;32mI (11004) mesh: T-14b ap[21] ssid=B0C7456EE7CD-1 bssid=02:00:00:00:00:22 ch=11 rssi=-73 ie=0/58 mtype=0 layer=0[0m
+ 11.543 [0;32mI (11015) mesh: T-14b ap[22] ssid=aterm-05bf28-g bssid=02:00:00:00:00:2d ch=11 rssi=-74 ie=0/58 mtype=0 layer=0[0m
+ 11.543 [0;32mI (11026) mesh: T-14b ap[23] ssid=Buffalo-G-B928 bssid=02:00:00:00:00:21 ch=11 rssi=-81 ie=0/58 mtype=0 layer=0[0m
+ 11.543 [0;32mI (11036) mesh: T-14b ap[24] ssid=HUMAX-32994 bssid=02:00:00:00:00:0d ch=11 rssi=-59 ie=0/58 mtype=0 layer=0[0m
+ 11.543 [0;32mI (11047) mesh: T-14b ap[25] ssid=B0C7456EE7CD bssid=02:00:00:00:00:28 ch=11 rssi=-74 ie=0/58 mtype=0 layer=0[0m
+ 11.543 [0;32mI (11057) mesh: T-14b ap[26] ssid=NSD1K-26E0-g bssid=02:00:00:00:00:29 ch=13 rssi=-71 ie=0/58 mtype=0 layer=0[0m
+ 11.543 [0;33mW (11068) mesh: T-14b record 27: ie_len=ESP_FAIL record=ESP_FAIL[0m
+ 11.543 [0;33mW (11075) mesh: T-14b root AP not seen among 28, rescan in 3 s[0m
+ 16.196 [0;32mI (16099) run: [0m
+ 16.196 [0;32mI (16099) run: unit A  t=  15.2 s  tick 10[0m
+ 16.196 [0;32mI (16099) run:   L    180339 steps/s     36068 sym/s  h=0.0617  H1=1.3224 dH=0.0003[0m
+ 16.196 [0;32mI (16103) run:   R    365483 steps/s     73098 sym/s  h=1.0898  H1=3.6503 dH=1.2213[0m
+ 16.196 [0;32mI (16112) run:   cut x[ -0.50  10.51] y[ -0.50  10.50] z[ 25.00  29.47]  g=0.05[0m
+ 16.196 [0;32mI (16120) run:   L n=357450 blk=2   R n=799005 blk=6[0m
+ 16.196 [0;32mI (16126) run:   link: sent=22341 got=22231 rej=0 gap=6 age=30168us max=297888us ivavg=467us ivp50<0.8ms ivslow=10/22230[0m
+ 16.196 [0;32mI (16137) run:   coupled pair: g=2.00 resid=2.336e-06 peer=live[0m
+ 16.196 [0;32mI (16143) run:   heap int 183015  psram 4159676[0m
+ 26.587 [0;32mI (26204) run: [0m
+ 26.587 [0;32mI (26204) run: unit A  t=  25.3 s  tick 20[0m
+ 26.587 [0;32mI (26204) run:   L    184033 steps/s     36807 sym/s  h=0.0596  H1=1.7490 dH=0.0004[0m
+ 26.587 [0;32mI (26208) run:   R    390693 steps/s     78139 sym/s  h=1.0888  H1=3.6480 dH=1.2200[0m
+ 26.587 [0;32mI (26217) run:   cut x[ -0.50   8.95] y[ -0.50   8.94] z[ 25.00  26.90]  g=0.05[0m
+ 26.587 [0;32mI (26225) run:   L n=718513 blk=5   R n=1562743 blk=11[0m
+ 26.587 [0;32mI (26231) run:   link: sent=44908 got=44383 rej=0 gap=10 age=29977us max=297888us ivavg=461us ivp50<0.8ms ivslow=18/44382[0m
+ 26.587 [0;32mI (26242) run:   coupled pair: g=2.00 resid=2.336e-06 peer=live[0m
+ 26.587 [0;32mI (26249) run:   heap int 183015  psram 4159676[0m
+ 36.465 [0;32mI (36308) run: [0m
+ 36.465 [0;32mI (36308) run: unit A  t=  35.4 s  tick 30[0m
+ 36.465 [0;32mI (36309) run:   L    173545 steps/s     34709 sym/s  h=0.0764  H1=1.9936 dH=0.0006[0m
+ 36.465 [0;32mI (36312) run:   R    388455 steps/s     77691 sym/s  h=1.0860  H1=3.6464 dH=1.2188[0m
+ 36.465 [0;32mI (36321) run:   cut x[ -0.50   8.45] y[ -0.50   8.47] z[ 25.00  26.99]  g=0.05[0m
+ 36.465 [0;32mI (36329) run:   L n=1078861 blk=8   R n=2319536 blk=17[0m
+ 36.465 [0;32mI (36335) run:   link: sent=67429 got=66436 rej=0 gap=14 age=30411us max=297888us ivavg=460us ivp50<0.8ms ivslow=26/66435[0m
+ 36.465 [0;32mI (36346) run:   coupled pair: g=2.00 resid=2.336e-06 peer=live[0m
+ 36.465 [0;32mI (36353) run:   heap int 183015  psram 4159676[0m

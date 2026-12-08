@@ -1,0 +1,46 @@
+vote(,)<><>
+[0;32mI (1312386) mesh: mesh event id=8[0m
+oot, max:12, root, vote(,)<><>
+[0;32mI (1309526) mesh: mesh event iI (1315256) mesh: [wifi]disconnected reason:201(), continuous:4/max:12, root, vote(,)<><>
+[0;32mI (1315256) mesh: mesh event id=8[0m
+I (1318116) mesh: [wifi]disconnected reason:201(), continuous:5/max:12, root, vote(,)<><>
+[0;32mI (1318116) mesh: mesh event id=8[0m
+I (1320976) mesh: [wifi]disconnected reason:201(), continuous:6/max:12, root, vote(,)<><>
+[0;32mI (1320976) mesh: mesh event id=8[0m
+I (1323836) mesh: [wifi]disconnected reason:201(), continuous:0/max:12, root, vote(,)<><>
+[0;32mI (1323836) mesh: mesh event id=8[0m
+[route] task -> mesh broadcast: {"kind":"task","task_type":"team_ping","from":"logos","to":"team"}
+I (1324726) mesh: [scan]new scanning time:1500ms, beacon interval:1000ms
+[mesh] {"kind":"result","status":"ok","task_type":"team_ping","from":"edge-coding","to":"coordinator","unit":"A"}
+[mesh] {"kind":"result","status":"ok","task_type":"team_ping","from":"edge-debugging","to":"coordinator","unit":"B"}
+I (1326696) mesh: [wifi]disconnected reason:201(), continuous:1/max:12, root, vote(,)<><>
+[0;32mI (1326696) mesh: mesh event id=8[0m
+I (1329556) mesh: [wifi]disconnected reason:201(), continuous:2/max:12, root, vote(,)<><>
+[0;32mI (1329556) mesh: mesh event id=8[0m
+I (1332426) mesh: [wifi]disconnected reason:201(), continuous:3/max:12, root, vote(,)<><>
+[0;32mI (1332426) mesh: mesh event id=8[0m
+I (1335286) mesh: [wifi]disconnected reason:201(), continuous:4/max:12, root, vote(,)<><>
+[0;32mI (1335286) mesh: mesh event id=8[0m
+I (1338146) mesh: [wifi]disconnected reason:201(), continuous:5/max:12, root, vote(,)<><>
+[0;32mI (1338146) mesh: mesh event id=8[0m
+I (1341006) mesh: [wifi]disconnected reason:201(), continuous:6/max:12, root, vote(,)<><>
+[0;32mI (1341006) mesh: mesh event id=8[0m
+I (1343866) mesh: [wifi]disconnected reason:201(), continuous:0/max:12, root, vote(,)<><>
+[0;32mI (1343866) mesh: mesh event id=8[0m
+[route] task -> mesh broadcast: {"kind":"task","task_type":"edge_compute","from":"logos","to":"coordinator","op":"poisson_cdf","n":3,"m":2.5}
+[mesh] {"kind":"result","status":"ok","task_type":"edge_compute","from":"edge-debugging","to":"coordinator","unit":"B","ml":0.359,"H1":0.925,"dH":0.000}
+[mesh] {"kind":"result","status":"ok","task_type":"edge_compute","from":"edge-coding","to":"coordinator","unit":"A","ml":0.486,"H1":2.743,"dH":0.006}
+[0;32mI (1346736) mesh: mesh event id=8[0m
+I (1346736) mesh: [wifi]disconnected reason:201(), continuous:1/max:12, root, vote(,)<><>
+I (1349596) mesh: [wifi]disconnected reason:201(), continuous:2/max:12, root, vote(,)<><>
+[0;32mI (1349596) mesh: mesh event id=8[0m
+I (1352456) mesh: [wifi]disconnected reason:201(), continuous:3/max:12, root, vote(,)<><>
+[0;32mI (1352456) mesh: mesh event id=8[0m
+I (1355316) mesh: [wifi]disconnected reason:201(), continuous:4/max:12, root, vote(,)<><>
+[0;32mI (1355316) mesh: mesh event id=8[0m
+I (1358176) mesh: [wifi]disconnected reason:201(), continuous:5/max:12, root, vote(,)<><>
+[0;32mI (1358176) mesh: mesh event id=8[0m
+I (1361046) mesh: [wifi]disconnected reason:201(), continuous:6/max:12, root, vote(,)<><>
+[0;32mI (1361046) mesh: mesh event id=8[0m
+I (1363906) mesh: [wifi]disconnected reason:201(), continuous:0/max:12, root, vote(,)<><>
+[0;32mI (1363906) mesh: mesh event id=8[0m

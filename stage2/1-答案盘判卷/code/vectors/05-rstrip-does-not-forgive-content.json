@@ -1,0 +1,17 @@
+{
+ "name": "05-rstrip-does-not-forgive-content",
+ "note": "rstrip_lines: a changed character is still FAIL",
+ "entries": [
+  [
+   2,
+   2,
+   "rstrip_lines",
+   "7e18f737311b2dc3b2f269dd78396b0351f14fb66efa879f768cb23181883c78"
+  ]
+ ],
+ "frames": [
+  "ASQ|5|2|2|4|b72cf6d7918130f75347ff0f8b6e9fde004ee6d7fc26af90a349707207f72750\n",
+  "AS1|5|0|1|YQpjCg==\n"
+ ],
+ "reply": "ASR|5|2|2|FAIL|9e58d7137c654f526a7a7c9cbab79c2e859b4dfbb579d1d6dd3aa4113a8a909b|B"
+}

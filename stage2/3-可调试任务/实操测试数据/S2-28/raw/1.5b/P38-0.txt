@@ -1,0 +1,214 @@
+```json
+{
+  "task_id": 1,
+  "entry": "interval_intersection",
+  "src": "def interval_intersection(a, b):\n    res = []\n    for i in range(len(a)):\n        for j in range(len(b)):\n            if a[i][0] <= b[j][0] and a[i][1] >= b[j][1]:\n                res.append([max(a[i][0], b[j][0]), min(a[i][1], b[j][1])])\n    return res\n",
+  "cases": [
+    {"case_id": 0, "args": [
+     [
+      [
+       0,
+       2
+      ],
+      [
+       5,
+       10
+      ],
+      [
+       13,
+       23
+      ],
+      [
+       24,
+       25
+      ]
+     ],
+     [
+      [
+       1,
+       5
+      ],
+      [
+       8,
+       12
+      ],
+      [
+       15,
+       24
+      ],
+      [
+       25,
+       26
+      ]
+     ]
+    ],
+    "expect": [
+     [
+      1,
+      2
+     ],
+     [
+      5,
+      5
+     ],
+     [
+      8,
+      10
+     ],
+     [
+      15,
+      23
+     ],
+     [
+      24,
+      24
+     ],
+     [
+      25,
+      25
+     ]
+    ]
+   },
+    {"case_id": 1, "args": [
+     [],
+     [
+      [
+       1,
+       2
+      ]
+     ]
+    ],
+    "expect": []
+   }
+  ]
+}
+```json
+```json
+{
+  "task_id": 1,
+  "entry": "interval_intersection",
+  "src": "def interval_intersection(a, b):\n    res = []\n    for i in range(len(a)):\n        for j in range(len(b)):\n            if a[i][0] <= b[j][0] and a[i][1] >= b[j][1]:\n                res.append([max(a[i][0], b[j][0]), min(a[i][1], b[j][1])])\n    return res\n",
+  "cases": [
+    {"case_id": 0, "args": [
+     [
+      [
+       0,
+       2
+      ],
+      [
+       5,
+       10
+      ],
+      [
+       13,
+       23
+      ],
+      [
+       24,
+       25
+      ]
+     ],
+     [
+      [
+       1,
+       5
+      ],
+      [
+       8,
+       12
+      ],
+      [
+       15,
+       24
+      ],
+      [
+       25,
+       26
+      ]
+     ]
+    ],
+    "expect": [
+     [
+      1,
+      2
+     ],
+     [
+      5,
+      5
+     ],
+     [
+      8,
+      10
+     ],
+     [
+      15,
+      23
+     ],
+     [
+      24,
+      24
+     ],
+     [
+      25,
+      25
+     ]
+    ]
+   },
+    {"case_id": 1, "args": [
+     [],
+     [
+      [
+       1,
+       2
+      ]
+     ]
+    ],
+    "expect": []
+   }
+  ]
+}
+```json
+```json
+{
+  "task_id": 1,
+  "entry": "interval_intersection",
+  "src": "def interval_intersection(a, b):\n    res = []\n    for i in range(len(a)):\n        for j in range(len(b)):\n            if a[i][0] <= b[j][0] and a[i][1] >= b[j][1]:\n                res.append([max(a[i][0], b[j][0]), min(a[i][1], b[j][1])])\n    return res\n",
+  "cases": [
+    {"case_id": 0, "args": [
+     [
+      [
+       0,
+       2
+      ],
+      [
+       5,
+       10
+      ],
+      [
+       13,
+       23
+      ],
+      [
+       24,
+       25
+      ]
+     ],
+     [
+      [
+       1,
+       5
+      ],
+      [
+       8,
+       12
+      ],
+      [
+       15,
+       24
+      ],
+      [
+       25,
+       26
+      ]
+     ]
+   

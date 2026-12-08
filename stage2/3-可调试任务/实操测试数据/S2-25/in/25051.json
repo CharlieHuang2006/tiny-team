@@ -1,0 +1,82 @@
+{
+ "task_id": 25051,
+ "entry": "max_depth",
+ "src": "def max_depth(values):\n    return container_depth(values)\n\n\ndef container_depth(values):\n    if len(values) == 0:\n        return 1\n    best = 0\n    for v in values:\n        if isinstance(v, (list, tuple)):\n            d = container_depth(v)\n        else:\n            d = 0\n        if d > best:\n            best = d\n    return best\n",
+ "cases": [
+  {
+   "case_id": 0,
+   "args": [
+    []
+   ],
+   "expect": 1
+  },
+  {
+   "case_id": 1,
+   "args": [
+    [
+     1
+    ]
+   ],
+   "expect": 1
+  },
+  {
+   "case_id": 2,
+   "args": [
+    [
+     1,
+     2
+    ]
+   ],
+   "expect": 1
+  },
+  {
+   "case_id": 3,
+   "args": [
+    [
+     [
+      1
+     ]
+    ]
+   ],
+   "expect": 2
+  },
+  {
+   "case_id": 4,
+   "args": [
+    [
+     1,
+     [
+      2
+     ]
+    ]
+   ],
+   "expect": 2
+  },
+  {
+   "case_id": 5,
+   "args": [
+    [
+     [
+      []
+     ]
+    ]
+   ],
+   "expect": 3
+  },
+  {
+   "case_id": 6,
+   "args": [
+    [
+     1,
+     [
+      2,
+      [
+       3
+      ]
+     ]
+    ]
+   ],
+   "expect": 3
+  }
+ ]
+}

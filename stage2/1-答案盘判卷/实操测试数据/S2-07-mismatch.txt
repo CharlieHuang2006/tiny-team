@@ -1,0 +1,32 @@
+# S2-07: JUDGE_MISMATCH reaches the chain (ASJ forces A's next verdict to FAIL on a submission the bank calls PASS)
+chain next seq before: 10141
+run  1 req 12100 reply ASM|12100|1|0|FAIL|PASS|06e9d52c1720fca412803e3b07c4b228ff113e303f4c7ab94665319d832bbfb7 bb_seq 10142
+run  2 req 12101 reply ASM|12101|1|0|FAIL|PASS|06e9d52c1720fca412803e3b07c4b228ff113e303f4c7ab94665319d832bbfb7 bb_seq 10144
+run  3 req 12102 reply ASM|12102|1|0|FAIL|PASS|06e9d52c1720fca412803e3b07c4b228ff113e303f4c7ab94665319d832bbfb7 bb_seq 10146
+run  4 req 12103 reply ASM|12103|1|0|FAIL|PASS|06e9d52c1720fca412803e3b07c4b228ff113e303f4c7ab94665319d832bbfb7 bb_seq 10148
+run  5 req 12104 reply ASM|12104|1|0|FAIL|PASS|06e9d52c1720fca412803e3b07c4b228ff113e303f4c7ab94665319d832bbfb7 bb_seq 10150
+run  6 req 12105 reply ASM|12105|1|0|FAIL|PASS|06e9d52c1720fca412803e3b07c4b228ff113e303f4c7ab94665319d832bbfb7 bb_seq 10152
+run  7 req 12106 reply ASM|12106|1|0|FAIL|PASS|06e9d52c1720fca412803e3b07c4b228ff113e303f4c7ab94665319d832bbfb7 bb_seq 10154
+run  8 req 12107 reply ASM|12107|1|0|FAIL|PASS|06e9d52c1720fca412803e3b07c4b228ff113e303f4c7ab94665319d832bbfb7 bb_seq 10156
+run  9 req 12108 reply ASM|12108|1|0|FAIL|PASS|06e9d52c1720fca412803e3b07c4b228ff113e303f4c7ab94665319d832bbfb7 bb_seq 10158
+run 10 req 12109 reply ASM|12109|1|0|FAIL|PASS|06e9d52c1720fca412803e3b07c4b228ff113e303f4c7ab94665319d832bbfb7 bb_seq 10160
+run 11 req 12110 reply ASM|12110|1|0|FAIL|PASS|06e9d52c1720fca412803e3b07c4b228ff113e303f4c7ab94665319d832bbfb7 bb_seq 10162
+run 12 req 12111 reply ASM|12111|1|0|FAIL|PASS|06e9d52c1720fca412803e3b07c4b228ff113e303f4c7ab94665319d832bbfb7 bb_seq 10164
+chain next seq after: 10165
+
+read back: 24 records in [10141,10165), 0 missing, chain_ok=True
+req 12100 card seq 10142 final=JUDGE_MISMATCH va=FAIL  vb=PASS  OK
+req 12101 card seq 10144 final=JUDGE_MISMATCH va=FAIL  vb=PASS  OK
+req 12102 card seq 10146 final=JUDGE_MISMATCH va=FAIL  vb=PASS  OK
+req 12103 card seq 10148 final=JUDGE_MISMATCH va=FAIL  vb=PASS  OK
+req 12104 card seq 10150 final=JUDGE_MISMATCH va=FAIL  vb=PASS  OK
+req 12105 card seq 10152 final=JUDGE_MISMATCH va=FAIL  vb=PASS  OK
+req 12106 card seq 10154 final=JUDGE_MISMATCH va=FAIL  vb=PASS  OK
+req 12107 card seq 10156 final=JUDGE_MISMATCH va=FAIL  vb=PASS  OK
+req 12108 card seq 10158 final=JUDGE_MISMATCH va=FAIL  vb=PASS  OK
+req 12109 card seq 10160 final=JUDGE_MISMATCH va=FAIL  vb=PASS  OK
+req 12110 card seq 10162 final=JUDGE_MISMATCH va=FAIL  vb=PASS  OK
+req 12111 card seq 10164 final=JUDGE_MISMATCH va=FAIL  vb=PASS  OK
+
+JUDGEFINAL records read: 12, all JUDGE_MISMATCH with va=FAIL vb=PASS: 12/12
+rows: [{"bb_seq": 10142, "reply": "ASM|12100|1|0|FAIL|PASS|06e9d52c1720fca412803e3b07c4b228ff113e303f4c7ab94665319d832bbfb7", "req": 12100, "t_receipt_ms": 746, "t_reply_ms": 164, "unlogged": false, "verdict": "JUDGE_MISMATCH", "verdict_a": "FAIL", "verdict_b": "PASS"}, {"bb_seq": 10144, "reply": "ASM|12101|1|0|FAIL|PASS|06e9d52c1720fca412803e3b07c4b228ff113e303f4c7ab94665319d832bbfb7", "req": 12101, "t_receipt_ms": 501, "t_reply_ms": 169, "unlogged": false, "verdict": "JUDGE_MISMATCH", "verdict_a": "FAIL", "verdict_b": "PASS"}, {"bb_seq": 10146, "reply": "ASM|12102|1|0|FAIL|PASS|06e9d52c1720fca412803e3b07c4b228ff113e303f4c7ab94665319d832bbfb7", "req": 12102, "t_receipt_ms": 502, "t_reply_ms": 177, "unlogged": false, "verdict": "JUDGE_MISMATCH", "verdict_a": "FAIL", "verdict_b": "PASS"}, {"bb_seq": 10148, "reply": "ASM|12103|1|0|FAIL|PASS|06e9d52c1720fca412803e3b07c4b228ff113e303f4c7ab94665319d832bbfb7", "req": 12103, "t_receipt_ms": 509, "t_reply_ms": 172, "unlogged": false, "verdict": "JUDGE_MISMATCH", "verdict_a": "FAIL", "verdict_b": "PASS"}, {"bb_seq": 10150, "reply": "ASM|12104|1|0|FAIL|PASS|06e9d52c1720fca412803e3b07c4b228ff113e303f4c7ab94665319d832bbfb7", "req": 12104, "t_receipt_ms": 494, "t_reply_ms": 170, "unlogged": false, "verdict": "JUDGE_MISMATCH", "verdict_a": "FAIL", "verdict_b": "PASS"}, {"bb_seq": 10152, "reply": "ASM|12105|1|0|FAIL|PASS|06e9d52c1720fca412803e3b07c4b228ff113e303f4c7ab94665319d832bbfb7", "req": 12105, "t_receipt_ms": 500, "t_reply_ms": 170, "unlogged": false, "verdict": "JUDGE_MISMATCH", "verdict_a": "FAIL", "verdict_b": "PASS"}, {"bb_seq": 10154, "reply": "ASM|12106|1|0|FAIL|PASS|06e9d52c1720fca412803e3b07c4b228ff113e303f4c7ab94665319d832bbfb7", "req": 12106, "t_receipt_ms": 498, "t_reply_ms": 169, "unlogged": false, "verdict": "JUDGE_MISMATCH", "verdict_a": "FAIL", "verdict_b": "PASS"}, {"bb_seq": 10156, "reply": "ASM|12107|1|0|FAIL|PASS|06e9d52c1720fca412803e3b07c4b228ff113e303f4c7ab94665319d832bbfb7", "req": 12107, "t_receipt_ms": 506, "t_reply_ms": 171, "unlogged": false, "verdict": "JUDGE_MISMATCH", "verdict_a": "FAIL", "verdict_b": "PASS"}, {"bb_seq": 10158, "reply": "ASM|12108|1|0|FAIL|PASS|06e9d52c1720fca412803e3b07c4b228ff113e303f4c7ab94665319d832bbfb7", "req": 12108, "t_receipt_ms": 499, "t_reply_ms": 170, "unlogged": false, "verdict": "JUDGE_MISMATCH", "verdict_a": "FAIL", "verdict_b": "PASS"}, {"bb_seq": 10160, "reply": "ASM|12109|1|0|FAIL|PASS|06e9d52c1720fca412803e3b07c4b228ff113e303f4c7ab94665319d832bbfb7", "req": 12109, "t_receipt_ms": 501, "t_reply_ms": 169, "unlogged": false, "verdict": "JUDGE_MISMATCH", "verdict_a": "FAIL", "verdict_b": "PASS"}, {"bb_seq": 10162, "reply": "ASM|12110|1|0|FAIL|PASS|06e9d52c1720fca412803e3b07c4b228ff113e303f4c7ab94665319d832bbfb7", "req": 12110, "t_receipt_ms": 517, "t_reply_ms": 184, "unlogged": false, "verdict": "JUDGE_MISMATCH", "verdict_a": "FAIL", "verdict_b": "PASS"}, {"bb_seq": 10164, "reply": "ASM|12111|1|0|FAIL|PASS|06e9d52c1720fca412803e3b07c4b228ff113e303f4c7ab94665319d832bbfb7", "req": 12111, "t_receipt_ms": 504, "t_reply_ms": 171, "unlogged": false, "verdict": "JUDGE_MISMATCH", "verdict_a": "FAIL", "verdict_b": "PASS"}]

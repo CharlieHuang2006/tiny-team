@@ -1,0 +1,8 @@
+# The two-unit experiment: this board's engine L coupled to a second board
+# over UART1.  See the BENCH_COUPLE help text for the wiring and the timing
+# budget.  Everything else in the matrix build is unchanged.
+CONFIG_BENCH_COUPLE=y
+
+# One exchange every 16 symbols (~224 us), against 80 us of transmission at
+# 2 Mbaud.  Lower costs wire time; higher costs freshness.
+CONFIG_BENCH_COUPLE_EVERY=16

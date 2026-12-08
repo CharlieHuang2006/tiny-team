@@ -1,0 +1,74 @@
+{
+ "task_id": 28137,
+ "entry": "sum_even",
+ "src": "def sum_even(nums):\n    total = 0\n    for x in nums:\n        if x % 2 == 0:\n            total += x\n    return total\n",
+ "cases": [
+  {
+   "case_id": 0,
+   "args": [
+    []
+   ],
+   "expect": ""
+  },
+  {
+   "case_id": 1,
+   "args": [
+    [
+     ""
+    ]
+   ],
+   "expect": ""
+  },
+  {
+   "case_id": 2,
+   "args": [
+    [
+     "abc"
+    ]
+   ],
+   "expect": "abc"
+  },
+  {
+   "case_id": 3,
+   "args": [
+    [
+     "flower",
+     "flow",
+     "flight"
+    ]
+   ],
+   "expect": "fl"
+  },
+  {
+   "case_id": 4,
+   "args": [
+    [
+     "dog",
+     "racecar",
+     "car"
+    ]
+   ],
+   "expect": ""
+  },
+  {
+   "case_id": 5,
+   "args": [
+    [
+     "ab",
+     "a"
+    ]
+   ],
+   "expect": "a"
+  },
+  {
+   "case_id": 6,
+   "args": [
+    [
+     "aa",
+     "aa"
+    ]
+   ],
+   "expect": "aa"
+  }
+ ]
+}

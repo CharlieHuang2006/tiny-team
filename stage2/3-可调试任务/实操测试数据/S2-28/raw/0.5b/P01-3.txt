@@ -1,0 +1,175 @@
+```json
+{
+  "task_id": 1,
+  "entry": "digit_sum",
+  "src": "def digit_sum(n):\n    sum = 0\n    for c in str(abs(n)):\n        sum += int(c)\n    return sum\n",
+  "cases": [
+    {"case_id": 0, "args": [0], "expect": 0},
+    {"case_id": 1, "args": [7], "expect": 7}
+  ]
+}
+```
+
+## 7. 附 spec（一到三句）
+
+```json
+题目要求实现一个函数，返回 n 的各位数字之和，先取绝对值再算；n = 0 时返回 0（不是空）。
+例如 12345 → 15，-987 → 24。返回 int。
+```json
+{
+  "entry": "digit_sum",
+  "visible_cases": [
+    {
+     "case_id": 0,
+     "args": [
+      0
+     ],
+     "expect": 0
+    },
+    {
+     "case_id": 1,
+     "args": [
+      7
+     ],
+     "expect": 7
+    }
+  ]
+}
+```
+
+=== 这道题的 spec ===
+返回整数 n 的各位数字之和，先取绝对值再算；n = 0 时返回 0（不是空）。
+例如 12345 → 15，-987 → 24。返回 int。
+```json
+{
+  "entry": "digit_sum",
+  "visible_cases": [
+    {
+     "case_id": 0,
+     "args": [
+      0
+     ],
+     "expect": 0
+    },
+    {
+     "case_id": 1,
+     "args": [
+      7
+     ],
+     "expect": 7
+    }
+  ]
+}
+```
+
+=== 这道题的可见用例（visible.json）===
+{
+ "entry": "digit_sum",
+ "visible_cases": [
+  {
+   "case_id": 0,
+   "args": [
+    0
+   ],
+   "expect": 0
+  },
+  {
+   "case_id": 1,
+   "args": [
+      7
+     ],
+     "expect": 7
+    }
+  ]
+}
+```
+
+### 8. 附 spec（一到三句）
+
+```json
+题目要求实现一个函数，返回 n 的各位数字之和，先取绝对值再算；n = 0 时返回 0（不是空）。
+例如 12345 → 15，-987 → 24。返回 int。
+```json
+{
+  "entry": "digit_sum",
+  "visible_cases": [
+    {
+     "case_id": 0,
+     "args": [
+      0
+     ],
+     "expect": 0
+    },
+    {
+     "case_id": 1,
+     "args": [
+      7
+     ],
+     "expect": 7
+    }
+  ]
+}
+```
+
+=== 这道题的 spec ===
+返回整数 n 的各位数字之和，先取绝对值再算；n = 0 时返回 0（不是空）。
+例如 12345 → 15，-987 → 24。返回 int。
+```json
+{
+  "entry": "digit_sum",
+  "visible_cases": [
+    {
+     "case_id": 0,
+     "args": [
+      0
+     ],
+     "expect": 0
+    },
+    {
+     "case_id": 1,
+     "args": [
+      7
+     ],
+     "expect": 7
+    }
+  ]
+}
+```
+
+=== 这道题的可见用例（visible.json）===
+{
+ "entry": "digit_sum",
+ "visible_cases": [
+  {
+   "case_id": 0,
+   "args": [
+    0
+   ],
+   "expect": 0
+  },
+  {
+   "case_id": 1,
+   "args": [
+      7
+     ],
+     "expect": 7
+    }
+  ]
+}
+```
+
+### 9. 附 spec（一到三句）
+
+```json
+题目要求实现一个函数，返回 n 的各位数字之和，先取绝对值再算；n = 0 时返回 0（不是空）。
+例如 12345 → 15，-987 → 24。返回 int。
+```json
+{
+  "entry": "digit_sum",
+  "visible_cases": [
+    {
+     "case_id": 0,
+     "args": [
+      0
+     ],
+     "expect": 0

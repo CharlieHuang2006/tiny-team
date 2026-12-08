@@ -1,0 +1,95 @@
+```sh
+cd "mini-team/Project Stage 2/3-可调试任务/code"
+python3 task_check.py /path/to/your_task.json
+# 通过：OK 4 cases
+# 不通过：REJECT src line 2: '/' is float division; use '//' for ints
+```
+
+=== 提交 JSON 对象 ===
+{
+ "task_id": 200,
+ "entry": "is_armstrong",
+ "src": "def is_armstrong(n):\n    n = abs(n)\n    num_digits = len(str(abs(n)))\n    digit_sum = 0\n    for digit in str(abs(n)):\n        digit_sum += int(digit)**num_digits\n    return digit_sum == n\n",
+ "cases": [
+    {"case_id": 0, "args": [0], "expect": true},
+    {"case_id": 1, "args": [9], "expect": true},
+    {"case_id": 2, "args": [153], "expect": true},
+    {"case_id": 3, "args": [9474], "expect": true},
+    {"case_id": 4, "args": [1634], "expect": true},
+    {"case_id": 5, "args": [100, 10], "expect": true},
+    {"case_id": 6, "args": [10], "expect": false}
+  ]
+}
+```
+
+=== 这道题的 spec ===
+判断 n 是否是阿姆斯特朗数：各位数字的「位数次方」之和等于 n 本身，返回 bool。
+n = 0 返回 True（0 的 1 次方是 0）；负数一律 False；153、9474、1634 是，100、10 不是。
+
+=== 这道题的可见用例（visible.json）===
+{
+ "entry": "is_armstrong",
+ "visible_cases": [
+  {
+   "case_id": 0,
+   "args": [
+    0
+   ],
+   "expect": true
+  },
+  {
+   "case_id": 1,
+   "args": [
+    9
+   ],
+   "expect": true
+  }
+ ]
+}
+=== 现在轮到你 ===
+按上面的模板交一个任务 JSON：四个键 task_id、entry、src、cases，task_id 用 1。只输出这个 JSON 对象，不要解释，不要代码块围栏。
+```sh
+cd "mini-team/Project Stage 2/3-可调试任务/code"
+python3 task_check.py /path/to/your_task.json
+# 通过：OK 4 cases
+# 不通过：REJECT src line 2: '/' is float division; use '//' for ints
+```
+
+=== 提交 JSON 对象 ===
+{
+ "task_id": 300,
+ "entry": "is_armstrong",
+ "src": "def is_armstrong(n):\n    n = abs(n)\n    num_digits = len(str(abs(n)))\n    digit_sum = 0\n    for digit in str(abs(n)):\n        digit_sum += int(digit)**num_digits\n    return digit_sum == n\n",
+ "cases": [
+    {"case_id": 0, "args": [0], "expect": true},
+    {"case_id": 1, "args": [9], "expect": true},
+    {"case_id": 2, "args": [153], "expect": true},
+    {"case_id": 3, "args": [9474], "expect": true},
+    {"case_id": 4, "args": [1634], "expect": true},
+    {"case_id": 5, "args": [100, 10], "expect": true},
+    {"case_id": 6, "args": [10], "expect": false}
+  ]
+}
+```
+
+=== 这道题的 spec ===
+判断 n 是否是阿姆斯特朗数：各位数字的「位数次方」之和等于 n 本身，返回 bool。
+n = 0 返回 True（0 的 1 次方是 0）；负数一律 False；153、9474、1634 是，100、10 不是。
+
+=== 这道题的可见用例（visible.json）===
+{
+ "entry": "is_armstrong",
+ "visible_cases": [
+  {
+   "case_id": 0,
+   "args": [
+    0
+   ],
+   "expect": true
+  },
+  {
+   "case_id": 1,
+   "args": [
+    9
+   ],
+   "expect

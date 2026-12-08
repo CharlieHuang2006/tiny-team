@@ -1,0 +1,366 @@
+[
+ {
+  "pid": "P01",
+  "task_json": "S2-12/v2/1201.json",
+  "spec": "S2-12/spec/1201.md",
+  "entry": "digit_sum",
+  "n_cases": 6
+ },
+ {
+  "pid": "P02",
+  "task_json": "S2-12/v2/1202.json",
+  "spec": "S2-12/spec/1202.md",
+  "entry": "max_gap",
+  "n_cases": 6
+ },
+ {
+  "pid": "P03",
+  "task_json": "S2-12/v2/1203.json",
+  "spec": "S2-12/spec/1203.md",
+  "entry": "sum_multiples",
+  "n_cases": 6
+ },
+ {
+  "pid": "P04",
+  "task_json": "S2-12/v2/1204.json",
+  "spec": "S2-12/spec/1204.md",
+  "entry": "count_primes_below",
+  "n_cases": 7
+ },
+ {
+  "pid": "P05",
+  "task_json": "S2-12/v2/1205.json",
+  "spec": "S2-12/spec/1205.md",
+  "entry": "lcm",
+  "n_cases": 7
+ },
+ {
+  "pid": "P06",
+  "task_json": "S2-12/v2/1206.json",
+  "spec": "S2-12/spec/1206.md",
+  "entry": "second_largest",
+  "n_cases": 6
+ },
+ {
+  "pid": "P07",
+  "task_json": "S2-12/v2/1207.json",
+  "spec": "S2-12/spec/1207.md",
+  "entry": "digit_root",
+  "n_cases": 6
+ },
+ {
+  "pid": "P08",
+  "task_json": "S2-12/v2/1208.json",
+  "spec": "S2-12/spec/1208.md",
+  "entry": "count_inversions",
+  "n_cases": 7
+ },
+ {
+  "pid": "P09",
+  "task_json": "S2-12/v2/1209.json",
+  "spec": "S2-12/spec/1209.md",
+  "entry": "is_armstrong",
+  "n_cases": 7
+ },
+ {
+  "pid": "P10",
+  "task_json": "S2-12/v2/1210.json",
+  "spec": "S2-12/spec/1210.md",
+  "entry": "clamp_list",
+  "n_cases": 6
+ },
+ {
+  "pid": "P11",
+  "task_json": "S2-12/v2/1211.json",
+  "spec": "S2-12/spec/1211.md",
+  "entry": "binary_gap",
+  "n_cases": 7
+ },
+ {
+  "pid": "P12",
+  "task_json": "S2-12/v2/1212.json",
+  "spec": "S2-12/spec/1212.md",
+  "entry": "count_divisors",
+  "n_cases": 7
+ },
+ {
+  "pid": "P13",
+  "task_json": "S2-12/v2/1213.json",
+  "spec": "S2-12/spec/1213.md",
+  "entry": "reverse_words",
+  "n_cases": 6
+ },
+ {
+  "pid": "P14",
+  "task_json": "S2-12/v2/1214.json",
+  "spec": "S2-12/spec/1214.md",
+  "entry": "is_palindrome",
+  "n_cases": 6
+ },
+ {
+  "pid": "P15",
+  "task_json": "S2-12/v2/1215.json",
+  "spec": "S2-12/spec/1215.md",
+  "entry": "count_vowels",
+  "n_cases": 6
+ },
+ {
+  "pid": "P16",
+  "task_json": "S2-12/v2/1216.json",
+  "spec": "S2-12/spec/1216.md",
+  "entry": "run_length_encode",
+  "n_cases": 7
+ },
+ {
+  "pid": "P17",
+  "task_json": "S2-12/v2/1217.json",
+  "spec": "S2-12/spec/1217.md",
+  "entry": "remove_dups",
+  "n_cases": 7
+ },
+ {
+  "pid": "P18",
+  "task_json": "S2-12/v2/1218.json",
+  "spec": "S2-12/spec/1218.md",
+  "entry": "caesar_shift",
+  "n_cases": 7
+ },
+ {
+  "pid": "P19",
+  "task_json": "S2-12/v2/1219.json",
+  "spec": "S2-12/spec/1219.md",
+  "entry": "longest_word",
+  "n_cases": 6
+ },
+ {
+  "pid": "P20",
+  "task_json": "S2-12/v2/1220.json",
+  "spec": "S2-12/spec/1220.md",
+  "entry": "title_words",
+  "n_cases": 6
+ },
+ {
+  "pid": "P21",
+  "task_json": "S2-12/v2/1221.json",
+  "spec": "S2-12/spec/1221.md",
+  "entry": "count_substr",
+  "n_cases": 7
+ },
+ {
+  "pid": "P22",
+  "task_json": "S2-12/v2/1222.json",
+  "spec": "S2-12/spec/1222.md",
+  "entry": "swap_case",
+  "n_cases": 6
+ },
+ {
+  "pid": "P23",
+  "task_json": "S2-12/v2/1223.json",
+  "spec": "S2-12/spec/1223.md",
+  "entry": "flatten_sum",
+  "n_cases": 7
+ },
+ {
+  "pid": "P24",
+  "task_json": "S2-12/v2/1224.json",
+  "spec": "S2-12/spec/1224.md",
+  "entry": "count_leaves",
+  "n_cases": 6
+ },
+ {
+  "pid": "P25",
+  "task_json": "S2-12/v2/1225.json",
+  "spec": "S2-12/spec/1225.md",
+  "entry": "max_depth",
+  "n_cases": 7
+ },
+ {
+  "pid": "P26",
+  "task_json": "S2-12/v2/1226.json",
+  "spec": "S2-12/spec/1226.md",
+  "entry": "sum_by_depth",
+  "n_cases": 6
+ },
+ {
+  "pid": "P27",
+  "task_json": "S2-19/v2/1501.json",
+  "spec": "S2-18/spec/1401.md",
+  "entry": "edit_distance",
+  "n_cases": 8
+ },
+ {
+  "pid": "P28",
+  "task_json": "S2-19/v2/1502.json",
+  "spec": "S2-18/spec/1402.md",
+  "entry": "lcs_len",
+  "n_cases": 7
+ },
+ {
+  "pid": "P29",
+  "task_json": "S2-19/v2/1503.json",
+  "spec": "S2-18/spec/1403.md",
+  "entry": "coin_change_ways",
+  "n_cases": 7
+ },
+ {
+  "pid": "P30",
+  "task_json": "S2-19/v2/1504.json",
+  "spec": "S2-18/spec/1404.md",
+  "entry": "lis_len",
+  "n_cases": 8
+ },
+ {
+  "pid": "P31",
+  "task_json": "S2-19/v2/1505.json",
+  "spec": "S2-18/spec/1405.md",
+  "entry": "max_subarray_sum",
+  "n_cases": 7
+ },
+ {
+  "pid": "P32",
+  "task_json": "S2-19/v2/1506.json",
+  "spec": "S2-18/spec/1406.md",
+  "entry": "eval_expr",
+  "n_cases": 8
+ },
+ {
+  "pid": "P33",
+  "task_json": "S2-19/v2/1507.json",
+  "spec": "S2-18/spec/1407.md",
+  "entry": "roman_to_int",
+  "n_cases": 8
+ },
+ {
+  "pid": "P34",
+  "task_json": "S2-19/v2/1508.json",
+  "spec": "S2-18/spec/1408.md",
+  "entry": "int_to_roman",
+  "n_cases": 8
+ },
+ {
+  "pid": "P35",
+  "task_json": "S2-19/v2/1509.json",
+  "spec": "S2-18/spec/1409.md",
+  "entry": "int_to_base",
+  "n_cases": 8
+ },
+ {
+  "pid": "P36",
+  "task_json": "S2-19/v2/1510.json",
+  "spec": "S2-18/spec/1410.md",
+  "entry": "merge_intervals",
+  "n_cases": 7
+ },
+ {
+  "pid": "P37",
+  "task_json": "S2-19/v2/1511.json",
+  "spec": "S2-18/spec/1411.md",
+  "entry": "insert_interval",
+  "n_cases": 7
+ },
+ {
+  "pid": "P38",
+  "task_json": "S2-19/v2/1512.json",
+  "spec": "S2-18/spec/1412.md",
+  "entry": "interval_intersection",
+  "n_cases": 6
+ },
+ {
+  "pid": "P39",
+  "task_json": "S2-19/v2/1513.json",
+  "spec": "S2-18/spec/1413.md",
+  "entry": "total_covered",
+  "n_cases": 8
+ },
+ {
+  "pid": "P40",
+  "task_json": "S2-19/v2/1514.json",
+  "spec": "S2-18/spec/1414.md",
+  "entry": "longest_valid_parens",
+  "n_cases": 8
+ },
+ {
+  "pid": "P41",
+  "task_json": "S2-19/v2/1515.json",
+  "spec": "S2-18/spec/1415.md",
+  "entry": "simplify_path",
+  "n_cases": 8
+ },
+ {
+  "pid": "P42",
+  "task_json": "S2-19/v2/1516.json",
+  "spec": "S2-18/spec/1416.md",
+  "entry": "min_add_to_valid",
+  "n_cases": 8
+ },
+ {
+  "pid": "P43",
+  "task_json": "S2-19/v2/1517.json",
+  "spec": "S2-18/spec/1417.md",
+  "entry": "remove_outer_parens",
+  "n_cases": 8
+ },
+ {
+  "pid": "P44",
+  "task_json": "S2-19/v2/1518.json",
+  "spec": "S2-18/spec/1418.md",
+  "entry": "spiral_order",
+  "n_cases": 7
+ },
+ {
+  "pid": "P45",
+  "task_json": "S2-19/v2/1519.json",
+  "spec": "S2-18/spec/1419.md",
+  "entry": "rotate90",
+  "n_cases": 7
+ },
+ {
+  "pid": "P46",
+  "task_json": "S2-19/v2/1520.json",
+  "spec": "S2-18/spec/1420.md",
+  "entry": "count_islands",
+  "n_cases": 7
+ },
+ {
+  "pid": "P47",
+  "task_json": "S2-19/v2/1521.json",
+  "spec": "S2-18/spec/1421.md",
+  "entry": "transpose",
+  "n_cases": 6
+ },
+ {
+  "pid": "P48",
+  "task_json": "S2-19/v2/1522.json",
+  "spec": "S2-18/spec/1422.md",
+  "entry": "longest_palindrome_len",
+  "n_cases": 8
+ },
+ {
+  "pid": "P49",
+  "task_json": "S2-19/v2/1523.json",
+  "spec": "S2-18/spec/1423.md",
+  "entry": "compress",
+  "n_cases": 7
+ },
+ {
+  "pid": "P50",
+  "task_json": "S2-19/v2/1524.json",
+  "spec": "S2-18/spec/1424.md",
+  "entry": "justify_lines",
+  "n_cases": 7
+ },
+ {
+  "pid": "P51",
+  "task_json": "S2-19/v2/1525.json",
+  "spec": "S2-18/spec/1425.md",
+  "entry": "collapse_adjacent",
+  "n_cases": 7
+ },
+ {
+  "pid": "P52",
+  "task_json": "S2-19/v2/1526.json",
+  "spec": "S2-18/spec/1426.md",
+  "entry": "longest_common_prefix",
+  "n_cases": 7
+ }
+]

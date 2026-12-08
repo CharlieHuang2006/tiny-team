@@ -1,0 +1,56 @@
+### mutation M2 (S2-02r): chain coverage shrunk back to CRC32 only
+2026-11-29 01:55
+test_crc_forged_edit_is_caught (test_forge.Forge.test_crc_forged_edit_is_caught) ... FAIL
+test_empty_payload (test_handbuilt.HandBuilt.test_empty_payload) ... FAIL
+test_one_record_matches_the_spec (test_handbuilt.HandBuilt.test_one_record_matches_the_spec) ... FAIL
+test_second_record_chains_on_the_first (test_handbuilt.HandBuilt.test_second_record_chains_on_the_first) ... FAIL
+  test_each_vector_matches_its_frozen_digest (test_vectors.Vectors.test_each_vector_matches_its_frozen_digest) (vector='01-single-short-line.json') ... FAIL
+  test_each_vector_matches_its_frozen_digest (test_vectors.Vectors.test_each_vector_matches_its_frozen_digest) (vector='02-exactly-128-bytes.json') ... FAIL
+  test_each_vector_matches_its_frozen_digest (test_vectors.Vectors.test_each_vector_matches_its_frozen_digest) (vector='03-129-bytes-two-fragments.json') ... FAIL
+  test_each_vector_matches_its_frozen_digest (test_vectors.Vectors.test_each_vector_matches_its_frozen_digest) (vector='04-300-bytes-three-fragments.json') ... FAIL
+  test_each_vector_matches_its_frozen_digest (test_vectors.Vectors.test_each_vector_matches_its_frozen_digest) (vector='05-empty-payload.json') ... FAIL
+  test_each_vector_matches_its_frozen_digest (test_vectors.Vectors.test_each_vector_matches_its_frozen_digest) (vector='06-non-utf8-bytes.json') ... FAIL
+  test_each_vector_matches_its_frozen_digest (test_vectors.Vectors.test_each_vector_matches_its_frozen_digest) (vector='07-utf8-chinese.json') ... FAIL
+  test_each_vector_matches_its_frozen_digest (test_vectors.Vectors.test_each_vector_matches_its_frozen_digest) (vector='08-oversize-600-bytes.json') ... FAIL
+  test_each_vector_matches_its_frozen_digest (test_vectors.Vectors.test_each_vector_matches_its_frozen_digest) (vector='09-exact-multiple-256.json') ... FAIL
+  test_each_vector_matches_its_frozen_digest (test_vectors.Vectors.test_each_vector_matches_its_frozen_digest) (vector='10-1024-bytes.json') ... FAIL
+  test_each_vector_matches_its_frozen_digest (test_vectors.Vectors.test_each_vector_matches_its_frozen_digest) (vector='11-frag-lost-then-next-message.json') ... FAIL
+  test_each_vector_matches_its_frozen_digest (test_vectors.Vectors.test_each_vector_matches_its_frozen_digest) (vector='12-frag-lost-at-end.json') ... FAIL
+  test_each_vector_matches_its_frozen_digest (test_vectors.Vectors.test_each_vector_matches_its_frozen_digest) (vector='13-out-of-order-fragments.json') ... FAIL
+  test_each_vector_matches_its_frozen_digest (test_vectors.Vectors.test_each_vector_matches_its_frozen_digest) (vector='14-boot-count-change.json') ... FAIL
+  test_each_vector_matches_its_frozen_digest (test_vectors.Vectors.test_each_vector_matches_its_frozen_digest) (vector='15-no-boot-event.json') ... FAIL
+  test_each_vector_matches_its_frozen_digest (test_vectors.Vectors.test_each_vector_matches_its_frozen_digest) (vector='16-twenty-lines.json') ... FAIL
+  test_each_vector_matches_its_frozen_digest (test_vectors.Vectors.test_each_vector_matches_its_frozen_digest) (vector='17-mixed-sources.json') ... FAIL
+  test_each_vector_matches_its_frozen_digest (test_vectors.Vectors.test_each_vector_matches_its_frozen_digest) (vector='18-long-t-host.json') ... FAIL
+  test_each_vector_matches_its_frozen_digest (test_vectors.Vectors.test_each_vector_matches_its_frozen_digest) (vector='19-large-msg-id.json') ... FAIL
+  test_each_vector_matches_its_frozen_digest (test_vectors.Vectors.test_each_vector_matches_its_frozen_digest) (vector='20-two-lost-messages.json') ... FAIL
+  test_each_vector_matches_its_frozen_digest (test_vectors.Vectors.test_each_vector_matches_its_frozen_digest) (vector='21-longest-single-frame.json') ... FAIL
+  test_each_vector_matches_its_frozen_digest (test_vectors.Vectors.test_each_vector_matches_its_frozen_digest) (vector='22-empty-then-normal.json') ... FAIL
+FAIL: test_crc_forged_edit_is_caught (test_forge.Forge.test_crc_forged_edit_is_caught)
+FAIL: test_empty_payload (test_handbuilt.HandBuilt.test_empty_payload)
+FAIL: test_one_record_matches_the_spec (test_handbuilt.HandBuilt.test_one_record_matches_the_spec)
+FAIL: test_second_record_chains_on_the_first (test_handbuilt.HandBuilt.test_second_record_chains_on_the_first)
+FAIL: test_each_vector_matches_its_frozen_digest (test_vectors.Vectors.test_each_vector_matches_its_frozen_digest) (vector='01-single-short-line.json')
+FAIL: test_each_vector_matches_its_frozen_digest (test_vectors.Vectors.test_each_vector_matches_its_frozen_digest) (vector='02-exactly-128-bytes.json')
+FAIL: test_each_vector_matches_its_frozen_digest (test_vectors.Vectors.test_each_vector_matches_its_frozen_digest) (vector='03-129-bytes-two-fragments.json')
+FAIL: test_each_vector_matches_its_frozen_digest (test_vectors.Vectors.test_each_vector_matches_its_frozen_digest) (vector='04-300-bytes-three-fragments.json')
+FAIL: test_each_vector_matches_its_frozen_digest (test_vectors.Vectors.test_each_vector_matches_its_frozen_digest) (vector='05-empty-payload.json')
+FAIL: test_each_vector_matches_its_frozen_digest (test_vectors.Vectors.test_each_vector_matches_its_frozen_digest) (vector='06-non-utf8-bytes.json')
+FAIL: test_each_vector_matches_its_frozen_digest (test_vectors.Vectors.test_each_vector_matches_its_frozen_digest) (vector='07-utf8-chinese.json')
+FAIL: test_each_vector_matches_its_frozen_digest (test_vectors.Vectors.test_each_vector_matches_its_frozen_digest) (vector='08-oversize-600-bytes.json')
+FAIL: test_each_vector_matches_its_frozen_digest (test_vectors.Vectors.test_each_vector_matches_its_frozen_digest) (vector='09-exact-multiple-256.json')
+FAIL: test_each_vector_matches_its_frozen_digest (test_vectors.Vectors.test_each_vector_matches_its_frozen_digest) (vector='10-1024-bytes.json')
+FAIL: test_each_vector_matches_its_frozen_digest (test_vectors.Vectors.test_each_vector_matches_its_frozen_digest) (vector='11-frag-lost-then-next-message.json')
+FAIL: test_each_vector_matches_its_frozen_digest (test_vectors.Vectors.test_each_vector_matches_its_frozen_digest) (vector='12-frag-lost-at-end.json')
+FAIL: test_each_vector_matches_its_frozen_digest (test_vectors.Vectors.test_each_vector_matches_its_frozen_digest) (vector='13-out-of-order-fragments.json')
+FAIL: test_each_vector_matches_its_frozen_digest (test_vectors.Vectors.test_each_vector_matches_its_frozen_digest) (vector='14-boot-count-change.json')
+FAIL: test_each_vector_matches_its_frozen_digest (test_vectors.Vectors.test_each_vector_matches_its_frozen_digest) (vector='15-no-boot-event.json')
+FAIL: test_each_vector_matches_its_frozen_digest (test_vectors.Vectors.test_each_vector_matches_its_frozen_digest) (vector='16-twenty-lines.json')
+FAIL: test_each_vector_matches_its_frozen_digest (test_vectors.Vectors.test_each_vector_matches_its_frozen_digest) (vector='17-mixed-sources.json')
+FAIL: test_each_vector_matches_its_frozen_digest (test_vectors.Vectors.test_each_vector_matches_its_frozen_digest) (vector='18-long-t-host.json')
+FAIL: test_each_vector_matches_its_frozen_digest (test_vectors.Vectors.test_each_vector_matches_its_frozen_digest) (vector='19-large-msg-id.json')
+FAIL: test_each_vector_matches_its_frozen_digest (test_vectors.Vectors.test_each_vector_matches_its_frozen_digest) (vector='20-two-lost-messages.json')
+FAIL: test_each_vector_matches_its_frozen_digest (test_vectors.Vectors.test_each_vector_matches_its_frozen_digest) (vector='21-longest-single-frame.json')
+FAIL: test_each_vector_matches_its_frozen_digest (test_vectors.Vectors.test_each_vector_matches_its_frozen_digest) (vector='22-empty-then-normal.json')
+Ran 47 tests in 0.021s
+FAILED (failures=26)

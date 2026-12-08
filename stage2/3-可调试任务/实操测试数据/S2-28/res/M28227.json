@@ -1,0 +1,1 @@
+{"aid": "M28227", "entry": "interval_intersection", "verdict": "DIFF", "witness": [[[1, 2]], [[2, 3]]], "ref_out": "list:[[2, 2]]", "cand_out": "list:[]", "n_tried": 2012, "note": "\u7b2c 5 \u4e2a\u8f93\u5165\u7ed3\u679c\u4e0d\u540c"}

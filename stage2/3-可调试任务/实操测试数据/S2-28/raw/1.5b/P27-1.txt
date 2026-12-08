@@ -1,0 +1,1 @@
+如果你写错了模板，板子会拒绝你。板子会自己跑、自己判，回 `PASS / FAIL / ERROR / TIMEOUT / MEMORY / REJECTED`。

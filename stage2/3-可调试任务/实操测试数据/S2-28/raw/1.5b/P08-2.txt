@@ -1,0 +1,12 @@
+=== 马上开始调试 ===
+```
+```json
+{
+  "task_id": 1,
+  "entry": "f",
+  "src": "def f(a):\n    return a\n",
+  "cases": [
+    {"case_id": 0, "args": [2], "expect": 2}
+  ]
+}
+```json

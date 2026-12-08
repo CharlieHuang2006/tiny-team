@@ -1,0 +1,8 @@
+```sh
+cd "mini-team/Project Stage 2/3-可调试任务/code"
+python3 task_check.py /path/to/your_task.json
+# 通过：OK 1 cases
+# 不通过：REJECT src line 2: '/' is float division; use '//' for ints
+```
+
+请记住，这道题是基于示例提供的数据集，测试用例仅供参考。为了保证最终的判别准确性和有效性，最好在测试用例中进行测试。

@@ -1,0 +1,23 @@
+```json
+{
+  "task_id": 1425,
+  "entry": "collapse_adjacent",
+  "src": "def collapse_adjacent(s):\n    ...\n",
+  "cases": [
+    {
+     "case_id": 0,
+     "args": [
+      ""
+     ],
+     "expect": ""
+    },
+    {
+     "case_id": 1,
+     "args": [
+      "a"
+     ],
+     "expect": "a"
+    }
+  ]
+}
+``` === 交完任务再提交，任务就完成了。 ===

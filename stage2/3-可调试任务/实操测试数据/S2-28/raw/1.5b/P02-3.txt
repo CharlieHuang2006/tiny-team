@@ -1,0 +1,128 @@
+=== 好的 ===
+```
+{
+  "task_id": 107,
+  "entry": "max_gap",
+  "src": "def max_gap(nums):\n    if len(nums) < 2:\n        return 0\n    max_gap = 0\n    for i in range(1, len(nums)):\n        if nums[i] - nums[i-1] > max_gap:\n            max_gap = nums[i] - nums[i-1]\n    return max_gap\n",
+  "cases": [
+    {"case_id": 0, "args": [[]], "expect": 0},
+    {"case_id": 1, "args": [[5]], "expect": 0},
+    {"case_id": 2, "args": [[1, 2, 3, 4]], "expect": 2},
+    {"case_id": 3, "args": [[5, 5, 5, 5]], "expect": 0},
+    {"case_id": 4, "args": [[1, 2, 3, 4, 5]], "expect": 4},
+    {"case_id": 5, "args": [[5, 1, 4, 3, 2]], "expect": 2}
+  ]
+}
+```
+
+=== 不好的 ===
+```json
+{
+  "task_id": 108,
+  "entry": "max_gap",
+  "src": "def max_gap(nums):\n    if len(nums) < 2:\n        return 0\n    max_gap = 0\n    for i in range(1, len(nums)):\n        if nums[i] - nums[i-1] > max_gap:\n            max_gap = nums[i] - nums[i-1]\n    return max_gap\n",
+  "cases": [
+    {"case_id": 0, "args": [[]], "expect": 0},
+    {"case_id": 1, "args": [[5]], "expect": 0},
+    {"case_id": 2, "args": [[1, 2, 3, 4]], "expect": 2},
+    {"case_id": 3, "args": [[5, 5, 5, 5]], "expect": 0},
+    {"case_id": 4, "args": [[1, 2, 3, 4, 5]], "expect": 5},
+    {"case_id": 5, "args": [[5, 1, 4, 3, 2]], "expect": 2}
+  ]
+}
+```
+
+---
+
+### 交任务时一起附一份 visible.json
+
+`visible_cases` 是一个用例数组，每个用例的键是 `case_id`，`args` 是列表（0..8 个），`expect` 是返回值。可以多用例。
+
+**每个参数的类型、长度或取值范围**：和 spec 一样。
+**特殊情形会不会出现**：和 spec 一样。
+
+**用例示例：**
+```json
+{
+ "case_id": 0,
+ "args": [
+    []
+   ],
+   "expect": 0
+}
+```
+
+```json
+{
+ "case_id": 1,
+ "args": [
+    [
+     5
+    ]
+   ],
+   "expect": 0
+}
+```
+
+```json
+{
+ "case_id": 2,
+ "args": [
+    [[1, 2, 3, 4]]
+   ],
+   "expect": 2
+}
+```
+
+```json
+{
+ "case_id": 3,
+ "args": [
+    [[5, 5, 5, 5]]
+   ],
+   "expect": 0
+}
+```
+
+```json
+{
+ "case_id": 4,
+ "args": [
+    [[1, 2, 3, 4, 5]]
+   ],
+   "expect": 4
+}
+```
+
+```json
+{
+ "case_id": 5,
+ "args": [
+    [[5, 1, 4, 3, 2]]
+   ],
+   "expect": 2
+}
+```
+
+---
+
+### 交任务时一起附一份 spec.json
+
+`spec` 是一个 JSON 对象，包含三个键：`input_type`、`output_type`、`case_limit`。
+
+**input_type**：`str` 或 `list`，表示输入的类型。
+**output_type**：`str` 或 `list`，表示输出的类型。
+**case_limit**：整数，表示最多可以有几个用例。
+
+**用例示例：**
+```json
+{
+  "input_type": "str",
+  "output_type": "str",
+  "case_limit": 10
+}
+```
+
+---
+
+### 交任务时一起附一份

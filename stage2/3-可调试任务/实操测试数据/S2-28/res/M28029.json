@@ -1,0 +1,1 @@
+{"aid": "M28029", "entry": "is_armstrong", "verdict": "DIFF", "witness": [-153], "ref_out": "bool:False", "cand_out": "bool:True", "n_tried": 2018, "note": "\u7b2c 15 \u4e2a\u8f93\u5165\u7ed3\u679c\u4e0d\u540c"}

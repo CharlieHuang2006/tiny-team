@@ -1,0 +1,21 @@
+Use make V=1 or set BUILD_VERBOSE in your environment to increase build verbosity.
+GEN ~/esp/mpy-build/embed-sandbox/build/genhdr/qstr.i.last
+GEN ~/esp/mpy-build/embed-sandbox/build/genhdr/moduledefs.split
+GEN ~/esp/mpy-build/embed-sandbox/build/genhdr/moduledefs.collected
+Module registrations not updated
+GEN ~/esp/mpy-build/embed-sandbox/build/genhdr/qstr.split
+GEN ~/esp/mpy-build/embed-sandbox/build/genhdr/qstrdefs.collected.h
+QSTR not updated
+GEN ~/esp/mpy-build/embed-sandbox/build/genhdr/qstrdefs.generated.h
+GEN ~/esp/mpy-build/embed-sandbox/build/genhdr/root_pointers.split
+GEN ~/esp/mpy-build/embed-sandbox/build/genhdr/root_pointers.collected
+Root pointer registrations not updated
+Generate micropython_embed output:
+- py
+- extmod
+- shared
+- genhdr
+- port
+PACKAGE=~/esp/mpy-build/embed-sandbox/package
+COMPONENT=~/esp/mpy-build/embed-sandbox/s2_mpy_embed
+extmod genhdr mpconfigport.h port py sandbox_config.h shared 

@@ -1,0 +1,7 @@
+# pair probe root=/dev/cu.usbserial-COORD child=/dev/cu.usbmodem-A id=4500
+>>> t=0.000 id=4500 237B
+  0.300 root  [route] cc -> mesh broadcast: {"t":"cc","i":4500,"o":"mv","r":0,"w":10,"n":4,"M":"244ee71bf79a3fcb261d3bce31722a43fe53ff3f114de427edc515d23ac523eb5280f4a3e2f909c9d3e17440d76f2cc99ff3a94618c14dfcc8352a16dc3f89fb9b048e82f530a5ea545599038d89d755","v":"d7a8b80240826530"}
+  0.301 root  [mesh] {"k":"r","i":4500,"r":0,"s":"ok","v":"7e2cf941eec47eab4f7057dabf5ca32fb2cecd52","c":"881e"}
+  0.301 root  [mesh] {"k":"r","i":4500,"r":0,"s":"ok","v":"7e2cf941eec47eab4f7057dabf5ca32fb2cecd52","c":"881e"}
+  5.659 root  [0;32mI (651046) enow: [ENOW] tx_ok=244 tx_fail=0 rx=244 drop_unknown=0 drop_frag=0 tx_toobig=0 rxq_full=0 trunc=0[0m
+ 15.541 root  [0;32mI (661046) enow: [ENOW] tx_ok=244 tx_fail=0 rx=244 drop_unknown=0 drop_frag=0 tx_toobig=0 rxq_full=0 trunc=0[0m

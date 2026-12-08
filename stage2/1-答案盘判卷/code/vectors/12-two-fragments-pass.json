@@ -1,0 +1,19 @@
+{
+ "name": "12-two-fragments-pass",
+ "note": "300 B submission, three fragments",
+ "entries": [
+  [
+   4,
+   0,
+   "exact",
+   "6fd230c1641c9a40caf0f87cb4afffb8abb68d5be27433c0bd9b6e9c374c6fa0"
+  ]
+ ],
+ "frames": [
+  "ASQ|12|4|0|270|6fd230c1641c9a40caf0f87cb4afffb8abb68d5be27433c0bd9b6e9c374c6fa0\n",
+  "AS1|12|0|3|bGluZSAwMDAKbGluZSAwMDEKbGluZSAwMDIKbGluZSAwMDMKbGluZSAwMDQKbGluZSAwMDUKbGluZSAwMDYKbGluZSAwMDcKbGluZSAwMDgKbGluZSAwMDkKbGluZSAwMTAKbGluZSAwMTEKbGluZSAwMTIKbGluZSAwMTMKbGk=\n",
+  "AS1|12|1|3|bmUgMDE0CmxpbmUgMDE1CmxpbmUgMDE2CmxpbmUgMDE3CmxpbmUgMDE4CmxpbmUgMDE5CmxpbmUgMDIwCmxpbmUgMDIxCmxpbmUgMDIyCmxpbmUgMDIzCmxpbmUgMDI0CmxpbmUgMDI1CmxpbmUgMDI2CmxpbmUgMDI3CmxpbmU=\n",
+  "AS1|12|2|3|IDAyOApsaW5lIDAyOQo=\n"
+ ],
+ "reply": "ASR|12|4|0|PASS|6fd230c1641c9a40caf0f87cb4afffb8abb68d5be27433c0bd9b6e9c374c6fa0|B"
+}

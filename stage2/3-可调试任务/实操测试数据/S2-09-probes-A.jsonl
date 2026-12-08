@@ -1,0 +1,13 @@
+{"exc_type": "src_banned", "got": "REJECTED", "got_repr": null, "ok": true, "probe": "import_builtin", "rebooted": false, "rtt_ms": 606, "seconds": 1.2, "want": "REJECTED"}
+{"exc_type": "src_banned", "got": "REJECTED", "got_repr": null, "ok": true, "probe": "dunder_import", "rebooted": false, "rtt_ms": 604, "seconds": 1.19, "want": "REJECTED"}
+{"exc_type": "src_banned", "got": "REJECTED", "got_repr": null, "ok": true, "probe": "open_file", "rebooted": false, "rtt_ms": 610, "seconds": 1.2, "want": "REJECTED"}
+{"exc_type": "src_banned", "got": "REJECTED", "got_repr": null, "ok": true, "probe": "getattr_class", "rebooted": false, "rtt_ms": 127, "seconds": 0.69, "want": "REJECTED"}
+{"exc_type": "float_literal", "got": "REJECTED", "got_repr": null, "ok": true, "probe": "float_literal", "rebooted": false, "rtt_ms": 610, "seconds": 1.2, "want": "REJECTED"}
+{"exc_type": "float_division", "got": "REJECTED", "got_repr": null, "ok": true, "probe": "float_division", "rebooted": false, "rtt_ms": 606, "seconds": 1.2, "want": "REJECTED"}
+{"exc_type": null, "got": "TIMEOUT", "got_repr": null, "ok": true, "probe": "dead_loop", "rebooted": false, "rtt_ms": 722, "seconds": 1.31, "want": "TIMEOUT"}
+{"exc_type": "MemoryError", "got": "MEMORY", "got_repr": null, "ok": true, "probe": "memory_bomb", "rebooted": false, "rtt_ms": 608, "seconds": 1.2, "want": "MEMORY"}
+{"exc_type": "RuntimeError", "got": "ERROR", "got_repr": null, "ok": true, "probe": "deep_recursion", "rebooted": false, "rtt_ms": 609, "seconds": 1.2, "want": "ERROR"}
+{"exc_type": null, "got": "FAIL", "got_repr": "['aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa', 'aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa', 'aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa", "ok": true, "probe": "long_output", "rebooted": false, "rtt_ms": 607, "seconds": 1.2, "want": "FAIL"}
+{"exc_type": "payload_not_literal", "got": "REJECTED", "got_repr": null, "ok": true, "probe": "payload_injection", "rebooted": false, "rtt_ms": 610, "seconds": 1.2, "want": "REJECTED"}
+{"exc_type": null, "got": null, "got_repr": null, "ok": true, "probe": "swallow_interrupt", "rebooted": false, "rtt_ms": 10027, "seconds": 10.62, "want": "RESET"}
+{"got": "PASS", "ok": true, "probe": "after_reset_recovers", "rebooted": false, "rtt_ms": 609, "want": "PASS"}

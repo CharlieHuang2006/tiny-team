@@ -1,0 +1,55 @@
+{
+ "burst": [],
+ "mac": "02:00:00:00:00:01",
+ "port": "/dev/cu.usbserial-COORD",
+ "runs": [
+  {
+   "crc_ok": true,
+   "dt": 7.4582,
+   "got": "7e2cf941eec47eab4f7057dabf5ca32fb2cecd52",
+   "id": 3100,
+   "ok": true,
+   "req_bytes": 237,
+   "run": 0,
+   "stale": 0,
+   "value_ok": true,
+   "via": "mesh",
+   "want": "7e2cf941eec47eab4f7057dabf5ca32fb2cecd52"
+  },
+  {
+   "crc_ok": true,
+   "dt": 1.5696,
+   "got": "3ce847dff43fbc7f544c70ffb2b7f7729c229cc3",
+   "id": 3101,
+   "ok": true,
+   "req_bytes": 237,
+   "run": 1,
+   "stale": 0,
+   "value_ok": true,
+   "via": "mesh",
+   "want": "3ce847dff43fbc7f544c70ffb2b7f7729c229cc3"
+  },
+  {
+   "crc_ok": true,
+   "dt": 0.5428,
+   "got": "c7fb65d2ab63bf47ac261dd40e8f38ba5935aafa",
+   "id": 3102,
+   "ok": true,
+   "req_bytes": 237,
+   "run": 2,
+   "stale": 0,
+   "value_ok": true,
+   "via": "mesh",
+   "want": "c7fb65d2ab63bf47ac261dd40e8f38ba5935aafa"
+  }
+ ],
+ "summary": {
+  "max_s": 7.458,
+  "median_s": 1.57,
+  "min_s": 0.543,
+  "n_replied": 3,
+  "n_singles": 3,
+  "n_value_ok": 3
+ },
+ "tag": "before-poke"
+}

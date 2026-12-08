@@ -1,0 +1,14 @@
+{
+  "task_id": 1420,
+  "entry": "count_islands",
+  "src": "def count_islands(grid):\n    return None\n",
+  "cases": [
+    {"case_id": 0, "args": [[]], "expect": 0},
+    {"case_id": 1, "args": [[[0]]], "expect": 0},
+    {"case_id": 2, "args": [[[1]]], "expect": 1},
+    {"case_id": 3, "args": [[[1, 1, 0], [1, 0, 0], [0, 0, 1]]], "expect": 2},
+    {"case_id": 4, "args": [[[1, 1, 1], [1, 1, 1], [1, 1, 1]]], "expect": 1},
+    {"case_id": 5, "args": [[[1, 0, 1, 0, 1]]], "expect": 3},
+    {"case_id": 6, "args": [[[1, 1, 0, 0, 0], [1, 1, 0, 0, 0], [0, 0, 1, 0, 0], [0, 0, 0, 1, 1]]], "expect": 3}
+  ]
+}

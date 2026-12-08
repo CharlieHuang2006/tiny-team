@@ -1,0 +1,15 @@
+```json
+{
+  "task_id": 107,
+  "entry": "clamp_list",
+  "src": "def clamp_list(lst, lo, hi):\n    if lo > hi:\n        return hi\n    return lst if lo <= hi else [lo, hi]\n",
+  "cases": [
+    {"case_id": 0, "args": [[], 0, 10], "expect": []},
+    {"case_id": 1, "args": [[[5]], 0, 10], "expect": [5]},
+    {"case_id": 2, "args": [[0]], 0, 10], "expect": [0]},
+    {"case_id": 3, "args": [[10]], 0, 10], "expect": [10]},
+    {"case_id": 4, "args": [[[-10]], 0, 10], "expect": [-10]},
+    {"case_id": 5, "args": [[0, 1, 2, 3, 4]], 0, 10}, "expect": [0, 1, 2, 3, 4]}
+  ]
+}
+```

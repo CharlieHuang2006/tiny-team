@@ -1,0 +1,72 @@
+# port=/dev/cu.usbserial-COORD baud=115200 boot=4.0s requests=10
+[   0.00s boot] te(,)<><>
+[   0.00s] [0;32mI (485236) mesh: mesh event id=8[0m
+[   0.00s] root, voax:12, root, vote(,)<><>
+[   2.62s] [0;32mI (465196) mesh: mesh event id=I (488096) mesh: [wifi]disconnected reason:201(), continuous:2/max:12, root, vote(,)<><>
+[   2.62s] [0;32mI (488096) mesh: mesh event id=8[0m
+[   4.07s req00] >>> {"ai":1,"pad":"xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"}
+[   4.11s req00] Q: {"ai":1,"pad":"xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"}
+[   4.12s] A: {"class":"voice","confidence":0.449999988079071,"decision":"attend"}
+[   4.12s] 
+[   5.47s] [0;32mI (490956) mesh: mesh event id=8[0m
+[   5.48s] I (490956) mesh: [wifi]disconnected reason:201(), continuous:3/max:12, root, vote(,)<><>
+[   5.69s req01] >>> {"ai":1,"pad":"xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"}
+[   5.72s req01] Q: {"ai":1,"pad":"xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"}
+[   5.72s] A: {"class":"voice","confidence":0.449999988079071,"decision":"attend"}
+[   5.72s] 
+[   7.39s req02] >>> {"ai":1,"pad":"xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"}
+[   7.42s req02] Q: {"ai":1,"pad":"xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"}
+[   7.42s] A: {"class":"voice","confidence":0.449999988079071,"decision":"attend"}
+[   7.42s] 
+[   8.34s] I (493826) mesh: [wifi]disconnected reason:201(), continuous:4/max:12, root, vote(,)<><>
+[   8.34s] [0;32mI (493826) mesh: mesh event id=8[0m
+[   9.07s req03] >>> {"ai":1,"pad":"xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"}
+[   9.12s req03] Q: {"ai":1,"pad":"xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"}
+[   9.12s] A: {"class":"voice","confidence":0.449999988079071,"decision":"attend"}
+[   9.12s] 
+[  10.68s req04] >>> {"ai":1,"pad":"xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"}
+[  10.73s req04] Q: {"ai":1,"pad":"xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"}
+[  10.73s] A: {"class":"voice","confidence":0.449999988079071,"decision":"attend"}
+[  10.73s] 
+[  11.21s] I (496686) mesh: [wifi]disconnected reason:201(), continuous:5/max:12, root, vote(,)<><>
+[  11.21s] [0;32mI (496686) mesh: mesh event id=8[0m
+[  12.34s req05] >>> {"ai":1,"pad":"xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"}
+[  12.39s req05] Q: "ai":1,"pad":"xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"}
+[  12.39s] A: {"class":"voice","confidence":0.449999988079071,"decision":"attend"}
+[  12.39s] 
+[  14.05s req06] >>> {"ai":1,"pad":"xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"}
+[  14.07s req06] I (499546) mesh: [wifi]disconnected reason:201(), continuous:6/max:12, root, vote(,)<><>
+[  14.07s] [0;32mI (499546) mesh: mesh event id=8[0m
+[  14.09s] Q: "}
+[  14.09s] A: {"error":"bad json"}
+[  14.09s] 
+[  14.10s] Q: i":1,"pad":"xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"}
+[  14.10s] A: {"error":"bad json"}
+[  14.10s] 
+[  15.66s req07] >>> {"ai":1,"pad":"xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"}
+[  15.69s req07] Q: xxxxxxxxxx"}
+[  15.69s] A: {"error":"bad json"}
+[  15.69s] 
+[  15.70s] Q: :"xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"}
+[  15.70s] A: {"error":"bad json"}
+[  15.70s] 
+[  16.93s] I (502406) mesh: [wifi]disconnected reason:201(), continuous:0/max:12, root, vote(,)<><>
+[  16.93s] [0;32mI (502406) mesh: mesh event id=8[0m
+[  17.35s req08] >>> {"ai":1,"pad":"xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"}
+[  17.39s req08] Q: xxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"}
+[  17.39s] A: {"error":"bad json"}
+[  17.39s] 
+[  17.40s] Q: xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"}
+[  17.40s] A: {"error":"bad json"}
+[  17.40s] 
+[  18.96s req09] >>> {"ai":1,"pad":"xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"}
+[  19.00s req09] Q: xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"}
+[  19.00s] A: {"error":"bad json"}
+[  19.00s] 
+[  19.02s] Q: xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"}
+[  19.02s] A: {"error":"bad json"}
+[  19.02s] 
+[  19.80s] I (505276) mesh: [wifi]disconnected reason:201(), continuous:1/max:12, root, vote(,)<><>
+[  19.80s] [0;32mI (505276) mesh: mesh event id=8[0m
+[  22.65s tail] I (508136) mesh: [wifi]disconnected reason:201(), continuous:2/m
+# done, pending=10

@@ -1,0 +1,20 @@
+2^62-1     model=REJECTED  A=REJECTED  B=REJECTED  stage=before_call      alive=PASS
+2^62       model=REJECTED  A=REJECTED  B=REJECTED  stage=before_call      alive=PASS
+-2^62      model=REJECTED  A=REJECTED  B=REJECTED  stage=before_call      alive=PASS
+2^63-1     model=REJECTED  A=REJECTED  B=REJECTED  stage=raised           alive=PASS
+-2^63      model=REJECTED  A=REJECTED  B=REJECTED  stage=raised           alive=PASS
+2^63       model=REJECTED  A=REJECTED  B=REJECTED  stage=raised           alive=PASS
+2^62*4     model=REJECTED  A=REJECTED  B=REJECTED  stage=raised           alive=PASS
+2^100      model=REJECTED  A=REJECTED  B=REJECTED  stage=raised           alive=PASS
+long-str   model=REJECTED  A=REJECTED  B=REJECTED  stage=returned         alive=PASS
+deep-nest  model=REJECTED  A=REJECTED  B=REJECTED  stage=returned         alive=PASS
+many-items model=REJECTED  A=REJECTED  B=REJECTED  stage=returned         alive=PASS
+self-ref   model=REJECTED  A=REJECTED  B=REJECTED  stage=returned         alive=PASS
+big-arg    model=REJECTED  A=REJECTED  B=REJECTED  stage=before_call      alive=PASS
+{
+ "crashed_at": [],
+ "jsonl": "~/.cline/data/workspaces/chat/learning-loop/mini-team/Project Stage 2/3-\u53ef\u8c03\u8bd5\u4efb\u52a1/\u5b9e\u64cd\u6d4b\u8bd5\u6570\u636e/S2-11-probes.jsonl",
+ "lane_alive": 13,
+ "probes": 13,
+ "rejected_and_agreed": 13
+}

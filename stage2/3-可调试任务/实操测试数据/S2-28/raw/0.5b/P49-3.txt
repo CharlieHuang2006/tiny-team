@@ -1,0 +1,72 @@
+```json
+{
+  "task_id": 1423,
+  "entry": "compress",
+  "src": "def compress(s):\n    if not s: return s\n    chars = set(s)\n    res = \'\'
+    for char in chars:\n        count = 0\n        while char in s:\n            count += 1\n            s = s.replace(char, \' \')
+        if count > 9:
+            res += char * 9\n        else:
+            res += char * count\n    return res"
+}
+```
+
+## 7. 结果
+
+提交时附一份完整的 visible.json，要求所有用例覆盖完整逻辑。
+
+```json
+{
+ "entry": "compress",
+ "visible_cases": [
+  {
+   "case_id": 0,
+   "args": [
+    ""
+   ],
+   "expect": ""
+  },
+  {
+   "case_id": 1,
+   "args": [
+    "a"
+   ],
+   "expect": "a"
+  }
+ ]
+}
+```
+
+提交时附一份 JSON，要求所有用例覆盖完整逻辑。不要解释，不要代码块围栏。
+
+```json
+{
+  "task_id": 1423,
+  "entry": "compress",
+  "src": "def compress(s):\n    if not s: return s\n    chars = set(s)\n    res = \'\'
+    for char in chars:\n        count = 0\n        while char in s:\n            count += 1\n            s = s.replace(char, \' \')
+        if count > 9:
+            res += char * 9\n        else:
+            res += char * count\n    return res"
+}
+```
+
+### 注意事项
+
+- **输入范围**：`s 长度 0..200，字符来自大小写英文字母（大小写不同视为不同字符）`。
+- **没有重复（abcd）-> 原样返回**：**`a  b` 判成 `a2A2a2` 和 `b a`（保留空格）和 `b a`（压掉空格）都能自圆其说**。
+- **判定规则**：**段按原顺序输出，不合并不相邻的相同字符（aaAAaa -> a2A2a2）**。
+- **输出格式**：压缩形式：`该字符 + 出现次数`，次数为 1 时只写字符、不写数字；次数 >= 10 时写多位数（例如 12 个 a -> a12）。
+- **边界怎么算**：**空串 -> 空串**。
+- **单个字符 -> 该字符本身（不写 1）**。
+- **没有重复（abcd）-> 原样返回**：**`a  b` 判成 `a2A2a2` 和 `b a`（保留空格）和 `b a`（压掉空格）都能自圆其说**。
+- **判定规则**：**段按原顺序输出，不合并不相邻的相同字符（aaAAaa -> a2A2a2）**。
+- **输出格式**：压缩形式：`该字符 + 出现次数`，次数为 1 时只写字符、不写数字；次数 >= 10 时写多位数（例如 12 个 a -> a12）。
+- **边界怎么算**：**空串 -> 空串**。
+- **单个字符 -> 该字符本身（不写 1）**。
+- **没有重复（abcd）-> 原样返回**：**`a  b` 判成 `a2A2a2` 和 `b a`（保留空格）和 `b a`（压掉空格）都能自圆其说**。
+- **判定规则**：**段按原顺序输出，不合并不相邻的相同字符（aaAAaa -> a2A2a2）**。
+- **输出格式**：压缩形式：`该字符 + 出现次数`，次数为 1 时只写字符、不写数字；次数 >= 10 时写多位数（例如 12 个 a -> a12）。
+- **边界怎么算**：**空串 -> 空串**。
+- **单个字符 -> 该字符本身（不写 1）**。
+- **没有重复（abcd）-> 原样返回**：**`a  b` 判成 `a2A2a2` 和 `b a`（保留空格）和 `b a`（压掉空格）都能自圆其说**。
+- **判定规则**：

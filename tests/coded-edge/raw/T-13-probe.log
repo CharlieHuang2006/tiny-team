@@ -1,0 +1,64 @@
+# T-10 probe tag=t13 port=/dev/cu.usbserial-COORD baud=115200 runs=30 interval=3.0 burst=0 gap=0.3 base_id=7000 seed=20261201 reset=True settle=22
+# reset done, settle 22 s
+>>> run=0 id=7000 237B t=0.000
+    no reply within 6 s - unknown, not 0 s
+>>> run=1 id=7001 237B t=0.000
+    no reply within 6 s - unknown, not 0 s
+>>> run=2 id=7002 237B t=0.000
+    no reply within 6 s - unknown, not 0 s
+>>> run=3 id=7003 237B t=0.000
+    no reply within 6 s - unknown, not 0 s
+>>> run=4 id=7004 237B t=0.000
+    no reply within 6 s - unknown, not 0 s
+>>> run=5 id=7005 237B t=0.000
+    no reply within 6 s - unknown, not 0 s
+>>> run=6 id=7006 237B t=0.000
+    no reply within 6 s - unknown, not 0 s
+>>> run=7 id=7007 237B t=0.000
+    no reply within 6 s - unknown, not 0 s
+>>> run=8 id=7008 237B t=0.000
+    no reply within 6 s - unknown, not 0 s
+>>> run=9 id=7009 237B t=0.000
+    no reply within 6 s - unknown, not 0 s
+>>> run=10 id=7010 237B t=0.000
+    no reply within 6 s - unknown, not 0 s
+>>> run=11 id=7011 237B t=0.000
+    no reply within 6 s - unknown, not 0 s
+>>> run=12 id=7012 237B t=0.000
+    no reply within 6 s - unknown, not 0 s
+>>> run=13 id=7013 237B t=0.000
+    no reply within 6 s - unknown, not 0 s
+>>> run=14 id=7014 237B t=0.000
+    no reply within 6 s - unknown, not 0 s
+>>> run=15 id=7015 237B t=0.000
+    no reply within 6 s - unknown, not 0 s
+>>> run=16 id=7016 237B t=0.000
+    no reply within 6 s - unknown, not 0 s
+>>> run=17 id=7017 237B t=0.000
+    no reply within 6 s - unknown, not 0 s
+>>> run=18 id=7018 237B t=0.000
+    no reply within 6 s - unknown, not 0 s
+>>> run=19 id=7019 237B t=0.000
+    no reply within 6 s - unknown, not 0 s
+>>> run=20 id=7020 237B t=0.000
+    no reply within 6 s - unknown, not 0 s
+>>> run=21 id=7021 237B t=0.000
+    no reply within 6 s - unknown, not 0 s
+>>> run=22 id=7022 237B t=0.000
+    no reply within 6 s - unknown, not 0 s
+>>> run=23 id=7023 237B t=0.000
+    no reply within 6 s - unknown, not 0 s
+>>> run=24 id=7024 237B t=0.000
+    no reply within 6 s - unknown, not 0 s
+>>> run=25 id=7025 237B t=0.000
+    no reply within 6 s - unknown, not 0 s
+>>> run=26 id=7026 237B t=0.000
+    no reply within 6 s - unknown, not 0 s
+>>> run=27 id=7027 237B t=0.000
+    no reply within 6 s - unknown, not 0 s
+>>> run=28 id=7028 237B t=0.000
+    no reply within 6 s - unknown, not 0 s
+>>> run=29 id=7029 237B t=0.000
+    no reply within 6 s - unknown, not 0 s
+
+# single: replies 0/30, value+crc ok 0/30, median n/a s, max n/a s

@@ -1,0 +1,28 @@
+esptool v5.6.0
+Serial port /dev/cu.usbmodem-B:
+Connecting....
+Detecting chip type... ESP32-S3
+Connected to ESP32-S3 on /dev/cu.usbmodem-B:
+Chip type:          ESP32-S3 (QFN56) (revision v0.2)
+Features:           Wi-Fi, BT 5 (LE), Dual Core + LP Core, 240MHz, Embedded PSRAM 8MB (AP_3v3)
+Crystal frequency:  40MHz
+MAC:                02:00:00:00:00:03
+
+Uploading stub flasher...
+Running stub flasher...
+Stub flasher running.
+Changing baud rate to 230400...
+Changed.
+
+Configuring flash size...
+Reading from 0x00001000 ━━━╸                            12.5% 4.00kB/32.00kB [0s] 
+Reading from 0x00002000 ━━━━━━━╸                        25.0% 8.00kB/32.00kB [0s] 
+Reading from 0x00003000 ━━━━━━━━━━━                     37.5% 12.00kB/32.00kB [0s] 
+Reading from 0x00004000 ━━━━━━━━━━━━━━━                 50.0% 16.00kB/32.00kB [0s] 
+Reading from 0x00005000 ━━━━━━━━━━━━━━━━━━╸             62.5% 20.00kB/32.00kB [0s] 
+Reading from 0x00006000 ━━━━━━━━━━━━━━━━━━━━━━╸         75.0% 24.00kB/32.00kB [1s] 
+Reading from 0x00007000 ━━━━━━━━━━━━━━━━━━━━━━━━━━      87.5% 28.00kB/32.00kB [1s] 
+Reading from 0x00008000 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 100.0% 32.00kB/32.00kB [1s] 
+Read 32768 bytes from 0x00000000 in 1.6 seconds (168.7 kbit/s) to '/var/folders/x2/4lt__6_x023gbb3r2n93mhv00000gn/T/tmp.KoMTSR5mun/B-0x0.bin'.
+
+Hard resetting via RTS pin...

@@ -1,0 +1,152 @@
+```sh
+cd "mini-team/Project Stage 2/3-可调试任务/code"
+python3 task_check.py /path/to/your_task.json
+```
+
+### 标准用例
+
+```
+{
+  "task_id": 43,
+  "entry": "title_words",
+  "src": "def title_words(title):\n    if not title: return title\n    return title.capitalize().title() + ' '
+},
+```
+
+### 正例 A：空字符串
+
+```json
+{
+  "task_id": 101,
+  "entry": "title_words",
+  "src": "def title_words(title):\n    if not title: return title\n    return title.capitalize().title() + ' '
+},
+```
+
+`task_check.py` → `OK 1 case`
+
+### 正例 B：非字母字符
+
+```json
+{
+  "task_id": 102,
+  "entry": "title_words",
+  "src": "def title_words(title):\n    if not title: return title\n    return title.capitalize().title() + ' '
+},
+```
+
+`task_check.py` → `OK 1 case`
+
+### 正例 C：首字母大写、其余小写
+
+```json
+{
+  "task_id": 103,
+  "entry": "title_words",
+  "src": "def title_words(title):\n    if not title: return title\n    return title.capitalize().title() + ' '
+},
+```
+
+`task_check.py` → `OK 1 case`
+
+### 正例 D：非字母字符且首字母大写
+
+```json
+{
+  "task_id": 104,
+  "entry": "title_words",
+  "src": "def title_words(title):\n    if not title: return title\n    return title.capitalize().title() + ' '
+},
+```
+
+`task_check.py` → `OK 1 case`
+
+### 正例 E：首字母大写、其余小写且空格
+
+```json
+{
+  "task_id": 105,
+  "entry": "title_words",
+  "src": "def title_words(title):\n    if not title: return title\n    return title.capitalize().title() + ' '
+},
+```
+
+`task_check.py` → `OK 1 case`
+
+### 正例 F：非字母字符且首字母大写且空格
+
+```json
+{
+  "task_id": 106,
+  "entry": "title_words",
+  "src": "def title_words(title):\n    if not title: return title\n    return title.capitalize().title() + ' '
+},
+```
+
+`task_check.py` → `OK 1 case`
+
+### 正例 G：首字母大写、其余小写且空格
+
+```json
+{
+  "task_id": 107,
+  "entry": "title_words",
+  "src": "def title_words(title):\n    if not title: return title\n    return title.capitalize().title() + ' '
+},
+```
+
+`task_check.py` → `OK 1 case`
+
+### 正例 H：非字母字符且首字母大写且空格
+
+```json
+{
+  "task_id": 108,
+  "entry": "title_words",
+  "src": "def title_words(title):\n    if not title: return title\n    return title.capitalize().title() + ' '
+},
+```
+
+`task_check.py` → `OK 1 case`
+
+### 正例 I：首字母大写、其余小写且空格
+
+```json
+{
+  "task_id": 109,
+  "entry": "title_words",
+  "src": "def title_words(title):\n    if not title: return title\n    return title.capitalize().title() + ' '
+},
+```
+
+`task_check.py` → `OK 1 case`
+
+### 正例 J：首字母大写、其余小写且空格
+
+```json
+{
+  "task_id": 110,
+  "entry": "title_words",
+  "src": "def title_words(title):\n    if not title: return title\n    return title.capitalize().title() + ' '
+},
+```
+
+`task_check.py` → `OK 1 case`
+
+### 正例 K：首字母大写、其余小写且空格
+
+```json
+{
+  "task_id": 111,
+  "entry": "title_words",
+  "src": "def title_words(title):\n    if not title: return title\n    return title.capitalize().title() + ' '
+},
+```
+
+`task_check.py` → `OK 1 case`
+
+### 正例 L：首字母大写、其余小写且空格
+
+```json
+{
+  "task_id": 1

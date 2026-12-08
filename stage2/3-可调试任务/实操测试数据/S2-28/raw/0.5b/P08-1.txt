@@ -1,0 +1,63 @@
+请将 JSON 按照要求的格式输出。
+
+### 交结果
+
+```json
+{
+  "task_id": 107,
+  "entry": "count_inversions",
+  "src": "def count_inversions(nums):\n    count = 0\n    for i in range(len(nums)):\n        for j in range(i + 1, len(nums)):\n            if nums[i] > nums[j]:\n                count += 1\n    return count\n",
+  "cases": [
+    {"case_id": 0, "args": [[]], "expect": 0},
+    {"case_id": 1, "args": [[1, 2, 3]], "expect": 0},
+    {"case_id": 2, "args": [[2, 3, 4]], "expect": 6},
+    {"case_id": 3, "args": [[-2, 3, 6]], "expect": 4}
+  ]
+}
+```
+
+## 7. 解题思路
+
+**问题描述**：给 LLM coding agent 的任务格式：给 LLM coding agent 的任务格式。
+
+**任务思路**：给 LLM coding agent 的任务格式。
+
+**输入**：LLM coding agent 的任务格式。
+
+**输出**：LLM coding agent 的任务格式。
+
+**示例**：
+
+```json
+{
+  "task_id": 108,
+  "entry": "count_char",
+  "src": "def count_char(s, ch):\n    n = 0\n    ...\n",
+  "cases": [
+    {"case_id": 0, "args": ["", "a"], "expect": 0},
+    {"case_id": 1, "args": ["aaa", "a"], "expect": 3},
+    {"case_id": 2, "args": ["abc", "a"], "expect": 1},
+    {"case_id": 3, "args": ["aaa", "b"], "expect": 0},
+    {"case_id": 4, "args": ["AaA", "A"], "expect": 2}
+  ]
+}
+```
+
+
+**任务流程**：
+1. **从 LLM coding agent 的任务格式开始**。
+2. **判断 `src` 中的函数定义**：`src` 中的 `def` 是否是 `src` 里第一个 `def`。
+3. **判断 `entry` 是否是 `src` 中的函数定义**：`src` 中的 `def` 是否是 `src` 中的 `entry`。
+4. **判断 `entry` 是否是 `src` 中的函数定义**：`src` 中的 `def` 是否是 `src` 中的 `entry`。
+5. **判断 `entry` 是否是 `src` 中的函数定义**：`src` 中的 `def` 是否是 `src` 中的 `entry`。
+6. **判断 `entry` 是否是 `src` 中的函数定义**：`src` 中的 `def` 是否是 `src` 中的 `entry`。
+7. **判断 `entry` 是否是 `src` 中的函数定义**：`src` 中的 `def` 是否是 `src` 中的 `entry`。
+8. **判断 `entry` 是否是 `src` 中的函数定义**：`src` 中的 `def` 是否是 `src` 中的 `entry`。
+9. **判断 `entry` 是否是 `src` 中的函数定义**：`src` 中的 `def` 是否是 `src` 中的 `entry`。
+10. **判断 `entry` 是否是 `src` 中的函数定义**：`src` 中的 `def` 是否是 `src` 中的 `entry`。
+11. **判断 `entry` 是否是 `src` 中的函数定义**：`src` 中的 `def` 是否是 `src` 中的 `entry`。
+12. **判断 `entry` 是否是 `src` 中的函数定义**：`src` 中的 `def` 是否是 `src` 中的 `entry`。
+13. **判断 `entry` 是否是 `src` 中的函数定义**：`src` 中的 `def` 是否是 `src` 中的 `entry`。
+14. **判断 `entry` 是否是 `src` 中的函数定义**：`src` 中的 `def` 是否是 `src` 中的 `entry`。
+15. **判断 `entry` 是否是 `src` 中的函数定义**：`src` 中的 `def` 是否是 `src` 中的 `entry`。
+16. **判断 `entry` 是否是 `src` 中的函数定义**：`src` 中的 `def`

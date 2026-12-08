@@ -1,0 +1,55 @@
+{
+ "bank": {
+  "after": {
+   "A": {
+    "count": 50,
+    "digest": "6612d42cd2ba7a9176af0ffcbae1986c29a0bcacdc5b3d8caa5989591bc03c4a",
+    "ready": 1,
+    "unit": "A"
+   },
+   "B": {
+    "count": 50,
+    "digest": "6612d42cd2ba7a9176af0ffcbae1986c29a0bcacdc5b3d8caa5989591bc03c4a",
+    "ready": 1,
+    "unit": "B"
+   }
+  },
+  "before": {
+   "A": {
+    "count": 50,
+    "digest": "6612d42cd2ba7a9176af0ffcbae1986c29a0bcacdc5b3d8caa5989591bc03c4a",
+    "ready": 1,
+    "unit": "A"
+   },
+   "B": {
+    "count": 50,
+    "digest": "6612d42cd2ba7a9176af0ffcbae1986c29a0bcacdc5b3d8caa5989591bc03c4a",
+    "ready": 1,
+    "unit": "B"
+   }
+  },
+  "digest": "6612d42cd2ba7a9176af0ffcbae1986c29a0bcacdc5b3d8caa5989591bc03c4a",
+  "uploaded": false
+ },
+ "ok": true,
+ "rows": [
+  {
+   "bb_seq": 13013,
+   "case": 0,
+   "got_sha": "06e9d52c1720fca412803e3b07c4b228ff113e303f4c7ab94665319d832bbfb7",
+   "req": 6300,
+   "solution": "ref",
+   "task": 1,
+   "verdict": "PASS"
+  },
+  {
+   "bb_seq": 13015,
+   "case": 0,
+   "got_sha": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "req": 6301,
+   "solution": "wrong0",
+   "task": 1,
+   "verdict": "FAIL"
+  }
+ ]
+}

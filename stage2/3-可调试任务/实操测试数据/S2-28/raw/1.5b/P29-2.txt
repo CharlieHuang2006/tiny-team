@@ -1,0 +1,162 @@
+```json
+{
+  "task_id": 1403,
+  "entry": "coin_change_ways",
+  "src": "def coin_change_ways(coins, amount):\n    count = 0\n    for c in coins:\n        count += c ** amount\n    return count\n",
+  "cases": [
+    {"case_id": 0, "args": [[], 0], "expect": 1},
+    {"case_id": 1, "args": [[], 5], "expect": 0},
+    {"case_id": 2, "args": [[2, 5], 3], "expect": 10},
+    {"case_id": 3, "args": [[1, 2, 5], 5], "expect": 11},
+    {"case_id": 4, "args": [[5, 10, 20], 20], "expect": 61}
+  ]
+}
+```
+
+
+---
+
+## 参考模型
+
+```python
+import json
+from typing import *
+
+# 确保每个函数都只调用一次
+def func1(x):
+    return x * 2
+
+def func2(x, y):
+    return x + y
+
+def func3(x):
+    return x + 1
+
+def func4(x):
+    return x * 3
+
+def func5(x):
+    return x * 5
+
+def func6(x):
+    return x * 6
+
+def func7(x):
+    return x * 7
+
+def func8(x):
+    return x * 8
+
+def func9(x):
+    return x * 9
+
+def func10(x):
+    return x * 10
+
+def func11(x):
+    return x * 11
+
+def func12(x):
+    return x * 12
+
+def func13(x):
+    return x * 13
+
+def func14(x):
+    return x * 14
+
+def func15(x):
+    return x * 15
+
+def func16(x):
+    return x * 16
+
+def func17(x):
+    return x * 17
+
+def func18(x):
+    return x * 18
+
+def func19(x):
+    return x * 19
+
+def func20(x):
+    return x * 20
+
+# 模拟调用
+def call_func(func, args):
+    if func == "func1":
+        return func1(*args)
+    elif func == "func2":
+        return func2(*args)
+    elif func == "func3":
+        return func3(*args)
+    elif func == "func4":
+        return func4(*args)
+    elif func == "func5":
+        return func5(*args)
+    elif func == "func6":
+        return func6(*args)
+    elif func == "func7":
+        return func7(*args)
+    elif func == "func8":
+        return func8(*args)
+    elif func == "func9":
+        return func9(*args)
+    elif func == "func10":
+        return func10(*args)
+    elif func == "func11":
+        return func11(*args)
+    elif func == "func12":
+        return func12(*args)
+    elif func == "func13":
+        return func13(*args)
+    elif func == "func14":
+        return func14(*args)
+    elif func == "func15":
+        return func15(*args)
+    elif func == "func16":
+        return func16(*args)
+    elif func == "func17":
+        return func17(*args)
+    elif func == "func18":
+        return func18(*args)
+    elif func == "func19":
+        return func19(*args)
+    elif func == "func20":
+        return func20(*args)
+    else:
+        raise ValueError("Unknown function")
+
+# 读取 JSON 文件
+with open("task.json", "r") as f:
+    task = json.load(f)
+
+# 执行测试用例
+for case in task["cases"]:
+    func = case["entry"]
+    args = case["args"]
+    expect = case["expect"]
+    result = call_func(func, args)
+    if result != expect:
+        print(f"FAIL case {case['case_id']}. expected {expect}, got {result}")
+        break
+else:
+    print("OK", task["task_id"], "cases")
+```
+---
+
+## 任务检查
+
+```python
+import json
+from typing import *
+
+# 确保每个函数都只调用一次
+def func1(x):
+    return x * 2
+
+def func2(x, y):
+    return x + y
+
+def func3(x

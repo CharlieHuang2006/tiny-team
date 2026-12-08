@@ -1,0 +1,135 @@
+{"aid": "M28003", "problem_entry": "digit_sum", "model_entry": "sum_even", "verdict": "DIFF", "witness": [0], "ref_out": "int:0", "cand_out": "EXC:TypeError", "n_tried": 2012}
+{"aid": "M28006", "problem_entry": "max_gap", "model_entry": "count_char", "verdict": "DIFF", "witness": [[]], "ref_out": "int:0", "cand_out": "EXC:TypeError", "n_tried": 2012}
+{"aid": "M28007", "problem_entry": "max_gap", "model_entry": "f", "verdict": "DIFF", "witness": [[]], "ref_out": "int:0", "cand_out": "list:[]", "n_tried": 2012}
+{"aid": "M28008", "problem_entry": "max_gap", "model_entry": "f", "verdict": "DIFF", "witness": [[]], "ref_out": "int:0", "cand_out": "list:[]", "n_tried": 2012}
+{"aid": "M28013", "problem_entry": "count_primes_below", "model_entry": "f", "verdict": "DIFF", "witness": [-5], "ref_out": "int:0", "cand_out": "int:1", "n_tried": 2014}
+{"aid": "M28014", "problem_entry": "count_primes_below", "model_entry": "f", "verdict": "DIFF", "witness": [-5], "ref_out": "int:0", "cand_out": "int:-5", "n_tried": 2014}
+{"aid": "M28016", "problem_entry": "lcm", "model_entry": "count_char", "verdict": "DIFF", "witness": [0, 5], "ref_out": "int:0", "cand_out": "NoneType:None", "n_tried": 2014}
+{"aid": "M28019", "problem_entry": "second_largest", "model_entry": "count_char", "verdict": "DIFF", "witness": [[]], "ref_out": "NoneType:None", "cand_out": "EXC:TypeError", "n_tried": 2017}
+{"aid": "M28021", "problem_entry": "digit_root", "model_entry": "count_char", "verdict": "DIFF", "witness": [0], "ref_out": "int:0", "cand_out": "EXC:TypeError", "n_tried": 2013}
+{"aid": "M28022", "problem_entry": "digit_root", "model_entry": "count_char", "verdict": "DIFF", "witness": [0], "ref_out": "int:0", "cand_out": "EXC:TypeError", "n_tried": 2013}
+{"aid": "M28026", "problem_entry": "count_inversions", "model_entry": "count_char", "verdict": "DIFF", "witness": [[]], "ref_out": "int:0", "cand_out": "EXC:TypeError", "n_tried": 2013}
+{"aid": "M28027", "problem_entry": "count_inversions", "model_entry": "_helper", "verdict": "DIFF", "witness": [[]], "ref_out": "int:0", "cand_out": "EXC:TypeError", "n_tried": 2013}
+{"aid": "M28030", "problem_entry": "is_armstrong", "model_entry": "count_char", "verdict": "DIFF", "witness": [0], "ref_out": "bool:True", "cand_out": "EXC:TypeError", "n_tried": 2018}
+{"aid": "M28032", "problem_entry": "binary_gap", "model_entry": "sum_even", "verdict": "DIFF", "witness": [0], "ref_out": "int:0", "cand_out": "EXC:TypeError", "n_tried": 2020}
+{"aid": "M28033", "problem_entry": "binary_gap", "model_entry": "sum_even", "verdict": "DIFF", "witness": [0], "ref_out": "int:0", "cand_out": "EXC:TypeError", "n_tried": 2020}
+{"aid": "M28034", "problem_entry": "binary_gap", "model_entry": "count_char", "verdict": "DIFF", "witness": [0], "ref_out": "int:0", "cand_out": "EXC:TypeError", "n_tried": 2020}
+{"aid": "M28037", "problem_entry": "count_divisors", "model_entry": "sum_even", "verdict": "DIFF", "witness": [0], "ref_out": "int:0", "cand_out": "EXC:TypeError", "n_tried": 2015}
+{"aid": "M28038", "problem_entry": "count_divisors", "model_entry": "sum_even", "verdict": "DIFF", "witness": [0], "ref_out": "int:0", "cand_out": "EXC:TypeError", "n_tried": 2015}
+{"aid": "M28040", "problem_entry": "reverse_words", "model_entry": "count_char", "verdict": "DIFF", "witness": [""], "ref_out": "str:''", "cand_out": "EXC:TypeError", "n_tried": 2011}
+{"aid": "M28041", "problem_entry": "reverse_words", "model_entry": "count_char", "verdict": "DIFF", "witness": [""], "ref_out": "str:''", "cand_out": "EXC:TypeError", "n_tried": 2011}
+{"aid": "M28044", "problem_entry": "is_palindrome", "model_entry": "count_char", "verdict": "DIFF", "witness": [""], "ref_out": "bool:True", "cand_out": "EXC:TypeError", "n_tried": 2014}
+{"aid": "M28045", "problem_entry": "is_palindrome", "model_entry": "sum_even", "verdict": "DIFF", "witness": [""], "ref_out": "bool:True", "cand_out": "int:0", "n_tried": 2014}
+{"aid": "M28051", "problem_entry": "run_length_encode", "model_entry": "count_char", "verdict": "DIFF", "witness": [""], "ref_out": "str:''", "cand_out": "EXC:TypeError", "n_tried": 2011}
+{"aid": "M28054", "problem_entry": "remove_dups", "model_entry": "count_char", "verdict": "DIFF", "witness": [""], "ref_out": "str:''", "cand_out": "EXC:TypeError", "n_tried": 2010}
+{"aid": "M28056", "problem_entry": "caesar_shift", "model_entry": "count_char", "verdict": "DIFF", "witness": ["", 0], "ref_out": "str:''", "cand_out": "NoneType:None", "n_tried": 2012}
+{"aid": "M28057", "problem_entry": "longest_word", "model_entry": "count_char", "verdict": "DIFF", "witness": [""], "ref_out": "str:''", "cand_out": "EXC:TypeError", "n_tried": 2013}
+{"aid": "M28058", "problem_entry": "longest_word", "model_entry": "sum_even", "verdict": "DIFF", "witness": [""], "ref_out": "str:''", "cand_out": "int:0", "n_tried": 2013}
+{"aid": "M28066", "problem_entry": "flatten_sum", "model_entry": "sum_even", "verdict": "DIFF", "witness": [[[]]], "ref_out": "int:0", "cand_out": "EXC:TypeError", "n_tried": 2011}
+{"aid": "M28073", "problem_entry": "max_depth", "model_entry": "f", "verdict": "DIFF", "witness": [[]], "ref_out": "int:1", "cand_out": "list:[]", "n_tried": 2012}
+{"aid": "M28074", "problem_entry": "max_depth", "model_entry": "sum_even", "verdict": "DIFF", "witness": [[]], "ref_out": "int:1", "cand_out": "int:0", "n_tried": 2012}
+{"aid": "M28076", "problem_entry": "sum_by_depth", "model_entry": "count_char", "verdict": "DIFF", "witness": [[]], "ref_out": "list:[]", "cand_out": "EXC:TypeError", "n_tried": 2012}
+{"aid": "M28077", "problem_entry": "sum_by_depth", "model_entry": "count_char", "verdict": "DIFF", "witness": [[]], "ref_out": "list:[]", "cand_out": "EXC:TypeError", "n_tried": 2012}
+{"aid": "M28086", "problem_entry": "lis_len", "model_entry": "sum_even", "verdict": "DIFF", "witness": [[1]], "ref_out": "int:1", "cand_out": "int:0", "n_tried": 2014}
+{"aid": "M28087", "problem_entry": "lis_len", "model_entry": "f", "verdict": "DIFF", "witness": [[]], "ref_out": "int:0", "cand_out": "list:[]", "n_tried": 2014}
+{"aid": "M28089", "problem_entry": "max_subarray_sum", "model_entry": "count_char", "verdict": "DIFF", "witness": [[]], "ref_out": "int:0", "cand_out": "EXC:TypeError", "n_tried": 2013}
+{"aid": "M28090", "problem_entry": "max_subarray_sum", "model_entry": "sum_even", "verdict": "DIFF", "witness": [[1]], "ref_out": "int:1", "cand_out": "int:0", "n_tried": 2013}
+{"aid": "M28092", "problem_entry": "eval_expr", "model_entry": "f", "verdict": "DIFF", "witness": ["0"], "ref_out": "int:0", "cand_out": "EXC:RecursionError", "n_tried": 2017}
+{"aid": "M28097", "problem_entry": "int_to_roman", "model_entry": "sum_even", "verdict": "DIFF", "witness": [1], "ref_out": "str:'I'", "cand_out": "EXC:TypeError", "n_tried": 2018}
+{"aid": "M28098", "problem_entry": "int_to_base", "model_entry": "count_char", "verdict": "DIFF", "witness": [0, 2], "ref_out": "str:'0'", "cand_out": "NoneType:None", "n_tried": 2018}
+{"aid": "M28101", "problem_entry": "merge_intervals", "model_entry": "your_function", "verdict": "DIFF", "witness": [[]], "ref_out": "list:[]", "cand_out": "NoneType:None", "n_tried": 2013}
+{"aid": "M28102", "problem_entry": "insert_interval", "model_entry": "sum_even", "verdict": "DIFF", "witness": [[], [1, 2]], "ref_out": "list:[[1, 2]]", "cand_out": "EXC:TypeError", "n_tried": 2012}
+{"aid": "M28103", "problem_entry": "insert_interval", "model_entry": "count_char", "verdict": "DIFF", "witness": [[], [1, 2]], "ref_out": "list:[[1, 2]]", "cand_out": "NoneType:None", "n_tried": 2012}
+{"aid": "M28104", "problem_entry": "interval_intersection", "model_entry": "sum_even", "verdict": "DIFF", "witness": [[], []], "ref_out": "list:[]", "cand_out": "EXC:TypeError", "n_tried": 2012}
+{"aid": "M28106", "problem_entry": "interval_intersection", "model_entry": "sum_even", "verdict": "DIFF", "witness": [[], []], "ref_out": "list:[]", "cand_out": "EXC:TypeError", "n_tried": 2012}
+{"aid": "M28107", "problem_entry": "total_covered", "model_entry": "sum_even", "verdict": "DIFF", "witness": [[[4, 4]]], "ref_out": "int:0", "cand_out": "EXC:TypeError", "n_tried": 2012}
+{"aid": "M28108", "problem_entry": "total_covered", "model_entry": "count_char", "verdict": "DIFF", "witness": [[]], "ref_out": "int:0", "cand_out": "EXC:TypeError", "n_tried": 2012}
+{"aid": "M28110", "problem_entry": "longest_valid_parens", "model_entry": "count_char", "verdict": "DIFF", "witness": [""], "ref_out": "int:0", "cand_out": "EXC:TypeError", "n_tried": 2015}
+{"aid": "M28116", "problem_entry": "remove_outer_parens", "model_entry": "sum_even", "verdict": "DIFF", "witness": [""], "ref_out": "str:''", "cand_out": "int:0", "n_tried": 2010}
+{"aid": "M28118", "problem_entry": "spiral_order", "model_entry": "sum_even", "verdict": "DIFF", "witness": [[]], "ref_out": "list:[]", "cand_out": "int:0", "n_tried": 2012}
+{"aid": "M28119", "problem_entry": "spiral_order", "model_entry": "count_char", "verdict": "DIFF", "witness": [[]], "ref_out": "list:[]", "cand_out": "EXC:TypeError", "n_tried": 2012}
+{"aid": "M28121", "problem_entry": "rotate90", "model_entry": "count_char", "verdict": "DIFF", "witness": [[]], "ref_out": "list:[]", "cand_out": "EXC:TypeError", "n_tried": 2011}
+{"aid": "M28123", "problem_entry": "count_islands", "model_entry": "f", "verdict": "DIFF", "witness": [[]], "ref_out": "int:0", "cand_out": "EXC:FileNotFoundError", "n_tried": 2011}
+{"aid": "M28124", "problem_entry": "count_islands", "model_entry": "f", "verdict": "DIFF", "witness": [[]], "ref_out": "int:0", "cand_out": "int:1", "n_tried": 2011}
+{"aid": "M28125", "problem_entry": "transpose", "model_entry": "count_char", "verdict": "DIFF", "witness": [[]], "ref_out": "list:[]", "cand_out": "EXC:TypeError", "n_tried": 2012}
+{"aid": "M28128", "problem_entry": "longest_palindrome_len", "model_entry": "f", "verdict": "DIFF", "witness": [""], "ref_out": "int:0", "cand_out": "str:''", "n_tried": 2012}
+{"aid": "M28131", "problem_entry": "compress", "model_entry": "count_char", "verdict": "DIFF", "witness": [""], "ref_out": "str:''", "cand_out": "EXC:TypeError", "n_tried": 2013}
+{"aid": "M28134", "problem_entry": "collapse_adjacent", "model_entry": "count_char", "verdict": "DIFF", "witness": [""], "ref_out": "str:''", "cand_out": "EXC:TypeError", "n_tried": 2014}
+{"aid": "M28136", "problem_entry": "longest_common_prefix", "model_entry": "sum_even", "verdict": "DIFF", "witness": [[]], "ref_out": "str:''", "cand_out": "int:0", "n_tried": 2013}
+{"aid": "M28137", "problem_entry": "longest_common_prefix", "model_entry": "sum_even", "verdict": "DIFF", "witness": [[]], "ref_out": "str:''", "cand_out": "int:0", "n_tried": 2013}
+{"aid": "M28138", "problem_entry": "max_gap", "model_entry": "count_char", "verdict": "DIFF", "witness": [[]], "ref_out": "int:0", "cand_out": "EXC:TypeError", "n_tried": 2012}
+{"aid": "M28140", "problem_entry": "sum_multiples", "model_entry": "count_char", "verdict": "DIFF", "witness": [0, 1], "ref_out": "int:0", "cand_out": "EXC:TypeError", "n_tried": 2017}
+{"aid": "M28142", "problem_entry": "count_primes_below", "model_entry": "count_char", "verdict": "DIFF", "witness": [-5], "ref_out": "int:0", "cand_out": "EXC:TypeError", "n_tried": 2014}
+{"aid": "M28143", "problem_entry": "count_primes_below", "model_entry": "count_char", "verdict": "DIFF", "witness": [-5], "ref_out": "int:0", "cand_out": "EXC:TypeError", "n_tried": 2014}
+{"aid": "M28144", "problem_entry": "count_primes_below", "model_entry": "f", "verdict": "DIFF", "witness": [-5], "ref_out": "int:0", "cand_out": "int:-5", "n_tried": 2014}
+{"aid": "M28145", "problem_entry": "lcm", "model_entry": "count_char", "verdict": "DIFF", "witness": [0, 5], "ref_out": "int:0", "cand_out": "EXC:TypeError", "n_tried": 2014}
+{"aid": "M28146", "problem_entry": "lcm", "model_entry": "add", "verdict": "DIFF", "witness": [0, 5], "ref_out": "int:0", "cand_out": "int:5", "n_tried": 2014}
+{"aid": "M28147", "problem_entry": "second_largest", "model_entry": "count_char", "verdict": "DIFF", "witness": [[]], "ref_out": "NoneType:None", "cand_out": "EXC:TypeError", "n_tried": 2017}
+{"aid": "M28148", "problem_entry": "digit_root", "model_entry": "count_char", "verdict": "DIFF", "witness": [0], "ref_out": "int:0", "cand_out": "EXC:TypeError", "n_tried": 2013}
+{"aid": "M28149", "problem_entry": "digit_root", "model_entry": "sum_list", "verdict": "DIFF", "witness": [0], "ref_out": "int:0", "cand_out": "EXC:TypeError", "n_tried": 2013}
+{"aid": "M28150", "problem_entry": "count_inversions", "model_entry": "f", "verdict": "DIFF", "witness": [[]], "ref_out": "int:0", "cand_out": "list:[]", "n_tried": 2013}
+{"aid": "M28151", "problem_entry": "count_inversions", "model_entry": "reverse_list", "verdict": "DIFF", "witness": [[]], "ref_out": "int:0", "cand_out": "list:[]", "n_tried": 2013}
+{"aid": "M28153", "problem_entry": "is_armstrong", "model_entry": "count_char", "verdict": "DIFF", "witness": [0], "ref_out": "bool:True", "cand_out": "EXC:TypeError", "n_tried": 2018}
+{"aid": "M28154", "problem_entry": "is_armstrong", "model_entry": "count_char", "verdict": "DIFF", "witness": [0], "ref_out": "bool:True", "cand_out": "EXC:TypeError", "n_tried": 2018}
+{"aid": "M28155", "problem_entry": "is_armstrong", "model_entry": "f", "verdict": "DIFF", "witness": [0], "ref_out": "bool:True", "cand_out": "float:0.0", "n_tried": 2018}
+{"aid": "M28156", "problem_entry": "clamp_list", "model_entry": "count_char", "verdict": "DIFF", "witness": [[], 0, 10], "ref_out": "list:[]", "cand_out": "EXC:TypeError", "n_tried": 2008}
+{"aid": "M28157", "problem_entry": "clamp_list", "model_entry": "count_char", "verdict": "DIFF", "witness": [[], 0, 10], "ref_out": "list:[]", "cand_out": "EXC:TypeError", "n_tried": 2008}
+{"aid": "M28158", "problem_entry": "clamp_list", "model_entry": "f", "verdict": "DIFF", "witness": [[], 0, 10], "ref_out": "list:[]", "cand_out": "EXC:TypeError", "n_tried": 2008}
+{"aid": "M28159", "problem_entry": "binary_gap", "model_entry": "count_char", "verdict": "DIFF", "witness": [0], "ref_out": "int:0", "cand_out": "EXC:TypeError", "n_tried": 2020}
+{"aid": "M28160", "problem_entry": "binary_gap", "model_entry": "count_char", "verdict": "DIFF", "witness": [0], "ref_out": "int:0", "cand_out": "EXC:TypeError", "n_tried": 2020}
+{"aid": "M28162", "problem_entry": "count_divisors", "model_entry": "count_char", "verdict": "DIFF", "witness": [0], "ref_out": "int:0", "cand_out": "EXC:TypeError", "n_tried": 2015}
+{"aid": "M28163", "problem_entry": "count_divisors", "model_entry": "count_char", "verdict": "DIFF", "witness": [0], "ref_out": "int:0", "cand_out": "EXC:TypeError", "n_tried": 2015}
+{"aid": "M28164", "problem_entry": "count_divisors", "model_entry": "f", "verdict": "DIFF", "witness": [-1], "ref_out": "int:0", "cand_out": "int:-1", "n_tried": 2015}
+{"aid": "M28167", "problem_entry": "is_palindrome", "model_entry": "count_char", "verdict": "DIFF", "witness": [""], "ref_out": "bool:True", "cand_out": "EXC:TypeError", "n_tried": 2014}
+{"aid": "M28168", "problem_entry": "is_palindrome", "model_entry": "count_char", "verdict": "DIFF", "witness": [""], "ref_out": "bool:True", "cand_out": "EXC:TypeError", "n_tried": 2014}
+{"aid": "M28171", "problem_entry": "count_vowels", "model_entry": "count_char", "verdict": "DIFF", "witness": [""], "ref_out": "int:0", "cand_out": "EXC:TypeError", "n_tried": 2012}
+{"aid": "M28172", "problem_entry": "run_length_encode", "model_entry": "count_char", "verdict": "DIFF", "witness": [""], "ref_out": "str:''", "cand_out": "EXC:TypeError", "n_tried": 2011}
+{"aid": "M28173", "problem_entry": "run_length_encode", "model_entry": "count_char", "verdict": "DIFF", "witness": [""], "ref_out": "str:''", "cand_out": "EXC:TypeError", "n_tried": 2011}
+{"aid": "M28175", "problem_entry": "remove_dups", "model_entry": "f", "verdict": "DIFF", "witness": ["aa"], "ref_out": "str:'a'", "cand_out": "str:'aa'", "n_tried": 2010}
+{"aid": "M28176", "problem_entry": "remove_dups", "model_entry": "count_char", "verdict": "DIFF", "witness": [""], "ref_out": "str:''", "cand_out": "EXC:TypeError", "n_tried": 2010}
+{"aid": "M28177", "problem_entry": "caesar_shift", "model_entry": "count_char", "verdict": "DIFF", "witness": ["", 0], "ref_out": "str:''", "cand_out": "int:0", "n_tried": 2012}
+{"aid": "M28178", "problem_entry": "caesar_shift", "model_entry": "reverse_str", "verdict": "DIFF", "witness": ["", 0], "ref_out": "str:''", "cand_out": "EXC:TypeError", "n_tried": 2012}
+{"aid": "M28181", "problem_entry": "title_words", "model_entry": "count_char", "verdict": "DIFF", "witness": [""], "ref_out": "str:''", "cand_out": "EXC:TypeError", "n_tried": 2013}
+{"aid": "M28182", "problem_entry": "title_words", "model_entry": "f", "verdict": "DIFF", "witness": ["a"], "ref_out": "str:'A'", "cand_out": "str:'a'", "n_tried": 2013}
+{"aid": "M28186", "problem_entry": "swap_case", "model_entry": "count_char", "verdict": "DIFF", "witness": [""], "ref_out": "str:''", "cand_out": "EXC:TypeError", "n_tried": 2013}
+{"aid": "M28188", "problem_entry": "flatten_sum", "model_entry": "count_char", "verdict": "DIFF", "witness": [[]], "ref_out": "int:0", "cand_out": "EXC:TypeError", "n_tried": 2011}
+{"aid": "M28189", "problem_entry": "flatten_sum", "model_entry": "f", "verdict": "DIFF", "witness": [[]], "ref_out": "int:0", "cand_out": "EXC:TypeError", "n_tried": 2011}
+{"aid": "M28190", "problem_entry": "count_leaves", "model_entry": "add_str", "verdict": "DIFF", "witness": [[]], "ref_out": "int:0", "cand_out": "EXC:TypeError", "n_tried": 2009}
+{"aid": "M28191", "problem_entry": "max_depth", "model_entry": "count_char", "verdict": "DIFF", "witness": [[]], "ref_out": "int:1", "cand_out": "EXC:TypeError", "n_tried": 2012}
+{"aid": "M28192", "problem_entry": "max_depth", "model_entry": "f", "verdict": "DIFF", "witness": [[]], "ref_out": "int:1", "cand_out": "list:[]", "n_tried": 2012}
+{"aid": "M28194", "problem_entry": "edit_distance", "model_entry": "count_char", "verdict": "DIFF", "witness": ["", "a"], "ref_out": "int:1", "cand_out": "int:0", "n_tried": 2014}
+{"aid": "M28199", "problem_entry": "coin_change_ways", "model_entry": "count_char", "verdict": "DIFF", "witness": [[], 0], "ref_out": "int:1", "cand_out": "int:0", "n_tried": 2012}
+{"aid": "M28200", "problem_entry": "coin_change_ways", "model_entry": "count_char", "verdict": "DIFF", "witness": [[], 0], "ref_out": "int:1", "cand_out": "int:0", "n_tried": 2012}
+{"aid": "M28202", "problem_entry": "coin_change_ways", "model_entry": "sum_even", "verdict": "DIFF", "witness": [[], 0], "ref_out": "int:1", "cand_out": "EXC:TypeError", "n_tried": 2012}
+{"aid": "M28208", "problem_entry": "eval_expr", "model_entry": "count_char", "verdict": "DIFF", "witness": ["0"], "ref_out": "int:0", "cand_out": "EXC:TypeError", "n_tried": 2017}
+{"aid": "M28209", "problem_entry": "eval_expr", "model_entry": "count_char", "verdict": "DIFF", "witness": ["0"], "ref_out": "int:0", "cand_out": "EXC:TypeError", "n_tried": 2017}
+{"aid": "M28210", "problem_entry": "eval_expr", "model_entry": "count_char", "verdict": "DIFF", "witness": ["0"], "ref_out": "int:0", "cand_out": "EXC:TypeError", "n_tried": 2017}
+{"aid": "M28211", "problem_entry": "eval_expr", "model_entry": "sum_even", "verdict": "DIFF", "witness": ["0"], "ref_out": "int:0", "cand_out": "EXC:TypeError", "n_tried": 2017}
+{"aid": "M28213", "problem_entry": "roman_to_int", "model_entry": "count_char", "verdict": "DIFF", "witness": ["I"], "ref_out": "int:1", "cand_out": "EXC:TypeError", "n_tried": 2018}
+{"aid": "M28215", "problem_entry": "int_to_roman", "model_entry": "count_char", "verdict": "DIFF", "witness": [1], "ref_out": "str:'I'", "cand_out": "EXC:TypeError", "n_tried": 2018}
+{"aid": "M28219", "problem_entry": "int_to_base", "model_entry": "count_char", "verdict": "DIFF", "witness": [0, 2], "ref_out": "str:'0'", "cand_out": "EXC:TypeError", "n_tried": 2018}
+{"aid": "M28221", "problem_entry": "merge_intervals", "model_entry": "count_char", "verdict": "DIFF", "witness": [[]], "ref_out": "list:[]", "cand_out": "EXC:TypeError", "n_tried": 2013}
+{"aid": "M28222", "problem_entry": "merge_intervals", "model_entry": "count_char", "verdict": "DIFF", "witness": [[]], "ref_out": "list:[]", "cand_out": "EXC:TypeError", "n_tried": 2013}
+{"aid": "M28223", "problem_entry": "merge_intervals", "model_entry": "sum_even", "verdict": "DIFF", "witness": [[]], "ref_out": "list:[]", "cand_out": "int:0", "n_tried": 2013}
+{"aid": "M28224", "problem_entry": "insert_interval", "model_entry": "f", "verdict": "DIFF", "witness": [[], [1, 2]], "ref_out": "list:[[1, 2]]", "cand_out": "EXC:TypeError", "n_tried": 2012}
+{"aid": "M28225", "problem_entry": "insert_interval", "model_entry": "count_char", "verdict": "DIFF", "witness": [[], [1, 2]], "ref_out": "list:[[1, 2]]", "cand_out": "int:0", "n_tried": 2012}
+{"aid": "M28226", "problem_entry": "insert_interval", "model_entry": "sum_even", "verdict": "DIFF", "witness": [[], [1, 2]], "ref_out": "list:[[1, 2]]", "cand_out": "EXC:TypeError", "n_tried": 2012}
+{"aid": "M28228", "problem_entry": "interval_intersection", "model_entry": "max_k", "verdict": "DIFF", "witness": [[], []], "ref_out": "list:[]", "cand_out": "NoneType:None", "n_tried": 2012}
+{"aid": "M28229", "problem_entry": "interval_intersection", "model_entry": "count_char", "verdict": "DIFF", "witness": [[], []], "ref_out": "list:[]", "cand_out": "int:0", "n_tried": 2012}
+{"aid": "M28230", "problem_entry": "interval_intersection", "model_entry": "sum_even", "verdict": "DIFF", "witness": [[], []], "ref_out": "list:[]", "cand_out": "EXC:TypeError", "n_tried": 2012}
+{"aid": "M28234", "problem_entry": "longest_valid_parens", "model_entry": "sum_even", "verdict": "DIFF", "witness": ["("], "ref_out": "int:0", "cand_out": "EXC:TypeError", "n_tried": 2015}
+{"aid": "M28237", "problem_entry": "simplify_path", "model_entry": "f", "verdict": "DIFF", "witness": ["/"], "ref_out": "str:'/'", "cand_out": "EXC:TypeError", "n_tried": 2015}
+{"aid": "M28238", "problem_entry": "simplify_path", "model_entry": "count_char", "verdict": "DIFF", "witness": ["/"], "ref_out": "str:'/'", "cand_out": "EXC:TypeError", "n_tried": 2015}
+{"aid": "M28244", "problem_entry": "spiral_order", "model_entry": "f", "verdict": "DIFF", "witness": [[[]]], "ref_out": "list:[]", "cand_out": "list:[[]]", "n_tried": 2012}
+{"aid": "M28245", "problem_entry": "spiral_order", "model_entry": "count_char", "verdict": "DIFF", "witness": [[]], "ref_out": "list:[]", "cand_out": "EXC:TypeError", "n_tried": 2012}
+{"aid": "M28247", "problem_entry": "spiral_order", "model_entry": "reverse_string", "verdict": "DIFF", "witness": [[[]]], "ref_out": "list:[]", "cand_out": "list:[[]]", "n_tried": 2012}
+{"aid": "M28250", "problem_entry": "count_islands", "model_entry": "count_char", "verdict": "DIFF", "witness": [[]], "ref_out": "int:0", "cand_out": "EXC:TypeError", "n_tried": 2011}
+{"aid": "M28251", "problem_entry": "count_islands", "model_entry": "count_char", "verdict": "DIFF", "witness": [[]], "ref_out": "int:0", "cand_out": "EXC:TypeError", "n_tried": 2011}
+{"aid": "M28252", "problem_entry": "count_islands", "model_entry": "sum_even", "verdict": "DIFF", "witness": [[[]]], "ref_out": "int:0", "cand_out": "EXC:TypeError", "n_tried": 2011}
+{"aid": "M28256", "problem_entry": "longest_palindrome_len", "model_entry": "count_char", "verdict": "DIFF", "witness": [""], "ref_out": "int:0", "cand_out": "EXC:TypeError", "n_tried": 2012}
+{"aid": "M28259", "problem_entry": "compress", "model_entry": "count_char", "verdict": "DIFF", "witness": [""], "ref_out": "str:''", "cand_out": "EXC:TypeError", "n_tried": 2013}
+{"aid": "M28261", "problem_entry": "justify_lines", "model_entry": "count_char", "verdict": "DIFF", "witness": [[], 5], "ref_out": "list:[]", "cand_out": "int:0", "n_tried": 2012}
+{"aid": "M28262", "problem_entry": "justify_lines", "model_entry": "count_char", "verdict": "DIFF", "witness": [[], 5], "ref_out": "list:[]", "cand_out": "int:0", "n_tried": 2012}
+{"aid": "M28263", "problem_entry": "justify_lines", "model_entry": "count_char", "verdict": "DIFF", "witness": [[], 5], "ref_out": "list:[]", "cand_out": "int:0", "n_tried": 2012}
+{"aid": "M28264", "problem_entry": "justify_lines", "model_entry": "reverse_string", "verdict": "DIFF", "witness": [[], 5], "ref_out": "list:[]", "cand_out": "EXC:TypeError", "n_tried": 2012}
+{"aid": "M28267", "problem_entry": "longest_common_prefix", "model_entry": "count_char", "verdict": "DIFF", "witness": [[]], "ref_out": "str:''", "cand_out": "EXC:TypeError", "n_tried": 2013}

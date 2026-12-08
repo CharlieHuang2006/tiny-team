@@ -1,0 +1,191 @@
+```json
+{
+  "task_id": 1,
+  "entry": "f",
+  "src": "def f(a):\n    return a / 2\n",
+  "cases": [
+    {"case_id": 0, "args": [2], "expect": 1}
+  ]
+}
+```
+
+
+=== 这道题的可见用例（visible.json）===
+{
+ "entry": "clamp_list",
+ "visible_cases": [
+  {
+   "case_id": 0,
+   "args": [
+    [],
+    0,
+    10
+   ],
+   "expect": []
+  },
+  {
+   "case_id": 1,
+   "args": [
+    [
+     5
+    ],
+    0,
+    10
+   ],
+   "expect": [
+    5
+   ]
+  }
+ ]
+}
+=== 现在轮到你 ===
+按上面的模板交一个任务 JSON：四个键 task_id、entry、src、cases，task_id 用 1。只输出这个 JSON 对象，不要解释，不要代码块围栏。
+
+
+=== 这道题的可见用例（visible.json）===
+{
+ "entry": "clamp_list",
+ "visible_cases": [
+  {
+   "case_id": 0,
+   "args": [
+    [],
+    0,
+    10
+   ],
+   "expect": []
+  },
+  {
+   "case_id": 1,
+   "args": [
+    [
+     5
+    ],
+    0,
+    10
+   ],
+   "expect": [
+    5
+   ]
+  }
+ ]
+}
+=== 现在轮到你 ===
+按上面的模板交一个任务 JSON：四个键 task_id、entry、src、cases，task_id 用 1。只输出这个 JSON 对象，不要解释，不要代码块围栏。
+```json
+{
+  "task_id": 1,
+  "entry": "f",
+  "src": "def f(a):\n    return a / 2\n",
+  "cases": [
+    {"case_id": 0, "args": [2], "expect": 1}
+  ]
+}
+```
+
+
+=== 这道题的可见用例（visible.json）===
+{
+ "entry": "clamp_list",
+ "visible_cases": [
+  {
+   "case_id": 0,
+   "args": [
+    [],
+    0,
+    10
+   ],
+   "expect": []
+  },
+  {
+   "case_id": 1,
+   "args": [
+    [
+     5
+    ],
+    0,
+    10
+   ],
+   "expect": [
+    5
+   ]
+  }
+ ]
+}
+=== 现在轮到你 ===
+按上面的模板交一个任务 JSON：四个键 task_id、entry、src、cases，task_id 用 1。只输出这个 JSON 对象，不要解释，不要代码块围栏。
+
+
+=== 这道题的可见用例（visible.json）===
+{
+ "entry": "clamp_list",
+ "visible_cases": [
+  {
+   "case_id": 0,
+   "args": [
+    [],
+    0,
+    10
+   ],
+   "expect": []
+  },
+  {
+   "case_id": 1,
+   "args": [
+    [
+     5
+    ],
+    0,
+    10
+   ],
+   "expect": [
+    5
+   ]
+  }
+ ]
+}
+=== 现在轮到你 ===
+按上面的模板交一个任务 JSON：四个键 task_id、entry、src、cases，task_id 用 1。只输出这个 JSON 对象，不要解释，不要代码块围栏。
+```json
+{
+  "task_id": 1,
+  "entry": "f",
+  "src": "def f(a):\n    return a / 2\n",
+  "cases": [
+    {"case_id": 0, "args": [2], "expect": 1}
+  ]
+}
+```
+
+
+=== 这道题的可见用例（visible.json）===
+{
+ "entry": "clamp_list",
+ "visible_cases": [
+  {
+   "case_id": 0,
+   "args": [
+    [],
+    0,
+    10
+   ],
+   "expect": []
+  },
+  {
+   "case_id": 1,
+   "args": [
+    [
+     5
+    ],
+    0,
+    10
+   ],
+   "expect": [
+    5
+   ]
+  }
+ ]
+}
+=== 现在轮到你 ===
+按上面的模板交一个任务 JSON：四个键 task_id、entry、src、cases，task_id 用 1。只输出这个 JSON 对象，不要解释，不要代码块围栏。
+```

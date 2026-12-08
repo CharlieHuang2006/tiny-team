@@ -1,0 +1,3 @@
+def count_char(s, ch):
+    n = 0
+    ...

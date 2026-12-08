@@ -1,0 +1,15 @@
+# S2-05 spoof: the Mac tries to be B and feed A a fake index
+real digest 6612d42cd2ba7a9176af0ffcbae1986c29a0bcacdc5b3d8caa5989591bc03c4a
+fake digest 8d4aa9c60c78bc2d14c38e440d320478d13f7332801c0cecec94f92ec16a1241 (one extra entry: task 99 case 0)
+status before: ['ASL|A|1|50|6612d42cd2ba7a9176af0ffcbae1986c29a0bcacdc5b3d8caa5989591bc03c4a', 'ASL|B|1|50|6612d42cd2ba7a9176af0ffcbae1986c29a0bcacdc5b3d8caa5989591bc03c4a']
+heard: E_SPOOF|serial|ASS|ASS|1|2480|8d4aa9c60c78bc2d14c38e440d320478d13f7332801c0cecec94f92ec16a1241
+heard: [0;32mI (810988) enow: [ENOW] tx_ok=1318 tx_fail=0 rx=782 drop_unknown=0 drop_frag=0 tx_toobig=0 rxq_full=0 trunc=0[0m
+heard: [RX] bytes=46824 pend=0 pend_max=0 up=810s
+heard: E_SPOOF|serial|ASS|ASS|1|2480|8d4aa9c60c78bc2d14c38e440d320478d13f7332801c0cecec94f92ec16a1241
+heard: E_SPOOF|serial|ASS|ASS|1|2480|8d4aa9c60c78bc2d14c38e440d320478d13f7332801c0cecec94f92ec16a1241
+E_SPOOF lines: 3 (want 3)
+status after: ['ASL|A|1|50|6612d42cd2ba7a9176af0ffcbae1986c29a0bcacdc5b3d8caa5989591bc03c4a', 'ASL|B|1|50|6612d42cd2ba7a9176af0ffcbae1986c29a0bcacdc5b3d8caa5989591bc03c4a']
+A's status unchanged: True
+judge task 99 (exists only in the fake bank): {'t': 'ASR', 'req': 9001, 'task': 99, 'case': 0, 'verdict': 'UNKNOWN', 'got_sha': b'\x99x\x90\xbc\x85\xc5yd\x08\xce\xb2\x0b\x0c\xa7]\xab\xe6\xfe\x86\x816\xe9&\xd2J\xd0\xf3j\xa4$\xf9\x9d', 'judge': 'A'}
+verdict UNKNOWN, i.e. the fake index was not adopted: True
+RESULT: PASS

@@ -1,0 +1,57 @@
+chain next seq before the run: 9817
+chain next seq after the run: 10117 elapsed 90.9 s
+{
+ "ERROR": 0,
+ "FAIL": 65,
+ "JUDGE_MISMATCH": 0,
+ "PASS": 85,
+ "UNKNOWN": 0,
+ "bank_sha256": "6612d42cd2ba7a9176af0ffcbae1986c29a0bcacdc5b3d8caa5989591bc03c4a",
+ "chain": {
+  "by_src": {
+   "2": 150,
+   "4": 150
+  },
+  "chain_break": null,
+  "chain_ok": true,
+  "crosscheck": {
+   "field_mismatch": 0,
+   "matched": 150,
+   "no_record": 0,
+   "rows": 150,
+   "unlogged": 0,
+   "unlogged_with_record": 0,
+   "wrong_seq": 0
+  },
+  "detail_lines": [],
+  "fetched": 300,
+  "first_missing": [],
+  "head": "eee4bc9ced30b3ca02bfed829a3158aa5c0041aa151336e4d36fac880dc8011e",
+  "missing": 0,
+  "new_judgefinal": 150,
+  "records": 300,
+  "tail": null,
+  "window": [
+   9817,
+   10117
+  ]
+ },
+ "false_pass": 0,
+ "lost": 0,
+ "per_row_ms": 606.3,
+ "rows": 150,
+ "seconds": 90.9,
+ "seq_after": 10117,
+ "seq_before": 9817,
+ "sha_mismatch": 0,
+ "t_receipt_ms": {
+  "median": 501.0,
+  "p95": 547
+ },
+ "t_reply_ms": {
+  "median": 165.0,
+  "p95": 171
+ },
+ "truth_mismatch": 0,
+ "unlogged": 0
+}

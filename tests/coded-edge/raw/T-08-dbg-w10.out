@@ -1,0 +1,76 @@
+=== batch 0  id-base 1000  (mesh settled 22s)
+booting: draining 20s
+[00] seed=20261128 coded=False t_k=None copies=0 direct=False t=None local=0.067ms
+[01] seed=20261129 coded=True t_k=4.526 copies=4 direct=False t=None local=0.068ms
+{
+ "arrived": {
+  "max": 2,
+  "median": 1.0,
+  "min": 0,
+  "n": 2
+ },
+ "block_rows": 10,
+ "coded_attempts": 2,
+ "coded_ok": 1,
+ "coded_t_all_s": {
+  "n": 0
+ },
+ "coded_t_k_s": {
+  "n": 0
+ },
+ "decode_ms": {
+  "max": 0.182,
+  "median": 0.182,
+  "min": 0.182,
+  "n": 1
+ },
+ "direct_bytes": {
+  "max": 240,
+  "median": 240.0,
+  "min": 240,
+  "n": 2
+ },
+ "direct_ok": 0,
+ "direct_t_s": {
+  "n": 0
+ },
+ "encoding": "parity",
+ "k": 2,
+ "line_bytes_here": 240,
+ "line_cap_bytes": 254,
+ "local_ms": {
+  "max": 0.068,
+  "median": 0.067,
+  "min": 0.067,
+  "n": 2
+ },
+ "max_block_rows_here": 10,
+ "max_cells_per_shard": 64,
+ "n": 3,
+ "physical_copies": {
+  "max": 4,
+  "median": 2.0,
+  "min": 0,
+  "n": 2
+ },
+ "redundancy": 1.5,
+ "rejected": {
+  "max": 0,
+  "median": 0.0,
+  "min": 0,
+  "n": 2
+ },
+ "req_bytes": {
+  "max": 237,
+  "median": 237.0,
+  "min": 237,
+  "n": 2
+ },
+ "runs": 2,
+ "seed": 20261128,
+ "task": "mv",
+ "to_local": [],
+ "vec_len": 4
+}
+--- batch 0 rc=0
+{"coded_ok": 1, "name": "dbg-w10", "runs": 2, "summary": "raw/T-03-dbg-w10-summary.json"}

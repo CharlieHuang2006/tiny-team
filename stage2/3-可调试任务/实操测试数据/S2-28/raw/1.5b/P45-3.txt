@@ -1,0 +1,138 @@
+```json
+{
+  "task_id": 1419,
+  "entry": "rotate90",
+  "src": "def rotate90(matrix):\n    m = len(matrix)\n    n = len(matrix[0])\n    result = [[0 for _ in range(m)] for _ in range(n)]\n    for r in range(m):\n        for c in range(n):\n            result[c][m-r-1] = matrix[r][c]\n    return result\n",
+  "cases": [
+    {"case_id": 0, "args": [
+     []
+    ],
+    "expect": []
+   },
+   {"case_id": 1, "args": [
+    [
+     [
+      1
+     ]
+    ]
+   ],
+   "expect": [
+    [
+     1
+    ]
+   ]
+  }
+ ]
+}
+```
+```json
+{
+  "task_id": 1419,
+  "entry": "rotate90",
+  "src": "def rotate90(matrix):\n    m = len(matrix)\n    n = len(matrix[0])\n    result = [[0 for _ in range(m)] for _ in range(n)]\n    for r in range(m):\n        for c in range(n):\n            result[c][m-r-1] = matrix[r][c]\n    return result\n",
+  "cases": [
+    {"case_id": 0, "args": [
+     []
+    ],
+    "expect": []
+   },
+   {"case_id": 1, "args": [
+    [
+     [
+      1
+     ]
+    ]
+   ],
+   "expect": [
+    [
+     1
+    ]
+   ]
+  }
+ ]
+}
+```json
+{
+  "task_id": 1419,
+  "entry": "rotate90",
+  "src": "def rotate90(matrix):\n    m = len(matrix)\n    n = len(matrix[0])\n    result = [[0 for _ in range(m)] for _ in range(n)]\n    for r in range(m):\n        for c in range(n):\n            result[c][m-r-1] = matrix[r][c]\n    return result\n",
+  "cases": [
+    {"case_id": 0, "args": [
+     []
+    ],
+    "expect": []
+   },
+   {"case_id": 1, "args": [
+    [
+     [
+      1
+     ]
+    ]
+   ],
+   "expect": [
+    [
+     1
+    ]
+   ]
+  }
+ ]
+}
+```
+```json
+{
+  "task_id": 1419,
+  "entry": "rotate90",
+  "src": "def rotate90(matrix):\n    m = len(matrix)\n    n = len(matrix[0])\n    result = [[0 for _ in range(m)] for _ in range(n)]\n    for r in range(m):\n        for c in range(n):\n            result[c][m-r-1] = matrix[r][c]\n    return result\n",
+  "cases": [
+    {"case_id": 0, "args": [
+     []
+    ],
+    "expect": []
+   },
+   {"case_id": 1, "args": [
+    [
+     [
+      1
+     ]
+    ]
+   ],
+   "expect": [
+    [
+     1
+    ]
+   ]
+  }
+ ]
+}
+```
+```json
+{
+  "task_id": 1419,
+  "entry": "rotate90",
+  "src": "def rotate90(matrix):\n    m = len(matrix)\n    n = len(matrix[0])\n    result = [[0 for _ in range(m)] for _ in range(n)]\n    for r in range(m):\n        for c in range(n):\n            result[c][m-r-1] = matrix[r][c]\n    return result\n",
+  "cases": [
+    {"case_id": 0, "args": [
+     []
+    ],
+    "expect": []
+   },
+   {"case_id": 1, "args": [
+    [
+     [
+      1
+     ]
+    ]
+   ],
+   "expect": [
+    [
+     1
+    ]
+   ]
+  }
+ ]
+}
+```json
+{
+  "task_id": 1419,
+  "entry": "rotate90",
+  "src": "def rotate90(matrix):\n    m = len(matrix)\n    n = len(matrix[0])\n    result = [[0 for _ in range(m)] for _ in range(n)]\n    for r in range(m):\n        for c in range(n):\n            result[c][m-r-1] = matrix[r][c]\n    return result\n

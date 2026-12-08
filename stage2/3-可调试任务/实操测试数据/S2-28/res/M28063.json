@@ -1,0 +1,1 @@
+{"aid": "M28063", "entry": "swap_case", "verdict": "DIFF", "witness": ["a"], "ref_out": "str:'A'", "cand_out": "str:'a'", "n_tried": 2013, "note": "\u7b2c 2 \u4e2a\u8f93\u5165\u7ed3\u679c\u4e0d\u540c"}

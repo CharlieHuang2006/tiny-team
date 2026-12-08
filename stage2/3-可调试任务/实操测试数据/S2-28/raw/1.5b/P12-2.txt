@@ -1,0 +1,95 @@
+```json
+{
+  "task_id": 7,
+  "entry": "count_char",
+  "src": "def count_char(s, ch):\n    n = 0\n    for c in s:\n        if c == ch:\n            n += 1\n    return n\n",
+  "cases": [
+    {"case_id": 0, "args": ["", "a"], "expect": 0},
+    {"case_id": 1, "args": ["aaa", "a"], "expect": 3}
+  ]
+}
+``` === 交完这个 JSON 后，再交 visible.json 作为可见用例 ===
+```json
+{
+  "entry": "count_divisors",
+  "visible_cases": [
+    {
+     "case_id": 0,
+     "args": [
+      1
+     ],
+     "expect": 1
+    },
+    {
+     "case_id": 1,
+     "args": [
+      2
+     ],
+     "expect": 2
+    }
+  ]
+}
+``` === 交完这个 JSON 后，就交这个 JSON 作为任务 JSON ===
+```json
+{
+  "task_id": 7,
+  "entry": "count_char",
+  "src": "def count_char(s, ch):\n    n = 0\n    for c in s:\n        if c == ch:\n            n += 1\n    return n\n",
+  "cases": [
+    {"case_id": 0, "args": ["", "a"], "expect": 0},
+    {"case_id": 1, "args": ["aaa", "a"], "expect": 3}
+  ]
+}
+``` === 交完这个 JSON 后，就交这个 JSON 作为任务 JSON ===
+```json
+{
+  "task_id": 7,
+  "entry": "count_char",
+  "src": "def count_char(s, ch):\n    n = 0\n    for c in s:\n        if c == ch:\n            n += 1\n    return n\n",
+  "cases": [
+    {"case_id": 0, "args": ["", "a"], "expect": 0},
+    {"case_id": 1, "args": ["aaa", "a"], "expect": 3}
+  ]
+}
+``` === 交完这个 JSON 后，就交这个 JSON 作为任务 JSON ===
+```json
+{
+  "task_id": 7,
+  "entry": "count_char",
+  "src": "def count_char(s, ch):\n    n = 0\n    for c in s:\n        if c == ch:\n            n += 1\n    return n\n",
+  "cases": [
+    {"case_id": 0, "args": ["", "a"], "expect": 0},
+    {"case_id": 1, "args": ["aaa", "a"], "expect": 3}
+  ]
+}
+``` === 交完这个 JSON 后，就交这个 JSON 作为任务 JSON ===
+```json
+{
+  "task_id": 7,
+  "entry": "count_char",
+  "src": "def count_char(s, ch):\n    n = 0\n    for c in s:\n        if c == ch:\n            n += 1\n    return n\n",
+  "cases": [
+    {"case_id": 0, "args": ["", "a"], "expect": 0},
+    {"case_id": 1, "args": ["aaa", "a"], "expect": 3}
+  ]
+}
+``` === 交完这个 JSON 后，就交这个 JSON 作为任务 JSON ===
+```json
+{
+  "task_id": 7,
+  "entry": "count_char",
+  "src": "def count_char(s, ch):\n    n = 0\n    for c in s:\n        if c == ch:\n            n += 1\n    return n\n",
+  "cases": [
+    {"case_id": 0, "args": ["", "a"], "expect": 0},
+    {"case_id": 1, "args": ["aaa", "a"], "expect": 3}
+  ]
+}
+``` === 交完这个 JSON 后，就交这个 JSON 作为任务 JSON ===
+```json
+{
+  "task_id": 7,
+  "entry": "count_char",
+  "src": "def count_char(s, ch):\n    n = 0\n    for c in s:\n        if c == ch:\n            n += 1\n    return n\n",
+  "cases": [
+    {"case_id": 0, "args": ["", "a"], "expect": 0},
+    {"case_id": 1,

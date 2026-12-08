@@ -1,0 +1,18 @@
+{
+ "name": "22-request-interrupts-request",
+ "note": "a second request arrives before the first finished",
+ "entries": [
+  [
+   1,
+   0,
+   "exact",
+   "edeaaff3f1774ad2888673770c6d64097e391bc362d7d6fb34982ddf0efd18cb"
+  ]
+ ],
+ "frames": [
+  "ASQ|22|1|0|270|6fd230c1641c9a40caf0f87cb4afffb8abb68d5be27433c0bd9b6e9c374c6fa0\n",
+  "AS1|22|0|3|bGluZSAwMDAKbGluZSAwMDEKbGluZSAwMDIKbGluZSAwMDMKbGluZSAwMDQKbGluZSAwMDUKbGluZSAwMDYKbGluZSAwMDcKbGluZSAwMDgKbGluZSAwMDkKbGluZSAwMTAKbGluZSAwMTEKbGluZSAwMTIKbGluZSAwMTMKbGk=\n",
+  "ASQ|23|1|0|4|edeaaff3f1774ad2888673770c6d64097e391bc362d7d6fb34982ddf0efd18cb\n"
+ ],
+ "reply": "ASR|22|1|0|ERROR|0000000000000000000000000000000000000000000000000000000000000000|B"
+}

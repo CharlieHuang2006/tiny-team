@@ -1,0 +1,129 @@
+=== 参考模型 ===
+```json
+{
+  "task_id": 99,
+  "entry": "reverse_words",
+  "src": "def reverse_words(s):\n    return ' '.join(reversed(s.split()))\n",
+  "cases": [
+    {"case_id": 0, "args": ["", "a"], "expect": ""},
+    {"case_id": 1, "args": ["a", "a"], "expect": "a a"},
+    {"case_id": 2, "args": ["abc", "cba"], "expect": "cba abc"}
+  ]
+}
+``` === 你完成这个任务后，把结果复制到 visible.json 中 ===
+
+---
+
+**参考答案**：（可以只看可见用例）
+
+```json
+{
+  "task_id": 99,
+  "entry": "reverse_words",
+  "src": "def reverse_words(s):\n    return ' '.join(reversed(s.split()))\n",
+  "cases": [
+    {"case_id": 0, "args": ["", "a"], "expect": ""},
+    {"case_id": 1, "args": ["a", "a"], "expect": "a a"},
+    {"case_id": 2, "args": ["abc", "cba"], "expect": "cba abc"}
+  ]
+}
+```
+
+---
+
+## 备注
+
+- 不要问 "我怎么写？"。
+- 不要问 "这个题我不会写吗？"。
+- 不要问 "你写个题，我怎么写？"。
+- 不要问 "你写个题，我不会写吗？"。
+
+如果你确实不会写，可以先查看 `visible.json` 中的案例，然后自己动手写一个。写一个就过。你不需要提交代码，只需要把 JSON 对象复制粘贴到 `visible.json` 中就可以了。
+
+---
+
+**参考答案**：（可以只看可见用例）
+
+```json
+{
+  "task_id": 99,
+  "entry": "reverse_words",
+  "src": "def reverse_words(s):\n    return ' '.join(reversed(s.split()))\n",
+  "cases": [
+    {"case_id": 0, "args": ["", "a"], "expect": ""},
+    {"case_id": 1, "args": ["a", "a"], "expect": "a a"},
+    {"case_id": 2, "args": ["abc", "cba"], "expect": "cba abc"}
+  ]
+}
+```
+
+---
+
+---
+
+**参考答案**：（可以只看可见用例）
+
+```json
+{
+  "task_id": 99,
+  "entry": "reverse_words",
+  "src": "def reverse_words(s):\n    return ' '.join(reversed(s.split()))\n",
+  "cases": [
+    {"case_id": 0, "args": ["", "a"], "expect": ""},
+    {"case_id": 1, "args": ["a", "a"], "expect": "a a"},
+    {"case_id": 2, "args": ["abc", "cba"], "expect": "cba abc"}
+  ]
+}
+```
+
+---
+
+---
+
+**参考答案**：（可以只看可见用例）
+
+```json
+{
+  "task_id": 99,
+  "entry": "reverse_words",
+  "src": "def reverse_words(s):\n    return ' '.join(reversed(s.split()))\n",
+  "cases": [
+    {"case_id": 0, "args": ["", "a"], "expect": ""},
+    {"case_id": 1, "args": ["a", "a"], "expect": "a a"},
+    {"case_id": 2, "args": ["abc", "cba"], "expect": "cba abc"}
+  ]
+}
+```
+
+---
+
+---
+
+**参考答案**：（可以只看可见用例）
+
+```json
+{
+  "task_id": 99,
+  "entry": "reverse_words",
+  "src": "def reverse_words(s):\n    return ' '.join(reversed(s.split()))\n",
+  "cases": [
+    {"case_id": 0, "args": ["", "a"], "expect": ""},
+    {"case_id": 1, "args": ["a", "a"], "expect": "a a"},
+    {"case_id": 2, "args": ["abc", "cba"], "expect": "cba abc"}
+  ]
+}
+```
+
+---
+
+---
+
+**参考答案**：（可以只看可见用例）
+
+```json
+{
+  "task_id": 99,
+  "entry": "reverse_words",
+  "src": "def reverse_words(s):\n    return ' '.join(reversed(s.split()))\n",
+  "cases": [
+    {"case_id": 0

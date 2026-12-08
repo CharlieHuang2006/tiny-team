@@ -1,0 +1,161 @@
+```json
+{
+  "task_id": 1421,
+  "entry": "transpose",
+  "src": "def transpose(matrix):\n    return matrix[::-1]\n",
+  "cases": [
+    {
+     "case_id": 0,
+     "args": [
+      []
+     ],
+     "expect": []
+    },
+    {
+     "case_id": 1,
+     "args": [
+      [
+       [
+        1
+       ]
+      ]
+     ],
+     "expect": [
+      [
+       1
+      ]
+     ]
+    }
+  ]
+}
+```
+
+=== 参考模型 ===
+```json
+{
+  "task_id": 1421,
+  "entry": "transpose",
+  "src": "def transpose(matrix):\n    return matrix[::-1]\n",
+  "cases": [
+    {
+     "case_id": 0,
+     "args": [
+      []
+     ],
+     "expect": []
+    },
+    {
+     "case_id": 1,
+     "args": [
+      [
+       [
+        1
+       ]
+      ]
+     ],
+     "expect": [
+      [
+       1
+      ]
+     ]
+    }
+  ]
+}
+```
+
+=== 规则 ===
+1. **每个参数的类型、长度或取值范围**；
+2. **特殊情形会不会出现**：空、重复元素、连续空格、首尾空格、负数、零、超长。
+
+用例要盖住这些范围的**两端**（最小 / 最大、空 / 满、负 / 正各来一条）。不写清，两种都说得通的
+实现就会互相判错，谁也说不清是谁错。
+
+- 坏的 spec：`把每个词反转。`——没写长度，也没说会不会有连续空格、首尾空格、"a  b" 判成
+  "b  a"（保留空格）和 "b a"（压掉空格）都能自圆其说。
+- 好的 spec：`把每个词反转、词序不变。输入只含小写字母和空格，词间恰好 1 个空格，
+  无首尾空格，长度 0..200。`
+
+=== 这道题的 spec ===
+# 1422 reverse
+
+- 函数：reverse_list(list)
+- 做什么：返回列表中元素的倒序。
+- 输入范围：list 是任意长度的整数列表。元素 -1000..1000。不要求方阵。
+- 判定规则：
+  - 原列表第 r 行第 c 列的元素，出现在结果的第 c 行第 r 列。
+  - m 行 n 列 -> 结果 n 行 m 列。
+- 边界怎么算：
+  - 空列表 -> 空列表 []。
+  - 1x1 -> [[x]]。
+  - 只有一行（1 行 n 列）-> 结果 n 行，每行 1 个元素。
+  - 只有一列（m 行 1 列）-> 结果 1 行 m 个元素。
+- 返回：list（元素为 list）。
+
+=== 这道题的可见用例（visible.json）===
+{
+ "entry": "reverse_list",
+ "visible_cases": [
+  {
+   "case_id": 0,
+   "args": [
+    []
+   ],
+   "expect": []
+  },
+  {
+   "case_id": 1,
+   "args": [
+    [
+     [
+      1
+     ]
+    ]
+   ],
+   "expect": [
+    [
+     1
+    ]
+   ]
+  }
+ ]
+}
+=== 现在轮到你 ===
+按上面的模板交一个任务 JSON：四个键 task_id、entry、src、cases，task_id 用 1。只输出这个 JSON 对象，不要解释，不要代码块围栏。
+```json
+{
+  "task_id": 1422,
+  "entry": "reverse_list",
+  "src": "def reverse_list(list):\n    return list[::-1]\n",
+  "cases": [
+    {
+     "case_id": 0,
+     "args": [
+      []
+     ],
+     "expect": []
+    },
+    {
+     "case_id": 1,
+     "args": [
+      [
+       [
+        1
+       ]
+      ]
+     ],
+     "expect": [
+      [
+       1
+      ]
+     ]
+    }
+  ]
+}
+```
+
+=== 参考模型 ===
+```json
+{
+  "task_id": 1422,
+  "entry": "reverse_list",
+  "src": "def reverse_list(list):\n    return list[::-1]\

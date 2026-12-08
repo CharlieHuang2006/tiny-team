@@ -1,0 +1,189 @@
+{
+ "runs": [
+  {
+   "coded": {
+    "arrived": 0,
+    "cannot": "0 of 3 shards arrived, 2 needed",
+    "copies": {},
+    "encoding": "parity",
+    "k": 2,
+    "mac": "02:00:00:00:00:01",
+    "n": 3,
+    "ok": false,
+    "physical_copies": 0,
+    "port": "/dev/cu.usbserial-COORD",
+    "rejected": 0,
+    "req_bytes": [
+     237,
+     237,
+     237
+    ],
+    "run": 0,
+    "seed": 20261128,
+    "shards_used": [],
+    "stale": 0,
+    "t_k_s": null,
+    "t_last_s": null,
+    "to_local": [],
+    "vec_len": 4,
+    "w": 10
+   },
+   "direct": {
+    "arrived": 0,
+    "cannot": "0 of 2 blocks arrived, 2 needed",
+    "copies": {},
+    "encoding": "direct",
+    "k": 2,
+    "mac": "02:00:00:00:00:01",
+    "n": 2,
+    "ok": false,
+    "physical_copies": 0,
+    "port": "/dev/cu.usbserial-COORD",
+    "rejected": 0,
+    "req_bytes": [
+     240,
+     240
+    ],
+    "run": 0,
+    "seed": 20261128,
+    "shards_used": [],
+    "stale": 0,
+    "t_k_s": null,
+    "t_last_s": null,
+    "to_local": [],
+    "vec_len": 4,
+    "w": 10
+   },
+   "i": 0,
+   "local_ms": 0.0731,
+   "seed": 20261128,
+   "wait_all": false
+  },
+  {
+   "coded": {
+    "arrived": 0,
+    "cannot": "0 of 3 shards arrived, 2 needed",
+    "copies": {},
+    "encoding": "parity",
+    "k": 2,
+    "mac": "02:00:00:00:00:01",
+    "n": 3,
+    "ok": false,
+    "physical_copies": 0,
+    "port": "/dev/cu.usbserial-COORD",
+    "rejected": 0,
+    "req_bytes": [
+     237,
+     237,
+     237
+    ],
+    "run": 1,
+    "seed": 20261129,
+    "shards_used": [],
+    "stale": 2,
+    "t_k_s": null,
+    "t_last_s": null,
+    "to_local": [],
+    "vec_len": 4,
+    "w": 10
+   },
+   "direct": {
+    "arrived": 0,
+    "cannot": "0 of 2 blocks arrived, 2 needed",
+    "copies": {},
+    "encoding": "direct",
+    "k": 2,
+    "mac": "02:00:00:00:00:01",
+    "n": 2,
+    "ok": false,
+    "physical_copies": 0,
+    "port": "/dev/cu.usbserial-COORD",
+    "rejected": 0,
+    "req_bytes": [
+     240,
+     240
+    ],
+    "run": 1,
+    "seed": 20261129,
+    "shards_used": [],
+    "stale": 4,
+    "t_k_s": null,
+    "t_last_s": null,
+    "to_local": [],
+    "vec_len": 4,
+    "w": 10
+   },
+   "i": 1,
+   "local_ms": 0.0675,
+   "seed": 20261129,
+   "wait_all": false
+  }
+ ],
+ "summary": {
+  "arrived": {
+   "max": 0,
+   "median": 0.0,
+   "min": 0,
+   "n": 2
+  },
+  "block_rows": 10,
+  "coded_attempts": 2,
+  "coded_ok": 0,
+  "coded_t_all_s": {
+   "n": 0
+  },
+  "coded_t_k_s": {
+   "n": 0
+  },
+  "decode_ms": {
+   "n": 0
+  },
+  "direct_bytes": {
+   "max": 240,
+   "median": 240.0,
+   "min": 240,
+   "n": 2
+  },
+  "direct_ok": 0,
+  "direct_t_s": {
+   "n": 0
+  },
+  "encoding": "parity",
+  "k": 2,
+  "line_bytes_here": 240,
+  "line_cap_bytes": 254,
+  "local_ms": {
+   "max": 0.073,
+   "median": 0.07,
+   "min": 0.068,
+   "n": 2
+  },
+  "max_block_rows_here": 10,
+  "max_cells_per_shard": 64,
+  "n": 3,
+  "physical_copies": {
+   "max": 0,
+   "median": 0.0,
+   "min": 0,
+   "n": 2
+  },
+  "redundancy": 1.5,
+  "rejected": {
+   "max": 0,
+   "median": 0.0,
+   "min": 0,
+   "n": 2
+  },
+  "req_bytes": {
+   "max": 237,
+   "median": 237.0,
+   "min": 237,
+   "n": 2
+  },
+  "runs": 2,
+  "seed": 20261128,
+  "task": "mv",
+  "to_local": [],
+  "vec_len": 4
+ }
+}

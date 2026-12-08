@@ -1,0 +1,56 @@
+{
+ "task_id": 28152,
+ "entry": "is_armstrong",
+ "src": "def is_armstrong(n):\n    if n == 0:\n        return True\n    if n < 0:\n        return False\n    digits = [int(d) for d in str(n)]\n    power_sum = sum(d ** len(digits) for d in digits)\n    return power_sum == n\n",
+ "cases": [
+  {
+   "case_id": 0,
+   "args": [
+    0
+   ],
+   "expect": true
+  },
+  {
+   "case_id": 1,
+   "args": [
+    9
+   ],
+   "expect": true
+  },
+  {
+   "case_id": 2,
+   "args": [
+    153
+   ],
+   "expect": true
+  },
+  {
+   "case_id": 3,
+   "args": [
+    9474
+   ],
+   "expect": true
+  },
+  {
+   "case_id": 4,
+   "args": [
+    100
+   ],
+   "expect": false
+  },
+  {
+   "case_id": 5,
+   "args": [
+    1634
+   ],
+   "expect": true
+  },
+  {
+   "case_id": 6,
+   "args": [
+    10
+   ],
+   "expect": false
+  }
+ ]
+}

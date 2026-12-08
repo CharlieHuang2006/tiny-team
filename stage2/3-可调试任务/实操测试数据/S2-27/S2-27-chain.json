@@ -1,0 +1,48 @@
+{
+ "chain_parsed": 5821,
+ "chain_task_records": 5821,
+ "dump_reason": null,
+ "extra_in_chain": 4933,
+ "field_mismatch": 0,
+ "heartbeat": {
+  "missing": [],
+  "on_card": 0,
+  "sent": 0
+ },
+ "matched": 888,
+ "missing_in_chain": 0,
+ "records": 16622,
+ "rows": 888,
+ "rows_with_result": 888,
+ "samples": {
+  "extra": [
+   [
+    1,
+    0,
+    "b98e0a18af575c28"
+   ],
+   [
+    1,
+    0,
+    "b98e0a18af575c28"
+   ],
+   [
+    1,
+    0,
+    "b98e0a18af575c28"
+   ],
+   [
+    1,
+    0,
+    "b98e0a18af575c28"
+   ],
+   [
+    1,
+    0,
+    "b98e0a18af575c28"
+   ]
+  ],
+  "field_mismatch": [],
+  "missing": []
+ }
+}

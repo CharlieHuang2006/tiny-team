@@ -1,0 +1,73 @@
+```json
+{
+  "task_id": 1,
+  "entry": "is_palindrome",
+  "src": "def is_palindrome(s):\n    s = s.replace(' ', '').lower()\n    return s == s[::-1]\n",
+  "cases": [
+    {"case_id": 0, "args": ["", "a"], "expect": true},
+    {"case_id": 1, "args": ["a"], "expect": true},
+    {"case_id": 2, "args": ["abc", "a"], "expect": false},
+    {"case_id": 3, "args": ["abc", "b"], "expect": false},
+    {"case_id": 4, "args": ["AaA", "A"], "expect": true}
+  ]
+}
+```
+
+
+---
+
+# 派活模板：给 LLM coding agent 的任务格式
+
+你要交的是**一个纯函数 + 一组用例**，不是一整份程序。板子（ESP32-S3 上的 MicroPython 沙箱）
+会自己跑、自己判，回 `PASS / FAIL / ERROR / TIMEOUT / MEMORY / REJECTED`。
+
+## 1. 交什么
+
+一个 JSON 对象，四个键：
+
+```json
+{
+  "task_id": 7,
+  "entry": "count_char",
+  "src": "def count_char(s, ch):\n    n = 0\n    ...\n",
+  "cases": [
+    {"case_id": 0, "args": ["", "a"], "expect": 0},
+    {"case_id": 1, "args": ["aaa", "a"], "expect": 3}
+  ]
+}
+```
+
+| 键 | 规则 |
+|---|---|
+| `task_id` | int，1 .. 2**31-1 |
+| `entry` | 你要实现的函数名；`src` 里必须有 `def <entry>(`，**而且它必须是 `src` 里第一个 `def`**（板子只调第一个定义；辅助函数写在它后面） |
+| `src` | UTF-8 ≤1024 B；只能有函数和它用到的辅助函数 |
+| `cases` | 1..32 条；`case_id` 从 0 起、不重复；`args` 是列表（0..8 个） |
+
+**值的类型只有**：`bool`、`None`、`int`（|x| < 2**31）、`str`（≤256 字符）、
+`list`/`tuple`（可嵌套，深度 ≤4，每层 ≤64 项）。
+
+**嵌套深度怎么数**：从 JSON 里那个值本身开始，每套一层 `list`/`tuple` 记一层，最里面的标量不算；
+到第 5 层列表就被拒。**每个参数值、`expect` 各自单独数**，互不相加。
+
+- `expect` 从值本身数起，最多 4 层：`[[[[1]]]]` 是 4 层 → 过；`[[[[[1]]]]]` 是 5 层 → 拒。
+- `args` 外面那层列表**算一层**（`args` 整体必须是列表），所以每个参数最多再套 3 层：
+  `"args": [[[[1]]]]` 里那个参数是 3 层 → 过；`"args": [[[[[1]]]]]` 是 4 层 → 拒。
+
+（下面都是 `task_check.py` 实跑输出。四份 JSON 只差这一处：`"task_id"` 各不同，其余键同
+`{"entry": "f", "src": "def f(a):\n    return a\n"}`。）
+
+```
+# 1) expect 套 4 层
+"cases": [{"case_id": 0, "args": [[]], "expect": [[[[1]]]]}]
+OK 1 cases
+
+# 2) expect 套 5 层
+"cases": [{"case_id": 0, "args": [[]], "expect": [[[[[1]]]]]}]
+REJECT cases[0].expect[0][0][0][0]: nested deeper than 4
+
+# 3) args 里那个参数套 3 层（加 args 自己这层 = 总数 4）
+"cases": [{"case_id": 0, "args": [[[[1]]]], "expect": [[[1]]]}]
+OK 1 cases
+
+# 4) args 里那个参数套 4 层（总数 5

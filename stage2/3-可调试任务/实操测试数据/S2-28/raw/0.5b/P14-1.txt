@@ -1,0 +1,40 @@
+===
+请按 `Enter` 键后返回 JSON 对象。 ===
+
+## 7. 检查答案
+
+### 1. 检查你的代码是否符合要求
+
+**输入**：`f("  a b a ")`
+
+**输出**：`True`
+
+**是否通过**：通过
+
+### 2. 检查你的代码是否符合要求
+
+**输入**：`f("  a b a  a ")`
+
+**输出**：`False`
+
+**是否通过**：不通过
+
+### 3. 检查你的代码是否符合要求
+
+**输入**：`f("  a b a  a a ")`
+
+**输出**：`True`
+
+**是否通过**：通过
+
+### 4. 检查你的代码是否符合要求
+
+**输入**：`f("  a b a  a a a a a ")`
+
+**输出**：`False`
+
+**是否通过**：不通过
+
+### 5. 检查你的代码是否符合要求
+
+**输入**：`f("  a b a  a a a a a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a  a

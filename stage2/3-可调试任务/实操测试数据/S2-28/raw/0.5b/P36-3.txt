@@ -1,0 +1,27 @@
+```json
+{
+  "task_id": 1410,
+  "entry": "merge_intervals",
+  "src": "def merge_intervals(intervals):\n    res = []\n    for i in range(len(intervals)):\n        if i == 0:\n            res.append(intervals[i])\n        else:\n            if intervals[i][1] < intervals[i - 1][1]:\n                res.append(intervals[i])\n            else:\n                res.append(intervals[i - 1])\n    res.sort()\n    return res\n"
+}
+```
+
+## 7. 结束
+
+请按要求提交 JSON 对象，格式如下：
+```json
+{
+  "task_id": 2014,
+  "entry": "your_function",
+  "src": "def your_function(a):\n    ...\n",
+  "cases": [
+    {"case_id": 0, "args": ["", "a"], "expect": 0},
+    {"case_id": 1, "args": ["aaa", "a"], "expect": 3},
+    {"case_id": 2, "args": ["abc", "a"], "expect": 1},
+    {"case_id": 3, "args": ["aaa", "b"], "expect": 0},
+    {"case_id": 4, "args": ["AaA", "A"], "expect": 2}
+  ]
+}
+```
+
+请勿提交未按要求格式提交的 JSON。只有按要求格式提交的 JSON 会被判错。

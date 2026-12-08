@@ -1,0 +1,21 @@
+```json
+{
+  "task_id": 1,
+  "entry": "sum_even",
+  "src": "def sum_even(nums):\n    total = 0\n    for x in nums:\n        if x % 2 == 0:\n            total += x\n    return total\n",
+  "cases": [
+    {"case_id": 0, "args": [[]], "expect": 0},
+    {"case_id": 1, "args": [[1, 3]], "expect": 0},
+    {"case_id": 2, "args": [[2, 4]], "expect": 6},
+    {"case_id": 3, "args": [[-2, 3, 6]], "expect": 4}
+  ]
+}
+```json
+
+---
+
+**你也可以**在 **讨论区** 提交一个用例 JSON，格式和上面的相同，然后我会帮你检查、发布。这个 JSON 会先被贴在 **任务列表**，等所有成员都检查通过后，会发布到 **可用用例**。发布后你也可以再修改。
+
+---
+
+**注意**：**任务列表** 和 **可用用例** 会按照任务难度和反馈情况排列，优先发布反馈好的任务。你也可以在讨论区提出任务，我先发布，然后等待其他成员确认，最后发布任务列表。

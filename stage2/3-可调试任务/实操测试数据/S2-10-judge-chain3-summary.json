@@ -1,0 +1,55 @@
+{
+ "ERROR": 0,
+ "FAIL": 3,
+ "JUDGE_MISMATCH": 0,
+ "PASS": 0,
+ "UNKNOWN": 0,
+ "bank_sha256": "6612d42cd2ba7a9176af0ffcbae1986c29a0bcacdc5b3d8caa5989591bc03c4a",
+ "chain": {
+  "by_src": {
+   "2": 3,
+   "4": 3
+  },
+  "chain_break": null,
+  "chain_ok": true,
+  "crosscheck": {
+   "field_mismatch": 0,
+   "matched": 3,
+   "no_record": 0,
+   "rows": 3,
+   "unlogged": 0,
+   "unlogged_with_record": 0,
+   "wrong_seq": 0
+  },
+  "detail_lines": [],
+  "fetched": 6,
+  "first_missing": [],
+  "head": "899fcd961440146331f3f24c720995252679c8d2e46919a5fc8a13a63c6a97aa",
+  "missing": 0,
+  "new_judgefinal": 3,
+  "records": 6,
+  "tail": null,
+  "window": [
+   10876,
+   10882
+  ]
+ },
+ "false_pass": 0,
+ "lost": 0,
+ "per_row_ms": 956.1,
+ "rows": 3,
+ "seconds": 2.9,
+ "seq_after": 10882,
+ "seq_before": 10876,
+ "sha_mismatch": 0,
+ "t_receipt_ms": {
+  "median": 512,
+  "p95": 1013
+ },
+ "t_reply_ms": {
+  "median": 180,
+  "p95": 210
+ },
+ "truth_mismatch": 1,
+ "unlogged": 0
+}

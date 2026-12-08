@@ -1,0 +1,17 @@
+{
+ "name": "02-exact-fail",
+ "note": "exact: one character different",
+ "entries": [
+  [
+   1,
+   0,
+   "exact",
+   "edeaaff3f1774ad2888673770c6d64097e391bc362d7d6fb34982ddf0efd18cb"
+  ]
+ ],
+ "frames": [
+  "ASQ|2|1|0|4|b10bd3130c1c0c13552e64356445290992346ad995cc5c1388a1e6150bc21c07\n",
+  "AS1|2|0|1|YWJkCg==\n"
+ ],
+ "reply": "ASR|2|1|0|FAIL|b10bd3130c1c0c13552e64356445290992346ad995cc5c1388a1e6150bc21c07|B"
+}

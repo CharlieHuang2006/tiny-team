@@ -1,0 +1,23 @@
+# S2-05 corrupted sync: one base64 character flipped on the way to A
+real digest 6612d42cd2ba7a9176af0ffcbae1986c29a0bcacdc5b3d8caa5989591bc03c4a
+A reset: saw_rst=True
+  boot: ESP-ROM:esp32s3-20210327
+  boot: Build:Mar 27 2021
+  boot: rst:0x1 (POWERON),boot:0xa (SPI_FAST_FLASH_BOOT)
+  boot: SPIWP:0xee
+  boot: mode:DIO, clock div:1
+  boot: load:0x3fce2810,len:0x1828
+status after reset: ['ASL|A|0|0|0000000000000000000000000000000000000000000000000000000000000000', 'ASL|B|1|50|6612d42cd2ba7a9176af0ffcbae1986c29a0bcacdc5b3d8caa5989591bc03c4a']
+A is not ready before the sync: True
+sync reply with one byte corrupted: ASE|sync|sha_mismatch
+  extra: ASC|armed
+  extra: ASS|1|2432|6612d42cd2ba7a9176af0ffcbae1986c29a0bcacdc5b3d8caa5989591bc03c4a
+  extra: ASC|fired|184
+status after the corrupted sync: ['ASL|A|0|0|0000000000000000000000000000000000000000000000000000000000000000', 'ASL|B|1|50|6612d42cd2ba7a9176af0ffcbae1986c29a0bcacdc5b3d8caa5989591bc03c4a']
+A stayed not-ready: True
+judge while A has no index: {'t': 'ASM', 'req': 9100, 'task': 1, 'case': 0, 'a': 'ERROR', 'b': 'PASS', 'got_sha': b'\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00'}
+not a PASS: True
+  ASM fields A=ERROR B=PASS (A's ERROR is visible, not hidden)
+clean re-sync: ASYOK|1|50|6612d42cd2ba7a9176af0ffcbae1986c29a0bcacdc5b3d8caa5989591bc03c4a
+judge after recovery: {'t': 'ASR', 'req': 9101, 'task': 1, 'case': 0, 'verdict': 'PASS', 'got_sha': b'\x06\xe9\xd5,\x17 \xfc\xa4\x12\x80>;\x07\xc4\xb2(\xff\x11>0?Lz\xb9Fe1\x9d\x83+\xbf\xb7', 'judge': 'A'}
+RESULT: PASS

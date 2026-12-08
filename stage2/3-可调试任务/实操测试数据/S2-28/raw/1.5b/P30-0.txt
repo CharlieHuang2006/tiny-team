@@ -1,0 +1,135 @@
+```json
+{
+  "task_id": 1404,
+  "entry": "lis_len",
+  "src": "def lis_len(nums):\n    if not nums:\n        return 0\n    dp = [1] * len(nums)\n    for i in range(1, len(nums)):\n        for j in range(i):\n            if nums[i] > nums[j]:\n                dp[i] = max(dp[i], dp[j] + 1)\n    return max(dp)"
+  "cases": [
+    {
+      "case_id": 0,
+      "args": [
+        []
+      ],
+      "expect": 0
+    },
+    {
+      "case_id": 1,
+      "args": [
+        [
+         1
+        ]
+      ],
+      "expect": 1
+    },
+    {
+      "case_id": 2,
+      "args": [
+        [
+         1, 2, 3, 4, 5
+        ]
+      ],
+      "expect": 5
+    },
+    {
+      "case_id": 3,
+      "args": [
+        [
+         5, 4, 3, 2, 1
+        ]
+      ],
+      "expect": 1
+    },
+    {
+      "case_id": 4,
+      "args": [
+        [
+         1, 2, 3, 4, 5, 6, 7, 8, 9, 10
+        ]
+      ],
+      "expect": 10
+    },
+    {
+      "case_id": 5,
+      "args": [
+        [
+         10, 9, 8, 7, 6, 5, 4, 3, 2, 1
+        ]
+      ],
+      "expect": 10
+    },
+    {
+      "case_id": 6,
+      "args": [
+        [
+         1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11
+        ]
+      ],
+      "expect": 11
+    },
+    {
+      "case_id": 7,
+      "args": [
+        [
+         11, 10, 9, 8, 7, 6, 5, 4, 3, 2, 1
+        ]
+      ],
+      "expect": 11
+    },
+    {
+      "case_id": 8,
+      "args": [
+        [
+         1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12
+        ]
+      ],
+      "expect": 12
+    },
+    {
+      "case_id": 9,
+      "args": [
+        [
+         12, 11, 10, 9, 8, 7, 6, 5, 4, 3, 2, 1
+        ]
+      ],
+      "expect": 12
+    },
+    {
+      "case_id": 10,
+      "args": [
+        [
+         1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13
+        ]
+      ],
+      "expect": 13
+    },
+    {
+      "case_id": 11,
+      "args": [
+        [
+         13, 12, 11, 10, 9, 8, 7, 6, 5, 4, 3, 2, 1
+        ]
+      ],
+      "expect": 13
+    },
+    {
+      "case_id": 12,
+      "args": [
+        [
+         1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14
+        ]
+      ],
+      "expect": 14
+    },
+    {
+      "case_id": 13,
+      "args": [
+        [
+         14, 13, 12, 11, 10, 9, 8, 7, 6, 5, 4, 3, 2, 1
+        ]
+      ],
+      "expect": 14
+    },
+    {
+      "case_id": 14,
+      "args": [
+        [
+         1, 2, 3, 4, 5, 6, 7, 

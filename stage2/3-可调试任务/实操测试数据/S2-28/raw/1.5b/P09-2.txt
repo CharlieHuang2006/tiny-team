@@ -1,0 +1,80 @@
+```json
+{
+  "task_id": 7,
+  "entry": "count_char",
+  "src": "def count_char(s, ch):\n    n = 0\n    for c in s:\n        if c == ch:\n            n += 1\n    return n\n",
+  "cases": [
+    {"case_id": 0, "args": ["", "a"], "expect": 0},
+    {"case_id": 1, "args": ["aaa", "a"], "expect": 3}
+  ]
+}
+``` === 交完这个 JSON 后，再交 visible.json 作为可见用例 ===
+```json
+{
+ "entry": "is_armstrong",
+ "visible_cases": [
+  {
+   "case_id": 0,
+   "args": [
+    0
+   ],
+   "expect": true
+  },
+  {
+   "case_id": 1,
+   "args": [
+    9
+   ],
+   "expect": true
+  }
+ ]
+}
+``` === 交完这两个 JSON 后，任务提交成功，任务 id 7 就可以开始使用了 ===
+```
+# 7) expect 套 4 层
+"cases": [{"case_id": 0, "args": [[]], "expect": [[[[1]]]]}]
+OK 1 cases
+
+# 8) expect 套 5 层
+"cases": [{"case_id": 0, "args": [[]], "expect": [[[[[1]]]]]}]
+REJECT cases[0].expect[0][0][0][0]: nested deeper than 4
+
+# 9) args 里那个参数套 3 层（加 args 自己这层 = 总数 4）
+"cases": [{"case_id": 0, "args": [[[[1]]]], "expect": [[[1]]]}]
+OK 1 cases
+
+# 10) args 里那个参数套 4 层（总数 5）
+"cases": [{"case_id": 0, "args": [[[[[1]]]]], "expect": [[[1]]]}]
+REJECT cases[0].args[0][0][0][0]: nested deeper than 4
+``` === 其他任务的提交流程 ===
+- 你交了任务 JSON 后，任务 id 7 就可以开始使用了。
+- 你交了 visible.json 作为可见用例，任务 id 7 就可以开始使用了。
+- 你交了多个任务 JSON 作为可见用例，任务 id 7 就可以开始使用了。
+- 你交了所有任务 JSON 作为可见用例，任务 id 7 就可以开始使用了。
+
+=== 其他任务的提交流程 ===
+- 你交了任务 JSON 后，任务 id 7 就可以开始使用了。
+- 你交了 visible.json 作为可见用例，任务 id 7 就可以开始使用了。
+- 你交了多个任务 JSON 作为可见用例，任务 id 7 就可以开始使用了。
+- 你交了所有任务 JSON 作为可见用例，任务 id 7 就可以开始使用了。
+
+=== 其他任务的提交流程 ===
+- 你交了任务 JSON 后，任务 id 7 就可以开始使用了。
+- 你交了 visible.json 作为可见用例，任务 id 7 就可以开始使用了。
+- 你交了多个任务 JSON 作为可见用例，任务 id 7 就可以开始使用了。
+- 你交了所有任务 JSON 作为可见用例，任务 id 7 就可以开始使用了。
+
+=== 其他任务的提交流程 ===
+- 你交了任务 JSON 后，任务 id 7 就可以开始使用了。
+- 你交了 visible.json 作为可见用例，任务 id 7 就可以开始使用了。
+- 你交了多个任务 JSON 作为可见用例，任务 id 7 就可以开始使用了。
+- 你交了所有任务 JSON 作为可见用例，任务 id 7 就可以开始使用了。
+
+=== 其他任务的提交流程 ===
+- 你交了任务 JSON 后，任务 id 7 就可以开始使用了。
+- 你交了 visible.json 作为可见用例，任务 id 7 就可以开始使用了。
+- 你交了多个任务 JSON 作为可见用例，任务 id 7 就可以开始使用了。
+- 你交了所有任务 JSON 作为可见用例，任务 id 7 就可以开始使用了。
+
+=== 其他任务的提交流程 ===
+- 你交了任务 JSON 后，任务 id 

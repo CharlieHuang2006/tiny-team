@@ -1,0 +1,11 @@
+```json
+{
+  "task_id": 1406,
+  "entry": "eval_expr",
+  "src": "def eval_expr(expr):\n    return eval(expr)\n",
+  "cases": [
+    {"case_id": 0, "args": ["1"], "expect": 1},
+    {"case_id": 1, "args": ["1+2*3"], "expect": 7}
+  ]
+}
+```

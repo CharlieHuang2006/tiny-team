@@ -1,0 +1,56 @@
+{
+ "task_id": 25082,
+ "entry": "binary_gap",
+ "src": "def binary_gap(n):\n    if n <= 0:\n        return 0\n    best = 0\n    run = 0\n    seen = False\n    while n > 0:\n        if n % 2 == 1:\n            if seen and run > best:\n                best = run\n            run = 0\n            seen = True\n        else:\n            if seen:\n                run += 1\n        n = n // 2\n",
+ "cases": [
+  {
+   "case_id": 0,
+   "args": [
+    0
+   ],
+   "expect": 0
+  },
+  {
+   "case_id": 1,
+   "args": [
+    1
+   ],
+   "expect": 0
+  },
+  {
+   "case_id": 2,
+   "args": [
+    5
+   ],
+   "expect": 1
+  },
+  {
+   "case_id": 3,
+   "args": [
+    9
+   ],
+   "expect": 2
+  },
+  {
+   "case_id": 4,
+   "args": [
+    20
+   ],
+   "expect": 1
+  },
+  {
+   "case_id": 5,
+   "args": [
+    1041
+   ],
+   "expect": 5
+  },
+  {
+   "case_id": 6,
+   "args": [
+    6
+   ],
+   "expect": 0
+  }
+ ]
+}

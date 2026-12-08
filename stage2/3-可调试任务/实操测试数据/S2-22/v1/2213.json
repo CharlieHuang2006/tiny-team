@@ -1,0 +1,13 @@
+{
+  "task_id": 2213,
+  "entry": "reverse_string",
+  "src": "def reverse_string(s):\n    out = \"\"\n    i = len(s) - 1\n    while i >= 0:\n        out += s[i]\n        i -= 1\n    return out\n",
+  "cases": [
+    {"case_id": 0, "args": [""], "expect": ""},
+    {"case_id": 1, "args": ["a"], "expect": "a"},
+    {"case_id": 2, "args": ["ab"], "expect": "ba"},
+    {"case_id": 3, "args": ["abc"], "expect": "cba"},
+    {"case_id": 4, "args": ["hello"], "expect": "olleh"},
+    {"case_id": 5, "args": ["ab cd"], "expect": "dc ba"}
+  ]
+}

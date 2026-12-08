@@ -1,0 +1,14 @@
+{
+  "task_id": 2208,
+  "entry": "int_sqrt",
+  "src": "def int_sqrt(n):\n    if n < 0:\n        return -1\n    low = 0\n    high = n\n    while low <= high:\n        mid = (low + high) // 2\n        if mid * mid == n:\n            return mid\n        if mid * mid < n:\n            low = mid + 1\n        else:\n            high = mid - 1\n    return high\n",
+  "cases": [
+    {"case_id": 0, "args": [0], "expect": 0},
+    {"case_id": 1, "args": [1], "expect": 1},
+    {"case_id": 2, "args": [15], "expect": 3},
+    {"case_id": 3, "args": [16], "expect": 4},
+    {"case_id": 4, "args": [99], "expect": 9},
+    {"case_id": 5, "args": [1000000], "expect": 1000},
+    {"case_id": 6, "args": [-4], "expect": -1}
+  ]
+}

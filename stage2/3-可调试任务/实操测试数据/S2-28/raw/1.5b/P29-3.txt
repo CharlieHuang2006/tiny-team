@@ -1,0 +1,83 @@
+```json
+{
+  "task_id": 1,
+  "entry": "sum_even",
+  "src": "def sum_even(nums):\n    total = 0\n    for x in nums:\n        if x % 2 == 0:\n            total += x\n    return total\n",
+  "cases": [
+    {"case_id": 0, "args": [[]], "expect": 0},
+    {"case_id": 1, "args": [[1, 3]], "expect": 0},
+    {"case_id": 2, "args": [[2, 4]], "expect": 6},
+    {"case_id": 3, "args": [[-2, 3, 6]], "expect": 4}
+  ]
+}
+```json
+
+---
+
+```json
+{
+  "task_id": 1,
+  "entry": "count_char",
+  "src": "def count_char(s, ch):\n    n = 0\n    for c in s:\n        if c == ch:\n            n += 1\n    return n\n",
+  "cases": [
+    {"case_id": 0, "args": ["", "a"], "expect": 0},
+    {"case_id": 1, "args": ["aaa", "a"], "expect": 3},
+    {"case_id": 2, "args": ["abc", "a"], "expect": 1},
+    {"case_id": 3, "args": ["aaa", "b"], "expect": 0},
+    {"case_id": 4, "args": ["AaA", "A"], "expect": 2}
+  ]
+}
+```json
+```
+
+---
+
+```json
+{
+  "task_id": 1,
+  "entry": "sum_even",
+  "src": "def sum_even(nums):\n    total = 0\n    for x in nums:\n        if x % 2 == 0:\n            total += x\n    return total\n",
+  "cases": [
+    {"case_id": 0, "args": [[]], "expect": 0},
+    {"case_id": 1, "args": [[1, 3]], "expect": 0},
+    {"case_id": 2, "args": [[2, 4]], "expect": 6},
+    {"case_id": 3, "args": [[-2, 3, 6]], "expect": 4}
+  ]
+}
+```json
+```json
+{
+  "task_id": 1,
+  "entry": "sum_even",
+  "src": "def sum_even(nums):\n    total = 0\n    for x in nums:\n        if x % 2 == 0:\n            total += x\n    return total\n",
+  "cases": [
+    {"case_id": 0, "args": [[]], "expect": 0},
+    {"case_id": 1, "args": [[1, 3]], "expect": 0},
+    {"case_id": 2, "args": [[2, 4]], "expect": 6},
+    {"case_id": 3, "args": [[-2, 3, 6]], "expect": 4}
+  ]
+}
+```json
+```json
+{
+  "task_id": 1,
+  "entry": "sum_even",
+  "src": "def sum_even(nums):\n    total = 0\n    for x in nums:\n        if x % 2 == 0:\n            total += x\n    return total\n",
+  "cases": [
+    {"case_id": 0, "args": [[]], "expect": 0},
+    {"case_id": 1, "args": [[1, 3]], "expect": 0},
+    {"case_id": 2, "args": [[2, 4]], "expect": 6},
+    {"case_id": 3, "args": [[-2, 3, 6]], "expect": 4}
+  ]
+}
+```json
+```json
+{
+  "task_id": 1,
+  "entry": "sum_even",
+  "src": "def sum_even(nums):\n    total = 0\n    for x in nums:\n        if x % 2 == 0:\n            total += x\n    return total\n",
+  "cases": [
+    {"case_id": 0, "args": [[]], "expect": 0},
+    {"case_id": 1, "args": [[1, 3]], "expect": 0},
+    {"case_id": 2, "args": [[2, 4]], "expect": 6},
+    {"case_id": 3, "args": [[-2, 3, 6]], "

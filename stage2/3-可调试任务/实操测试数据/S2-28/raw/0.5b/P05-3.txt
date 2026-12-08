@@ -1,0 +1,48 @@
+```sh
+cd "mini-team/Project Stage 2/3-可调试任务/code"
+python3 task_check.py /path/to/your_task.json
+# 通过：OK 1 cases
+# 不通过：REJECT src line 2: '/' is float division; use '//' for ints
+```
+
+## 7. 提交结果（附真实拒收理由）
+
+```json
+{
+  "task_id": 70001,
+  "entry": "lcm",
+  "src": "def lcm(a, b):\n    ...\n",
+  "cases": [
+    {"case_id": 0, "args": [4, 6], "expect": 12},
+    {"case_id": 1, "args": [0, 5], "expect": 0},
+    {"case_id": 2, "args": [7, 7], "expect": 7},
+    {"case_id": 3, "args": [8, 9], "expect": 72},
+    {"case_id": 4, "args": [200, 200], "expect": 40000}
+  ]
+}
+```
+```
+REJECT src line 2: '/' is float division; use '//' for ints
+```
+
+### 你认为这个任务应该如何实现？
+
+（仅写代码块围栏）
+
+### 说明
+
+1. **题目要求**：给 LLM coding agent 的任务格式。
+2. **输入格式**：1. 一个正整数 a 和 b。
+3. **输出格式**：返回两个正整数 a 和 b 的最小公倍数。
+4. **规则**：计算两个正整数的最小公倍数，如果 a 和 b 都为零，返回 0。
+5. **特殊情况**：空、重复元素、连续空格、首尾空格、负数、零、超长。
+
+### 你的代码块围栏
+
+```python
+def lcm(a, b):
+    if a == 0 or b == 0:
+        return 0
+    gcd = math.gcd(a, b)
+    return abs(a * b) // gcd
+```

@@ -1,0 +1,74 @@
+{
+ "task_id": 25262,
+ "entry": "longest_common_prefix",
+ "src": "def longest_common_prefix(words):\n    if len(words) == 0:\n        return ''\n    first = words[0]\n    k = 0\n    while k < len(first):\n        ch = first[k]\n        for w in words:\n            if w[k] != ch:\n                return first[:k]\n        k += 1\n    return first\n",
+ "cases": [
+  {
+   "case_id": 0,
+   "args": [
+    []
+   ],
+   "expect": ""
+  },
+  {
+   "case_id": 1,
+   "args": [
+    [
+     ""
+    ]
+   ],
+   "expect": ""
+  },
+  {
+   "case_id": 2,
+   "args": [
+    [
+     "abc"
+    ]
+   ],
+   "expect": "abc"
+  },
+  {
+   "case_id": 3,
+   "args": [
+    [
+     "flower",
+     "flow",
+     "flight"
+    ]
+   ],
+   "expect": "fl"
+  },
+  {
+   "case_id": 4,
+   "args": [
+    [
+     "dog",
+     "racecar",
+     "car"
+    ]
+   ],
+   "expect": ""
+  },
+  {
+   "case_id": 5,
+   "args": [
+    [
+     "ab",
+     "a"
+    ]
+   ],
+   "expect": "a"
+  },
+  {
+   "case_id": 6,
+   "args": [
+    [
+     "aa",
+     "aa"
+    ]
+   ],
+   "expect": "aa"
+  }
+ ]
+}

@@ -1,0 +1,12 @@
+# T-17 real-board matrix on /dev/cu.usbserial-COORD (mac 02:00:00:00:00:01)
+P1 parity      child=BOARD-A run=0 arrived=3 outcome=decoded recovered=5.19s
+P1 parity      child=BOARD-A run=1 arrived=3 outcome=decoded recovered=5.11s
+P1 parity      child=BOARD-A run=2 arrived=3 outcome=decoded recovered=5.09s
+P1 parity      child=BOARD-A run=3 arrived=3 outcome=decoded recovered=5.09s
+P1 parity      child=BOARD-A run=4 arrived=3 outcome=decoded recovered=5.1s
+P1 parity      child=BOARD-B run=0 arrived=3 outcome=decoded recovered=5.1s
+P1 parity      child=BOARD-B run=1 arrived=3 outcome=decoded recovered=5.07s
+P1 parity      child=BOARD-B run=2 arrived=3 outcome=decoded recovered=5.1s
+P1 parity      child=BOARD-B run=3 arrived=3 outcome=decoded recovered=4.95s
+P1 parity      child=BOARD-B run=4 arrived=3 outcome=decoded recovered=5.12s
+# summary -> raw/T-17-summary.json  (policies=strict,accept_k, runs/cell=10)

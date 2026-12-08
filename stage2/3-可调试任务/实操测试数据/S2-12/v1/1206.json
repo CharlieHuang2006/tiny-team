@@ -1,0 +1,13 @@
+{
+  "task_id": 1206,
+  "entry": "second_largest",
+  "src": "def second_largest(nums):\n    best = None\n    second = None\n    for x in nums:\n        if best is None or x > best:\n            second = best\n            best = x\n        elif x != best:\n            if second is None or x > second:\n                second = x\n    return second\n",
+  "cases": [
+    {"case_id": 0, "args": [[]], "expect": null},
+    {"case_id": 1, "args": [[5, 5, 5]], "expect": null},
+    {"case_id": 2, "args": [[3, 1, 2]], "expect": 2},
+    {"case_id": 3, "args": [[-1, -2]], "expect": -2},
+    {"case_id": 4, "args": [[10, 10, 9]], "expect": 9},
+    {"case_id": 5, "args": [[1, 2, 2]], "expect": 1}
+  ]
+}

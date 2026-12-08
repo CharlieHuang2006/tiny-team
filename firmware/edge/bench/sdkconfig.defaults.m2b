@@ -1,0 +1,26 @@
+# M2b: the matrix with an observer that can prove what it saw.
+#
+# Until now the two switches had never been on in the same build:
+#   build-usb  had USBMEM=1, WATCH=0   -- records, but nothing observing
+#   build-watch had WATCH=1, USBMEM=0  -- observing, but no way to persist it
+# Every EMIT path in watch_esp.c sits inside `#if CONFIG_BENCH_USBMEM`, so a
+# watcher without the stick cannot leave evidence, and a ledger without the
+# watcher cannot contain a single rule event.  This variant is the first that
+# can answer the only question that matters for A7/A8/A9:
+#   "does what the rule saw match what the record says?"
+#
+# Deliberately identical to sdkconfig.defaults.usb except for CONFIG_BENCH_WATCH,
+# so the difference against the running campaign is exactly one observer and
+# nothing else.  Same 8 MB layout as build-usb (both units keep nvs at 0x9000
+# and the app at 0x10000, so one set of instructions covers either board).
+#
+# The USB PHY is still shared between the console and the OTG controller, so
+# the console stays on UART0 alone and the stick owns the USB port.
+CONFIG_ESP_CONSOLE_SECONDARY_NONE=y
+CONFIG_ESP_CONSOLE_UART_DEFAULT=y
+
+CONFIG_LOG_DEFAULT_LEVEL_INFO=y
+
+CONFIG_BENCH_USBMEM=y
+CONFIG_BENCH_USBMEM_SEED=y
+CONFIG_BENCH_WATCH=y

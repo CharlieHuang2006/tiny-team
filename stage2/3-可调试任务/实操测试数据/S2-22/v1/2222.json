@@ -1,0 +1,13 @@
+{
+  "task_id": 2222,
+  "entry": "sum_nested",
+  "src": "def sum_nested(items):\n    total = 0\n    for item in items:\n        if isinstance(item, (list, tuple)):\n            total += sum_nested(item)\n        else:\n            total += item\n    return total\n",
+  "cases": [
+    {"case_id": 0, "args": [[]], "expect": 0},
+    {"case_id": 1, "args": [[1, 2, 3]], "expect": 6},
+    {"case_id": 2, "args": [[[1, 2], [3, 4]]], "expect": 10},
+    {"case_id": 3, "args": [[1, [2, [3]]]], "expect": 6},
+    {"case_id": 4, "args": [[[[]]]], "expect": 0},
+    {"case_id": 5, "args": [[[-1, 2], [-3]]], "expect": -2}
+  ]
+}

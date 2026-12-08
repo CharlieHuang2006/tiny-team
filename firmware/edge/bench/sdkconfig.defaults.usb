@@ -1,0 +1,15 @@
+# USB-memory variant of the bench (build with -B build-usb).
+#
+# The ESP32-S3 shares one USB PHY between the USB-Serial-JTAG console and the
+# USB-OTG controller, so a stick on the OTG port and a log on USB cannot exist
+# at the same time.  The console therefore moves to UART0 alone, which on a
+# DevKitC-style board means the cable goes to the UART port (the USB-UART
+# bridge) and the stick goes to the USB port.
+CONFIG_ESP_CONSOLE_SECONDARY_NONE=y
+CONFIG_ESP_CONSOLE_UART_DEFAULT=y
+
+# Log at 115200 on UART0 is the only wire out of the board.
+CONFIG_LOG_DEFAULT_LEVEL_INFO=y
+
+CONFIG_BENCH_USBMEM=y
+CONFIG_BENCH_USBMEM_SEED=y

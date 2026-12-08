@@ -1,0 +1,63 @@
+{
+ "task_id": 25053,
+ "entry": "eval_expr",
+ "src": "def eval_expr(e):\n    p = [0]\n    return _add(e, p)\n\n\ndef _atom(e, p):\n    j = p[0]\n    while j < len(e) and '0' <= e[j] <= '9':\n        j += 1\n    v = int(e[p[0]:j])\n    p[0] = j\n    return v\n\n\ndef _mul(e, p):\n    v = _atom(e, p)\n    while p[0] < len(e) and (e[p[0]] == '*' or e[p[0]] == '/'):\n        if e[p[0]] == '*':\n            p[0] += 1\n            v = v * _atom(e, p)\n        else:\n            p[0] += 2\n            v = v // _atom(e, p)\n    return v\n\n\ndef _add(e, p):\n    v = _mul(e, p)\n    while p[0] < len(e):\n        c = e[p[0]]\n        if c != '+' and c != '-':\n            break\n        p[0] += 1\n        r = _mul(e, p)\n        if c == '+':\n            v = v + r\n        else:\n            v = v - r\n    return v\n",
+ "cases": [
+  {
+   "case_id": 0,
+   "args": [
+    "1"
+   ],
+   "expect": 1
+  },
+  {
+   "case_id": 1,
+   "args": [
+    "1+2*3"
+   ],
+   "expect": 7
+  },
+  {
+   "case_id": 2,
+   "args": [
+    "(1+2)*3"
+   ],
+   "expect": 9
+  },
+  {
+   "case_id": 3,
+   "args": [
+    "7//2"
+   ],
+   "expect": 3
+  },
+  {
+   "case_id": 4,
+   "args": [
+    "2*(3+4)-5"
+   ],
+   "expect": 9
+  },
+  {
+   "case_id": 5,
+   "args": [
+    "10-3-4"
+   ],
+   "expect": 3
+  },
+  {
+   "case_id": 6,
+   "args": [
+    "100//10//2"
+   ],
+   "expect": 5
+  },
+  {
+   "case_id": 7,
+   "args": [
+    "(2-5)*2"
+   ],
+   "expect": -6
+  }
+ ]
+}

@@ -1,0 +1,17 @@
+{
+ "name": "09-unknown-case",
+ "note": "a case the library does not have",
+ "entries": [
+  [
+   1,
+   0,
+   "exact",
+   "edeaaff3f1774ad2888673770c6d64097e391bc362d7d6fb34982ddf0efd18cb"
+  ]
+ ],
+ "frames": [
+  "ASQ|9|1|7|4|edeaaff3f1774ad2888673770c6d64097e391bc362d7d6fb34982ddf0efd18cb\n",
+  "AS1|9|0|1|YWJjCg==\n"
+ ],
+ "reply": "ASR|9|1|7|UNKNOWN|edeaaff3f1774ad2888673770c6d64097e391bc362d7d6fb34982ddf0efd18cb|B"
+}

@@ -1,0 +1,1892 @@
+# phase=t14b5-120 port=/dev/cu.usbserial-COORD baud=115200 duration=120s interval=5.0s reset=True child_logs=True
+[0.001 coord] ave=+0.000 bal=-926510094425920 h1=0.489 L=3060 C=72 R=212
+[0.001 coord] 1s wPI_FAST_FLASH_BOOT)
+[0.001 coord] configsip: 0, SPIWP:0xee
+[0.001 child] [0m
+[0.001 child] <>
+[0.001 child] [0;32mI (21786) Build:Mar 27 2021
+[0.001 child] rst:0x1 (POWERON),boot:0xa (SPI_FAST_FLASH_BOOT)
+[0.001 child] SPIWP:0xee
+[0.001 child] mode:DIO, clock div:1
+[0.001 child] load:0x3fce2810,len:0x1828
+[0.001 child] load:0x403c8700,len:0x4
+[0.001 child] load:0x403c8704,len:0xce8
+[0.002 child] load:0x403cb700,len:0x2eb8
+[0.002 child] entry 0x403c8918
+[0.002 child] [0;32mI (27) boot: ESP-ID[0m
+[0.002 child] 2b:db:67:19[0m
+[0.002 child] <>
+[0.002 child] [0;3Build:Mar 27 2021
+[0.002 child] rst:0x1 (POWERON),boot:0x8 (SPI_FAST_FLASH_BOOT)
+[0.002 child] SPIWP:0xee
+[0.002 child] mode:DIO, clock div:1
+[0.002 child] load:0x3fce2810,len:0x1828
+[0.002 child] load:0x403c8700,len:0x4
+[0.002 child] load:0x403c8704,len:0xce8
+[0.002 child] load:0x403cb700,len:0x2eb8
+[0.002 child] entry 0x403c8918
+[0.002 child] [0;32mI (27) boot: ESP-ID2b:db:67:19[0m
+[0.821 coord] clk_drv:0x00,q_drREC t=22s wave=+0.000 bal=926510094425920 h1=0.548 L=3157 C=91 R=256
+[1.210 coord] I (29316) wifi:station: 02:00:00:00:00:02 leave, AID = 1, reason = 15, bss_flags is 34311266, bss:0x3fffedf4
+[1.212 coord] [0;32mI (29316) mesh: mesh event id=4[0m
+[1.218 child] I (24775) wifi:state: run -> init (0xf00)
+[1.218 child] I (24778) wifi:new:<1,0>, old:<1,1>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+[1.218 child] I (24780) mesh: [wifi]disconnected reason:15(4-way handshake timeout), continuous:4/max:12, non-root, vote(,)<><>
+[1.218 child] [0;32mI (24780) mesh: mesh event id=8[0m
+[1.255 child] I (24822) wifi:new:<1,1>, old:<1,0>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+[1.255 child] I (24823) wifi:state: init -> auth (0xb0)
+[1.255 child] I (24830) wifi:state: auth -> assoc (0x0)
+[1.259 coord] I (29376) wifi:station: 02:00:00:00:00:02 join, AID=1, bgn, 40U
+[1.264 child] I (24842) wifi:state: assoc -> run (0x10)
+[1.265 coord] [0;32mI (29376) mesh: mesh event id=25[0m
+[1.293 child] I (24846) mesh: <MESH_NWK_MIE_CHANGE><><><><ROOT ADDR><><><>
+[1.293 child] I (24847) mesh: <MESH_NWK_ROOT_ADDR>from assoc, layer:2, root_addr:38:18:2b:db:67:19, root_cap:1
+[1.293 child] I (24850) mesh: <MESH_NWK_ROOT_ADDR>idle, layer:2, root_addr:38:18:2b:db:67:19, conflict_roots.num:0<>
+[1.293 child] [0;32mI (24859) mesh: root address: 02:00:00:00:00:06[0m
+[1.821 coord] REC t=23s wave=+0.000 bal=-88573 h1=0.691 L=3168 C=147 R=349
+[2.059 tx] >>> {"kind":"task","task_type":"team_ping","to":"team"}
+[2.075 coord] [route] task -> mesh broadcast: {"kind":"task","task_type":"team_ping","to":"team"}
+[2.478 child] [0;32mI (25998) run: [0m
+[2.479 child] [0;32mI (25999) run: unit A  t=  25.1 s  tick 20[0m
+[2.479 child] [0;32mI (26000) run:   L    175917 steps/s     35183 sym/s  h=0.1038  H1=2.7119 dH=0.0051[0m
+[2.479 child] [0;32mI (26004) run:   R    389144 steps/s     77829 sym/s  h=1.0888  H1=3.6476 dH=1.2198[0m
+[2.479 child] [0;32mI (26012) run:   cut x[ -0.50   8.52] y[ -0.50   8.47] z[ 25.00  27.00]  g=0.05[0m
+[2.479 child] [0;32mI (26020) run:   L n=691527 blk=5   R n=1524613 blk=11[0m
+[2.479 child] [0;32mI (26026) run:   link: sent=43221 got=39180 rej=25 gap=81 age=31824us max=322304us ivavg=520us ivp50<0.8ms ivslow=121/39179[0m
+[2.479 child] [0;32mI (26037) run:   coupled pair: g=2.00 resid=6.106e-06 peer=live[0m
+[2.479 child] [0;32mI (26044) run:   heap int 180511  psram 4159676[0m
+[2.743 coord] I (30846) wifi:station: 02:00:00:00:00:03 leave, AID = 2, reason = 15, bss_flags is 34311266, bss:0x3ffffb90
+[2.745 coord] [0;32mI (30856) mesh: mesh event id=4[0m
+[2.751 child] I (24778) wifi:state: run -> init (0xf00)
+[2.751 child] I (24781) wifi:new:<1,0>, old:<1,1>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+[2.751 child] I (24785) mesh: [wifi]disconnected reason:15(4-way handshake timeout), continuous:4/max:12, non-root, vote(,)<><>
+[2.751 child] [0;32mI (24785) mesh: mesh event id=8[0m
+[2.790 child] I (24827) wifi:new:<1,1>, old:<1,0>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+[2.790 child] I (24828) wifi:state: init -> auth (0xb0)
+[2.790 child] I (24834) wifi:state: auth -> assoc (0x0)
+[2.795 coord] I (30906) wifi:station: 02:00:00:00:00:03 join, AID=2, bgn, 40U
+[2.800 child] I (24847) wifi:state: assoc -> run (0x10)
+[2.800 coord] [0;32mI (30916) mesh: mesh event id=25[0m
+[2.828 child] I (24851) mesh: <MESH_NWK_MIE_CHANGE><><><><ROOT ADDR><><><>
+[2.828 child] I (24852) mesh: <MESH_NWK_ROOT_ADDR>from assoc, layer:2, root_addr:38:18:2b:db:67:19, root_cap:1
+[2.828 child] I (24855) mesh: <MESH_NWK_ROOT_ADDR>idle, layer:2, root_addr:38:18:2b:db:67:19, conflict_roots.num:0<>
+[2.828 child] [0;32mI (24864) mesh: root address: 02:00:00:00:00:06[0m
+[2.842 coord] REC t=24s wave=+0.000 bal=926510094425920 h1=0.721 L=3270 C=157 R=397
+[3.842 coord] REC t=25s wave=+0.000 bal=926510094425920 h1=0.815 L=3270 C=157 R=557
+[3.999 child] [0;32mI (25989) run: [0m
+[3.999 child] [0;32mI (25989) run: unit B  t=  25.1 s  tick 20[0m
+[3.999 child] [0;32mI (25990) run:   L    176312 steps/s     35262 sym/s  h=0.0607  H1=1.7735 dH=0.0004[0m
+[3.999 child] [0;32mI (25993) run:   R    389109 steps/s     77822 sym/s  h=1.0888  H1=3.6476 dH=1.2198[0m
+[3.999 child] [0;32mI (26002) run:   cut x[ -0.50   8.38] y[ -0.50   8.46] z[ 25.00  26.77]  g=0.05[0m
+[3.999 child] [0;32mI (26010) run:   L n=690727 blk=5   R n=1524540 blk=11[0m
+[3.999 child] [0;32mI (26016) run:   link: sent=43171 got=41985 rej=31 gap=12 age=30450us max=113645us ivavg=485us ivp50<0.8ms ivslow=55/41984[0m
+[3.999 child] [0;32mI (26027) run:   coupled pair: g=2.00 resid=6.106e-06 peer=live[0m
+[3.999 child] [0;32mI (26034) run:   heap int 180483  psram 4159676[0m
+[4.280 coord] I (32386) wifi:station: 02:00:00:00:00:02 leave, AID = 1, reason = 15, bss_flags is 34311266, bss:0x3fffedf4
+[4.282 coord] [0;32mI (32386) mesh: mesh event id=4[0m
+[4.288 child] I (27845) wifi:state: run -> init (0xf00)
+[4.288 child] I (27848) wifi:new:<1,0>, old:<1,1>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+[4.288 child] I (27851) mesh: [wifi]disconnected reason:15(4-way handshake timeout), continuous:5/max:12, non-root, vote(,)<><>
+[4.288 child] [0;32mI (27851) mesh: mesh event id=8[0m
+[4.326 child] I (27893) wifi:new:<1,1>, old:<1,0>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+[4.326 child] I (27894) wifi:state: init -> auth (0xb0)
+[4.326 child] I (27902) wifi:state: auth -> assoc (0x0)
+[4.331 coord] I (32446) wifi:station: 02:00:00:00:00:02 join, AID=1, bgn, 40U
+[4.337 coord] [0;32mI (32456) mesh: mesh event id=25[0m
+[4.364 child] I (27914) wifi:state: assoc -> run (0x10)
+[4.364 child] I (27917) mesh: <MESH_NWK_MIE_CHANGE><><><><ROOT ADDR><><><>
+[4.364 child] I (27918) mesh: <MESH_NWK_ROOT_ADDR>from assoc, layer:2, root_addr:38:18:2b:db:67:19, root_cap:1
+[4.364 child] I (27921) mesh: <MESH_NWK_ROOT_ADDR>idle, layer:2, root_addr:38:18:2b:db:67:19, conflict_roots.num:0<>
+[4.365 child] [0;32mI (27930) mesh: root address: 02:00:00:00:00:06[0m
+[4.842 coord] REC t=26s wave=+0.000 bal=926510094425920 h1=0.886 L=3270 C=157 R=717
+[5.815 coord] I (33926) wifi:station: 02:00:00:00:00:03 leave, AID = 2, reason = 15, bss_flags is 34311266, bss:0x3ffffb90
+[5.817 coord] [0;32mI (33926) mesh: mesh event id=4[0m
+[5.823 child] I (27849) wifi:state: run -> init (0xf00)
+[5.823 child] I (27853) wifi:new:<1,0>, old:<1,1>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+[5.823 child] I (27857) mesh: [wifi]disconnected reason:15(4-way handshake timeout), continuous:5/max:12, non-root, vote(,)<><>
+[5.823 child] [0;32mI (27857) mesh: mesh event id=8[0m
+[5.852 coord] REC t=27s wave=+0.000 bal=64570081 h1=0.984 L=3270 C=241 R=793
+[5.862 child] I (27899) wifi:new:<1,1>, old:<1,0>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+[5.862 child] I (27900) wifi:state: init -> auth (0xb0)
+[5.862 child] I (27906) wifi:state: auth -> assoc (0x0)
+[5.866 coord] I (33976) wifi:station: 02:00:00:00:00:03 join, AID=2, bgn, 40U
+[5.872 coord] [0;32mI (33986) mesh: mesh event id=25[0m
+[5.899 child] I (27919) wifi:state: assoc -> run (0x10)
+[5.899 child] I (27922) mesh: <MESH_NWK_MIE_CHANGE><><><><ROOT ADDR><><><>
+[5.899 child] I (27923) mesh: <MESH_NWK_ROOT_ADDR>from assoc, layer:2, root_addr:38:18:2b:db:67:19, root_cap:1
+[5.900 child] I (27926) mesh: <MESH_NWK_ROOT_ADDR>idle, layer:2, root_addr:38:18:2b:db:67:19, conflict_roots.num:0<>
+[5.900 child] [0;32mI (27935) mesh: root address: 02:00:00:00:00:06[0m
+[6.822 coord] REC t=28s wave=+0.000 bal=-926510094425920 h1=1.009 L=3328 C=248 R=880
+[7.060 tx] >>> {"kind":"task","task_type":"team_ping","to":"team"}
+[7.076 coord] [route] task -> mesh broadcast: {"kind":"task","task_type":"team_ping","to":"team"}
+[7.351 coord] I (35456) wifi:station: 02:00:00:00:00:02 leave, AID = 1, reason = 15, bss_flags is 34311266, bss:0x3fffedf4
+[7.353 coord] [0;32mI (35466) mesh: mesh event id=4[0m
+[7.359 child] I (30916) wifi:state: run -> init (0xf00)
+[7.359 child] I (30919) wifi:new:<1,0>, old:<1,1>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+[7.359 child] I (30921) mesh: [wifi]disconnected reason:15(4-way handshake timeout), continuous:6/max:12, non-root, vote(,)<><>
+[7.359 child] [0;32mI (30921) mesh: mesh event id=8[0m
+[7.398 child] I (30965) wifi:new:<1,1>, old:<1,0>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+[7.398 child] I (30966) wifi:state: init -> auth (0xb0)
+[7.398 child] I (30974) wifi:state: auth -> assoc (0x0)
+[7.403 coord] I (35516) wifi:station: 02:00:00:00:00:02 join, AID=1, bgn, 40U
+[7.409 coord] [0;32mI (35526) mesh: mesh event id=25[0m
+[7.436 child] I (30986) wifi:state: assoc -> run (0x10)
+[7.436 child] I (30989) mesh: <MESH_NWK_MIE_CHANGE><><><><ROOT ADDR><><><>
+[7.436 child] I (30990) mesh: <MESH_NWK_ROOT_ADDR>from assoc, layer:2, root_addr:38:18:2b:db:67:19, root_cap:1
+[7.436 child] I (30993) mesh: <MESH_NWK_ROOT_ADDR>idle, layer:2, root_addr:38:18:2b:db:67:19, conflict_roots.num:0<>
+[7.436 child] [0;32mI (31002) mesh: root address: 02:00:00:00:00:06[0m
+[7.851 coord] REC t=29s wave=+0.000 bal=-926510094425920 h1=0.988 L=3488 C=248 R=880
+[8.852 coord] REC t=30s wave=+0.000 bal=-926510094425920 h1=0.968 L=3648 C=248 R=880
+[8.886 coord] I (36996) wifi:station: 02:00:00:00:00:03 leave, AID = 2, reason = 15, bss_flags is 34311266, bss:0x3fffaf7c
+[8.888 coord] [0;32mI (36996) mesh: mesh event id=4[0m
+[8.894 child] I (30921) wifi:state: run -> init (0xf00)
+[8.894 child] I (30924) wifi:new:<1,0>, old:<1,1>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+[8.894 child] I (30928) mesh: [wifi]disconnected reason:15(4-way handshake timeout), continuous:6/max:12, non-root, vote(,)<><>
+[8.895 child] [0;32mI (30928) mesh: mesh event id=8[0m
+[8.937 child] I (30974) wifi:new:<1,1>, old:<1,0>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+[8.938 child] I (30975) wifi:state: init -> auth (0xb0)
+[8.938 child] I (30981) wifi:state: auth -> assoc (0x0)
+[8.941 coord] I (37056) wifi:station: 02:00:00:00:00:03 join, AID=2, bgn, 40U
+[8.947 coord] [0;32mI (37066) mesh: mesh event id=25[0m
+[8.974 child] I (30993) wifi:state: assoc -> run (0x10)
+[8.974 child] I (30997) mesh: <MESH_NWK_MIE_CHANGE><><><><ROOT ADDR><><><>
+[8.974 child] I (30997) mesh: <MESH_NWK_ROOT_ADDR>from assoc, layer:2, root_addr:38:18:2b:db:67:19, root_cap:1
+[8.974 child] I (31001) mesh: <MESH_NWK_ROOT_ADDR>idle, layer:2, root_addr:38:18:2b:db:67:19, conflict_roots.num:0<>
+[8.974 child] [0;32mI (31009) mesh: root address: 02:00:00:00:00:06[0m
+[9.852 coord] REC t=31s wave=+0.000 bal=-926510094425920 h1=0.949 L=3808 C=248 R=880
+[10.426 coord] I (38536) wifi:station: 02:00:00:00:00:02 leave, AID = 1, reason = 15, bss_flags is 34311266, bss:0x3fffedf4
+[10.428 coord] [0;32mI (38536) mesh: mesh event id=4[0m
+[10.431 child] I (33988) wifi:state: run -> init (0xf00)
+[10.431 child] I (33992) wifi:new:<1,0>, old:<1,1>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+[10.432 child] I (33996) mesh: [wifi]disconnected reason:15(4-way handshake timeout), continuous:0/max:12, non-root, vote(,)<><>
+[10.432 child] [0;32mI (33996) mesh: mesh event id=8[0m
+[10.470 child] I (34037) wifi:new:<1,1>, old:<1,0>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+[10.470 child] I (34038) wifi:state: init -> auth (0xb0)
+[10.470 child] I (34046) wifi:state: auth -> assoc (0x0)
+[10.475 coord] I (38586) wifi:station: 02:00:00:00:00:02 join, AID=1, bgn, 40U
+[10.482 coord] [0;32mI (38596) mesh: mesh event id=25[0m
+[10.508 child] I (34058) wifi:state: assoc -> run (0x10)
+[10.508 child] I (34062) mesh: <MESH_NWK_MIE_CHANGE><><><><ROOT ADDR><><><>
+[10.508 child] I (34062) mesh: <MESH_NWK_ROOT_ADDR>from assoc, layer:2, root_addr:38:18:2b:db:67:19, root_cap:1
+[10.509 child] I (34066) mesh: <MESH_NWK_ROOT_ADDR>idle, layer:2, root_addr:38:18:2b:db:67:19, conflict_roots.num:0<>
+[10.509 child] [0;32mI (34074) mesh: root address: 02:00:00:00:00:06[0m
+[10.821 coord] REC t=32s wave=+0.000 bal=-926510094425920 h1=0.932 L=3960 C=248 R=880
+[11.822 coord] REC t=33s wave=+0.000 bal=-925239161511756 h1=0.934 L=4094 C=274 R=880
+[11.963 coord] I (40066) wifi:station: 02:00:00:00:00:03 leave, AID = 2, reason = 15, bss_flags is 34311266, bss:0x3fffad60
+[11.965 coord] [0;32mI (40076) mesh: mesh event id=4[0m
+[11.970 child] I (33997) wifi:state: run -> init (0xf00)
+[11.970 child] I (34000) wifi:new:<1,0>, old:<1,1>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+[11.970 child] I (34003) mesh: [wifi]disconnected reason:15(4-way handshake timeout), continuous:0/max:12, non-root, vote(,)<><>
+[11.970 child] [0;32mI (34003) mesh: mesh event id=8[0m
+[12.006 child] I (34043) wifi:new:<1,1>, old:<1,0>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+[12.006 child] I (34044) wifi:state: init -> auth (0xb0)
+[12.006 child] I (34051) wifi:state: auth -> assoc (0x0)
+[12.011 coord] I (40126) wifi:station: 02:00:00:00:00:03 join, AID=2, bgn, 40U
+[12.017 coord] [0;32mI (40136) mesh: mesh event id=25[0m
+[12.044 child] I (34063) wifi:state: assoc -> run (0x10)
+[12.044 child] I (34067) mesh: <MESH_NWK_MIE_CHANGE><><><><ROOT ADDR><><><>
+[12.044 child] I (34067) mesh: <MESH_NWK_ROOT_ADDR>from assoc, layer:2, root_addr:38:18:2b:db:67:19, root_cap:1
+[12.044 child] I (34071) mesh: <MESH_NWK_ROOT_ADDR>idle, layer:2, root_addr:38:18:2b:db:67:19, conflict_roots.num:0<>
+[12.044 child] [0;32mI (34079) mesh: root address: 02:00:00:00:00:06[0m
+[12.062 tx] >>> {"kind":"task","task_type":"team_ping","to":"team"}
+[12.078 coord] [route] task -> mesh broadcast: {"kind":"task","task_type":"team_ping","to":"team"}
+[12.586 child] [0;32mI (36106) run: [0m
+[12.586 child] [0;32mI (36107) run: unit A  t=  35.2 s  tick 30[0m
+[12.586 child] [0;32mI (36107) run:   L    172956 steps/s     34591 sym/s  h=0.1044  H1=2.6960 dH=0.0052[0m
+[12.586 child] [0;32mI (36111) run:   R    362443 steps/s     72489 sym/s  h=1.0860  H1=3.6464 dH=1.2189[0m
+[12.586 child] [0;32mI (36119) run:   cut x[ -0.50   8.47] y[ -0.50   8.47] z[ 25.00  27.05]  g=0.05[0m
+[12.586 child] [0;32mI (36127) run:   L n=1034502 blk=7   R n=2271421 blk=17[0m
+[12.586 child] [0;32mI (36134) run:   link: sent=64657 got=60197 rej=25 gap=84 age=30829us max=322304us ivavg=506us ivp50<0.8ms ivslow=156/60196[0m
+[12.587 child] [0;32mI (36145) run:   coupled pair: g=2.00 resid=6.106e-06 peer=live[0m
+[12.587 child] [0;32mI (36152) run:   heap int 180511  psram 4159676[0m
+[12.822 coord] REC t=34s wave=+0.000 bal=-926510094425920 h1=0.977 L=4167 C=361 R=880
+[13.498 coord] I (41606) wifi:station: 02:00:00:00:00:02 leave, AID = 1, reason = 15, bss_flags is 34311266, bss:0x3fffedf4
+[13.501 coord] [0;32mI (41606) mesh: mesh event id=4[0m
+[13.503 child] I (37061) wifi:state: run -> init (0xf00)
+[13.504 child] I (37064) wifi:new:<1,0>, old:<1,1>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+[13.504 child] I (37069) mesh: [wifi]disconnected reason:15(4-way handshake timeout), continuous:1/max:12, non-root, vote(,)<><>
+[13.504 child] [0;32mI (37069) mesh: mesh event id=8[0m
+[13.541 child] I (37109) wifi:new:<1,1>, old:<1,0>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+[13.542 child] I (37110) wifi:state: init -> auth (0xb0)
+[13.542 child] I (37118) wifi:state: auth -> assoc (0x0)
+[13.548 coord] I (41656) wifi:station: 02:00:00:00:00:02 join, AID=1, bgn, 40U
+[13.554 coord] [0;32mI (41666) mesh: mesh event id=25[0m
+[13.581 child] I (37130) wifi:state: assoc -> run (0x10)
+[13.581 child] I (37134) mesh: <MESH_NWK_MIE_CHANGE><><><><ROOT ADDR><><><>
+[13.581 child] I (37135) mesh: <MESH_NWK_ROOT_ADDR>from assoc, layer:2, root_addr:38:18:2b:db:67:19, root_cap:1
+[13.581 child] I (37138) mesh: <MESH_NWK_ROOT_ADDR>idle, layer:2, root_addr:38:18:2b:db:67:19, conflict_roots.num:0<>
+[13.581 child] [0;32mI (37147) mesh: root address: 02:00:00:00:00:06[0m
+[13.842 coord] REC t=35s wave=+0.000 bal=926510094425920 h1=1.013 L=4194 C=367 R=1007
+[14.105 child] [0;32mI (36095) run: [0m
+[14.105 child] [0;32mI (36095) run: unit B  t=  35.2 s  tick 30[0m
+[14.105 child] [0;32mI (36096) run:   L    174925 steps/s     34985 sym/s  h=0.0741  H1=2.0884 dH=0.0006[0m
+[14.105 child] [0;32mI (36100) run:   R    363439 steps/s     72688 sym/s  h=1.0860  H1=3.6464 dH=1.2188[0m
+[14.105 child] [0;32mI (36108) run:   cut x[ -0.50   8.61] y[ -0.50   8.65] z[ 25.00  27.00]  g=0.05[0m
+[14.105 child] [0;32mI (36116) run:   L n=1036271 blk=7   R n=2272401 blk=17[0m
+[14.105 child] [0;32mI (36122) run:   link: sent=64767 got=62867 rej=31 gap=15 age=30653us max=113645us ivavg=484us ivp50<0.8ms ivslow=88/62866[0m
+[14.105 child] [0;32mI (36134) run:   coupled pair: g=2.00 resid=6.106e-06 peer=live[0m
+[14.105 child] [0;32mI (36140) run:   heap int 180479  psram 4159676[0m
+[14.841 coord] REC t=36s wave=+0.000 bal=926510094425920 h1=1.051 L=4194 C=367 R=1167
+[15.032 coord] I (43136) wifi:station: 02:00:00:00:00:03 leave, AID = 2, reason = 15, bss_flags is 34311266, bss:0x3ffffb90
+[15.034 coord] [0;32mI (43146) mesh: mesh event id=4[0m
+[15.040 child] I (37066) wifi:state: run -> init (0xf00)
+[15.040 child] I (37070) wifi:new:<1,0>, old:<1,1>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+[15.040 child] I (37074) mesh: [wifi]disconnected reason:15(4-way handshake timeout), continuous:1/max:12, non-root, vote(,)<><>
+[15.040 child] [0;32mI (37074) mesh: mesh event id=8[0m
+[15.076 child] I (37116) wifi:new:<1,1>, old:<1,0>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+[15.076 child] I (37117) wifi:state: init -> auth (0xb0)
+[15.080 child] I (37128) wifi:state: auth -> assoc (0x0)
+[15.088 coord] I (43196) wifi:station: 02:00:00:00:00:03 join, AID=2, bgn, 40U
+[15.094 coord] [0;32mI (43206) mesh: mesh event id=25[0m
+[15.121 child] I (37140) wifi:state: assoc -> run (0x10)
+[15.121 child] I (37144) mesh: <MESH_NWK_MIE_CHANGE><><><><ROOT ADDR><><><>
+[15.121 child] I (37145) mesh: <MESH_NWK_ROOT_ADDR>from assoc, layer:2, root_addr:38:18:2b:db:67:19, root_cap:1
+[15.121 child] I (37148) mesh: <MESH_NWK_ROOT_ADDR>idle, layer:2, root_addr:38:18:2b:db:67:19, conflict_roots.num:0<>
+[15.121 child] [0;32mI (37157) mesh: root address: 02:00:00:00:00:06[0m
+[15.851 coord] REC t=37s wave=+0.000 bal=926510094425920 h1=1.083 L=4194 C=367 R=1327
+[16.570 coord] I (44676) wifi:station: 02:00:00:00:00:02 leave, AID = 1, reason = 15, bss_flags is 34311266, bss:0x3fffedf4
+[16.572 coord] [0;32mI (44676) mesh: mesh event id=4[0m
+[16.576 child] I (40133) wifi:state: run -> init (0xf00)
+[16.576 child] I (40136) wifi:new:<1,0>, old:<1,1>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+[16.576 child] I (40141) mesh: [wifi]disconnected reason:15(4-way handshake timeout), continuous:2/max:12, non-root, vote(,)<><>
+[16.576 child] [0;32mI (40141) mesh: mesh event id=8[0m
+[16.614 child] I (40180) wifi:new:<1,1>, old:<1,0>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+[16.614 child] I (40182) wifi:state: init -> auth (0xb0)
+[16.614 child] I (40190) wifi:state: auth -> assoc (0x0)
+[16.620 coord] I (44736) wifi:station: 02:00:00:00:00:02 join, AID=1, bgn, 40U
+[16.626 coord] [0;32mI (44736) mesh: mesh event id=25[0m
+[16.652 child] I (40202) wifi:state: assoc -> run (0x10)
+[16.652 child] I (40205) mesh: <MESH_NWK_MIE_CHANGE><><><><ROOT ADDR><><><>
+[16.652 child] I (40206) mesh: <MESH_NWK_ROOT_ADDR>from assoc, layer:2, root_addr:38:18:2b:db:67:19, root_cap:1
+[16.652 child] I (40209) mesh: <MESH_NWK_ROOT_ADDR>idle, layer:2, root_addr:38:18:2b:db:67:19, conflict_roots.num:0<>
+[16.653 child] [0;32mI (40218) mesh: root address: 02:00:00:00:00:06[0m
+[16.822 coord] REC t=38s wave=+0.000 bal=926510094425920 h1=1.108 L=4194 C=367 R=1479
+[17.062 tx] >>> {"kind":"task","task_type":"team_ping","to":"team"}
+[17.078 coord] [route] task -> mesh broadcast: {"kind":"task","task_type":"team_ping","to":"team"}
+[17.822 coord] REC t=39s wave=+0.000 bal=926510094425920 h1=1.130 L=4194 C=367 R=1639
+[18.108 coord] I (46216) wifi:station: 02:00:00:00:00:03 leave, AID = 2, reason = 15, bss_flags is 34311266, bss:0x3fffaf7c
+[18.110 coord] [0;32mI (46216) mesh: mesh event id=4[0m
+[18.116 child] I (40143) wifi:state: run -> init (0xf00)
+[18.116 child] I (40146) wifi:new:<1,0>, old:<1,1>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+[18.116 child] I (40148) mesh: [wifi]disconnected reason:15(4-way handshake timeout), continuous:2/max:12, non-root, vote(,)<><>
+[18.116 child] [0;32mI (40148) mesh: mesh event id=8[0m
+[18.150 child] I (40187) wifi:new:<1,1>, old:<1,0>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+[18.150 child] I (40188) wifi:state: init -> auth (0xb0)
+[18.150 child] I (40195) wifi:state: auth -> assoc (0x0)
+[18.155 coord] I (46266) wifi:station: 02:00:00:00:00:03 join, AID=2, bgn, 40U
+[18.161 coord] [0;32mI (46276) mesh: mesh event id=25[0m
+[18.188 child] I (40208) wifi:state: assoc -> run (0x10)
+[18.188 child] I (40211) mesh: <MESH_NWK_MIE_CHANGE><><><><ROOT ADDR><><><>
+[18.188 child] I (40212) mesh: <MESH_NWK_ROOT_ADDR>from assoc, layer:2, root_addr:38:18:2b:db:67:19, root_cap:1
+[18.188 child] I (40215) mesh: <MESH_NWK_ROOT_ADDR>idle, layer:2, root_addr:38:18:2b:db:67:19, conflict_roots.num:0<>
+[18.188 child] [0;32mI (40224) mesh: root address: 02:00:00:00:00:06[0m
+[18.821 coord] REC t=40s wave=+0.000 bal=926510094425920 h1=1.149 L=4194 C=367 R=1799
+[19.639 coord] I (47746) wifi:station: 02:00:00:00:00:02 leave, AID = 1, reason = 15, bss_flags is 34311266, bss:0x3fffedf4
+[19.641 coord] [0;32mI (47746) mesh: mesh event id=4[0m
+[19.647 child] I (43204) wifi:state: run -> init (0xf00)
+[19.647 child] I (43207) wifi:new:<1,0>, old:<1,1>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+[19.647 child] I (43210) mesh: [wifi]disconnected reason:15(4-way handshake timeout), continuous:3/max:12, non-root, vote(,)<><>
+[19.647 child] [0;32mI (43210) mesh: mesh event id=8[0m
+[19.686 child] I (43253) wifi:new:<1,1>, old:<1,0>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+[19.686 child] I (43254) wifi:state: init -> auth (0xb0)
+[19.686 child] I (43262) wifi:state: auth -> assoc (0x0)
+[19.692 coord] I (47806) wifi:station: 02:00:00:00:00:02 join, AID=1, bgn, 40U
+[19.698 coord] [0;32mI (47816) mesh: mesh event id=25[0m
+[19.725 child] I (43274) wifi:state: assoc -> run (0x10)
+[19.725 child] I (43278) mesh: <MESH_NWK_MIE_CHANGE><><><><ROOT ADDR><><><>
+[19.725 child] I (43278) mesh: <MESH_NWK_ROOT_ADDR>from assoc, layer:2, root_addr:38:18:2b:db:67:19, root_cap:1
+[19.725 child] I (43282) mesh: <MESH_NWK_ROOT_ADDR>idle, layer:2, root_addr:38:18:2b:db:67:19, conflict_roots.num:0<>
+[19.725 child] [0;32mI (43290) mesh: root address: 02:00:00:00:00:06[0m
+[19.842 coord] REC t=41s wave=+0.000 bal=926510094425920 h1=1.164 L=4194 C=367 R=1959
+[20.842 coord] REC t=42s wave=+0.000 bal=617673396283947 h1=1.188 L=4194 C=398 R=2088
+[21.175 coord] I (49286) wifi:station: 02:00:00:00:00:03 leave, AID = 2, reason = 15, bss_flags is 34311266, bss:0x3fffad60
+[21.177 coord] [0;32mI (49286) mesh: mesh event id=4[0m
+[21.183 child] I (43210) wifi:state: run -> init (0xf00)
+[21.183 child] I (43213) wifi:new:<1,0>, old:<1,1>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+[21.183 child] I (43217) mesh: [wifi]disconnected reason:15(4-way handshake timeout), continuous:3/max:12, non-root, vote(,)<><>
+[21.184 child] [0;32mI (43217) mesh: mesh event id=8[0m
+[21.218 child] I (43258) wifi:new:<1,1>, old:<1,0>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+[21.218 child] I (43260) wifi:state: init -> auth (0xb0)
+[21.222 child] I (43270) wifi:state: auth -> assoc (0x0)
+[21.232 coord] I (49346) wifi:station: 02:00:00:00:00:03 join, AID=2, bgn, 40U
+[21.238 coord] [0;32mI (49356) mesh: mesh event id=25[0m
+[21.265 child] I (43284) wifi:state: assoc -> run (0x10)
+[21.265 child] I (43288) mesh: <MESH_NWK_MIE_CHANGE><><><><ROOT ADDR><><><>
+[21.265 child] I (43288) mesh: <MESH_NWK_ROOT_ADDR>from assoc, layer:2, root_addr:38:18:2b:db:67:19, root_cap:1
+[21.265 child] I (43291) mesh: <MESH_NWK_ROOT_ADDR>idle, layer:2, root_addr:38:18:2b:db:67:19, conflict_roots.num:0<>
+[21.265 child] [0;32mI (43300) mesh: root address: 02:00:00:00:00:06[0m
+[21.842 coord] REC t=43s wave=+0.000 bal=926510094425920 h1=1.219 L=4194 C=454 R=2192
+[22.066 tx] >>> {"kind":"task","task_type":"team_ping","to":"team"}
+[22.082 coord] [route] task -> mesh broadcast: {"kind":"task","task_type":"team_ping","to":"team"}
+[22.715 coord] I (50826) wifi:station: 02:00:00:00:00:02 leave, AID = 1, reason = 15, bss_flags is 34311266, bss:0x3fffedf4
+[22.718 coord] [0;32mI (50826) mesh: mesh event id=4[0m
+[22.727 child] [0;32mI (46222) run: [0m
+[22.727 child] [0;32mI (46223) run: unit A  t=  45.3 s  tick 40[0m
+[22.727 child] [0;32mI (46223) run:   L    175015 steps/s     35003 sym/s  h=0.1047  H1=2.6836 dH=0.0053[0m
+[22.727 child] [0;32mI (46227) run:   R    362727 steps/s     72545 sym/s  h=1.0870  H1=3.6457 dH=1.2182[0m
+[22.727 child] [0;32mI (46235) run:   cut x[ -0.50   8.46] y[ -0.50   8.49] z[ 25.00  26.96]  g=0.05[0m
+[22.727 child] [0;32mI (46243) run:   L n=1375353 blk=10   R n=3018395 blk=23[0m
+[22.727 child] [0;32mI (46250) run:   link: sent=85960 got=81232 rej=25 gap=88 age=32097us max=322304us ivavg=500us ivp50<0.8ms ivslow=186/81231[0m
+[22.727 child] [0;32mI (46261) run:   coupled pair: g=2.00 resid=6.106e-06 peer=live[0m
+[22.727 child] [0;32mI (46268) run:   heap int 180511  psram 4159676[0m
+[22.727 child] I (46276) wifi:state: run -> init (0xf00)
+[22.727 child] I (46280) wifi:new:<1,0>, old:<1,1>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+[22.727 child] I (46287) mesh: [wifi]disconnected reason:15(4-way handshake timeout), continuous:4/max:12, non-root, vote(,)<><>
+[22.727 child] [0;32mI (46287) mesh: mesh event id=8[0m
+[22.758 child] I (46325) wifi:new:<1,1>, old:<1,0>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+[22.758 child] I (46326) wifi:state: init -> auth (0xb0)
+[22.758 child] I (46334) wifi:state: auth -> assoc (0x0)
+[22.764 coord] I (50876) wifi:station: 02:00:00:00:00:02 join, AID=1, bgn, 40U
+[22.770 coord] [0;32mI (50886) mesh: mesh event id=25[0m
+[22.797 child] I (46346) wifi:state: assoc -> run (0x10)
+[22.797 child] I (46350) mesh: <MESH_NWK_MIE_CHANGE><><><><ROOT ADDR><><><>
+[22.797 child] I (46350) mesh: <MESH_NWK_ROOT_ADDR>from assoc, layer:2, root_addr:38:18:2b:db:67:19, root_cap:1
+[22.797 child] I (46354) mesh: <MESH_NWK_ROOT_ADDR>idle, layer:2, root_addr:38:18:2b:db:67:19, conflict_roots.num:0<>
+[22.797 child] [0;32mI (46362) mesh: root address: 02:00:00:00:00:06[0m
+[22.812 coord] REC t=44s wave=+0.000 bal=-926510094425920 h1=1.210 L=4339 C=461 R=2192
+[23.812 coord] REC t=45s wave=+0.000 bal=-926510094425920 h1=1.199 L=4499 C=461 R=2192
+[24.221 child] [0;32mI (46211) run: [0m
+[24.222 child] [0;32mI (46211) run: unit B  t=  45.3 s  tick 40[0m
+[24.222 child] [0;32mI (46212) run:   L    174227 steps/s     34845 sym/s  h=0.0900  H1=2.4257 dH=0.0010[0m
+[24.222 child] [0;32mI (46216) run:   R    362378 steps/s     72476 sym/s  h=1.0870  H1=3.6458 dH=1.2182[0m
+[24.222 child] [0;32mI (46225) run:   cut x[ -0.50   8.48] y[ -0.50   8.51] z[ 25.00  27.00]  g=0.05[0m
+[24.222 child] [0;32mI (46232) run:   L n=1379762 blk=10   R n=3020400 blk=23[0m
+[24.222 child] [0;32mI (46238) run:   link: sent=86236 got=83882 rej=31 gap=19 age=30939us max=113645us ivavg=484us ivp50<0.8ms ivslow=120/83881[0m
+[24.222 child] [0;32mI (46250) run:   coupled pair: g=2.00 resid=6.106e-06 peer=live[0m
+[24.222 child] [0;32mI (46257) run:   heap int 180487  psram 4159676[0m
+[24.255 coord] I (52366) wifi:station: 02:00:00:00:00:03 leave, AID = 2, reason = 15, bss_flags is 34311266, bss:0x3ffffb90
+[24.257 coord] [0;32mI (52366) mesh: mesh event id=4[0m
+[24.263 child] I (46290) wifi:state: run -> init (0xf00)
+[24.264 child] I (46293) wifi:new:<1,0>, old:<1,1>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+[24.264 child] I (46295) mesh: [wifi]disconnected reason:15(4-way handshake timeout), continuous:4/max:12, non-root, vote(,)<><>
+[24.264 child] [0;32mI (46295) mesh: mesh event id=8[0m
+[24.294 child] I (46331) wifi:new:<1,1>, old:<1,0>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+[24.294 child] I (46332) wifi:state: init -> auth (0xb0)
+[24.294 child] I (46339) wifi:state: auth -> assoc (0x0)
+[24.299 coord] I (52416) wifi:station: 02:00:00:00:00:03 join, AID=2, bgn, 40U
+[24.305 coord] [0;32mI (52416) mesh: mesh event id=25[0m
+[24.332 child] I (46352) wifi:state: assoc -> run (0x10)
+[24.332 child] I (46355) mesh: <MESH_NWK_MIE_CHANGE><><><><ROOT ADDR><><><>
+[24.332 child] I (46356) mesh: <MESH_NWK_ROOT_ADDR>from assoc, layer:2, root_addr:38:18:2b:db:67:19, root_cap:1
+[24.332 child] I (46359) mesh: <MESH_NWK_ROOT_ADDR>idle, layer:2, root_addr:38:18:2b:db:67:19, conflict_roots.num:0<>
+[24.332 child] [0;32mI (46368) mesh: root address: 02:00:00:00:00:06[0m
+[24.812 coord] REC t=46s wave=+0.000 bal=-926510094425920 h1=1.187 L=4659 C=461 R=2192
+[25.786 coord] I (53896) wifi:station: 02:00:00:00:00:02 leave, AID = 1, reason = 15, bss_flags is 34311266, bss:0x3fffedf4
+[25.788 coord] [0;32mI (53896) mesh: mesh event id=4[0m
+[25.792 child] I (49349) wifi:state: run -> init (0xf00)
+[25.792 child] I (49352) wifi:new:<1,0>, old:<1,1>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+[25.792 child] I (49357) mesh: [wifi]disconnected reason:15(4-way handshake timeout), continuous:5/max:12, non-root, vote(,)<><>
+[25.792 child] [0;32mI (49357) mesh: mesh event id=8[0m
+[25.823 coord] REC t=47s wave=+0.000 bal=-926510094425920 h1=1.175 L=4819 C=461 R=2192
+[25.831 child] I (49399) wifi:new:<1,1>, old:<1,0>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+[25.832 child] I (49400) wifi:state: init -> auth (0xb0)
+[25.832 child] I (49407) wifi:state: auth -> assoc (0x0)
+[25.836 coord] I (53946) wifi:station: 02:00:00:00:00:02 join, AID=1, bgn, 40U
+[25.842 coord] [0;32mI (53956) mesh: mesh event id=25[0m
+[25.869 child] I (49419) wifi:state: assoc -> run (0x10)
+[25.869 child] I (49422) mesh: <MESH_NWK_MIE_CHANGE><><><><ROOT ADDR><><><>
+[25.869 child] I (49423) mesh: <MESH_NWK_ROOT_ADDR>from assoc, layer:2, root_addr:38:18:2b:db:67:19, root_cap:1
+[25.869 child] I (49426) mesh: <MESH_NWK_ROOT_ADDR>idle, layer:2, root_addr:38:18:2b:db:67:19, conflict_roots.num:0<>
+[25.869 child] [0;32mI (49435) mesh: root address: 02:00:00:00:00:06[0m
+[26.845 coord] REC t=48s wave=+0.000 bal=-926510094425920 h1=1.164 L=4979 C=461 R=2192
+[27.069 tx] >>> {"kind":"task","task_type":"team_ping","to":"team"}
+[27.084 coord] [route] task -> mesh broadcast: {"kind":"task","task_type":"team_ping","to":"team"}
+[27.319 coord] I (55426) wifi:station: 02:00:00:00:00:03 leave, AID = 2, reason = 15, bss_flags is 34311266, bss:0x3fffad60
+[27.321 coord] [0;32mI (55426) mesh: mesh event id=4[0m
+[27.327 child] I (49354) wifi:state: run -> init (0xf00)
+[27.328 child] I (49357) wifi:new:<1,0>, old:<1,1>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+[27.328 child] [0;32mI (49361) mesh: mesh event id=8[0m
+[27.328 child] I (49361) mesh: [wifi]disconnected reason:15(4-way handshake timeout), continuous:5/max:12, non-root, vote(,)<><>
+[27.366 child] I (49402) wifi:new:<1,1>, old:<1,0>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+[27.366 child] I (49403) wifi:state: init -> auth (0xb0)
+[27.366 child] I (49412) wifi:state: auth -> assoc (0x0)
+[27.372 coord] I (55486) wifi:station: 02:00:00:00:00:03 join, AID=2, bgn, 40U
+[27.378 coord] [0;32mI (55496) mesh: mesh event id=25[0m
+[27.405 child] I (49424) wifi:state: assoc -> run (0x10)
+[27.405 child] I (49427) mesh: <MESH_NWK_MIE_CHANGE><><><><ROOT ADDR><><><>
+[27.405 child] I (49428) mesh: <MESH_NWK_ROOT_ADDR>from assoc, layer:2, root_addr:38:18:2b:db:67:19, root_cap:1
+[27.405 child] I (49431) mesh: <MESH_NWK_ROOT_ADDR>idle, layer:2, root_addr:38:18:2b:db:67:19, conflict_roots.num:0<>
+[27.405 child] [0;32mI (49440) mesh: root address: 02:00:00:00:00:06[0m
+[27.822 coord] REC t=49s wave=+0.000 bal=-926510094425920 h1=1.153 L=5131 C=461 R=2192
+[28.822 coord] REC t=50s wave=+0.000 bal=926510094425920 h1=1.166 L=5161 C=477 R=2306
+[28.859 coord] I (56966) wifi:station: 02:00:00:00:00:02 leave, AID = 1, reason = 15, bss_flags is 34311266, bss:0x3fffedf4
+[28.861 coord] [0;32mI (56966) mesh: mesh event id=4[0m
+[28.867 child] I (52424) wifi:state: run -> init (0xf00)
+[28.867 child] I (52427) wifi:new:<1,0>, old:<1,1>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+[28.867 child] I (52430) mesh: [wifi]disconnected reason:15(4-way handshake timeout), continuous:6/max:12, non-root, vote(,)<><>
+[28.867 child] [0;32mI (52430) mesh: mesh event id=8[0m
+[28.903 child] I (52470) wifi:new:<1,1>, old:<1,0>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+[28.903 child] I (52471) wifi:state: init -> auth (0xb0)
+[28.903 child] I (52478) wifi:state: auth -> assoc (0x0)
+[28.907 coord] I (57016) wifi:station: 02:00:00:00:00:02 join, AID=1, bgn, 40U
+[28.914 coord] [0;32mI (57026) mesh: mesh event id=25[0m
+[28.940 child] I (52490) wifi:state: assoc -> run (0x10)
+[28.940 child] I (52493) mesh: <MESH_NWK_MIE_CHANGE><><><><ROOT ADDR><><><>
+[28.940 child] I (52494) mesh: <MESH_NWK_ROOT_ADDR>from assoc, layer:2, root_addr:38:18:2b:db:67:19, root_cap:1
+[28.940 child] I (52497) mesh: <MESH_NWK_ROOT_ADDR>idle, layer:2, root_addr:38:18:2b:db:67:19, conflict_roots.num:0<>
+[28.941 child] [0;32mI (52506) mesh: root address: 02:00:00:00:00:06[0m
+[29.822 coord] REC t=51s wave=+0.000 bal=926510094425920 h1=1.187 L=5161 C=510 R=2433
+[30.396 coord] I (58506) wifi:station: 02:00:00:00:00:03 leave, AID = 2, reason = 15, bss_flags is 34311266, bss:0x3ffffb90
+[30.398 coord] [0;32mI (58506) mesh: mesh event id=4[0m
+[30.403 child] I (52429) wifi:state: run -> init (0xf00)
+[30.403 child] I (52432) wifi:new:<1,0>, old:<1,1>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+[30.403 child] [0;32mI (52436) mesh: mesh event id=8[0m
+[30.403 child] I (52436) mesh: [wifi]disconnected reason:15(4-way handshake timeout), continuous:6/max:12, non-root, vote(,)<><>
+[30.439 child] I (52475) wifi:new:<1,1>, old:<1,0>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+[30.439 child] I (52476) wifi:state: init -> auth (0xb0)
+[30.439 child] I (52482) wifi:state: auth -> assoc (0x0)
+[30.442 coord] I (58556) wifi:station: 02:00:00:00:00:03 join, AID=2, bgn, 40U
+[30.449 coord] [0;32mI (58566) mesh: mesh event id=25[0m
+[30.475 child] I (52495) wifi:state: assoc -> run (0x10)
+[30.475 child] I (52498) mesh: <MESH_NWK_MIE_CHANGE><><><><ROOT ADDR><><><>
+[30.475 child] I (52499) mesh: <MESH_NWK_ROOT_ADDR>from assoc, layer:2, root_addr:38:18:2b:db:67:19, root_cap:1
+[30.475 child] I (52502) mesh: <MESH_NWK_ROOT_ADDR>idle, layer:2, root_addr:38:18:2b:db:67:19, conflict_roots.num:0<>
+[30.475 child] [0;32mI (52511) mesh: root address: 02:00:00:00:00:06[0m
+[30.842 coord] REC t=52s wave=+0.000 bal=-926510094425920 h1=1.184 L=5284 C=521 R=2459
+[31.842 coord] REC t=53s wave=+0.000 bal=-926510094425920 h1=1.174 L=5444 C=521 R=2459
+[31.930 coord] I (60036) wifi:station: 02:00:00:00:00:02 leave, AID = 1, reason = 15, bss_flags is 34311266, bss:0x3fffedf4
+[31.932 coord] [0;32mI (60036) mesh: mesh event id=4[0m
+[31.935 child] I (55492) wifi:state: run -> init (0xf00)
+[31.935 child] I (55496) wifi:new:<1,0>, old:<1,1>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+[31.935 child] I (55500) mesh: [wifi]disconnected reason:15(4-way handshake timeout), continuous:0/max:12, non-root, vote(,)<><>
+[31.936 child] [0;32mI (55500) mesh: mesh event id=8[0m
+[31.974 child] I (55542) wifi:new:<1,1>, old:<1,0>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+[31.974 child] I (55543) wifi:state: init -> auth (0xb0)
+[31.975 child] I (55550) wifi:state: auth -> assoc (0x0)
+[31.979 coord] I (60096) wifi:station: 02:00:00:00:00:02 join, AID=1, bgn, 40U
+[31.986 coord] [0;32mI (60096) mesh: mesh event id=25[0m
+[32.012 child] I (55562) wifi:state: assoc -> run (0x10)
+[32.012 child] I (55565) mesh: <MESH_NWK_MIE_CHANGE><><><><ROOT ADDR><><><>
+[32.012 child] I (55566) mesh: <MESH_NWK_ROOT_ADDR>from assoc, layer:2, root_addr:38:18:2b:db:67:19, root_cap:1
+[32.013 child] I (55569) mesh: <MESH_NWK_ROOT_ADDR>idle, layer:2, root_addr:38:18:2b:db:67:19, conflict_roots.num:0<>
+[32.013 child] [0;32mI (55578) mesh: root address: 02:00:00:00:00:06[0m
+[32.063 tx] >>> {"kind":"task","task_type":"team_ping","to":"team"}
+[32.079 coord] [route] task -> mesh broadcast: {"kind":"task","task_type":"team_ping","to":"team"}
+[32.821 child] [0;32mI (56341) run: [0m
+[32.822 child] [0;32mI (56342) run: unit A  t=  55.4 s  tick 50[0m
+[32.822 child] [0;32mI (56342) run:   L    159058 steps/s     31812 sym/s  h=0.1051  H1=2.6728 dH=0.0053[0m
+[32.822 child] [0;32mI (56346) run:   R    376421 steps/s     75284 sym/s  h=1.0872  H1=3.6450 dH=1.2177[0m
+[32.822 child] [0;32mI (56354) run:   cut x[ -0.50   8.51] y[ -0.50   8.47] z[ 25.00  27.05]  g=0.05[0m
+[32.822 child] [0;32mI (56362) run:   L n=1716841 blk=13   R n=3769389 blk=28[0m
+[32.822 child] [0;32mI (56369) run:   link: sent=107303 got=102392 rej=25 gap=92 age=30933us max=322304us ivavg=495us ivp50<0.8ms ivslow=223/102391[0m
+[32.822 child] [0;32mI (56380) run:   coupled pair: g=2.00 resid=6.106e-06 peer=live[0m
+[32.822 child] [0;32mI (56387) run:   heap int 180379  psram 4159676[0m
+[32.842 coord] REC t=54s wave=+0.000 bal=-926510094425920 h1=1.180 L=5562 C=563 R=2459
+[33.462 coord] I (61566) wifi:station: 02:00:00:00:00:03 leave, AID = 2, reason = 15, bss_flags is 34311266, bss:0x3ffffb90
+[33.464 coord] [0;32mI (61576) mesh: mesh event id=4[0m
+[33.470 child] I (55497) wifi:state: run -> init (0xf00)
+[33.470 child] I (55500) wifi:new:<1,0>, old:<1,1>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+[33.470 child] I (55504) mesh: [wifi]disconnected reason:15(4-way handshake timeout), continuous:0/max:12, non-root, vote(,)<><>
+[33.470 child] [0;32mI (55504) mesh: mesh event id=8[0m
+[33.506 child] I (55546) wifi:new:<1,1>, old:<1,0>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+[33.506 child] I (55547) wifi:state: init -> auth (0xb0)
+[33.511 child] I (55558) wifi:state: auth -> assoc (0x0)
+[33.521 coord] I (61636) wifi:station: 02:00:00:00:00:03 join, AID=2, bgn, 40U
+[33.527 coord] [0;32mI (61636) mesh: mesh event id=25[0m
+[33.554 child] I (55573) wifi:state: assoc -> run (0x10)
+[33.554 child] I (55576) mesh: <MESH_NWK_MIE_CHANGE><><><><ROOT ADDR><><><>
+[33.554 child] I (55577) mesh: <MESH_NWK_ROOT_ADDR>from assoc, layer:2, root_addr:38:18:2b:db:67:19, root_cap:1
+[33.554 child] I (55580) mesh: <MESH_NWK_ROOT_ADDR>idle, layer:2, root_addr:38:18:2b:db:67:19, conflict_roots.num:0<>
+[33.554 child] [0;32mI (55589) mesh: root address: 02:00:00:00:00:06[0m
+[33.812 coord] REC t=55s wave=+0.000 bal=926510094425920 h1=1.192 L=5569 C=573 R=2594
+[34.332 child] [0;32mI (56321) run: [0m
+[34.332 child] [0;32mI (56321) run: unit B  t=  55.4 s  tick 50[0m
+[34.332 child] [0;32mI (56322) run:   L    159318 steps/s     31864 sym/s  h=0.1005  H1=2.5523 dH=0.0016[0m
+[34.332 child] [0;32mI (56326) run:   R    376281 steps/s     75256 sym/s  h=1.0872  H1=3.6449 dH=1.2177[0m
+[34.332 child] [0;32mI (56334) run:   cut x[ -0.50   8.49] y[ -0.50   8.50] z[ 25.00  27.00]  g=0.05[0m
+[34.332 child] [0;32mI (56342) run:   L n=1721790 blk=13   R n=3770551 blk=28[0m
+[34.332 child] [0;32mI (56348) run:   link: sent=107612 got=104855 rej=31 gap=23 age=31845us max=113645us ivavg=483us ivp50<0.8ms ivslow=155/104854[0m
+[34.332 child] [0;32mI (56360) run:   coupled pair: g=2.00 resid=6.106e-06 peer=live[0m
+[34.332 child] [0;32mI (56367) run:   heap int 180487  psram 4159676[0m
+[34.812 coord] REC t=56s wave=+0.000 bal=926510094425920 h1=1.202 L=5569 C=573 R=2754
+[35.002 coord] I (63106) wifi:station: 02:00:00:00:00:02 leave, AID = 1, reason = 15, bss_flags is 34311266, bss:0x3fffedf4
+[35.004 coord] [0;32mI (63116) mesh: mesh event id=4[0m
+[35.008 child] I (58564) wifi:state: run -> init (0xf00)
+[35.008 child] I (58568) wifi:new:<1,0>, old:<1,1>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+[35.008 child] I (58573) mesh: [wifi]disconnected reason:15(4-way handshake timeout), continuous:1/max:12, non-root, vote(,)<><>
+[35.008 child] [0;32mI (58573) mesh: mesh event id=8[0m
+[35.046 child] I (58613) wifi:new:<1,1>, old:<1,0>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+[35.046 child] I (58614) wifi:state: init -> auth (0xb0)
+[35.046 child] I (58622) wifi:state: auth -> assoc (0x0)
+[35.051 coord] I (63166) wifi:station: 02:00:00:00:00:02 join, AID=1, bgn, 40U
+[35.058 coord] [0;32mI (63166) mesh: mesh event id=25[0m
+[35.084 child] I (58634) wifi:state: assoc -> run (0x10)
+[35.084 child] I (58637) mesh: <MESH_NWK_MIE_CHANGE><><><><ROOT ADDR><><><>
+[35.084 child] I (58638) mesh: <MESH_NWK_ROOT_ADDR>from assoc, layer:2, root_addr:38:18:2b:db:67:19, root_cap:1
+[35.084 child] I (58641) mesh: <MESH_NWK_ROOT_ADDR>idle, layer:2, root_addr:38:18:2b:db:67:19, conflict_roots.num:0<>
+[35.084 child] [0;32mI (58650) mesh: root address: 02:00:00:00:00:06[0m
+[35.812 coord] REC t=57s wave=+0.000 bal=925239161511756 h1=1.216 L=5569 C=599 R=2888
+[36.542 coord] I (64646) wifi:station: 02:00:00:00:00:03 leave, AID = 2, reason = 15, bss_flags is 34311266, bss:0x3ffffb90
+[36.544 coord] [0;32mI (64656) mesh: mesh event id=4[0m
+[36.551 child] I (58577) wifi:state: run -> init (0xf00)
+[36.551 child] I (58580) wifi:new:<1,0>, old:<1,1>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+[36.551 child] I (58582) mesh: [wifi]disconnected reason:15(4-way handshake timeout), continuous:1/max:12, non-root, vote(,)<><>
+[36.551 child] [0;32mI (58582) mesh: mesh event id=8[0m
+[36.582 child] I (58619) wifi:new:<1,1>, old:<1,0>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+[36.582 child] I (58620) wifi:state: init -> auth (0xb0)
+[36.582 child] I (58628) wifi:state: auth -> assoc (0x0)
+[36.588 coord] I (64696) wifi:station: 02:00:00:00:00:03 join, AID=2, bgn, 40U
+[36.594 coord] [0;32mI (64706) mesh: mesh event id=25[0m
+[36.620 child] I (58640) wifi:state: assoc -> run (0x10)
+[36.621 child] I (58643) mesh: <MESH_NWK_MIE_CHANGE><><><><ROOT ADDR><><><>
+[36.621 child] I (58644) mesh: <MESH_NWK_ROOT_ADDR>from assoc, layer:2, root_addr:38:18:2b:db:67:19, root_cap:1
+[36.621 child] I (58647) mesh: <MESH_NWK_ROOT_ADDR>idle, layer:2, root_addr:38:18:2b:db:67:19, conflict_roots.num:0<>
+[36.621 child] [0;32mI (58656) mesh: root address: 02:00:00:00:00:06[0m
+[36.832 coord] REC t=58s wave=+0.000 bal=-892194905713955 h1=1.216 L=5697 C=621 R=2898
+[37.059 tx] >>> {"kind":"task","task_type":"team_ping","to":"team"}
+[37.075 coord] [route] task -> mesh broadcast: {"kind":"task","task_type":"team_ping","to":"team"}
+[37.831 coord] REC t=59s wave=+0.000 bal=0 h1=1.231 L=5697 C=653 R=3026
+[38.073 coord] I (66176) wifi:station: 02:00:00:00:00:02 leave, AID = 1, reason = 15, bss_flags is 34311266, bss:0x3fffedf4
+[38.076 coord] [0;32mI (66186) mesh: mesh event id=4[0m
+[38.079 child] I (61636) wifi:state: run -> init (0xf00)
+[38.080 child] I (61640) wifi:new:<1,0>, old:<1,1>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+[38.080 child] I (61644) mesh: [wifi]disconnected reason:15(4-way handshake timeout), continuous:2/max:12, non-root, vote(,)<><>
+[38.080 child] [0;32mI (61644) mesh: mesh event id=8[0m
+[38.118 child] I (61685) wifi:new:<1,1>, old:<1,0>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+[38.119 child] I (61686) wifi:state: init -> auth (0xb0)
+[38.119 child] I (61694) wifi:state: auth -> assoc (0x0)
+[38.124 coord] I (66236) wifi:station: 02:00:00:00:00:02 join, AID=1, bgn, 40U
+[38.130 coord] [0;32mI (66246) mesh: mesh event id=25[0m
+[38.156 child] I (61706) wifi:state: assoc -> run (0x10)
+[38.156 child] I (61710) mesh: <MESH_NWK_MIE_CHANGE><><><><ROOT ADDR><><><>
+[38.157 child] I (61710) mesh: <MESH_NWK_ROOT_ADDR>from assoc, layer:2, root_addr:38:18:2b:db:67:19, root_cap:1
+[38.157 child] I (61713) mesh: <MESH_NWK_ROOT_ADDR>idle, layer:2, root_addr:38:18:2b:db:67:19, conflict_roots.num:0<>
+[38.157 child] [0;32mI (61722) mesh: root address: 02:00:00:00:00:06[0m
+[38.833 coord] REC t=60s wave=+0.000 bal=-926508350768000 h1=1.235 L=5809 C=689 R=3038
+[38.833 coord] REC DONE
+[39.608 coord] I (67716) wifi:station: 02:00:00:00:00:03 leave, AID = 2, reason = 15, bss_flags is 34311266, bss:0x3ffffb90
+[39.611 coord] [0;32mI (67716) mesh: mesh event id=4[0m
+[39.616 child] I (61642) wifi:state: run -> init (0xf00)
+[39.616 child] I (61646) wifi:new:<1,0>, old:<1,1>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+[39.616 child] I (61650) mesh: [wifi]disconnected reason:15(4-way handshake timeout), continuous:2/max:12, non-root, vote(,)<><>
+[39.616 child] [0;32mI (61650) mesh: mesh event id=8[0m
+[39.654 child] I (61691) wifi:new:<1,1>, old:<1,0>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+[39.654 child] I (61692) wifi:state: init -> auth (0xb0)
+[39.654 child] I (61700) wifi:state: auth -> assoc (0x0)
+[39.660 coord] I (67776) wifi:station: 02:00:00:00:00:03 join, AID=2, bgn, 40U
+[39.666 coord] [0;32mI (67776) mesh: mesh event id=25[0m
+[39.693 child] I (61712) wifi:state: assoc -> run (0x10)
+[39.693 child] I (61716) mesh: <MESH_NWK_MIE_CHANGE><><><><ROOT ADDR><><><>
+[39.693 child] I (61716) mesh: <MESH_NWK_ROOT_ADDR>from assoc, layer:2, root_addr:38:18:2b:db:67:19, root_cap:1
+[39.693 child] I (61720) mesh: <MESH_NWK_ROOT_ADDR>idle, layer:2, root_addr:38:18:2b:db:67:19, conflict_roots.num:0<>
+[39.693 child] [0;32mI (61728) mesh: root address: 02:00:00:00:00:06[0m
+[41.146 coord] I (69256) wifi:station: 02:00:00:00:00:02 leave, AID = 1, reason = 15, bss_flags is 34311266, bss:0x3fffedf4
+[41.148 coord] [0;32mI (69256) mesh: mesh event id=4[0m
+[41.152 child] I (64709) wifi:state: run -> init (0xf00)
+[41.152 child] I (64712) wifi:new:<1,0>, old:<1,1>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+[41.152 child] I (64716) mesh: [wifi]disconnected reason:15(4-way handshake timeout), continuous:3/max:12, non-root, vote(,)<><>
+[41.152 child] [0;32mI (64716) mesh: mesh event id=8[0m
+[41.191 child] I (64758) wifi:new:<1,1>, old:<1,0>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+[41.191 child] I (64759) wifi:state: init -> auth (0xb0)
+[41.191 child] I (64766) wifi:state: auth -> assoc (0x0)
+[41.196 coord] I (69306) wifi:station: 02:00:00:00:00:02 join, AID=1, bgn, 40U
+[41.202 coord] [0;32mI (69316) mesh: mesh event id=25[0m
+[41.229 child] I (64778) wifi:state: assoc -> run (0x10)
+[41.229 child] I (64782) mesh: <MESH_NWK_MIE_CHANGE><><><><ROOT ADDR><><><>
+[41.229 child] I (64783) mesh: <MESH_NWK_ROOT_ADDR>from assoc, layer:2, root_addr:38:18:2b:db:67:19, root_cap:1
+[41.229 child] I (64786) mesh: <MESH_NWK_ROOT_ADDR>idle, layer:2, root_addr:38:18:2b:db:67:19, conflict_roots.num:0<>
+[41.229 child] [0;32mI (64794) mesh: root address: 02:00:00:00:00:06[0m
+[42.059 tx] >>> {"kind":"task","task_type":"team_ping","to":"team"}
+[42.074 coord] [route] task -> mesh broadcast: {"kind":"task","task_type":"team_ping","to":"team"}
+[42.679 coord] I (70786) wifi:station: 02:00:00:00:00:03 leave, AID = 2, reason = 15, bss_flags is 34311266, bss:0x3ffffb90
+[42.682 coord] [0;32mI (70786) mesh: mesh event id=4[0m
+[42.688 child] I (64714) wifi:state: run -> init (0xf00)
+[42.688 child] I (64717) wifi:new:<1,0>, old:<1,1>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+[42.688 child] I (64721) mesh: [wifi]disconnected reason:15(4-way handshake timeout), continuous:3/max:12, non-root, vote(,)<><>
+[42.688 child] [0;32mI (64721) mesh: mesh event id=8[0m
+[42.727 child] I (64763) wifi:new:<1,1>, old:<1,0>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+[42.727 child] I (64764) wifi:state: init -> auth (0xb0)
+[42.727 child] I (64771) wifi:state: auth -> assoc (0x0)
+[42.734 coord] I (70846) wifi:station: 02:00:00:00:00:03 join, AID=2, bgn, 40U
+[42.740 coord] [0;32mI (70856) mesh: mesh event id=25[0m
+[42.767 child] I (64786) wifi:state: assoc -> run (0x10)
+[42.767 child] I (64789) mesh: <MESH_NWK_MIE_CHANGE><><><><ROOT ADDR><><><>
+[42.767 child] I (64790) mesh: <MESH_NWK_ROOT_ADDR>from assoc, layer:2, root_addr:38:18:2b:db:67:19, root_cap:1
+[42.767 child] I (64793) mesh: <MESH_NWK_ROOT_ADDR>idle, layer:2, root_addr:38:18:2b:db:67:19, conflict_roots.num:0<>
+[42.767 child] [0;32mI (64802) mesh: root address: 02:00:00:00:00:06[0m
+[42.933 child] [0;32mI (66453) run: [0m
+[42.933 child] [0;32mI (66453) run: unit A  t=  65.5 s  tick 60[0m
+[42.933 child] [0;32mI (66453) run:   L    174407 steps/s     34881 sym/s  h=0.1053  H1=2.6662 dH=0.0053[0m
+[42.933 child] [0;32mI (66457) run:   R    363335 steps/s     72667 sym/s  h=1.0859  H1=3.6446 dH=1.2173[0m
+[42.933 child] [0;32mI (66466) run:   cut x[ -0.50   8.52] y[ -0.50   8.47] z[ 25.00  26.98]  g=0.05[0m
+[42.933 child] [0;32mI (66474) run:   L n=2061626 blk=15   R n=4517498 blk=34[0m
+[42.933 child] [0;32mI (66480) run:   link: sent=128852 got=123409 rej=25 gap=95 age=31473us max=322304us ivavg=493us ivp50<0.8ms ivslow=256/123408[0m
+[42.933 child] [0;32mI (66492) run:   coupled pair: g=2.00 resid=6.106e-06 peer=live[0m
+[42.933 child] [0;32mI (66498) run:   heap int 180379  psram 4159676[0m
+[44.218 coord] I (72326) wifi:station: 02:00:00:00:00:02 leave, AID = 1, reason = 15, bss_flags is 34311266, bss:0x3fffedf4
+[44.220 coord] [0;32mI (72326) mesh: mesh event id=4[0m
+[44.224 child] I (67781) wifi:state: run -> init (0xf00)
+[44.224 child] I (67784) wifi:new:<1,0>, old:<1,1>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+[44.224 child] I (67790) mesh: [wifi]disconnected reason:15(4-way handshake timeout), continuous:4/max:12, non-root, vote(,)<><>
+[44.224 child] [0;32mI (67790) mesh: mesh event id=8[0m
+[44.263 child] I (67830) wifi:new:<1,1>, old:<1,0>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+[44.263 child] I (67831) wifi:state: init -> auth (0xb0)
+[44.263 child] I (67838) wifi:state: auth -> assoc (0x0)
+[44.268 coord] I (72376) wifi:station: 02:00:00:00:00:02 join, AID=1, bgn, 40U
+[44.274 coord] [0;32mI (72386) mesh: mesh event id=25[0m
+[44.301 child] I (67851) wifi:state: assoc -> run (0x10)
+[44.301 child] I (67854) mesh: <MESH_NWK_MIE_CHANGE><><><><ROOT ADDR><><><>
+[44.301 child] I (67855) mesh: <MESH_NWK_ROOT_ADDR>from assoc, layer:2, root_addr:38:18:2b:db:67:19, root_cap:1
+[44.301 child] I (67858) mesh: <MESH_NWK_ROOT_ADDR>idle, layer:2, root_addr:38:18:2b:db:67:19, conflict_roots.num:0<>
+[44.301 child] [0;32mI (67867) mesh: root address: 02:00:00:00:00:06[0m
+[44.438 child] [0;32mI (66427) run: [0m
+[44.438 child] [0;32mI (66428) run: unit B  t=  65.5 s  tick 60[0m
+[44.438 child] [0;32mI (66428) run:   L    175658 steps/s     35132 sym/s  h=0.1050  H1=2.6093 dH=0.0020[0m
+[44.438 child] [0;32mI (66432) run:   R    364218 steps/s     72844 sym/s  h=1.0859  H1=3.6446 dH=1.2174[0m
+[44.438 child] [0;32mI (66441) run:   cut x[ -0.50   8.50] y[ -0.50   8.49] z[ 25.00  26.99]  g=0.05[0m
+[44.439 child] [0;32mI (66448) run:   L n=2066629 blk=15   R n=4518639 blk=34[0m
+[44.439 child] [0;32mI (66455) run:   link: sent=129165 got=125814 rej=31 gap=26 age=31265us max=113645us ivavg=483us ivp50<0.8ms ivslow=189/125813[0m
+[44.439 child] [0;32mI (66467) run:   coupled pair: g=2.00 resid=6.106e-06 peer=live[0m
+[44.439 child] [0;32mI (66473) run:   heap int 180487  psram 4159676[0m
+[45.756 coord] I (73866) wifi:station: 02:00:00:00:00:03 leave, AID = 2, reason = 15, bss_flags is 34311266, bss:0x3fffad60
+[45.758 coord] [0;32mI (73866) mesh: mesh event id=4[0m
+[45.762 child] I (67788) wifi:state: run -> init (0xf00)
+[45.762 child] I (67792) wifi:new:<1,0>, old:<1,1>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+[45.762 child] I (67795) mesh: [wifi]disconnected reason:15(4-way handshake timeout), continuous:4/max:12, non-root, vote(,)<><>
+[45.762 child] [0;32mI (67795) mesh: mesh event id=8[0m
+[45.799 child] I (67835) wifi:new:<1,1>, old:<1,0>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+[45.799 child] I (67836) wifi:state: init -> auth (0xb0)
+[45.799 child] I (67844) wifi:state: auth -> assoc (0x0)
+[45.804 coord] I (73916) wifi:station: 02:00:00:00:00:03 join, AID=2, bgn, 40U
+[45.810 coord] [0;32mI (73926) mesh: mesh event id=25[0m
+[45.837 child] I (67856) wifi:state: assoc -> run (0x10)
+[45.837 child] I (67859) mesh: <MESH_NWK_MIE_CHANGE><><><><ROOT ADDR><><><>
+[45.837 child] I (67860) mesh: <MESH_NWK_ROOT_ADDR>from assoc, layer:2, root_addr:38:18:2b:db:67:19, root_cap:1
+[45.837 child] I (67863) mesh: <MESH_NWK_ROOT_ADDR>idle, layer:2, root_addr:38:18:2b:db:67:19, conflict_roots.num:0<>
+[45.837 child] [0;32mI (67872) mesh: root address: 02:00:00:00:00:06[0m
+[47.069 tx] >>> {"kind":"task","task_type":"team_ping","to":"team"}
+[47.085 coord] [route] task -> mesh broadcast: {"kind":"task","task_type":"team_ping","to":"team"}
+[47.290 coord] I (75396) wifi:station: 02:00:00:00:00:02 leave, AID = 1, reason = 15, bss_flags is 34311266, bss:0x3fffedf4
+[47.293 coord] [0;32mI (75396) mesh: mesh event id=4[0m
+[47.296 child] I (70853) wifi:state: run -> init (0xf00)
+[47.296 child] I (70856) wifi:new:<1,0>, old:<1,1>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+[47.296 child] I (70860) mesh: [wifi]disconnected reason:15(4-way handshake timeout), continuous:5/max:12, non-root, vote(,)<><>
+[47.296 child] [0;32mI (70861) mesh: mesh event id=8[0m
+[47.334 child] I (70901) wifi:new:<1,1>, old:<1,0>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+[47.334 child] I (70902) wifi:state: init -> auth (0xb0)
+[47.335 child] I (70910) wifi:state: auth -> assoc (0x0)
+[47.340 coord] I (75456) wifi:station: 02:00:00:00:00:02 join, AID=1, bgn, 40U
+[47.346 coord] [0;32mI (75456) mesh: mesh event id=25[0m
+[47.373 child] I (70922) wifi:state: assoc -> run (0x10)
+[47.373 child] I (70926) mesh: <MESH_NWK_MIE_CHANGE><><><><ROOT ADDR><><><>
+[47.373 child] I (70926) mesh: <MESH_NWK_ROOT_ADDR>from assoc, layer:2, root_addr:38:18:2b:db:67:19, root_cap:1
+[47.373 child] I (70929) mesh: <MESH_NWK_ROOT_ADDR>idle, layer:2, root_addr:38:18:2b:db:67:19, conflict_roots.num:0<>
+[47.373 child] [0;32mI (70938) mesh: root address: 02:00:00:00:00:06[0m
+[48.824 coord] I (76926) wifi:station: 02:00:00:00:00:03 leave, AID = 2, reason = 15, bss_flags is 34311266, bss:0x3ffffb90
+[48.827 coord] [0;32mI (76936) mesh: mesh event id=4[0m
+[48.832 child] I (70859) wifi:state: run -> init (0xf00)
+[48.832 child] I (70862) wifi:new:<1,0>, old:<1,1>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+[48.832 child] [0;32mI (70865) mesh: mesh event id=8[0m
+[48.832 child] I (70865) mesh: [wifi]disconnected reason:15(4-way handshake timeout), continuous:5/max:12, non-root, vote(,)<><>
+[48.870 child] I (70906) wifi:new:<1,1>, old:<1,0>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+[48.870 child] I (70908) wifi:state: init -> auth (0xb0)
+[48.870 child] I (70916) wifi:state: auth -> assoc (0x0)
+[48.876 coord] I (76986) wifi:station: 02:00:00:00:00:03 join, AID=2, bgn, 40U
+[48.881 child] I (70928) wifi:state: assoc -> run (0x10)
+[48.882 coord] [0;32mI (76996) mesh: mesh event id=25[0m
+[48.909 child] I (70932) mesh: <MESH_NWK_MIE_CHANGE><><><><ROOT ADDR><><><>
+[48.910 child] I (70933) mesh: <MESH_NWK_ROOT_ADDR>from assoc, layer:2, root_addr:38:18:2b:db:67:19, root_cap:1
+[48.910 child] I (70936) mesh: <MESH_NWK_ROOT_ADDR>idle, layer:2, root_addr:38:18:2b:db:67:19, conflict_roots.num:0<>
+[48.910 child] [0;32mI (70945) mesh: root address: 02:00:00:00:00:06[0m
+[50.362 coord] I (78466) wifi:station: 02:00:00:00:00:02 leave, AID = 1, reason = 15, bss_flags is 34311266, bss:0x3fffedf4
+[50.364 coord] [0;32mI (78476) mesh: mesh event id=4[0m
+[50.368 child] I (73924) wifi:state: run -> init (0xf00)
+[50.368 child] I (73928) wifi:new:<1,0>, old:<1,1>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+[50.368 child] I (73932) mesh: [wifi]disconnected reason:15(4-way handshake timeout), continuous:6/max:12, non-root, vote(,)<><>
+[50.368 child] [0;32mI (73932) mesh: mesh event id=8[0m
+[50.406 child] I (73973) wifi:new:<1,1>, old:<1,0>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+[50.406 child] I (73974) wifi:state: init -> auth (0xb0)
+[50.407 child] I (73983) wifi:state: auth -> assoc (0x0)
+[50.412 coord] I (78526) wifi:station: 02:00:00:00:00:02 join, AID=1, bgn, 40U
+[50.419 coord] [0;32mI (78536) mesh: mesh event id=25[0m
+[50.446 child] I (73995) wifi:state: assoc -> run (0x10)
+[50.446 child] I (73999) mesh: <MESH_NWK_MIE_CHANGE><><><><ROOT ADDR><><><>
+[50.446 child] I (73999) mesh: <MESH_NWK_ROOT_ADDR>from assoc, layer:2, root_addr:38:18:2b:db:67:19, root_cap:1
+[50.446 child] I (74003) mesh: <MESH_NWK_ROOT_ADDR>idle, layer:2, root_addr:38:18:2b:db:67:19, conflict_roots.num:0<>
+[50.446 child] [0;32mI (74011) mesh: root address: 02:00:00:00:00:06[0m
+[51.895 coord] I (80006) wifi:station: 02:00:00:00:00:03 leave, AID = 2, reason = 15, bss_flags is 34311266, bss:0x3fffad60
+[51.898 coord] [0;32mI (80006) mesh: mesh event id=4[0m
+[51.904 child] I (73930) wifi:state: run -> init (0xf00)
+[51.904 child] I (73933) wifi:new:<1,0>, old:<1,1>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+[51.904 child] I (73937) mesh: [wifi]disconnected reason:15(4-way handshake timeout), continuous:6/max:12, non-root, vote(,)<><>
+[51.904 child] [0;32mI (73937) mesh: mesh event id=8[0m
+[51.944 child] I (73980) wifi:new:<1,1>, old:<1,0>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+[51.944 child] I (73981) wifi:state: init -> auth (0xb0)
+[51.944 child] I (73988) wifi:state: auth -> assoc (0x0)
+[51.948 coord] I (80056) wifi:station: 02:00:00:00:00:03 join, AID=2, bgn, 40U
+[51.954 coord] [0;32mI (80066) mesh: mesh event id=25[0m
+[51.981 child] I (74000) wifi:state: assoc -> run (0x10)
+[51.981 child] I (74003) mesh: <MESH_NWK_MIE_CHANGE><><><><ROOT ADDR><><><>
+[51.981 child] I (74004) mesh: <MESH_NWK_ROOT_ADDR>from assoc, layer:2, root_addr:38:18:2b:db:67:19, root_cap:1
+[51.981 child] I (74007) mesh: <MESH_NWK_ROOT_ADDR>idle, layer:2, root_addr:38:18:2b:db:67:19, conflict_roots.num:0<>
+[51.981 child] [0;32mI (74016) mesh: root address: 02:00:00:00:00:06[0m
+[52.069 tx] >>> {"kind":"task","task_type":"team_ping","to":"team"}
+[52.084 coord] [route] task -> mesh broadcast: {"kind":"task","task_type":"team_ping","to":"team"}
+[53.041 child] [0;32mI (76560) run: [0m
+[53.041 child] [0;32mI (76561) run: unit A  t=  75.6 s  tick 70[0m
+[53.041 child] [0;32mI (76561) run:   L    174521 steps/s     34904 sym/s  h=0.1049  H1=2.6617 dH=0.0053[0m
+[53.041 child] [0;32mI (76565) run:   R    363180 steps/s     72636 sym/s  h=1.0876  H1=3.6445 dH=1.2172[0m
+[53.041 child] [0;32mI (76573) run:   cut x[ -0.50   8.50] y[ -0.50   8.49] z[ 25.00  27.03]  g=0.05[0m
+[53.041 child] [0;32mI (76581) run:   L n=2403477 blk=18   R n=5264554 blk=40[0m
+[53.041 child] [0;32mI (76588) run:   link: sent=150218 got=144402 rej=25 gap=99 age=31307us max=322304us ivavg=491us ivp50<0.8ms ivslow=286/144401[0m
+[53.041 child] [0;32mI (76599) run:   coupled pair: g=2.00 resid=6.106e-06 peer=live[0m
+[53.041 child] [0;32mI (76606) run:   heap int 180379  psram 4159676[0m
+[53.435 coord] I (81536) wifi:station: 02:00:00:00:00:02 leave, AID = 1, reason = 15, bss_flags is 34311266, bss:0x3fffedf4
+[53.437 coord] [0;32mI (81546) mesh: mesh event id=4[0m
+[53.441 child] I (76998) wifi:state: run -> init (0xf00)
+[53.441 child] I (77001) wifi:new:<1,0>, old:<1,1>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+[53.441 child] I (77005) mesh: [wifi]disconnected reason:15(4-way handshake timeout), continuous:0/max:12, non-root, vote(,)<><>
+[53.441 child] [0;32mI (77005) mesh: mesh event id=8[0m
+[53.479 child] I (77046) wifi:new:<1,1>, old:<1,0>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+[53.479 child] I (77047) wifi:state: init -> auth (0xb0)
+[53.479 child] I (77054) wifi:state: auth -> assoc (0x0)
+[53.484 coord] I (81596) wifi:station: 02:00:00:00:00:02 join, AID=1, bgn, 40U
+[53.490 coord] [0;32mI (81606) mesh: mesh event id=25[0m
+[53.517 child] I (77067) wifi:state: assoc -> run (0x10)
+[53.517 child] I (77070) mesh: <MESH_NWK_MIE_CHANGE><><><><ROOT ADDR><><><>
+[53.517 child] I (77071) mesh: <MESH_NWK_ROOT_ADDR>from assoc, layer:2, root_addr:38:18:2b:db:67:19, root_cap:1
+[53.517 child] I (77074) mesh: <MESH_NWK_ROOT_ADDR>idle, layer:2, root_addr:38:18:2b:db:67:19, conflict_roots.num:0<>
+[53.517 child] [0;32mI (77083) mesh: root address: 02:00:00:00:00:06[0m
+[54.551 child] [0;32mI (76540) run: [0m
+[54.551 child] [0;32mI (76540) run: unit B  t=  75.6 s  tick 70[0m
+[54.551 child] [0;32mI (76541) run:   L    174576 steps/s     34916 sym/s  h=0.1082  H1=2.6427 dH=0.0023[0m
+[54.551 child] [0;32mI (76544) run:   R    363404 steps/s     72681 sym/s  h=1.0876  H1=3.6446 dH=1.2173[0m
+[54.551 child] [0;32mI (76553) run:   cut x[ -0.50   8.52] y[ -0.50   8.49] z[ 25.00  27.01]  g=0.05[0m
+[54.551 child] [0;32mI (76561) run:   L n=2407491 blk=18   R n=5262691 blk=40[0m
+[54.551 child] [0;32mI (76567) run:   link: sent=150469 got=146797 rej=31 gap=30 age=32309us max=113645us ivavg=483us ivp50<0.8ms ivslow=217/146796[0m
+[54.551 child] [0;32mI (76579) run:   coupled pair: g=2.00 resid=6.106e-06 peer=live[0m
+[54.551 child] [0;32mI (76585) run:   heap int 180487  psram 4159676[0m
+[54.967 coord] I (83076) wifi:station: 02:00:00:00:00:03 leave, AID = 2, reason = 15, bss_flags is 34311266, bss:0x3ffffb90
+[54.970 coord] [0;32mI (83076) mesh: mesh event id=4[0m
+[54.976 child] I (77002) wifi:state: run -> init (0xf00)
+[54.976 child] I (77005) wifi:new:<1,0>, old:<1,1>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+[54.976 child] I (77009) mesh: [wifi]disconnected reason:15(4-way handshake timeout), continuous:0/max:12, non-root, vote(,)<><>
+[54.976 child] [0;32mI (77009) mesh: mesh event id=8[0m
+[55.014 child] I (77051) wifi:new:<1,1>, old:<1,0>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+[55.014 child] I (77052) wifi:state: init -> auth (0xb0)
+[55.015 child] I (77060) wifi:state: auth -> assoc (0x0)
+[55.020 coord] I (83136) wifi:station: 02:00:00:00:00:03 join, AID=2, bgn, 40U
+[55.026 coord] [0;32mI (83136) mesh: mesh event id=25[0m
+[55.053 child] I (77072) wifi:state: assoc -> run (0x10)
+[55.053 child] I (77076) mesh: <MESH_NWK_MIE_CHANGE><><><><ROOT ADDR><><><>
+[55.053 child] I (77076) mesh: <MESH_NWK_ROOT_ADDR>from assoc, layer:2, root_addr:38:18:2b:db:67:19, root_cap:1
+[55.053 child] I (77080) mesh: <MESH_NWK_ROOT_ADDR>idle, layer:2, root_addr:38:18:2b:db:67:19, conflict_roots.num:0<>
+[55.054 child] [0;32mI (77088) mesh: root address: 02:00:00:00:00:06[0m
+[56.507 coord] I (84616) wifi:station: 02:00:00:00:00:02 leave, AID = 1, reason = 15, bss_flags is 34311266, bss:0x3fffedf4
+[56.509 coord] [0;32mI (84616) mesh: mesh event id=4[0m
+[56.512 child] I (80069) wifi:state: run -> init (0xf00)
+[56.512 child] I (80072) wifi:new:<1,0>, old:<1,1>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+[56.512 child] I (80077) mesh: [wifi]disconnected reason:15(4-way handshake timeout), continuous:1/max:12, non-root, vote(,)<><>
+[56.512 child] [0;32mI (80077) mesh: mesh event id=8[0m
+[56.551 child] I (80118) wifi:new:<1,1>, old:<1,0>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+[56.551 child] I (80119) wifi:state: init -> auth (0xb0)
+[56.551 child] I (80126) wifi:state: auth -> assoc (0x0)
+[56.556 coord] I (84666) wifi:station: 02:00:00:00:00:02 join, AID=1, bgn, 40U
+[56.562 coord] [0;32mI (84676) mesh: mesh event id=25[0m
+[56.589 child] I (80139) wifi:state: assoc -> run (0x10)
+[56.589 child] I (80142) mesh: <MESH_NWK_MIE_CHANGE><><><><ROOT ADDR><><><>
+[56.589 child] I (80143) mesh: <MESH_NWK_ROOT_ADDR>from assoc, layer:2, root_addr:38:18:2b:db:67:19, root_cap:1
+[56.589 child] I (80146) mesh: <MESH_NWK_ROOT_ADDR>idle, layer:2, root_addr:38:18:2b:db:67:19, conflict_roots.num:0<>
+[56.589 child] [0;32mI (80155) mesh: root address: 02:00:00:00:00:06[0m
+[57.059 tx] >>> {"kind":"task","task_type":"team_ping","to":"team"}
+[57.075 coord] [route] task -> mesh broadcast: {"kind":"task","task_type":"team_ping","to":"team"}
+[58.041 coord] I (86146) wifi:station: 02:00:00:00:00:03 leave, AID = 2, reason = 15, bss_flags is 34311266, bss:0x3ffffb90
+[58.044 coord] [0;32mI (86156) mesh: mesh event id=4[0m
+[58.049 child] I (80076) wifi:state: run -> init (0xf00)
+[58.049 child] I (80079) wifi:new:<1,0>, old:<1,1>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+[58.049 child] I (80083) mesh: [wifi]disconnected reason:15(4-way handshake timeout), continuous:1/max:12, non-root, vote(,)<><>
+[58.049 child] [0;32mI (80083) mesh: mesh event id=8[0m
+[58.086 child] I (80123) wifi:new:<1,1>, old:<1,0>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+[58.086 child] I (80124) wifi:state: init -> auth (0xb0)
+[58.087 child] I (80132) wifi:state: auth -> assoc (0x0)
+[58.092 coord] I (86206) wifi:station: 02:00:00:00:00:03 join, AID=2, bgn, 40U
+[58.098 coord] [0;32mI (86216) mesh: mesh event id=25[0m
+[58.125 child] I (80144) wifi:state: assoc -> run (0x10)
+[58.125 child] I (80147) mesh: <MESH_NWK_MIE_CHANGE><><><><ROOT ADDR><><><>
+[58.125 child] I (80148) mesh: <MESH_NWK_ROOT_ADDR>from assoc, layer:2, root_addr:38:18:2b:db:67:19, root_cap:1
+[58.125 child] I (80151) mesh: <MESH_NWK_ROOT_ADDR>idle, layer:2, root_addr:38:18:2b:db:67:19, conflict_roots.num:0<>
+[58.125 child] [0;32mI (80160) mesh: root address: 02:00:00:00:00:06[0m
+[59.578 coord] I (87686) wifi:station: 02:00:00:00:00:02 leave, AID = 1, reason = 15, bss_flags is 34311266, bss:0x3fffedf4
+[59.580 coord] [0;32mI (87686) mesh: mesh event id=4[0m
+[59.584 child] I (83141) wifi:state: run -> init (0xf00)
+[59.584 child] I (83144) wifi:new:<1,0>, old:<1,1>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+[59.584 child] [0;32mI (83148) mesh: mesh event id=8[0m
+[59.584 child] I (83148) mesh: [wifi]disconnected reason:15(4-way handshake timeout), continuous:2/max:12, non-root, vote(,)<><>
+[59.623 child] I (83190) wifi:new:<1,1>, old:<1,0>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+[59.623 child] I (83191) wifi:state: init -> auth (0xb0)
+[59.623 child] I (83199) wifi:state: auth -> assoc (0x0)
+[59.629 coord] I (87736) wifi:station: 02:00:00:00:00:02 join, AID=1, bgn, 40U
+[59.635 coord] [0;32mI (87746) mesh: mesh event id=25[0m
+[59.662 child] I (83212) wifi:state: assoc -> run (0x10)
+[59.662 child] I (83215) mesh: <MESH_NWK_MIE_CHANGE><><><><ROOT ADDR><><><>
+[59.662 child] I (83216) mesh: <MESH_NWK_ROOT_ADDR>from assoc, layer:2, root_addr:38:18:2b:db:67:19, root_cap:1
+[59.662 child] I (83219) mesh: <MESH_NWK_ROOT_ADDR>idle, layer:2, root_addr:38:18:2b:db:67:19, conflict_roots.num:0<>
+[59.662 child] [0;32mI (83228) mesh: root address: 02:00:00:00:00:06[0m
+[61.113 coord] I (89216) wifi:station: 02:00:00:00:00:03 leave, AID = 2, reason = 15, bss_flags is 34311266, bss:0x3fffad60
+[61.115 coord] [0;32mI (89226) mesh: mesh event id=4[0m
+[61.120 child] I (83146) wifi:state: run -> init (0xf00)
+[61.120 child] I (83150) wifi:new:<1,0>, old:<1,1>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+[61.120 child] I (83154) mesh: [wifi]disconnected reason:15(4-way handshake timeout), continuous:2/max:12, non-root, vote(,)<><>
+[61.120 child] [0;32mI (83154) mesh: mesh event id=8[0m
+[61.159 child] I (83195) wifi:new:<1,1>, old:<1,0>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+[61.159 child] I (83196) wifi:state: init -> auth (0xb0)
+[61.159 child] I (83204) wifi:state: auth -> assoc (0x0)
+[61.164 coord] I (89276) wifi:station: 02:00:00:00:00:03 join, AID=2, bgn, 40U
+[61.170 coord] [0;32mI (89286) mesh: mesh event id=25[0m
+[61.197 child] I (83216) wifi:state: assoc -> run (0x10)
+[61.197 child] I (83220) mesh: <MESH_NWK_MIE_CHANGE><><><><ROOT ADDR><><><>
+[61.197 child] I (83220) mesh: <MESH_NWK_ROOT_ADDR>from assoc, layer:2, root_addr:38:18:2b:db:67:19, root_cap:1
+[61.197 child] I (83223) mesh: <MESH_NWK_ROOT_ADDR>idle, layer:2, root_addr:38:18:2b:db:67:19, conflict_roots.num:0<>
+[61.197 child] [0;32mI (83232) mesh: root address: 02:00:00:00:00:06[0m
+[62.063 tx] >>> {"kind":"task","task_type":"team_ping","to":"team"}
+[62.079 coord] [route] task -> mesh broadcast: {"kind":"task","task_type":"team_ping","to":"team"}
+[62.652 coord] I (90756) wifi:station: 02:00:00:00:00:02 leave, AID = 1, reason = 15, bss_flags is 34311266, bss:0x3fffedf4
+[62.654 coord] [0;32mI (90766) mesh: mesh event id=4[0m
+[62.660 child] I (86216) wifi:state: run -> init (0xf00)
+[62.660 child] I (86220) wifi:new:<1,0>, old:<1,1>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+[62.660 child] I (86223) mesh: [wifi]disconnected reason:15(4-way handshake timeout), continuous:3/max:12, non-root, vote(,)<><>
+[62.660 child] [0;32mI (86223) mesh: mesh event id=8[0m
+[62.695 child] I (86261) wifi:new:<1,1>, old:<1,0>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+[62.695 child] I (86263) wifi:state: init -> auth (0xb0)
+[62.695 child] I (86271) wifi:state: auth -> assoc (0x0)
+[62.701 coord] I (90816) wifi:station: 02:00:00:00:00:02 join, AID=1, bgn, 40U
+[62.707 coord] [0;32mI (90816) mesh: mesh event id=25[0m
+[62.734 child] I (86283) wifi:state: assoc -> run (0x10)
+[62.734 child] I (86286) mesh: <MESH_NWK_MIE_CHANGE><><><><ROOT ADDR><><><>
+[62.734 child] I (86287) mesh: <MESH_NWK_ROOT_ADDR>from assoc, layer:2, root_addr:38:18:2b:db:67:19, root_cap:1
+[62.734 child] I (86290) mesh: <MESH_NWK_ROOT_ADDR>idle, layer:2, root_addr:38:18:2b:db:67:19, conflict_roots.num:0<>
+[62.734 child] [0;32mI (86299) mesh: root address: 02:00:00:00:00:06[0m
+[63.152 child] [0;32mI (86671) run: [0m
+[63.152 child] [0;32mI (86672) run: unit A  t=  85.7 s  tick 80[0m
+[63.152 child] [0;32mI (86672) run:   L    170020 steps/s     34004 sym/s  h=0.1050  H1=2.6567 dH=0.0053[0m
+[63.152 child] [0;32mI (86676) run:   R    379023 steps/s     75806 sym/s  h=1.0895  H1=3.6449 dH=1.2174[0m
+[63.152 child] [0;32mI (86684) run:   cut x[ -0.50   8.52] y[ -0.50   8.49] z[ 25.00  27.04]  g=0.05[0m
+[63.152 child] [0;32mI (86692) run:   L n=2747015 blk=20   R n=6015413 blk=45[0m
+[63.152 child] [0;32mI (86699) run:   link: sent=171689 got=165487 rej=26 gap=103 age=32194us max=322304us ivavg=489us ivp50<0.8ms ivslow=323/165486[0m
+[63.152 child] [0;32mI (86710) run:   coupled pair: g=2.00 resid=6.106e-06 peer=live[0m
+[63.152 child] [0;32mI (86717) run:   heap int 180379  psram 4159676[0m
+[64.183 coord] I (92286) wifi:station: 02:00:00:00:00:03 leave, AID = 2, reason = 15, bss_flags is 34311266, bss:0x3ffffb90
+[64.185 coord] [0;32mI (92296) mesh: mesh event id=4[0m
+[64.192 child] I (86218) wifi:state: run -> init (0xf00)
+[64.192 child] I (86221) wifi:new:<1,0>, old:<1,1>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+[64.192 child] I (86225) mesh: [wifi]disconnected reason:15(4-way handshake timeout), continuous:3/max:12, non-root, vote(,)<><>
+[64.192 child] [0;32mI (86225) mesh: mesh event id=8[0m
+[64.231 child] I (86267) wifi:new:<1,1>, old:<1,0>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+[64.231 child] I (86268) wifi:state: init -> auth (0xb0)
+[64.231 child] I (86276) wifi:state: auth -> assoc (0x0)
+[64.236 coord] I (92346) wifi:station: 02:00:00:00:00:03 join, AID=2, bgn, 40U
+[64.242 coord] [0;32mI (92356) mesh: mesh event id=25[0m
+[64.269 child] I (86288) wifi:state: assoc -> run (0x10)
+[64.269 child] I (86292) mesh: <MESH_NWK_MIE_CHANGE><><><><ROOT ADDR><><><>
+[64.269 child] I (86292) mesh: <MESH_NWK_ROOT_ADDR>from assoc, layer:2, root_addr:38:18:2b:db:67:19, root_cap:1
+[64.269 child] I (86295) mesh: <MESH_NWK_ROOT_ADDR>idle, layer:2, root_addr:38:18:2b:db:67:19, conflict_roots.num:0<>
+[64.269 child] [0;32mI (86304) mesh: root address: 02:00:00:00:00:06[0m
+[64.662 child] [0;32mI (86652) run: [0m
+[64.663 child] [0;32mI (86652) run: unit B  t=  85.7 s  tick 80[0m
+[64.663 child] [0;32mI (86652) run:   L    170060 steps/s     34012 sym/s  h=0.1098  H1=2.6651 dH=0.0025[0m
+[64.663 child] [0;32mI (86656) run:   R    378794 steps/s     75759 sym/s  h=1.0895  H1=3.6449 dH=1.2174[0m
+[64.663 child] [0;32mI (86665) run:   cut x[ -0.50   8.50] y[ -0.50   8.49] z[ 25.00  27.02]  g=0.05[0m
+[64.663 child] [0;32mI (86674) run:   L n=2751434 blk=20   R n=6014268 blk=45[0m
+[64.663 child] [0;32mI (86679) run:   link: sent=171965 got=167777 rej=31 gap=33 age=32324us max=113645us ivavg=483us ivp50<0.8ms ivslow=255/167776[0m
+[64.663 child] [0;32mI (86691) run:   coupled pair: g=2.00 resid=6.106e-06 peer=live[0m
+[64.663 child] [0;32mI (86697) run:   heap int 180487  psram 4159676[0m
+[65.723 coord] I (93826) wifi:station: 02:00:00:00:00:02 leave, AID = 1, reason = 15, bss_flags is 34311266, bss:0x3fffedf4
+[65.725 coord] [0;32mI (93836) mesh: mesh event id=4[0m
+[65.729 child] I (89286) wifi:state: run -> init (0xf00)
+[65.730 child] I (89290) wifi:new:<1,0>, old:<1,1>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+[65.730 child] I (89293) mesh: [wifi]disconnected reason:15(4-way handshake timeout), continuous:4/max:12, non-root, vote(,)<><>
+[65.730 child] [0;32mI (89293) mesh: mesh event id=8[0m
+[65.768 child] I (89334) wifi:new:<1,1>, old:<1,0>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+[65.768 child] I (89335) wifi:state: init -> auth (0xb0)
+[65.768 child] I (89342) wifi:state: auth -> assoc (0x0)
+[65.772 coord] I (93886) wifi:station: 02:00:00:00:00:02 join, AID=1, bgn, 40U
+[65.778 coord] [0;32mI (93886) mesh: mesh event id=25[0m
+[65.805 child] I (89355) wifi:state: assoc -> run (0x10)
+[65.805 child] I (89358) mesh: <MESH_NWK_MIE_CHANGE><><><><ROOT ADDR><><><>
+[65.805 child] I (89359) mesh: <MESH_NWK_ROOT_ADDR>from assoc, layer:2, root_addr:38:18:2b:db:67:19, root_cap:1
+[65.805 child] I (89362) mesh: <MESH_NWK_ROOT_ADDR>idle, layer:2, root_addr:38:18:2b:db:67:19, conflict_roots.num:0<>
+[65.805 child] [0;32mI (89371) mesh: root address: 02:00:00:00:00:06[0m
+[67.062 tx] >>> {"kind":"task","task_type":"team_ping","to":"team"}
+[67.078 coord] [route] task -> mesh broadcast: {"kind":"task","task_type":"team_ping","to":"team"}
+[67.261 coord] I (95366) wifi:station: 02:00:00:00:00:03 leave, AID = 2, reason = 15, bss_flags is 34311266, bss:0x3ffffb90
+[67.264 coord] [0;32mI (95376) mesh: mesh event id=4[0m
+[67.269 child] I (89296) wifi:state: run -> init (0xf00)
+[67.270 child] I (89299) wifi:new:<1,0>, old:<1,1>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+[67.270 child] I (89301) mesh: [wifi]disconnected reason:15(4-way handshake timeout), continuous:4/max:12, non-root, vote(,)<><>
+[67.270 child] [0;32mI (89301) mesh: mesh event id=8[0m
+[67.302 child] I (89339) wifi:new:<1,1>, old:<1,0>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+[67.303 child] I (89340) wifi:state: init -> auth (0xb0)
+[67.303 child] I (89348) wifi:state: auth -> assoc (0x0)
+[67.308 coord] I (95416) wifi:station: 02:00:00:00:00:03 join, AID=2, bgn, 40U
+[67.315 coord] [0;32mI (95426) mesh: mesh event id=25[0m
+[67.341 child] I (89360) wifi:state: assoc -> run (0x10)
+[67.341 child] I (89364) mesh: <MESH_NWK_MIE_CHANGE><><><><ROOT ADDR><><><>
+[67.341 child] I (89364) mesh: <MESH_NWK_ROOT_ADDR>from assoc, layer:2, root_addr:38:18:2b:db:67:19, root_cap:1
+[67.341 child] I (89368) mesh: <MESH_NWK_ROOT_ADDR>idle, layer:2, root_addr:38:18:2b:db:67:19, conflict_roots.num:0<>
+[67.341 child] [0;32mI (89376) mesh: root address: 02:00:00:00:00:06[0m
+[68.794 coord] I (96896) wifi:station: 02:00:00:00:00:02 leave, AID = 1, reason = 15, bss_flags is 34311266, bss:0x3fffedf4
+[68.796 coord] [0;32mI (96906) mesh: mesh event id=4[0m
+[68.800 child] I (92357) wifi:state: run -> init (0xf00)
+[68.800 child] I (92360) wifi:new:<1,0>, old:<1,1>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+[68.800 child] I (92365) mesh: [wifi]disconnected reason:15(4-way handshake timeout), continuous:5/max:12, non-root, vote(,)<><>
+[68.800 child] [0;32mI (92365) mesh: mesh event id=8[0m
+[68.839 child] I (92406) wifi:new:<1,1>, old:<1,0>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+[68.839 child] I (92407) wifi:state: init -> auth (0xb0)
+[68.839 child] I (92415) wifi:state: auth -> assoc (0x0)
+[68.844 coord] I (96956) wifi:station: 02:00:00:00:00:02 join, AID=1, bgn, 40U
+[68.850 coord] [0;32mI (96966) mesh: mesh event id=25[0m
+[68.877 child] I (92427) wifi:state: assoc -> run (0x10)
+[68.877 child] I (92430) mesh: <MESH_NWK_MIE_CHANGE><><><><ROOT ADDR><><><>
+[68.877 child] I (92431) mesh: <MESH_NWK_ROOT_ADDR>from assoc, layer:2, root_addr:38:18:2b:db:67:19, root_cap:1
+[68.878 child] I (92434) mesh: <MESH_NWK_ROOT_ADDR>idle, layer:2, root_addr:38:18:2b:db:67:19, conflict_roots.num:0<>
+[68.878 child] [0;32mI (92443) mesh: root address: 02:00:00:00:00:06[0m
+[70.328 coord] I (98436) wifi:station: 02:00:00:00:00:03 leave, AID = 2, reason = 15, bss_flags is 34311266, bss:0x3ffffb90
+[70.335 coord] [0;32mI (98436) mesh: mesh event id=4[0m
+[70.339 child] I (92363) wifi:state: run -> init (0xf00)
+[70.339 child] I (92366) wifi:new:<1,0>, old:<1,1>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+[70.339 child] I (92370) mesh: [wifi]disconnected reason:15(4-way handshake timeout), continuous:5/max:12, non-root, vote(,)<><>
+[70.340 child] [0;32mI (92370) mesh: mesh event id=8[0m
+[70.375 child] I (92411) wifi:new:<1,1>, old:<1,0>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+[70.375 child] I (92412) wifi:state: init -> auth (0xb0)
+[70.375 child] I (92420) wifi:state: auth -> assoc (0x0)
+[70.380 coord] I (98496) wifi:station: 02:00:00:00:00:03 join, AID=2, bgn, 40U
+[70.386 coord] [0;32mI (98496) mesh: mesh event id=25[0m
+[70.413 child] I (92432) wifi:state: assoc -> run (0x10)
+[70.413 child] I (92435) mesh: <MESH_NWK_MIE_CHANGE><><><><ROOT ADDR><><><>
+[70.413 child] I (92436) mesh: <MESH_NWK_ROOT_ADDR>from assoc, layer:2, root_addr:38:18:2b:db:67:19, root_cap:1
+[70.413 child] I (92439) mesh: <MESH_NWK_ROOT_ADDR>idle, layer:2, root_addr:38:18:2b:db:67:19, conflict_roots.num:0<>
+[70.413 child] [0;32mI (92448) mesh: root address: 02:00:00:00:00:06[0m
+[71.867 coord] I (99976) wifi:station: 02:00:00:00:00:02 leave, AID = 1, reason = 15, bss_flags is 34311266, bss:0x3fffedf4
+[71.869 coord] [0;32mI (99976) mesh: mesh event id=4[0m
+[71.872 child] I (95429) wifi:state: run -> init (0xf00)
+[71.872 child] I (95432) wifi:new:<1,0>, old:<1,1>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+[71.872 child] [0;32mI (95437) mesh: mesh event id=8[0m
+[71.872 child] I (95437) mesh: [wifi]disconnected reason:15(4-way handshake timeout), continuous:6/max:12, non-root, vote(,)<><>
+[71.911 child] I (95478) wifi:new:<1,1>, old:<1,0>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+[71.911 child] I (95479) wifi:state: init -> auth (0xb0)
+[71.911 child] I (95487) wifi:state: auth -> assoc (0x0)
+[71.916 coord] I (100026) wifi:station: 02:00:00:00:00:02 join, AID=1, bgn, 40U
+[71.923 coord] [0;32mI (100036) mesh: mesh event id=25[0m
+[71.950 child] I (95499) wifi:state: assoc -> run (0x10)
+[71.950 child] I (95502) mesh: <MESH_NWK_MIE_CHANGE><><><><ROOT ADDR><><><>
+[71.950 child] I (95503) mesh: <MESH_NWK_ROOT_ADDR>from assoc, layer:2, root_addr:38:18:2b:db:67:19, root_cap:1
+[71.950 child] I (95506) mesh: <MESH_NWK_ROOT_ADDR>idle, layer:2, root_addr:38:18:2b:db:67:19, conflict_roots.num:0<>
+[71.950 child] [0;32mI (95515) mesh: root address: 02:00:00:00:00:06[0m
+[72.070 tx] >>> {"kind":"task","task_type":"team_ping","to":"team"}
+[72.087 coord] [route] task -> mesh broadcast: {"kind":"task","task_type":"team_ping","to":"team"}
+[73.262 child] [0;32mI (96782) run: [0m
+[73.262 child] [0;32mI (96782) run: unit A  t=  95.8 s  tick 90[0m
+[73.262 child] [0;32mI (96783) run:   L    174912 steps/s     34982 sym/s  h=0.1052  H1=2.6521 dH=0.0053[0m
+[73.262 child] [0;32mI (96787) run:   R    365117 steps/s     73024 sym/s  h=1.0875  H1=3.6448 dH=1.2173[0m
+[73.262 child] [0;32mI (96795) run:   cut x[ -0.50   8.52] y[ -0.50   8.48] z[ 25.00  27.00]  g=0.05[0m
+[73.262 child] [0;32mI (96803) run:   L n=3087730 blk=23   R n=6759770 blk=51[0m
+[73.262 child] [0;32mI (96809) run:   link: sent=192984 got=186371 rej=26 gap=107 age=31873us max=322304us ivavg=489us ivp50<0.8ms ivslow=352/186370[0m
+[73.262 child] [0;32mI (96821) run:   coupled pair: g=2.00 resid=6.106e-06 peer=live[0m
+[73.262 child] [0;32mI (96828) run:   heap int 180375  psram 4159676[0m
+[73.399 coord] I (101506) wifi:station: 02:00:00:00:00:03 leave, AID = 2, reason = 15, bss_flags is 34311266, bss:0x3ffffb90
+[73.402 coord] [0;32mI (101506) mesh: mesh event id=4[0m
+[73.408 child] I (95434) wifi:state: run -> init (0xf00)
+[73.408 child] I (95437) wifi:new:<1,0>, old:<1,1>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+[73.408 child] I (95441) mesh: [wifi]disconnected reason:15(4-way handshake timeout), continuous:6/max:12, non-root, vote(,)<><>
+[73.408 child] [0;32mI (95441) mesh: mesh event id=8[0m
+[73.447 child] I (95483) wifi:new:<1,1>, old:<1,0>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+[73.447 child] I (95484) wifi:state: init -> auth (0xb0)
+[73.447 child] I (95492) wifi:state: auth -> assoc (0x0)
+[73.453 coord] I (101566) wifi:station: 02:00:00:00:00:03 join, AID=2, bgn, 40U
+[73.459 coord] [0;32mI (101576) mesh: mesh event id=25[0m
+[73.486 child] I (95505) wifi:state: assoc -> run (0x10)
+[73.486 child] I (95508) mesh: <MESH_NWK_MIE_CHANGE><><><><ROOT ADDR><><><>
+[73.486 child] I (95509) mesh: <MESH_NWK_ROOT_ADDR>from assoc, layer:2, root_addr:38:18:2b:db:67:19, root_cap:1
+[73.486 child] I (95512) mesh: <MESH_NWK_ROOT_ADDR>idle, layer:2, root_addr:38:18:2b:db:67:19, conflict_roots.num:0<>
+[73.486 child] [0;32mI (95521) mesh: root address: 02:00:00:00:00:06[0m
+[74.771 child] [0;32mI (96760) run: [0m
+[74.772 child] [0;32mI (96761) run: unit B  t=  95.8 s  tick 90[0m
+[74.772 child] [0;32mI (96761) run:   L    174763 steps/s     34953 sym/s  h=0.1077  H1=2.6790 dH=0.0026[0m
+[74.772 child] [0;32mI (96765) run:   R    375377 steps/s     75076 sym/s  h=1.0875  H1=3.6448 dH=1.2173[0m
+[74.772 child] [0;32mI (96774) run:   cut x[ -0.50   8.50] y[ -0.50   8.49] z[ 25.00  27.01]  g=0.05[0m
+[74.772 child] [0;32mI (96782) run:   L n=3093796 blk=23   R n=6761759 blk=51[0m
+[74.772 child] [0;32mI (96788) run:   link: sent=193363 got=188855 rej=31 gap=37 age=31151us max=113645us ivavg=482us ivp50<0.8ms ivslow=286/188854[0m
+[74.772 child] [0;32mI (96800) run:   coupled pair: g=2.00 resid=6.106e-06 peer=live[0m
+[74.772 child] [0;32mI (96806) run:   heap int 180487  psram 4159676[0m
+[74.938 coord] I (103046) wifi:station: 02:00:00:00:00:02 leave, AID = 1, reason = 15, bss_flags is 34311266, bss:0x3fffedf4
+[74.940 coord] [0;32mI (103046) mesh: mesh event id=4[0m
+[74.944 child] I (98501) wifi:state: run -> init (0xf00)
+[74.944 child] I (98505) wifi:new:<1,0>, old:<1,1>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+[74.944 child] I (98508) mesh: [wifi]disconnected reason:15(4-way handshake timeout), continuous:0/max:12, non-root, vote(,)<><>
+[74.945 child] [0;32mI (98508) mesh: mesh event id=8[0m
+[74.983 child] I (98550) wifi:new:<1,1>, old:<1,0>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+[74.983 child] I (98551) wifi:state: init -> auth (0xb0)
+[74.983 child] I (98559) wifi:state: auth -> assoc (0x0)
+[74.988 coord] I (103096) wifi:station: 02:00:00:00:00:02 join, AID=1, bgn, 40U
+[74.995 coord] [0;32mI (103106) mesh: mesh event id=25[0m
+[75.021 child] I (98571) wifi:state: assoc -> run (0x10)
+[75.021 child] I (98574) mesh: <MESH_NWK_MIE_CHANGE><><><><ROOT ADDR><><><>
+[75.021 child] I (98575) mesh: <MESH_NWK_ROOT_ADDR>from assoc, layer:2, root_addr:38:18:2b:db:67:19, root_cap:1
+[75.021 child] I (98578) mesh: <MESH_NWK_ROOT_ADDR>idle, layer:2, root_addr:38:18:2b:db:67:19, conflict_roots.num:0<>
+[75.021 child] [0;32mI (98587) mesh: root address: 02:00:00:00:00:06[0m
+[76.473 coord] I (104576) wifi:station: 02:00:00:00:00:03 leave, AID = 2, reason = 15, bss_flags is 34311266, bss:0x3ffffb90
+[76.475 coord] [0;32mI (104586) mesh: mesh event id=4[0m
+[76.481 child] I (98507) wifi:state: run -> init (0xf00)
+[76.481 child] I (98510) wifi:new:<1,0>, old:<1,1>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+[76.481 child] I (98514) mesh: [wifi]disconnected reason:15(4-way handshake timeout), continuous:0/max:12, non-root, vote(,)<><>
+[76.481 child] [0;32mI (98514) mesh: mesh event id=8[0m
+[76.520 child] I (98556) wifi:new:<1,1>, old:<1,0>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+[76.520 child] I (98557) wifi:state: init -> auth (0xb0)
+[76.520 child] I (98564) wifi:state: auth -> assoc (0x0)
+[76.524 coord] I (104636) wifi:station: 02:00:00:00:00:03 join, AID=2, bgn, 40U
+[76.531 coord] [0;32mI (104646) mesh: mesh event id=25[0m
+[76.557 child] I (98576) wifi:state: assoc -> run (0x10)
+[76.557 child] I (98580) mesh: <MESH_NWK_MIE_CHANGE><><><><ROOT ADDR><><><>
+[76.558 child] I (98580) mesh: <MESH_NWK_ROOT_ADDR>from assoc, layer:2, root_addr:38:18:2b:db:67:19, root_cap:1
+[76.558 child] I (98584) mesh: <MESH_NWK_ROOT_ADDR>idle, layer:2, root_addr:38:18:2b:db:67:19, conflict_roots.num:0<>
+[76.558 child] [0;32mI (98592) mesh: root address: 02:00:00:00:00:06[0m
+[77.069 tx] >>> {"kind":"task","task_type":"team_ping","to":"team"}
+[77.084 coord] [route] task -> mesh broadcast: {"kind":"task","task_type":"team_ping","to":"team"}
+[78.008 coord] I (106116) wifi:station: 02:00:00:00:00:02 leave, AID = 1, reason = 15, bss_flags is 34311266, bss:0x3fffedf4
+[78.010 coord] [0;32mI (106116) mesh: mesh event id=4[0m
+[78.017 child] I (101573) wifi:state: run -> init (0xf00)
+[78.017 child] I (101576) wifi:new:<1,0>, old:<1,1>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+[78.017 child] I (101579) mesh: [wifi]disconnected reason:15(4-way handshake timeout), continuous:1/max:12, non-root, vote(,)<><>
+[78.017 child] [0;32mI (101579) mesh: mesh event id=8[0m
+[78.055 child] I (101622) wifi:new:<1,1>, old:<1,0>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+[78.055 child] I (101623) wifi:state: init -> auth (0xb0)
+[78.055 child] I (101631) wifi:state: auth -> assoc (0x0)
+[78.061 coord] I (106176) wifi:station: 02:00:00:00:00:02 join, AID=1, bgn, 40U
+[78.067 coord] [0;32mI (106176) mesh: mesh event id=25[0m
+[78.094 child] I (101643) wifi:state: assoc -> run (0x10)
+[78.094 child] I (101646) mesh: <MESH_NWK_MIE_CHANGE><><><><ROOT ADDR><><><>
+[78.094 child] I (101647) mesh: <MESH_NWK_ROOT_ADDR>from assoc, layer:2, root_addr:38:18:2b:db:67:19, root_cap:1
+[78.094 child] I (101651) mesh: <MESH_NWK_ROOT_ADDR>idle, layer:2, root_addr:38:18:2b:db:67:19, conflict_roots.num:0<>
+[78.094 child] [0;32mI (101659) mesh: root address: 02:00:00:00:00:06[0m
+[79.545 coord] I (107646) wifi:station: 02:00:00:00:00:03 leave, AID = 2, reason = 15, bss_flags is 34311266, bss:0x3ffffb90
+[79.547 coord] [0;32mI (107656) mesh: mesh event id=4[0m
+[79.553 child] I (101578) wifi:state: run -> init (0xf00)
+[79.553 child] I (101582) wifi:new:<1,0>, old:<1,1>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+[79.553 child] I (101586) mesh: [wifi]disconnected reason:15(4-way handshake timeout), continuous:1/max:12, non-root, vote(,)<><>
+[79.553 child] [0;32mI (101586) mesh: mesh event id=8[0m
+[79.591 child] I (101627) wifi:new:<1,1>, old:<1,0>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+[79.591 child] I (101628) wifi:state: init -> auth (0xb0)
+[79.591 child] I (101636) wifi:state: auth -> assoc (0x0)
+[79.597 coord] I (107706) wifi:station: 02:00:00:00:00:03 join, AID=2, bgn, 40U
+[79.603 coord] [0;32mI (107716) mesh: mesh event id=25[0m
+[79.630 child] I (101649) wifi:state: assoc -> run (0x10)
+[79.630 child] I (101652) mesh: <MESH_NWK_MIE_CHANGE><><><><ROOT ADDR><><><>
+[79.630 child] I (101653) mesh: <MESH_NWK_ROOT_ADDR>from assoc, layer:2, root_addr:38:18:2b:db:67:19, root_cap:1
+[79.630 child] I (101656) mesh: <MESH_NWK_ROOT_ADDR>idle, layer:2, root_addr:38:18:2b:db:67:19, conflict_roots.num:0<>
+[79.631 child] [0;32mI (101665) mesh: root address: 02:00:00:00:00:06[0m
+[81.083 coord] I (109186) wifi:station: 02:00:00:00:00:02 leave, AID = 1, reason = 15, bss_flags is 34311266, bss:0x3fffedf4
+[81.085 coord] [0;32mI (109196) mesh: mesh event id=4[0m
+[81.089 child] I (104646) wifi:state: run -> init (0xf00)
+[81.089 child] I (104649) wifi:new:<1,0>, old:<1,1>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+[81.089 child] I (104653) mesh: [wifi]disconnected reason:15(4-way handshake timeout), continuous:2/max:12, non-root, vote(,)<><>
+[81.089 child] [0;32mI (104653) mesh: mesh event id=8[0m
+[81.128 child] I (104694) wifi:new:<1,1>, old:<1,0>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+[81.128 child] I (104695) wifi:state: init -> auth (0xb0)
+[81.128 child] I (104703) wifi:state: auth -> assoc (0x0)
+[81.132 coord] I (109246) wifi:station: 02:00:00:00:00:02 join, AID=1, bgn, 40U
+[81.139 coord] [0;32mI (109246) mesh: mesh event id=25[0m
+[81.166 child] I (104715) wifi:state: assoc -> run (0x10)
+[81.166 child] I (104718) mesh: <MESH_NWK_MIE_CHANGE><><><><ROOT ADDR><><><>
+[81.166 child] I (104719) mesh: <MESH_NWK_ROOT_ADDR>from assoc, layer:2, root_addr:38:18:2b:db:67:19, root_cap:1
+[81.166 child] I (104722) mesh: <MESH_NWK_ROOT_ADDR>idle, layer:2, root_addr:38:18:2b:db:67:19, conflict_roots.num:0<>
+[81.166 child] [0;32mI (104731) mesh: root address: 02:00:00:00:00:06[0m
+[82.069 tx] >>> {"kind":"task","task_type":"team_ping","to":"team"}
+[82.085 coord] [route] task -> mesh broadcast: {"kind":"task","task_type":"team_ping","to":"team"}
+[82.412 child] [0;33mW (105896) run: ===== phase 1  g=0.05  T=8  1658 control steps =====[0m
+[82.412 child] [0;33mW (105897) run:   settled  x[ -0.50   8.50]  y[ -0.50   8.49]  z[ 25.00  27.01][0m
+[82.412 child] [0;33mW (105901) run:   diam   0.0929  drift   0.0347  errf 0.1922  err 0.3890  CLAMPED[0m
+[82.412 child] [0;33mW (105909) run:   h  closed 0.1051   open(R) 1.0878[0m
+[82.413 child] [0;33mW (105920) run: --- phase 2: g=0.05 T=64 for 100 s ---[0m
+[82.413 child] [0;32mI (105920) run: [0m
+[82.413 child] [0;32mI (105923) run: unit A  t= 105.0 s  tick 99[0m
+[82.413 child] [0;32mI (105927) run:   L    175265 steps/s     35053 sym/s  h=0.1051  H1=2.6510 dH=0.0053[0m
+[82.413 child] [0;32mI (105936) run:   R    387839 steps/s     77567 sym/s  h=1.0878  H1=3.6453 dH=1.2175[0m
+[82.413 child] [0;32mI (105944) run:   cut x[ -5.00   5.00] y[ -5.00   5.00] z[ 20.00  30.00]  g=0.05[0m
+[82.413 child] [0;32mI (105952) run:   L n=3396965 blk=25   R n=7437250 blk=56[0m
+[82.413 child] [0;32mI (105959) run:   link: sent=212311 got=205331 rej=26 gap=110 age=75990us max=322304us ivavg=488us ivp50<0.8ms ivslow=378/205330[0m
+[82.413 child] [0;32mI (105971) run:   coupled pair: g=2.00 resid=6.106e-06 peer=live[0m
+[82.413 child] [0;32mI (105977) run:   heap int 180375  psram 4159676[0m
+[82.621 coord] I (110726) wifi:station: 02:00:00:00:00:03 leave, AID = 2, reason = 15, bss_flags is 34311266, bss:0x3ffffb90
+[82.623 coord] [0;32mI (110726) mesh: mesh event id=4[0m
+[82.629 child] I (104654) wifi:state: run -> init (0xf00)
+[82.629 child] I (104658) wifi:new:<1,0>, old:<1,1>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+[82.629 child] I (104660) mesh: [wifi]disconnected reason:15(4-way handshake timeout), continuous:2/max:12, non-root, vote(,)<><>
+[82.629 child] [0;32mI (104660) mesh: mesh event id=8[0m
+[82.663 child] I (104699) wifi:new:<1,1>, old:<1,0>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+[82.663 child] I (104700) wifi:state: init -> auth (0xb0)
+[82.663 child] I (104708) wifi:state: auth -> assoc (0x0)
+[82.669 coord] I (110776) wifi:station: 02:00:00:00:00:03 join, AID=2, bgn, 40U
+[82.675 coord] [0;32mI (110786) mesh: mesh event id=25[0m
+[82.702 child] I (104720) wifi:state: assoc -> run (0x10)
+[82.702 child] I (104724) mesh: <MESH_NWK_MIE_CHANGE><><><><ROOT ADDR><><><>
+[82.702 child] I (104724) mesh: <MESH_NWK_ROOT_ADDR>from assoc, layer:2, root_addr:38:18:2b:db:67:19, root_cap:1
+[82.702 child] I (104728) mesh: <MESH_NWK_ROOT_ADDR>idle, layer:2, root_addr:38:18:2b:db:67:19, conflict_roots.num:0<>
+[82.702 child] [0;32mI (104737) mesh: root address: 02:00:00:00:00:06[0m
+[83.493 child] [0;32mI (107012) run: [0m
+[83.493 child] [0;32mI (107012) run: unit A  t= 106.1 s  tick 100[0m
+[83.493 child] [0;32mI (107012) run:   L    149369 steps/s     29874 sym/s  h=0.1061  H1=0.6094 dH=0.0025[0m
+[83.493 child] [0;32mI (107017) run:   R    360821 steps/s     72165 sym/s  h=1.0884  H1=3.6500 dH=1.2233[0m
+[83.493 child] [0;32mI (107025) run:   cut x[ -2.87   9.23] y[ -2.87   9.23] z[ 21.59  28.41]  g=0.05[0m
+[83.493 child] [0;32mI (107033) run:   L n=3430602 blk=26   R n=7515375 blk=57[0m
+[83.493 child] [0;32mI (107040) run:   link: sent=214413 got=207436 rej=26 gap=113 age=31019us max=322304us ivavg=488us ivp50<0.8ms ivslow=383/207435[0m
+[83.493 child] [0;32mI (107052) run:   coupled pair: g=2.00 resid=2.861e-06 peer=live[0m
+[83.493 child] [0;32mI (107058) run:   heap int 180375  psram 4159676[0m
+[83.925 child] [0;33mW (105878) run: ===== phase 2  g=0.05  T=64  1661 control steps =====[0m
+[83.925 child] [0;33mW (105879) run:   settled  x[ -0.50   8.50]  y[ -0.50   8.49]  z[ 25.00  27.01][0m
+[83.925 child] [0;33mW (105883) run:   diam   0.0681  drift   0.0080  errf 0.1722  err 0.3888  CLAMPED[0m
+[83.925 child] [0;33mW (105891) run:   h  closed 0.1087   open(R) 1.0878[0m
+[83.925 child] [0;33mW (105902) run: --- phase 3: g=0.05 T=512 for 100 s ---[0m
+[83.925 child] [0;32mI (105902) run: [0m
+[83.925 child] [0;32mI (105905) run: unit B  t= 104.9 s  tick 99[0m
+[83.925 child] [0;32mI (105910) run:   L    176250 steps/s     35250 sym/s  h=0.1087  H1=2.6913 dH=0.0029[0m
+[83.925 child] [0;32mI (105918) run:   R    387878 steps/s     77576 sym/s  h=1.0878  H1=3.6453 dH=1.2175[0m
+[83.925 child] [0;32mI (105926) run:   cut x[ -5.00   5.00] y[ -5.00   5.00] z[ 20.00  30.00]  g=0.05[0m
+[83.926 child] [0;32mI (105934) run:   L n=3403680 blk=25   R n=7440047 blk=56[0m
+[83.926 child] [0;32mI (105941) run:   link: sent=212731 got=207528 rej=31 gap=40 age=43089us max=113645us ivavg=483us ivp50<0.8ms ivslow=317/207527[0m
+[83.926 child] [0;32mI (105953) run:   coupled pair: g=2.00 resid=2.861e-06 peer=live[0m
+[83.926 child] [0;32mI (105959) run:   heap int 180487  psram 4159676[0m
+[84.152 coord] I (112256) wifi:station: 02:00:00:00:00:02 leave, AID = 1, reason = 15, bss_flags is 34311266, bss:0x3fffedf4
+[84.154 coord] [0;32mI (112266) mesh: mesh event id=4[0m
+[84.161 child] I (107717) wifi:state: run -> init (0xf00)
+[84.161 child] I (107720) wifi:new:<1,0>, old:<1,1>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+[84.161 child] I (107725) mesh: [wifi]disconnected reason:15(4-way handshake timeout), continuous:3/max:12, non-root, vote(,)<><>
+[84.161 child] [0;32mI (107725) mesh: mesh event id=8[0m
+[84.200 child] I (107766) wifi:new:<1,1>, old:<1,0>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+[84.200 child] I (107767) wifi:state: init -> auth (0xb0)
+[84.200 child] I (107775) wifi:state: auth -> assoc (0x0)
+[84.205 coord] I (112316) wifi:station: 02:00:00:00:00:02 join, AID=1, bgn, 40U
+[84.211 coord] [0;32mI (112326) mesh: mesh event id=25[0m
+[84.238 child] I (107787) wifi:state: assoc -> run (0x10)
+[84.238 child] I (107791) mesh: <MESH_NWK_MIE_CHANGE><><><><ROOT ADDR><><><>
+[84.238 child] I (107791) mesh: <MESH_NWK_ROOT_ADDR>from assoc, layer:2, root_addr:38:18:2b:db:67:19, root_cap:1
+[84.238 child] I (107795) mesh: <MESH_NWK_ROOT_ADDR>idle, layer:2, root_addr:38:18:2b:db:67:19, conflict_roots.num:0<>
+[84.238 child] [0;32mI (107804) mesh: root address: 02:00:00:00:00:06[0m
+[85.006 child] [0;32mI (106994) run: [0m
+[85.006 child] [0;32mI (106994) run: unit B  t= 106.1 s  tick 100[0m
+[85.006 child] [0;32mI (106994) run:   L    149547 steps/s     29909 sym/s  h=0.1094  H1=0.6120 dH=0.0025[0m
+[85.006 child] [0;32mI (106999) run:   R    361239 steps/s     72248 sym/s  h=1.0882  H1=3.6498 dH=1.2236[0m
+[85.006 child] [0;32mI (107007) run:   cut x[ -2.87   9.25] y[ -2.87   9.25] z[ 21.59  28.41]  g=0.05[0m
+[85.006 child] [0;32mI (107015) run:   L n=3437358 blk=26   R n=7518260 blk=57[0m
+[85.006 child] [0;32mI (107022) run:   link: sent=214835 got=209621 rej=31 gap=43 age=31152us max=113645us ivavg=483us ivp50<0.8ms ivslow=323/209620[0m
+[85.006 child] [0;32mI (107033) run:   coupled pair: g=2.00 resid=2.336e-06 peer=live[0m
+[85.006 child] [0;32mI (107040) run:   heap int 180487  psram 4159676[0m
+[85.689 coord] I (113796) wifi:station: 02:00:00:00:00:03 leave, AID = 2, reason = 15, bss_flags is 34311266, bss:0x3ffffb90
+[85.691 coord] [0;32mI (113796) mesh: mesh event id=4[0m
+[85.697 child] I (107723) wifi:state: run -> init (0xf00)
+[85.697 child] I (107726) wifi:new:<1,0>, old:<1,1>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+[85.697 child] I (107730) mesh: [wifi]disconnected reason:15(4-way handshake timeout), continuous:3/max:12, non-root, vote(,)<><>
+[85.697 child] [0;32mI (107730) mesh: mesh event id=8[0m
+[85.735 child] I (107771) wifi:new:<1,1>, old:<1,0>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+[85.736 child] I (107772) wifi:state: init -> auth (0xb0)
+[85.736 child] I (107780) wifi:state: auth -> assoc (0x0)
+[85.741 coord] I (113856) wifi:station: 02:00:00:00:00:03 join, AID=2, bgn, 40U
+[85.747 coord] [0;32mI (113856) mesh: mesh event id=25[0m
+[85.774 child] I (107792) wifi:state: assoc -> run (0x10)
+[85.774 child] I (107796) mesh: <MESH_NWK_MIE_CHANGE><><><><ROOT ADDR><><><>
+[85.774 child] I (107797) mesh: <MESH_NWK_ROOT_ADDR>from assoc, layer:2, root_addr:38:18:2b:db:67:19, root_cap:1
+[85.774 child] I (107800) mesh: <MESH_NWK_ROOT_ADDR>idle, layer:2, root_addr:38:18:2b:db:67:19, conflict_roots.num:0<>
+[85.774 child] [0;32mI (107809) mesh: root address: 02:00:00:00:00:06[0m
+[87.059 tx] >>> {"kind":"task","task_type":"team_ping","to":"team"}
+[87.075 coord] [route] task -> mesh broadcast: {"kind":"task","task_type":"team_ping","to":"team"}
+[87.226 coord] I (115336) wifi:station: 02:00:00:00:00:02 leave, AID = 1, reason = 15, bss_flags is 34311266, bss:0x3fffedf4
+[87.228 coord] [0;32mI (115336) mesh: mesh event id=4[0m
+[87.233 child] I (110789) wifi:state: run -> init (0xf00)
+[87.233 child] I (110793) wifi:new:<1,0>, old:<1,1>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+[87.233 child] I (110796) mesh: [wifi]disconnected reason:15(4-way handshake timeout), continuous:4/max:12, non-root, vote(,)<><>
+[87.233 child] [0;32mI (110796) mesh: mesh event id=8[0m
+[87.272 child] I (110838) wifi:new:<1,1>, old:<1,0>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+[87.272 child] I (110839) wifi:state: init -> auth (0xb0)
+[87.272 child] I (110847) wifi:state: auth -> assoc (0x0)
+[87.276 coord] I (115386) wifi:station: 02:00:00:00:00:02 join, AID=1, bgn, 40U
+[87.283 coord] [0;32mI (115396) mesh: mesh event id=25[0m
+[87.310 child] I (110859) wifi:state: assoc -> run (0x10)
+[87.310 child] I (110862) mesh: <MESH_NWK_MIE_CHANGE><><><><ROOT ADDR><><><>
+[87.310 child] I (110863) mesh: <MESH_NWK_ROOT_ADDR>from assoc, layer:2, root_addr:38:18:2b:db:67:19, root_cap:1
+[87.310 child] I (110866) mesh: <MESH_NWK_ROOT_ADDR>idle, layer:2, root_addr:38:18:2b:db:67:19, conflict_roots.num:0<>
+[87.310 child] [0;32mI (110875) mesh: root address: 02:00:00:00:00:06[0m
+[88.761 coord] I (116866) wifi:station: 02:00:00:00:00:03 leave, AID = 2, reason = 15, bss_flags is 34311266, bss:0x3ffffb90
+[88.763 coord] [0;32mI (116866) mesh: mesh event id=4[0m
+[88.769 child] I (110795) wifi:state: run -> init (0xf00)
+[88.770 child] I (110798) wifi:new:<1,0>, old:<1,1>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+[88.770 child] I (110802) mesh: [wifi]disconnected reason:15(4-way handshake timeout), continuous:4/max:12, non-root, vote(,)<><>
+[88.770 child] [0;32mI (110802) mesh: mesh event id=8[0m
+[88.808 child] I (110844) wifi:new:<1,1>, old:<1,0>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+[88.808 child] I (110845) wifi:state: init -> auth (0xb0)
+[88.808 child] I (110852) wifi:state: auth -> assoc (0x0)
+[88.812 coord] I (116926) wifi:station: 02:00:00:00:00:03 join, AID=2, bgn, 40U
+[88.819 coord] [0;32mI (116936) mesh: mesh event id=25[0m
+[88.846 child] I (110864) wifi:state: assoc -> run (0x10)
+[88.846 child] I (110867) mesh: <MESH_NWK_MIE_CHANGE><><><><ROOT ADDR><><><>
+[88.846 child] I (110868) mesh: <MESH_NWK_ROOT_ADDR>from assoc, layer:2, root_addr:38:18:2b:db:67:19, root_cap:1
+[88.846 child] I (110872) mesh: <MESH_NWK_ROOT_ADDR>idle, layer:2, root_addr:38:18:2b:db:67:19, conflict_roots.num:0<>
+[88.846 child] [0;32mI (110880) mesh: root address: 02:00:00:00:00:06[0m
+[88.862 coord] I (116976) mesh: [scan]new scanning time:1500ms, beacon interval:1000ms
+[90.296 coord] I (118406) wifi:station: 02:00:00:00:00:02 leave, AID = 1, reason = 15, bss_flags is 34311266, bss:0x3fffedf4
+[90.301 coord] I (118406) mesh: [scan]new scanning time:300ms, beacon interval:100ms
+[90.305 child] I (113861) wifi:state: run -> init (0xf00)
+[90.305 child] I (113864) wifi:new:<1,0>, old:<1,1>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+[90.305 child] I (113866) mesh: [wifi]disconnected reason:15(4-way handshake timeout), continuous:5/max:12, non-root, vote(,)<><>
+[90.305 child] [0;32mI (113867) mesh: mesh event id=8[0m
+[90.305 coord] [0;32mI (118406) mesh: mesh event id=4[0m
+[90.425 child] I (113994) mesh: [wifi]disconnected reason:201(), continuous:6/max:12, non-root, vote(,)<><>
+[90.425 child] [0;32mI (113994) mesh: mesh event id=8[0m
+[90.548 child] [0;32mI (114118) mesh: mesh event id=8[0m
+[90.549 child] I (114118) mesh: [wifi]disconnected reason:201(), continuous:0/max:12, non-root, vote(,)<><>
+[90.673 child] I (114242) mesh: [wifi]disconnected reason:201(), continuous:1/max:12, non-root, vote(,)<><>
+[90.673 child] [0;32mI (114242) mesh: mesh event id=8[0m
+[90.797 child] I (114366) mesh: [wifi]disconnected reason:201(), continuous:2/max:12, non-root, vote(,)<><>
+[90.797 child] [0;32mI (114366) mesh: mesh event id=8[0m
+[90.920 child] I (114489) mesh: [wifi]disconnected reason:201(), continuous:3/max:12, non-root, vote(,)<><>
+[90.920 child] [0;32mI (114489) mesh: mesh event id=8[0m
+[90.958 child] I (114525) wifi:new:<1,1>, old:<1,0>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+[90.958 child] I (114526) wifi:state: init -> auth (0xb0)
+[90.958 child] I (114533) wifi:state: auth -> assoc (0x0)
+[90.963 coord] I (119076) wifi:station: 02:00:00:00:00:02 join, AID=1, bgn, 40U
+[90.969 coord] [0;32mI (119086) mesh: mesh event id=25[0m
+[90.996 child] I (114545) wifi:state: assoc -> run (0x10)
+[90.996 child] I (114549) mesh: <MESH_NWK_MIE_CHANGE><><><><ROOT ADDR><><><>
+[90.996 child] I (114549) mesh: <MESH_NWK_ROOT_ADDR>from assoc, layer:2, root_addr:38:18:2b:db:67:19, root_cap:1
+[90.996 child] I (114553) mesh: <MESH_NWK_ROOT_ADDR>idle, layer:2, root_addr:38:18:2b:db:67:19, conflict_roots.num:0<>
+[90.997 child] [0;32mI (114562) mesh: root address: 02:00:00:00:00:06[0m
+[91.834 coord] I (119936) wifi:station: 02:00:00:00:00:03 leave, AID = 2, reason = 15, bss_flags is 34311266, bss:0x3ffffb90
+[91.836 coord] [0;32mI (119946) mesh: mesh event id=4[0m
+[91.842 child] I (113867) wifi:state: run -> init (0xf00)
+[91.842 child] I (113871) wifi:new:<1,0>, old:<1,1>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+[91.842 child] I (113875) mesh: [wifi]disconnected reason:15(4-way handshake timeout), continuous:5/max:12, non-root, vote(,)<><>
+[91.842 child] [0;32mI (113875) mesh: mesh event id=8[0m
+[91.876 coord] I (119986) wifi:max connection, deauth!
+[91.899 child] I (113915) wifi:new:<1,1>, old:<1,0>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+[91.899 child] I (113916) wifi:state: init -> auth (0xb0)
+[91.899 child] I (113925) wifi:state: auth -> init (0x5c0)
+[91.899 child] I (113927) wifi:new:<1,0>, old:<1,1>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+[91.899 child] [0;32mI (113929) mesh: mesh event id=8[0m
+[91.899 child] I (113929) mesh: [wifi]disconnected reason:5(too many), continuous:6/max:12, non-root, vote(,)<><>
+[91.977 child] I (114016) wifi:new:<1,1>, old:<1,0>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+[91.977 child] I (114018) wifi:state: init -> auth (0xb0)
+[91.978 coord] I (120096) wifi:max connection, deauth!
+[92.001 child] I (114028) wifi:state: auth -> init (0x5c0)
+[92.001 child] I (114030) wifi:new:<1,0>, old:<1,1>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+[92.001 child] I (114032) mesh: [wifi]disconnected reason:5(too many), continuous:0/max:12, non-root, vote(,)<><>
+[92.001 child] [0;32mI (114032) mesh: mesh event id=8[0m
+[92.061 tx] >>> {"kind":"task","task_type":"team_ping","to":"team"}
+[92.077 coord] [route] task -> mesh broadcast: {"kind":"task","task_type":"team_ping","to":"team"}
+[92.082 coord] I (120196) wifi:max connection, deauth!
+[92.104 child] I (114120) wifi:new:<1,1>, old:<1,0>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+[92.104 child] I (114121) wifi:state: init -> auth (0xb0)
+[92.104 child] I (114130) wifi:state: auth -> init (0x5c0)
+[92.104 child] I (114132) wifi:new:<1,0>, old:<1,1>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+[92.104 child] I (114134) mesh: [wifi]disconnected reason:5(too many), continuous:1/max:12, non-root, vote(,)<><>
+[92.104 child] [0;32mI (114134) mesh: mesh event id=8[0m
+[92.182 child] I (114221) wifi:new:<1,1>, old:<1,0>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+[92.182 child] I (114223) wifi:state: init -> auth (0xb0)
+[92.208 coord] I (120316) wifi:max connection, deauth!
+[92.230 child] I (114257) wifi:state: auth -> init (0x5c0)
+[92.231 child] I (114260) wifi:new:<1,0>, old:<1,1>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+[92.231 child] I (114261) mesh: [wifi]disconnected reason:5(too many), continuous:2/max:12, non-root, vote(,)<><>
+[92.231 child] [0;32mI (114261) mesh: mesh event id=8[0m
+[92.282 coord] I (120396) wifi:max connection, deauth!
+[92.307 child] I (114323) wifi:new:<1,1>, old:<1,0>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+[92.307 child] I (114324) wifi:state: init -> auth (0xb0)
+[92.307 child] I (114332) wifi:state: auth -> init (0x5c0)
+[92.307 child] I (114334) wifi:new:<1,0>, old:<1,1>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+[92.307 child] I (114336) mesh: [wifi]disconnected reason:5(too many), continuous:3/max:12, non-root, vote(,)<><>
+[92.307 child] [0;32mI (114336) mesh: mesh event id=8[0m
+[92.385 coord] I (120496) wifi:max connection, deauth!
+[92.410 child] I (114426) wifi:new:<1,1>, old:<1,0>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+[92.410 child] I (114427) wifi:state: init -> auth (0xb0)
+[92.410 child] I (114435) wifi:state: auth -> init (0x5c0)
+[92.410 child] I (114437) wifi:new:<1,0>, old:<1,1>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+[92.410 child] I (114439) mesh: [wifi]disconnected reason:5(too many), continuous:4/max:12, non-root, vote(,)<><>
+[92.410 child] [0;32mI (114439) mesh: mesh event id=8[0m
+[92.490 coord] I (120606) wifi:max connection, deauth!
+[92.513 child] I (114529) wifi:new:<1,1>, old:<1,0>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+[92.513 child] I (114530) wifi:state: init -> auth (0xb0)
+[92.513 child] I (114539) wifi:state: auth -> init (0x5c0)
+[92.513 child] I (114541) wifi:new:<1,0>, old:<1,1>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+[92.513 child] I (114543) mesh: [wifi]disconnected reason:5(too many), continuous:5/max:12, non-root, vote(,)<><>
+[92.513 child] [0;32mI (114543) mesh: mesh event id=8[0m
+[92.590 coord] I (120706) wifi:max connection, deauth!
+[92.615 child] I (114631) wifi:new:<1,1>, old:<1,0>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+[92.615 child] I (114632) wifi:state: init -> auth (0xb0)
+[92.616 child] I (114639) wifi:state: auth -> init (0x5c0)
+[92.616 child] I (114641) wifi:new:<1,0>, old:<1,1>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+[92.616 child] I (114644) mesh: [wifi]disconnected reason:5(too many), continuous:6/max:12, non-root, vote(,)<><>
+[92.616 child] [0;32mI (114644) mesh: mesh event id=8[0m
+[92.692 coord] I (120806) wifi:max connection, deauth!
+[92.718 child] I (114733) wifi:new:<1,1>, old:<1,0>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+[92.718 child] I (114735) wifi:state: init -> auth (0xb0)
+[92.718 child] I (114742) wifi:state: auth -> init (0x5c0)
+[92.718 child] I (114744) wifi:new:<1,0>, old:<1,1>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+[92.718 child] I (114746) mesh: [wifi]disconnected reason:5(too many), continuous:0/max:12, non-root, vote(,)<><>
+[92.718 child] [0;32mI (114746) mesh: mesh event id=8[0m
+[92.797 coord] I (120906) wifi:max connection, deauth!
+[92.821 child] I (114837) wifi:new:<1,1>, old:<1,0>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+[92.821 child] I (114838) wifi:state: init -> auth (0xb0)
+[92.821 child] I (114847) wifi:state: auth -> init (0x5c0)
+[92.821 child] I (114849) wifi:new:<1,0>, old:<1,1>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+[92.821 child] I (114851) mesh: [wifi]disconnected reason:5(too many), continuous:1/max:12, non-root, vote(,)<><>
+[92.821 child] [0;32mI (114851) mesh: mesh event id=8[0m
+[92.900 coord] I (121016) wifi:max connection, deauth!
+[92.923 child] I (114938) wifi:new:<1,1>, old:<1,0>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+[92.923 child] I (114940) wifi:state: init -> auth (0xb0)
+[92.923 child] I (114949) wifi:state: auth -> init (0x5c0)
+[92.923 child] I (114951) wifi:new:<1,0>, old:<1,1>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+[92.923 child] I (114953) mesh: [wifi]disconnected reason:5(too many), continuous:2/max:12, non-root, vote(,)<><>
+[92.923 child] [0;32mI (114953) mesh: mesh event id=8[0m
+[92.999 coord] I (121116) wifi:max connection, deauth!
+[93.024 child] I (115040) wifi:new:<1,1>, old:<1,0>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+[93.024 child] I (115041) wifi:state: init -> auth (0xb0)
+[93.024 child] I (115049) wifi:state: auth -> init (0x5c0)
+[93.024 child] I (115051) wifi:new:<1,0>, old:<1,1>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+[93.024 child] I (115053) mesh: [wifi]disconnected reason:5(too many), continuous:3/max:12, non-root, vote(,)<><>
+[93.024 child] [0;32mI (115053) mesh: mesh event id=8[0m
+[93.102 coord] I (121216) wifi:max connection, deauth!
+[93.127 child] I (115143) wifi:new:<1,1>, old:<1,0>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+[93.127 child] I (115144) wifi:state: init -> auth (0xb0)
+[93.127 child] I (115152) wifi:state: auth -> init (0x5c0)
+[93.127 child] I (115154) wifi:new:<1,0>, old:<1,1>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+[93.127 child] I (115156) mesh: [wifi]disconnected reason:5(too many), continuous:4/max:12, non-root, vote(,)<><>
+[93.127 child] [0;32mI (115156) mesh: mesh event id=8[0m
+[93.207 coord] I (121316) wifi:max connection, deauth!
+[93.230 child] I (115246) wifi:new:<1,1>, old:<1,0>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+[93.230 child] I (115247) wifi:state: init -> auth (0xb0)
+[93.230 child] I (115256) wifi:state: auth -> init (0x5c0)
+[93.230 child] I (115258) wifi:new:<1,0>, old:<1,1>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+[93.230 child] I (115260) mesh: [wifi]disconnected reason:5(too many), continuous:5/max:12, non-root, vote(,)<><>
+[93.230 child] [0;32mI (115260) mesh: mesh event id=8[0m
+[93.306 coord] I (121416) wifi:max connection, deauth!
+[93.332 child] I (115347) wifi:new:<1,1>, old:<1,0>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+[93.332 child] I (115349) wifi:state: init -> auth (0xb0)
+[93.332 child] I (115355) wifi:state: auth -> init (0x5c0)
+[93.332 child] I (115357) wifi:new:<1,0>, old:<1,1>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+[93.332 child] I (115360) mesh: [wifi]disconnected reason:5(too many), continuous:6/max:12, non-root, vote(,)<><>
+[93.332 child] [0;32mI (115360) mesh: mesh event id=8[0m
+[93.409 coord] I (121526) wifi:max connection, deauth!
+[93.434 child] I (115450) wifi:new:<1,1>, old:<1,0>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+[93.435 child] I (115451) wifi:state: init -> auth (0xb0)
+[93.435 child] I (115459) wifi:state: auth -> init (0x5c0)
+[93.435 child] I (115461) wifi:new:<1,0>, old:<1,1>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+[93.435 child] I (115463) mesh: [wifi]disconnected reason:5(too many), continuous:0/max:12, non-root, vote(,)<><>
+[93.435 child] [0;32mI (115463) mesh: mesh event id=8[0m
+[93.514 coord] I (121626) wifi:max connection, deauth!
+[93.537 child] I (115553) wifi:new:<1,1>, old:<1,0>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+[93.537 child] I (115554) wifi:state: init -> auth (0xb0)
+[93.537 child] I (115563) wifi:state: auth -> init (0x5c0)
+[93.537 child] I (115566) wifi:new:<1,0>, old:<1,1>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+[93.537 child] I (115567) mesh: [wifi]disconnected reason:5(too many), continuous:1/max:12, non-root, vote(,)<><>
+[93.537 child] [0;32mI (115567) mesh: mesh event id=8[0m
+[93.601 child] [0;32mI (117120) run: [0m
+[93.601 child] [0;32mI (117120) run: unit A  t= 116.2 s  tick 110[0m
+[93.601 child] [0;32mI (117121) run:   L    172183 steps/s     34437 sym/s  h=0.0843  H1=1.3124 dH=0.0004[0m
+[93.601 child] [0;32mI (117125) run:   R    359895 steps/s     71979 sym/s  h=1.0884  H1=3.6498 dH=1.2212[0m
+[93.601 child] [0;32mI (117133) run:   cut x[ -0.50   9.58] y[ -0.50   9.57] z[ 25.00  29.28]  g=0.05[0m
+[93.601 child] [0;32mI (117141) run:   L n=3773615 blk=28   R n=8260591 blk=63[0m
+[93.601 child] [0;32mI (117148) run:   link: sent=235851 got=227599 rej=26 gap=116 age=31286us max=322304us ivavg=490us ivp50<0.8ms ivslow=433/227598[0m
+[93.602 child] [0;32mI (117160) run:   coupled pair: g=2.00 resid=2.336e-06 peer=live[0m
+[93.602 child] [0;32mI (117166) run:   heap int 180375  psram 4159676[0m
+[93.614 coord] I (121726) wifi:max connection, deauth!
+[93.639 child] I (115655) wifi:new:<1,1>, old:<1,0>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+[93.639 child] I (115656) wifi:state: init -> auth (0xb0)
+[93.639 child] I (115663) wifi:state: auth -> init (0x5c0)
+[93.639 child] I (115665) wifi:new:<1,0>, old:<1,1>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+[93.639 child] I (115667) mesh: [wifi]disconnected reason:5(too many), continuous:2/max:12, non-root, vote(,)<><>
+[93.639 child] [0;32mI (115667) mesh: mesh event id=8[0m
+[93.716 coord] I (121826) wifi:max connection, deauth!
+[93.741 child] I (115757) wifi:new:<1,1>, old:<1,0>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+[93.742 child] I (115758) wifi:state: init -> auth (0xb0)
+[93.742 child] I (115765) wifi:state: auth -> init (0x5c0)
+[93.742 child] I (115767) wifi:new:<1,0>, old:<1,1>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+[93.742 child] I (115770) mesh: [wifi]disconnected reason:5(too many), continuous:3/max:12, non-root, vote(,)<><>
+[93.742 child] [0;32mI (115770) mesh: mesh event id=8[0m
+[93.822 coord] I (121936) wifi:max connection, deauth!
+[93.844 child] I (115860) wifi:new:<1,1>, old:<1,0>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+[93.844 child] I (115861) wifi:state: init -> auth (0xb0)
+[93.844 child] I (115871) wifi:state: auth -> init (0x5c0)
+[93.844 child] I (115873) wifi:new:<1,0>, old:<1,1>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+[93.844 child] I (115875) mesh: [wifi]disconnected reason:5(too many), continuous:4/max:12, non-root, vote(,)<><>
+[93.845 child] [0;32mI (115875) mesh: mesh event id=8[0m
+[93.921 coord] I (122036) wifi:max connection, deauth!
+[93.946 child] I (115962) wifi:new:<1,1>, old:<1,0>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+[93.946 child] I (115963) wifi:state: init -> auth (0xb0)
+[93.946 child] I (115970) wifi:state: auth -> init (0x5c0)
+[93.946 child] I (115972) wifi:new:<1,0>, old:<1,1>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+[93.946 child] I (115975) mesh: [wifi]disconnected reason:5(too many), continuous:5/max:12, non-root, vote(,)<><>
+[93.946 child] [0;32mI (115975) mesh: mesh event id=8[0m
+[93.983 coord] I (122086) wifi:station: 02:00:00:00:00:02 leave, AID = 1, reason = 15, bss_flags is 34311266, bss:0x3fffedf4
+[93.988 coord] I (122096) wifi:new:<1,0>, old:<1,1>, ap:<1,1>, sta:<0,0>, prof:1, snd_ch_cfg:0x0
+[93.991 child] I (117547) wifi:state: run -> init (0xf00)
+[93.991 child] I (117551) wifi:new:<1,0>, old:<1,1>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+[93.991 child] I (117553) mesh: [wifi]disconnected reason:15(4-way handshake timeout), continuous:4/max:12, non-root, vote(,)<><>
+[93.991 child] [0;32mI (117553) mesh: mesh event id=8[0m
+[93.995 coord] [0;32mI (122106) mesh: mesh event id=4[0m
+[94.030 child] I (117597) wifi:new:<1,1>, old:<1,0>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+[94.030 child] I (117598) wifi:state: init -> auth (0xb0)
+[94.030 child] I (117605) wifi:state: auth -> assoc (0x0)
+[94.030 child] I (116066) wifi:new:<1,1>, old:<1,0>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+[94.030 child] I (116067) wifi:state: init -> auth (0xb0)
+[94.030 child] I (116076) wifi:state: auth -> assoc (0x0)
+[94.040 coord] I (122146) wifi:new:<1,1>, old:<1,0>, ap:<1,1>, sta:<0,0>, prof:1, snd_ch_cfg:0x0
+[94.045 coord] I (122146) wifi:station: 02:00:00:00:00:02 join, AID=1, bgn, 40U
+[94.051 coord] I (122156) wifi:station: 02:00:00:00:00:03 join, AID=2, bgn, 40U
+[94.056 coord] [0;32mI (122166) mesh: mesh event id=25[0m
+[94.056 coord] [0;32mI (122166) mesh: mesh event id=25[0m
+[94.071 child] I (117620) wifi:state: assoc -> run (0x10)
+[94.071 child] I (117622) mesh: <MESH_NWK_MIE_CHANGE><><><><ROOT ADDR><><><>
+[94.071 child] I (117622) mesh: <MESH_NWK_ROOT_ADDR>from assoc, layer:2, root_addr:38:18:2b:db:67:19, root_cap:1
+[94.071 child] I (117628) mesh: <MESH_NWK_ROOT_ADDR>idle, layer:2, root_addr:38:18:2b:db:67:19, conflict_roots.num:0<>
+[94.072 child] [0;32mI (117637) mesh: root address: 02:00:00:00:00:06[0m
+[94.078 child] I (116096) wifi:state: assoc -> run (0x10)
+[94.078 child] I (116099) mesh: <MESH_NWK_MIE_CHANGE><><><><ROOT ADDR><><><>
+[94.078 child] I (116100) mesh: <MESH_NWK_ROOT_ADDR>from assoc, layer:2, root_addr:38:18:2b:db:67:19, root_cap:1
+[94.078 child] I (116104) mesh: <MESH_NWK_ROOT_ADDR>idle, layer:2, root_addr:38:18:2b:db:67:19, conflict_roots.num:0<>
+[94.078 child] [0;32mI (116112) mesh: root address: 02:00:00:00:00:06[0m
+[95.118 child] [0;32mI (117106) run: [0m
+[95.118 child] [0;32mI (117106) run: unit B  t= 116.2 s  tick 110[0m
+[95.118 child] [0;32mI (117107) run:   L    173332 steps/s     34666 sym/s  h=0.0824  H1=0.8411 dH=0.0003[0m
+[95.118 child] [0;32mI (117111) run:   R    381208 steps/s     76242 sym/s  h=1.0892  H1=3.6503 dH=1.2212[0m
+[95.118 child] [0;32mI (117119) run:   cut x[ -0.50  25.00] y[ -0.50  25.00] z[ 24.50  25.50]  g=0.05[0m
+[95.118 child] [0;32mI (117127) run:   L n=3767903 blk=28   R n=8250024 blk=62[0m
+[95.118 child] [0;32mI (117134) run:   link: sent=235494 got=230511 rej=31 gap=47 age=31245us max=113645us ivavg=483us ivp50<0.8ms ivslow=377/230510[0m
+[95.118 child] [0;32mI (117146) run:   coupled pair: g=2.00 resid=2.336e-06 peer=live[0m
+[95.118 child] [0;32mI (117152) run:   heap int 180355  psram 4159676[0m
+[97.060 coord] I (125166) wifi:station: 02:00:00:00:00:02 leave, AID = 1, reason = 15, bss_flags is 34311266, bss:0x3fffedf4
+[97.060 tx] >>> {"kind":"task","task_type":"team_ping","to":"team"}
+[97.067 child] I (120623) wifi:state: run -> init (0xf00)
+[97.067 child] I (120627) wifi:new:<1,0>, old:<1,1>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+[97.067 child] I (120631) mesh: [wifi]disconnected reason:15(4-way handshake timeout), continuous:5/max:12, non-root, vote(,)<><>
+[97.067 child] [0;32mI (120631) mesh: mesh event id=8[0m
+[97.071 coord] I (125166) wifi:station: 02:00:00:00:00:03 leave, AID = 2, reason = 15, bss_flags is 34311266, bss:0x3ffffb90
+[97.071 child] I (119096) wifi:state: run -> init (0xf00)
+[97.071 child] I (119100) wifi:new:<1,0>, old:<1,1>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+[97.071 child] I (119102) mesh: [wifi]disconnected reason:15(4-way handshake timeout), continuous:6/max:12, non-root, vote(,)<><>
+[97.071 child] [0;32mI (119102) mesh: mesh event id=8[0m
+[97.076 coord] I (125186) wifi:new:<1,0>, old:<1,1>, ap:<1,1>, sta:<0,0>, prof:1, snd_ch_cfg:0x0
+[97.087 coord] [route] task -> mesh broadcast: {"kind":"task","task_type":"team_ping","to":"team"}
+[97.087 coord] [0;32mI (125186) mesh: mesh event id=4[0m
+[97.090 coord] [0;32mI (125196) mesh: mesh event id=4[0m
+[97.101 child] I (120668) wifi:new:<1,1>, old:<1,0>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+[97.101 child] I (120669) wifi:state: init -> auth (0xb0)
+[97.101 child] I (120678) wifi:state: auth -> assoc (0x0)
+[97.102 child] I (119137) wifi:new:<1,1>, old:<1,0>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+[97.102 child] I (119138) wifi:state: init -> auth (0xb0)
+[97.102 child] I (119148) wifi:state: auth -> assoc (0x0)
+[97.112 coord] I (125216) wifi:new:<1,1>, old:<1,0>, ap:<1,1>, sta:<0,0>, prof:1, snd_ch_cfg:0x0
+[97.117 coord] I (125216) wifi:station: 02:00:00:00:00:02 join, AID=1, bgn, 40U
+[97.123 coord] I (125226) wifi:station: 02:00:00:00:00:03 join, AID=2, bgn, 40U
+[97.127 coord] [0;32mI (125236) mesh: mesh event id=25[0m
+[97.127 coord] [0;32mI (125236) mesh: mesh event id=25[0m
+[97.143 child] I (120692) wifi:state: assoc -> run (0x10)
+[97.143 child] I (120694) mesh: <MESH_NWK_MIE_CHANGE><><><><ROOT ADDR><><><>
+[97.143 child] I (120694) mesh: <MESH_NWK_ROOT_ADDR>from assoc, layer:2, root_addr:38:18:2b:db:67:19, root_cap:1
+[97.143 child] I (120700) mesh: <MESH_NWK_ROOT_ADDR>idle, layer:2, root_addr:38:18:2b:db:67:19, conflict_roots.num:0<>
+[97.143 child] [0;32mI (120709) mesh: root address: 02:00:00:00:00:06[0m
+[97.149 child] I (119168) wifi:state: assoc -> run (0x10)
+[97.149 child] I (119171) mesh: <MESH_NWK_MIE_CHANGE><><><><ROOT ADDR><><><>
+[97.150 child] I (119172) mesh: <MESH_NWK_ROOT_ADDR>from assoc, layer:2, root_addr:38:18:2b:db:67:19, root_cap:1
+[97.150 child] I (119175) mesh: <MESH_NWK_ROOT_ADDR>idle, layer:2, root_addr:38:18:2b:db:67:19, conflict_roots.num:0<>
+[97.150 child] [0;32mI (119184) mesh: root address: 02:00:00:00:00:06[0m
+[100.131 coord] I (128236) wifi:station: 02:00:00:00:00:02 leave, AID = 1, reason = 15, bss_flags is 34311266, bss:0x3ffffb90
+[100.139 child] I (123695) wifi:state: run -> init (0xf00)
+[100.139 child] I (123699) wifi:new:<1,0>, old:<1,1>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+[100.139 child] I (123702) mesh: [wifi]disconnected reason:15(4-way handshake timeout), continuous:6/max:12, non-root, vote(,)<><>
+[100.139 child] [0;32mI (123702) mesh: mesh event id=8[0m
+[100.142 coord] I (128236) wifi:station: 02:00:00:00:00:03 leave, AID = 2, reason = 15, bss_flags is 34311266, bss:0x3fffedf4
+[100.143 child] I (122169) wifi:state: run -> init (0xf00)
+[100.143 child] I (122172) wifi:new:<1,0>, old:<1,1>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+[100.143 child] I (122174) mesh: [wifi]disconnected reason:15(4-way handshake timeout), continuous:0/max:12, non-root, vote(,)<><>
+[100.143 child] [0;32mI (122174) mesh: mesh event id=8[0m
+[100.148 coord] I (128256) wifi:new:<1,0>, old:<1,1>, ap:<1,1>, sta:<0,0>, prof:1, snd_ch_cfg:0x0
+[100.153 coord] [0;32mI (128256) mesh: mesh event id=4[0m
+[100.154 coord] [0;32mI (128256) mesh: mesh event id=4[0m
+[100.174 child] I (123741) wifi:new:<1,1>, old:<1,0>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+[100.174 child] I (123742) wifi:state: init -> auth (0xb0)
+[100.174 child] I (123750) wifi:state: auth -> assoc (0x0)
+[100.174 child] I (122210) wifi:new:<1,1>, old:<1,0>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+[100.174 child] I (122211) wifi:state: init -> auth (0xb0)
+[100.174 child] I (122220) wifi:state: auth -> assoc (0x0)
+[100.184 coord] I (128286) wifi:new:<1,1>, old:<1,0>, ap:<1,1>, sta:<0,0>, prof:1, snd_ch_cfg:0x0
+[100.190 coord] I (128296) wifi:station: 02:00:00:00:00:02 join, AID=1, bgn, 40U
+[100.195 coord] I (128296) wifi:station: 02:00:00:00:00:03 join, AID=2, bgn, 40U
+[100.201 coord] [0;32mI (128306) mesh: mesh event id=25[0m
+[100.201 coord] [0;32mI (128306) mesh: mesh event id=25[0m
+[100.216 child] I (123764) wifi:state: assoc -> run (0x10)
+[100.216 child] I (123766) mesh: <MESH_NWK_MIE_CHANGE><><><><ROOT ADDR><><><>
+[100.216 child] I (123766) mesh: <MESH_NWK_ROOT_ADDR>from assoc, layer:2, root_addr:38:18:2b:db:67:19, root_cap:1
+[100.216 child] I (123772) mesh: <MESH_NWK_ROOT_ADDR>idle, layer:2, root_addr:38:18:2b:db:67:19, conflict_roots.num:0<>
+[100.216 child] [0;32mI (123781) mesh: root address: 02:00:00:00:00:06[0m
+[100.222 child] I (122240) wifi:state: assoc -> run (0x10)
+[100.222 child] I (122243) mesh: <MESH_NWK_MIE_CHANGE><><><><ROOT ADDR><><><>
+[100.222 child] I (122244) mesh: <MESH_NWK_ROOT_ADDR>from assoc, layer:2, root_addr:38:18:2b:db:67:19, root_cap:1
+[100.222 child] I (122248) mesh: <MESH_NWK_ROOT_ADDR>idle, layer:2, root_addr:38:18:2b:db:67:19, conflict_roots.num:0<>
+[100.222 child] [0;32mI (122257) mesh: root address: 02:00:00:00:00:06[0m
+[102.064 tx] >>> {"kind":"task","task_type":"team_ping","to":"team"}
+[102.080 coord] [route] task -> mesh broadcast: {"kind":"task","task_type":"team_ping","to":"team"}
+[103.203 coord] I (131306) wifi:station: 02:00:00:00:00:02 leave, AID = 1, reason = 15, bss_flags is 34311266, bss:0x3fffedf4
+[103.211 child] I (126767) wifi:state: run -> init (0xf00)
+[103.211 child] I (126771) wifi:new:<1,0>, old:<1,1>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+[103.211 child] I (126774) mesh: [wifi]disconnected reason:15(4-way handshake timeout), continuous:0/max:12, non-root, vote(,)<><>
+[103.211 child] [0;32mI (126774) mesh: mesh event id=8[0m
+[103.214 coord] I (131316) wifi:station: 02:00:00:00:00:03 leave, AID = 2, reason = 15, bss_flags is 34311266, bss:0x3ffffb90
+[103.215 child] I (125241) wifi:state: run -> init (0xf00)
+[103.215 child] I (125244) wifi:new:<1,0>, old:<1,1>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+[103.215 child] I (125246) mesh: [wifi]disconnected reason:15(4-way handshake timeout), continuous:1/max:12, non-root, vote(,)<><>
+[103.215 child] [0;32mI (125246) mesh: mesh event id=8[0m
+[103.220 coord] I (131326) wifi:new:<1,0>, old:<1,1>, ap:<1,1>, sta:<0,0>, prof:1, snd_ch_cfg:0x0
+[103.225 coord] [0;32mI (131326) mesh: mesh event id=4[0m
+[103.226 coord] [0;32mI (131336) mesh: mesh event id=4[0m
+[103.246 child] I (126812) wifi:new:<1,1>, old:<1,0>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+[103.246 child] I (126813) wifi:state: init -> auth (0xb0)
+[103.246 child] I (126823) wifi:state: auth -> assoc (0x0)
+[103.246 child] I (125282) wifi:new:<1,1>, old:<1,0>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+[103.246 child] I (125283) wifi:state: init -> auth (0xb0)
+[103.246 child] I (125291) wifi:state: auth -> assoc (0x0)
+[103.256 coord] I (131366) wifi:new:<1,1>, old:<1,0>, ap:<1,1>, sta:<0,0>, prof:1, snd_ch_cfg:0x0
+[103.261 coord] I (131366) wifi:station: 02:00:00:00:00:03 join, AID=1, bgn, 40U
+[103.267 coord] I (131376) wifi:station: 02:00:00:00:00:02 join, AID=2, bgn, 40U
+[103.272 coord] [0;32mI (131376) mesh: mesh event id=25[0m
+[103.272 coord] [0;32mI (131376) mesh: mesh event id=25[0m
+[103.287 child] I (125306) wifi:state: assoc -> run (0x10)
+[103.287 child] I (125307) mesh: <MESH_NWK_MIE_CHANGE><><><><ROOT ADDR><><><>
+[103.287 child] I (125307) mesh: <MESH_NWK_ROOT_ADDR>from assoc, layer:2, root_addr:38:18:2b:db:67:19, root_cap:1
+[103.287 child] I (125313) mesh: <MESH_NWK_ROOT_ADDR>idle, layer:2, root_addr:38:18:2b:db:67:19, conflict_roots.num:0<>
+[103.287 child] [0;32mI (125322) mesh: root address: 02:00:00:00:00:06[0m
+[103.294 child] I (126843) wifi:state: assoc -> run (0x10)
+[103.294 child] I (126846) mesh: <MESH_NWK_MIE_CHANGE><><><><ROOT ADDR><><><>
+[103.294 child] I (126847) mesh: <MESH_NWK_ROOT_ADDR>from assoc, layer:2, root_addr:38:18:2b:db:67:19, root_cap:1
+[103.294 child] I (126850) mesh: <MESH_NWK_ROOT_ADDR>idle, layer:2, root_addr:38:18:2b:db:67:19, conflict_roots.num:0<>
+[103.294 child] [0;32mI (126859) mesh: root address: 02:00:00:00:00:06[0m
+[103.709 child] [0;32mI (127228) run: [0m
+[103.709 child] [0;32mI (127229) run: unit A  t= 126.3 s  tick 120[0m
+[103.710 child] [0;32mI (127229) run:   L    170693 steps/s     34139 sym/s  h=0.0691  H1=1.7493 dH=0.0004[0m
+[103.710 child] [0;32mI (127233) run:   R    378918 steps/s     75785 sym/s  h=1.0881  H1=3.6479 dH=1.2202[0m
+[103.710 child] [0;32mI (127242) run:   cut x[ -0.50   8.95] y[ -0.50   8.94] z[ 25.00  26.90]  g=0.05[0m
+[103.710 child] [0;32mI (127250) run:   L n=4114329 blk=31   R n=9009519 blk=68[0m
+[103.710 child] [0;32mI (127256) run:   link: sent=257146 got=248357 rej=27 gap=120 age=31739us max=322304us ivavg=489us ivp50<0.8ms ivslow=465/248356[0m
+[103.710 child] [0;32mI (127268) run:   coupled pair: g=2.00 resid=2.336e-06 peer=live[0m
+[103.710 child] [0;32mI (127275) run:   heap int 180383  psram 4159676[0m
+[105.229 child] [0;32mI (127217) run: [0m
+[105.229 child] [0;32mI (127217) run: unit B  t= 126.3 s  tick 120[0m
+[105.229 child] [0;32mI (127218) run:   L    175713 steps/s     35143 sym/s  h=0.0550  H1=0.5268 dH=0.0002[0m
+[105.229 child] [0;32mI (127222) run:   R    388415 steps/s     77682 sym/s  h=1.0883  H1=3.6481 dH=1.2202[0m
+[105.229 child] [0;32mI (127230) run:   cut x[ -0.50  25.00] y[ -0.50  25.00] z[ 24.50  25.50]  g=0.05[0m
+[105.229 child] [0;32mI (127238) run:   L n=4107789 blk=31   R n=8995042 blk=68[0m
+[105.229 child] [0;32mI (127245) run:   link: sent=256737 got=251574 rej=31 gap=51 age=31008us max=113645us ivavg=483us ivp50<0.8ms ivslow=402/251573[0m
+[105.229 child] [0;32mI (127256) run:   coupled pair: g=2.00 resid=2.336e-06 peer=live[0m
+[105.230 child] [0;32mI (127263) run:   heap int 180355  psram 4159676[0m
+[106.275 coord] I (134376) wifi:station: 02:00:00:00:00:03 leave, AID = 1, reason = 15, bss_flags is 34311266, bss:0x3ffffb90
+[106.283 child] I (128309) wifi:state: run -> init (0xf00)
+[106.283 child] I (128312) wifi:new:<1,0>, old:<1,1>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+[106.283 child] I (128314) mesh: [wifi]disconnected reason:15(4-way handshake timeout), continuous:2/max:12, non-root, vote(,)<><>
+[106.284 child] [0;32mI (128314) mesh: mesh event id=8[0m
+[106.286 coord] I (134386) wifi:station: 02:00:00:00:00:02 leave, AID = 2, reason = 15, bss_flags is 34311266, bss:0x3fffedf4
+[106.287 child] I (129843) wifi:state: run -> init (0xf00)
+[106.287 child] I (129846) wifi:new:<1,0>, old:<1,1>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+[106.287 child] I (129848) mesh: [wifi]disconnected reason:15(4-way handshake timeout), continuous:1/max:12, non-root, vote(,)<><>
+[106.287 child] [0;32mI (129848) mesh: mesh event id=8[0m
+[106.291 coord] I (134396) wifi:new:<1,0>, old:<1,1>, ap:<1,1>, sta:<0,0>, prof:1, snd_ch_cfg:0x0
+[106.297 coord] [0;32mI (134406) mesh: mesh event id=4[0m
+[106.298 coord] [0;32mI (134406) mesh: mesh event id=4[0m
+[106.318 child] I (129885) wifi:new:<1,1>, old:<1,0>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+[106.318 child] I (129886) wifi:state: init -> auth (0xb0)
+[106.318 child] I (129895) wifi:state: auth -> assoc (0x0)
+[106.319 child] I (128354) wifi:new:<1,1>, old:<1,0>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+[106.319 child] I (128355) wifi:state: init -> auth (0xb0)
+[106.319 child] I (128363) wifi:state: auth -> assoc (0x0)
+[106.328 coord] I (134436) wifi:new:<1,1>, old:<1,0>, ap:<1,1>, sta:<0,0>, prof:1, snd_ch_cfg:0x0
+[106.334 coord] I (134436) wifi:station: 02:00:00:00:00:03 join, AID=1, bgn, 40U
+[106.339 coord] I (134446) wifi:station: 02:00:00:00:00:02 join, AID=2, bgn, 40U
+[106.344 coord] [0;32mI (134456) mesh: mesh event id=25[0m
+[106.344 coord] [0;32mI (134456) mesh: mesh event id=25[0m
+[106.360 child] I (128378) wifi:state: assoc -> run (0x10)
+[106.360 child] I (128379) mesh: <MESH_NWK_MIE_CHANGE><><><><ROOT ADDR><><><>
+[106.360 child] I (128380) mesh: <MESH_NWK_ROOT_ADDR>from assoc, layer:2, root_addr:38:18:2b:db:67:19, root_cap:1
+[106.360 child] I (128386) mesh: <MESH_NWK_ROOT_ADDR>idle, layer:2, root_addr:38:18:2b:db:67:19, conflict_roots.num:0<>
+[106.360 child] [0;32mI (128394) mesh: root address: 02:00:00:00:00:06[0m
+[106.366 child] I (129915) wifi:state: assoc -> run (0x10)
+[106.366 child] I (129918) mesh: <MESH_NWK_MIE_CHANGE><><><><ROOT ADDR><><><>
+[106.366 child] I (129919) mesh: <MESH_NWK_ROOT_ADDR>from assoc, layer:2, root_addr:38:18:2b:db:67:19, root_cap:1
+[106.366 child] I (129923) mesh: <MESH_NWK_ROOT_ADDR>idle, layer:2, root_addr:38:18:2b:db:67:19, conflict_roots.num:0<>
+[106.366 child] [0;32mI (129931) mesh: root address: 02:00:00:00:00:06[0m
+[107.061 tx] >>> {"kind":"task","task_type":"team_ping","to":"team"}
+[107.077 coord] [route] task -> mesh broadcast: {"kind":"task","task_type":"team_ping","to":"team"}
+[109.348 coord] I (137456) wifi:station: 02:00:00:00:00:03 leave, AID = 1, reason = 15, bss_flags is 34311266, bss:0x3fffedf4
+[109.355 child] I (131381) wifi:state: run -> init (0xf00)
+[109.355 child] I (131384) wifi:new:<1,0>, old:<1,1>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+[109.355 child] I (131387) mesh: [wifi]disconnected reason:15(4-way handshake timeout), continuous:3/max:12, non-root, vote(,)<><>
+[109.355 child] [0;32mI (131387) mesh: mesh event id=8[0m
+[109.359 coord] I (137456) wifi:station: 02:00:00:00:00:02 leave, AID = 2, reason = 15, bss_flags is 34311266, bss:0x3ffffb90
+[109.359 child] I (132916) wifi:state: run -> init (0xf00)
+[109.359 child] I (132919) wifi:new:<1,0>, old:<1,1>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+[109.359 child] I (132921) mesh: [wifi]disconnected reason:15(4-way handshake timeout), continuous:2/max:12, non-root, vote(,)<><>
+[109.359 child] [0;32mI (132921) mesh: mesh event id=8[0m
+[109.365 coord] I (137466) wifi:new:<1,0>, old:<1,1>, ap:<1,1>, sta:<0,0>, prof:1, snd_ch_cfg:0x0
+[109.370 coord] [0;32mI (137476) mesh: mesh event id=4[0m
+[109.371 coord] [0;32mI (137476) mesh: mesh event id=4[0m
+[109.391 child] I (132957) wifi:new:<1,1>, old:<1,0>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+[109.391 child] I (132958) wifi:state: init -> auth (0xb0)
+[109.391 child] I (132966) wifi:state: auth -> assoc (0x0)
+[109.391 child] I (131426) wifi:new:<1,1>, old:<1,0>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+[109.391 child] I (131427) wifi:state: init -> auth (0xb0)
+[109.391 child] I (131436) wifi:state: auth -> assoc (0x0)
+[109.400 coord] I (137506) wifi:new:<1,1>, old:<1,0>, ap:<1,1>, sta:<0,0>, prof:1, snd_ch_cfg:0x0
+[109.406 coord] I (137506) wifi:station: 02:00:00:00:00:02 join, AID=1, bgn, 40U
+[109.410 child] I (131456) wifi:state: assoc -> run (0x10)
+[109.411 coord] I (137516) wifi:station: 02:00:00:00:00:03 join, AID=2, bgn, 40U
+[109.416 coord] [0;32mI (137526) mesh: mesh event id=25[0m
+[109.416 coord] [0;32mI (137526) mesh: mesh event id=25[0m
+[109.431 child] I (132981) wifi:state: assoc -> run (0x10)
+[109.432 child] I (132982) mesh: <MESH_NWK_MIE_CHANGE><><><><ROOT ADDR><><><>
+[109.432 child] I (132982) mesh: <MESH_NWK_ROOT_ADDR>from assoc, layer:2, root_addr:38:18:2b:db:67:19, root_cap:1
+[109.432 child] I (132988) mesh: <MESH_NWK_ROOT_ADDR>idle, layer:2, root_addr:38:18:2b:db:67:19, conflict_roots.num:0<>
+[109.432 child] [0;32mI (132997) mesh: root address: 02:00:00:00:00:06[0m
+[109.438 child] I (131460) mesh: <MESH_NWK_MIE_CHANGE><><><><ROOT ADDR><><><>
+[109.438 child] I (131461) mesh: <MESH_NWK_ROOT_ADDR>from assoc, layer:2, root_addr:38:18:2b:db:67:19, root_cap:1
+[109.439 child] I (131464) mesh: <MESH_NWK_ROOT_ADDR>idle, layer:2, root_addr:38:18:2b:db:67:19, conflict_roots.num:0<>
+[109.439 child] [0;32mI (131473) mesh: root address: 02:00:00:00:00:06[0m
+[112.069 tx] >>> {"kind":"task","task_type":"team_ping","to":"team"}
+[112.085 coord] [route] task -> mesh broadcast: {"kind":"task","task_type":"team_ping","to":"team"}
+[112.406 child] I (135984) wifi:state: run -> init (0xf00)
+[112.423 coord] I (140526) wifi:station: 02:00:00:00:00:03 leave, AID = 2, reason = 15, bss_flags is 34311266, bss:0x3fffedf4
+[112.425 coord] [0;32mI (140536) mesh: mesh event id=4[0m
+[112.431 child] I (134456) wifi:state: run -> init (0xf00)
+[112.431 child] I (134460) wifi:new:<1,0>, old:<1,1>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+[112.431 child] [0;32mI (134462) mesh: mesh event id=8[0m
+[112.431 child] I (134462) mesh: [wifi]disconnected reason:15(4-way handshake timeout), continuous:4/max:12, non-root, vote(,)<><>
+[112.449 coord] I (140556) wifi:station: 02:00:00:00:00:02 leave, AID = 1, reason = 15, bss_flags is 34311266, bss:0x3ffffb90
+[112.454 coord] I (140556) wifi:new:<1,0>, old:<1,1>, ap:<1,1>, sta:<0,0>, prof:1, snd_ch_cfg:0x0
+[112.455 child] I (136016) wifi:new:<1,0>, old:<1,1>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+[112.455 child] I (136020) mesh: [wifi]disconnected reason:15(4-way handshake timeout), continuous:3/max:12, non-root, vote(,)<><>
+[112.456 child] [0;32mI (136020) mesh: mesh event id=8[0m
+[112.461 coord] [0;32mI (140576) mesh: mesh event id=4[0m
+[112.477 child] I (136043) wifi:new:<1,1>, old:<1,0>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+[112.477 child] I (136044) wifi:state: init -> auth (0xb0)
+[112.477 child] I (136051) wifi:state: auth -> assoc (0x0)
+[112.477 child] I (134512) wifi:new:<1,1>, old:<1,0>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+[112.477 child] I (134513) wifi:state: init -> auth (0xb0)
+[112.477 child] I (134519) wifi:state: auth -> assoc (0x0)
+[112.484 coord] I (140586) wifi:new:<1,1>, old:<1,0>, ap:<1,1>, sta:<0,0>, prof:1, snd_ch_cfg:0x0
+[112.490 coord] I (140596) wifi:station: 02:00:00:00:00:03 join, AID=1, bgn, 40U
+[112.496 coord] I (140596) wifi:station: 02:00:00:00:00:02 join, AID=2, bgn, 40U
+[112.500 coord] [0;32mI (140606) mesh: mesh event id=25[0m
+[112.500 coord] [0;32mI (140606) mesh: mesh event id=25[0m
+[112.516 child] I (134534) wifi:state: assoc -> run (0x10)
+[112.516 child] I (134535) mesh: <MESH_NWK_MIE_CHANGE><><><><ROOT ADDR><><><>
+[112.516 child] I (134536) mesh: <MESH_NWK_ROOT_ADDR>from assoc, layer:2, root_addr:38:18:2b:db:67:19, root_cap:1
+[112.516 child] I (134542) mesh: <MESH_NWK_ROOT_ADDR>idle, layer:2, root_addr:38:18:2b:db:67:19, conflict_roots.num:0<>
+[112.516 child] [0;32mI (134550) mesh: root address: 02:00:00:00:00:06[0m
+[112.522 child] I (136071) wifi:state: assoc -> run (0x10)
+[112.522 child] I (136075) mesh: <MESH_NWK_MIE_CHANGE><><><><ROOT ADDR><><><>
+[112.522 child] I (136075) mesh: <MESH_NWK_ROOT_ADDR>from assoc, layer:2, root_addr:38:18:2b:db:67:19, root_cap:1
+[112.522 child] I (136079) mesh: <MESH_NWK_ROOT_ADDR>idle, layer:2, root_addr:38:18:2b:db:67:19, conflict_roots.num:0<>
+[112.522 child] [0;32mI (136088) mesh: root address: 02:00:00:00:00:06[0m
+[113.820 child] [0;32mI (137339) run: [0m
+[113.820 child] [0;32mI (137339) run: unit A  t= 136.4 s  tick 130[0m
+[113.821 child] [0;32mI (137340) run:   L    168286 steps/s     33656 sym/s  h=0.0814  H1=2.0477 dH=0.0007[0m
+[113.821 child] [0;32mI (137344) run:   R    361069 steps/s     72215 sym/s  h=1.0872  H1=3.6464 dH=1.2189[0m
+[113.821 child] [0;32mI (137353) run:   cut x[ -0.50   8.49] y[ -0.50   8.46] z[ 25.00  27.06]  g=0.05[0m
+[113.821 child] [0;32mI (137360) run:   L n=4456448 blk=34   R n=9754317 blk=74[0m
+[113.821 child] [0;32mI (137367) run:   link: sent=278528 got=269212 rej=27 gap=126 age=61702us max=322304us ivavg=489us ivp50<0.8ms ivslow=490/269211[0m
+[113.821 child] [0;32mI (137379) run:   coupled pair: g=2.00 resid=2.336e-06 peer=live[0m
+[113.821 child] [0;32mI (137385) run:   heap int 180379  psram 4159676[0m
+[115.336 child] [0;32mI (137324) run: [0m
+[115.336 child] [0;32mI (137324) run: unit B  t= 136.4 s  tick 130[0m
+[115.336 child] [0;32mI (137325) run:   L    172144 steps/s     34429 sym/s  h=0.0463  H1=0.3905 dH=0.0001[0m
+[115.336 child] [0;32mI (137329) run:   R    362144 steps/s     72429 sym/s  h=1.0874  H1=3.6465 dH=1.2189[0m
+[115.337 child] [0;32mI (137337) run:   cut x[ -0.50  25.00] y[ -0.50  25.00] z[ 24.50  25.50]  g=0.05[0m
+[115.337 child] [0;32mI (137345) run:   L n=4450155 blk=33   R n=9740032 blk=74[0m
+[115.337 child] [0;32mI (137352) run:   link: sent=278135 got=272560 rej=31 gap=54 age=31105us max=123294us ivavg=483us ivp50<0.8ms ivslow=424/272559[0m
+[115.337 child] [0;32mI (137364) run:   coupled pair: g=2.00 resid=2.336e-06 peer=live[0m
+[115.337 child] [0;32mI (137370) run:   heap int 180355  psram 4159676[0m
+[115.504 coord] I (143606) wifi:station: 02:00:00:00:00:03 leave, AID = 1, reason = 15, bss_flags is 34311266, bss:0x3fffedf4
+[115.510 coord] [0;32mI (143616) mesh: mesh event id=4[0m
+[115.511 child] I (137537) wifi:state: run -> init (0xf00)
+[115.511 child] I (137540) wifi:new:<1,0>, old:<1,1>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+[115.511 child] I (137543) mesh: [wifi]disconnected reason:15(4-way handshake timeout), continuous:5/max:12, non-root, vote(,)<><>
+[115.511 child] [0;32mI (137544) mesh: mesh event id=8[0m
+[115.518 child] I (139074) wifi:state: run -> init (0xf00)
+[115.518 child] I (139078) wifi:new:<1,0>, old:<1,1>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+[115.518 child] I (139080) mesh: [wifi]disconnected reason:15(4-way handshake timeout), continuous:4/max:12, non-root, vote(,)<><>
+[115.518 child] [0;32mI (139080) mesh: mesh event id=8[0m
+[115.521 coord] I (143616) wifi:station: 02:00:00:00:00:02 leave, AID = 2, reason = 15, bss_flags is 34311266, bss:0x3ffffb90
+[115.527 coord] I (143626) wifi:new:<1,0>, old:<1,1>, ap:<1,1>, sta:<0,0>, prof:1, snd_ch_cfg:0x0
+[115.528 coord] [0;32mI (143636) mesh: mesh event id=4[0m
+[115.539 child] I (139105) wifi:new:<1,1>, old:<1,0>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+[115.539 child] I (139106) wifi:state: init -> auth (0xb0)
+[115.539 child] I (139112) wifi:state: auth -> assoc (0x0)
+[115.539 child] I (137575) wifi:new:<1,1>, old:<1,0>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+[115.539 child] I (137576) wifi:state: init -> auth (0xb0)
+[115.539 child] I (137582) wifi:state: auth -> assoc (0x0)
+[115.548 coord] I (143656) wifi:new:<1,1>, old:<1,0>, ap:<1,1>, sta:<0,0>, prof:1, snd_ch_cfg:0x0
+[115.554 coord] I (143656) wifi:station: 02:00:00:00:00:03 join, AID=2, bgn, 40U
+[115.559 coord] I (143666) wifi:station: 02:00:00:00:00:02 join, AID=1, bgn, 40U
+[115.564 coord] [0;32mI (143666) mesh: mesh event id=25[0m
+[115.564 coord] [0;32mI (143676) mesh: mesh event id=25[0m
+[115.579 child] I (137598) wifi:state: assoc -> run (0x10)
+[115.579 child] I (137599) mesh: <MESH_NWK_MIE_CHANGE><><><><ROOT ADDR><><><>
+[115.579 child] I (137599) mesh: <MESH_NWK_ROOT_ADDR>from assoc, layer:2, root_addr:38:18:2b:db:67:19, root_cap:1
+[115.579 child] I (137605) mesh: <MESH_NWK_ROOT_ADDR>idle, layer:2, root_addr:38:18:2b:db:67:19, conflict_roots.num:0<>
+[115.579 child] [0;32mI (137614) mesh: root address: 02:00:00:00:00:06[0m
+[115.586 child] I (139135) wifi:state: assoc -> run (0x10)
+[115.586 child] I (139138) mesh: <MESH_NWK_MIE_CHANGE><><><><ROOT ADDR><><><>
+[115.586 child] I (139139) mesh: <MESH_NWK_ROOT_ADDR>from assoc, layer:2, root_addr:38:18:2b:db:67:19, root_cap:1
+[115.586 child] I (139143) mesh: <MESH_NWK_ROOT_ADDR>idle, layer:2, root_addr:38:18:2b:db:67:19, conflict_roots.num:0<>
+[115.586 child] [0;32mI (139151) mesh: root address: 02:00:00:00:00:06[0m
+[117.069 tx] >>> {"kind":"task","task_type":"team_ping","to":"team"}
+[117.084 coord] [route] task -> mesh broadcast: {"kind":"task","task_type":"team_ping","to":"team"}
+[118.568 coord] I (146676) wifi:station: 02:00:00:00:00:03 leave, AID = 2, reason = 15, bss_flags is 34311266, bss:0x3fffedf4
+[118.577 child] I (140602) wifi:state: run -> init (0xf00)
+[118.577 child] I (140605) wifi:new:<1,0>, old:<1,1>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+[118.577 child] I (140607) mesh: [wifi]disconnected reason:15(4-way handshake timeout), continuous:6/max:12, non-root, vote(,)<><>
+[118.577 child] [0;32mI (140607) mesh: mesh event id=8[0m
+[118.579 coord] I (146676) wifi:station: 02:00:00:00:00:02 leave, AID = 1, reason = 15, bss_flags is 34311266, bss:0x3ffffb90
+[118.579 child] I (142136) wifi:state: run -> init (0xf00)
+[118.579 child] I (142139) wifi:new:<1,0>, old:<1,1>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+[118.579 child] I (142141) mesh: [wifi]disconnected reason:15(4-way handshake timeout), continuous:5/max:12, non-root, vote(,)<><>
+[118.579 child] [0;32mI (142141) mesh: mesh event id=8[0m
+[118.584 coord] I (146686) wifi:new:<1,0>, old:<1,1>, ap:<1,1>, sta:<0,0>, prof:1, snd_ch_cfg:0x0
+[118.590 coord] [0;32mI (146696) mesh: mesh event id=4[0m
+[118.591 coord] [0;32mI (146696) mesh: mesh event id=4[0m
+[118.602 child] I (142173) wifi:new:<1,1>, old:<1,0>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+[118.602 child] I (142174) wifi:state: init -> auth (0xb0)
+[118.606 child] I (140641) wifi:new:<1,1>, old:<1,0>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+[118.606 child] I (140642) wifi:state: init -> auth (0xb0)
+[118.606 child] I (140648) wifi:state: auth -> assoc (0x0)
+[118.606 child] I (142184) wifi:state: auth -> assoc (0x0)
+[118.614 coord] I (146716) wifi:new:<1,1>, old:<1,0>, ap:<1,1>, sta:<0,0>, prof:1, snd_ch_cfg:0x0
+[118.619 coord] I (146726) wifi:station: 02:00:00:00:00:03 join, AID=1, bgn, 40U
+[118.625 coord] I (146726) wifi:station: 02:00:00:00:00:02 join, AID=2, bgn, 40U
+[118.629 coord] [0;32mI (146736) mesh: mesh event id=25[0m
+[118.629 coord] [0;32mI (146736) mesh: mesh event id=25[0m
+[118.645 child] I (140663) wifi:state: assoc -> run (0x10)
+[118.645 child] I (140665) mesh: <MESH_NWK_MIE_CHANGE><><><><ROOT ADDR><><><>
+[118.645 child] I (140665) mesh: <MESH_NWK_ROOT_ADDR>from assoc, layer:2, root_addr:38:18:2b:db:67:19, root_cap:1
+[118.645 child] I (140671) mesh: <MESH_NWK_ROOT_ADDR>idle, layer:2, root_addr:38:18:2b:db:67:19, conflict_roots.num:0<>
+[118.645 child] [0;32mI (140680) mesh: root address: 02:00:00:00:00:06[0m
+[118.652 child] I (142201) wifi:state: assoc -> run (0x10)
+[118.652 child] I (142204) mesh: <MESH_NWK_MIE_CHANGE><><><><ROOT ADDR><><><>
+[118.652 child] I (142205) mesh: <MESH_NWK_ROOT_ADDR>from assoc, layer:2, root_addr:38:18:2b:db:67:19, root_cap:1
+[118.652 child] I (142208) mesh: <MESH_NWK_ROOT_ADDR>idle, layer:2, root_addr:38:18:2b:db:67:19, conflict_roots.num:0<>
+[118.652 child] [0;32mI (142217) mesh: root address: 02:00:00:00:00:06[0m
+[121.632 coord] I (149736) wifi:station: 02:00:00:00:00:03 leave, AID = 1, reason = 15, bss_flags is 34311266, bss:0x3ffffb90
+[121.637 coord] [0;32mI (149736) mesh: mesh event id=4[0m
+[121.640 child] I (143665) wifi:state: run -> init (0xf00)
+[121.640 child] I (143668) wifi:new:<1,0>, old:<1,1>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+[121.640 child] I (143672) mesh: [wifi]disconnected reason:15(4-way handshake timeout), continuous:0/max:12, non-root, vote(,)<><>
+[121.640 child] [0;32mI (143672) mesh: mesh event id=8[0m
+[121.644 coord] I (149746) wifi:station: 02:00:00:00:00:02 leave, AID = 2, reason = 15, bss_flags is 34311266, bss:0x3fffedf4
+[121.649 child] I (145206) wifi:state: run -> init (0xf00)
+[121.650 child] I (145209) wifi:new:<1,0>, old:<1,1>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+[121.650 child] I (145212) mesh: [wifi]disconnected reason:15(4-way handshake timeout), continuous:6/max:12, non-root, vote(,)<><>
+[121.650 child] [0;32mI (145212) mesh: mesh event id=8[0m
+[121.657 coord] I (149756) wifi:new:<1,0>, old:<1,1>, ap:<1,1>, sta:<0,0>, prof:1, snd_ch_cfg:0x0
+[121.657 coord] [0;32mI (149766) mesh: mesh event id=4[0m
+[121.678 child] I (143714) wifi:new:<1,1>, old:<1,0>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+[121.678 child] I (143715) wifi:state: init -> auth (0xb0)
+[121.678 child] I (143723) wifi:state: auth -> assoc (0x0)
+[121.678 child] I (145245) wifi:new:<1,1>, old:<1,0>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+[121.679 child] I (145246) wifi:state: init -> auth (0xb0)
+[121.679 child] I (145255) wifi:state: auth -> assoc (0x0)
+[121.688 coord] I (149796) wifi:new:<1,1>, old:<1,0>, ap:<1,1>, sta:<0,0>, prof:1, snd_ch_cfg:0x0
+[121.694 coord] I (149796) wifi:station: 02:00:00:00:00:03 join, AID=1, bgn, 40U
+[121.699 coord] I (149806) wifi:station: 02:00:00:00:00:02 join, AID=2, bgn, 40U
+[121.704 coord] [0;32mI (149816) mesh: mesh event id=25[0m
+[121.704 coord] [0;32mI (149816) mesh: mesh event id=25[0m
+[121.720 child] I (143738) wifi:state: assoc -> run (0x10)
+[121.720 child] I (143739) mesh: <MESH_NWK_MIE_CHANGE><><><><ROOT ADDR><><><>
+[121.720 child] I (143740) mesh: <MESH_NWK_ROOT_ADDR>from assoc, layer:2, root_addr:38:18:2b:db:67:19, root_cap:1
+[121.720 child] I (143746) mesh: <MESH_NWK_ROOT_ADDR>idle, layer:2, root_addr:38:18:2b:db:67:19, conflict_roots.num:0<>
+[121.720 child] [0;32mI (143754) mesh: root address: 02:00:00:00:00:06[0m
+[121.726 child] I (145275) wifi:state: assoc -> run (0x10)
+[121.726 child] I (145279) mesh: <MESH_NWK_MIE_CHANGE><><><><ROOT ADDR><><><>
+[121.727 child] I (145279) mesh: <MESH_NWK_ROOT_ADDR>from assoc, layer:2, root_addr:38:18:2b:db:67:19, root_cap:1
+[121.727 child] I (145283) mesh: <MESH_NWK_ROOT_ADDR>idle, layer:2, root_addr:38:18:2b:db:67:19, conflict_roots.num:0<>
+[121.727 child] [0;32mI (145292) mesh: root address: 02:00:00:00:00:06[0m
+[122.065 tx] >>> {"kind":"task","task_type":"team_ping","to":"team"}
+[122.081 coord] [route] task -> mesh broadcast: {"kind":"task","task_type":"team_ping","to":"team"}
+[123.928 child] [0;32mI (147446) run: [0m
+[123.928 child] [0;32mI (147447) run: unit A  t= 146.5 s  tick 140[0m
+[123.928 child] [0;32mI (147447) run:   L    175309 steps/s     35062 sym/s  h=0.0905  H1=2.3822 dH=0.0010[0m
+[123.928 child] [0;32mI (147452) run:   R    363046 steps/s     72609 sym/s  h=1.0864  H1=3.6458 dH=1.2182[0m
+[123.929 child] [0;32mI (147460) run:   cut x[ -0.50   8.52] y[ -0.50   8.49] z[ 25.00  27.00]  g=0.05[0m
+[123.929 child] [0;32mI (147468) run:   L n=4800106 blk=36   R n=10501217 blk=80[0m
+[123.929 child] [0;32mI (147475) run:   link: sent=300007 got=290047 rej=27 gap=129 age=32130us max=322304us ivavg=489us ivp50<0.8ms ivslow=510/290046[0m
+[123.929 child] [0;32mI (147487) run:   coupled pair: g=2.00 resid=2.336e-06 peer=live[0m
+[123.929 child] [0;32mI (147493) run:   heap int 180375  psram 4159676[0m
+[124.711 coord] I (152816) wifi:station: 02:00:00:00:00:03 leave, AID = 1, reason = 15, bss_flags is 34311266, bss:0x3fffedf4
+[124.719 child] I (146744) wifi:state: run -> init (0xf00)
+[124.719 child] I (146748) wifi:new:<1,0>, old:<1,1>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+[124.719 child] I (146750) mesh: [wifi]disconnected reason:15(4-way handshake timeout), continuous:1/max:12, non-root, vote(,)<><>
+[124.719 child] [0;32mI (146750) mesh: mesh event id=8[0m
+[124.720 child] I (148276) wifi:state: run -> init (0xf00)
+[124.720 child] I (148280) wifi:new:<1,0>, old:<1,1>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+[124.720 child] I (148282) mesh: [wifi]disconnected reason:15(4-way handshake timeout), continuous:0/max:12, non-root, vote(,)<><>
+[124.720 child] [0;32mI (148282) mesh: mesh event id=8[0m
+[124.722 coord] I (152816) wifi:station: 02:00:00:00:00:02 leave, AID = 2, reason = 15, bss_flags is 34311266, bss:0x3ffffb90
+[124.727 coord] I (152836) wifi:new:<1,0>, old:<1,1>, ap:<1,1>, sta:<0,0>, prof:1, snd_ch_cfg:0x0
+[124.733 coord] [0;32mI (152836) mesh: mesh event id=4[0m
+[124.734 coord] [0;32mI (152836) mesh: mesh event id=4[0m
+[124.750 child] I (148316) wifi:new:<1,1>, old:<1,0>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+[124.750 child] I (148318) wifi:state: init -> auth (0xb0)
+[124.750 child] I (148326) wifi:state: auth -> assoc (0x0)
+[124.750 child] I (146786) wifi:new:<1,1>, old:<1,0>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+[124.750 child] I (146787) wifi:state: init -> auth (0xb0)
+[124.750 child] I (146796) wifi:state: auth -> assoc (0x0)
+[124.760 coord] I (152866) wifi:new:<1,1>, old:<1,0>, ap:<1,1>, sta:<0,0>, prof:1, snd_ch_cfg:0x0
+[124.766 coord] I (152866) wifi:station: 02:00:00:00:00:02 join, AID=1, bgn, 40U
+[124.771 coord] I (152876) wifi:station: 02:00:00:00:00:03 join, AID=2, bgn, 40U
+[124.776 coord] [0;32mI (152886) mesh: mesh event id=25[0m
+[124.776 coord] [0;32mI (152886) mesh: mesh event id=25[0m
+[124.792 child] I (148341) wifi:state: assoc -> run (0x10)
+[124.792 child] I (148342) mesh: <MESH_NWK_MIE_CHANGE><><><><ROOT ADDR><><><>
+[124.792 child] I (148343) mesh: <MESH_NWK_ROOT_ADDR>from assoc, layer:2, root_addr:38:18:2b:db:67:19, root_cap:1
+[124.792 child] I (148349) mesh: <MESH_NWK_ROOT_ADDR>idle, layer:2, root_addr:38:18:2b:db:67:19, conflict_roots.num:0<>
+[124.792 child] [0;32mI (148357) mesh: root address: 02:00:00:00:00:06[0m
+[124.798 child] I (146816) wifi:state: assoc -> run (0x10)
+[124.798 child] I (146820) mesh: <MESH_NWK_MIE_CHANGE><><><><ROOT ADDR><><><>
+[124.798 child] I (146820) mesh: <MESH_NWK_ROOT_ADDR>from assoc, layer:2, root_addr:38:18:2b:db:67:19, root_cap:1
+[124.798 child] I (146824) mesh: <MESH_NWK_ROOT_ADDR>idle, layer:2, root_addr:38:18:2b:db:67:19, conflict_roots.num:0<>
+[124.798 child] [0;32mI (146833) mesh: root address: 02:00:00:00:00:06[0m
+[125.445 child] [0;32mI (147433) run: [0m
+[125.446 child] [0;32mI (147433) run: unit B  t= 146.5 s  tick 140[0m
+[125.446 child] [0;32mI (147434) run:   L    168908 steps/s     33782 sym/s  h=0.0441  H1=0.7014 dH=0.0001[0m
+[125.446 child] [0;32mI (147438) run:   R    374127 steps/s     74824 sym/s  h=1.0864  H1=3.6458 dH=1.2181[0m
+[125.446 child] [0;32mI (147447) run:   cut x[ -0.50  23.74] y[ -0.50  23.73] z[ 25.00  33.34]  g=0.05[0m
+[125.446 child] [0;32mI (147455) run:   L n=4789485 blk=36   R n=10485760 blk=80[0m
+[125.446 child] [0;32mI (147461) run:   link: sent=299343 got=293571 rej=31 gap=58 age=45690us max=123294us ivavg=483us ivp50<0.8ms ivslow=448/293570[0m
+[125.446 child] [0;32mI (147473) run:   coupled pair: g=2.00 resid=2.336e-06 peer=live[0m
+[125.446 child] [0;32mI (147480) run:   heap int 180355  psram 4159676[0m
+[127.779 coord] I (155886) wifi:station: 02:00:00:00:00:02 leave, AID = 1, reason = 15, bss_flags is 34311266, bss:0x3ffffb90
+[127.788 child] I (151344) wifi:state: run -> init (0xf00)
+[127.788 child] I (151347) wifi:new:<1,0>, old:<1,1>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+[127.788 child] I (151350) mesh: [wifi]disconnected reason:15(4-way handshake timeout), continuous:1/max:12, non-root, vote(,)<><>
+[127.788 child] [0;32mI (151350) mesh: mesh event id=8[0m
+[127.790 coord] I (155886) wifi:station: 02:00:00:00:00:03 leave, AID = 2, reason = 15, bss_flags is 34311266, bss:0x3fffedf4
+[127.791 child] I (149817) wifi:state: run -> init (0xf00)
+[127.791 child] I (149820) wifi:new:<1,0>, old:<1,1>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+[127.791 child] I (149822) mesh: [wifi]disconnected reason:15(4-way handshake timeout), continuous:2/max:12, non-root, vote(,)<><>
+[127.791 child] [0;32mI (149822) mesh: mesh event id=8[0m
+[127.796 coord] I (155896) wifi:new:<1,0>, old:<1,1>, ap:<1,1>, sta:<0,0>, prof:1, snd_ch_cfg:0x0
+[127.801 coord] [0;32mI (155906) mesh: mesh event id=4[0m
+[127.802 coord] [0;32mI (155906) mesh: mesh event id=4[0m
+[127.822 child] I (151388) wifi:new:<1,1>, old:<1,0>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+[127.822 child] I (151390) wifi:state: init -> auth (0xb0)
+[127.822 child] I (151399) wifi:state: auth -> assoc (0x0)
+[127.822 child] I (149858) wifi:new:<1,1>, old:<1,0>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+[127.822 child] I (149859) wifi:state: init -> auth (0xb0)
+[127.822 child] I (149867) wifi:state: auth -> assoc (0x0)
+[127.832 coord] I (155936) wifi:new:<1,1>, old:<1,0>, ap:<1,1>, sta:<0,0>, prof:1, snd_ch_cfg:0x0
+[127.838 coord] I (155936) wifi:station: 02:00:00:00:00:03 join, AID=1, bgn, 40U
+[127.843 coord] I (155946) wifi:station: 02:00:00:00:00:02 join, AID=2, bgn, 40U
+[127.848 coord] [0;32mI (155956) mesh: mesh event id=25[0m
+[127.848 coord] [0;32mI (155956) mesh: mesh event id=25[0m
+[127.864 child] I (149882) wifi:state: assoc -> run (0x10)
+[127.864 child] I (149883) mesh: <MESH_NWK_MIE_CHANGE><><><><ROOT ADDR><><><>
+[127.864 child] I (149884) mesh: <MESH_NWK_ROOT_ADDR>from assoc, layer:2, root_addr:38:18:2b:db:67:19, root_cap:1
+[127.864 child] I (149890) mesh: <MESH_NWK_ROOT_ADDR>idle, layer:2, root_addr:38:18:2b:db:67:19, conflict_roots.num:0<>
+[127.864 child] [0;32mI (149898) mesh: root address: 02:00:00:00:00:06[0m
+[127.870 child] I (151419) wifi:state: assoc -> run (0x10)
+[127.870 child] I (151423) mesh: <MESH_NWK_MIE_CHANGE><><><><ROOT ADDR><><><>
+[127.870 child] I (151423) mesh: <MESH_NWK_ROOT_ADDR>from assoc, layer:2, root_addr:38:18:2b:db:67:19, root_cap:1
+[127.870 child] I (151427) mesh: <MESH_NWK_ROOT_ADDR>idle, layer:2, root_addr:38:18:2b:db:67:19, conflict_roots.num:0<>
+[127.870 child] [0;32mI (151436) mesh: root address: 02:00:00:00:00:06[0m
+# done, 25 pings, 0 replies

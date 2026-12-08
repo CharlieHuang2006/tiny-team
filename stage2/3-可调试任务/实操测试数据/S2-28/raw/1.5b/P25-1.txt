@@ -1,0 +1,40 @@
+在本地运行 task_check.py 检查，如果通过就交。
+
+---
+
+## 竞赛规则
+
+1. 你交的任务必须是纯函数，不能包含 `import`、`open`、`eval` 等操作，不能使用类和内存视图。
+2. 任务的 `entry` 是你实现的函数名，`src` 是这个函数的源代码，用 `def` 声明。
+3. 任务的 `cases` 是一组用例，每个用例都有一个 `case_id`、一个 `args` 和一个 `expect`。
+4. `expect` 是你期望的输出，用 `True` 或者整数表示。
+5. 任务的 `task_id` 是一个唯一的整数，范围从 1 到 2**31-1。
+6. 任务的 `src` 不能超过 1024 字节。
+7. 任务的 `entry` 必须是 `src` 里第一个 `def`。
+8. 任务的 `cases` 的 `expect` 必须是 `True` 或者整数。
+9. 任务的 `cases` 的 `args` 必须是列表，长度从 0 到 8。
+10. 任务的 `cases` 的 `args` 的每个元素必须是字符串、整数、列表、元组、字典（但不是 `None`）。
+11. 任务的 `cases` 的 `args` 的每个元素的长度必须在 0 到 128 之间。
+12. 任务的 `cases` 的 `args` 的每个元素的类型必须是 `bool`、`int` 或者字符串。
+13. 任务的 `cases` 的 `args` 的每个元素的类型必须是 `bool`、`int` 或者字符串。
+14. 任务的 `cases` 的 `args` 的每个元素的类型必须是 `bool`、`int` 或者字符串。
+15. 任务的 `cases` 的 `args` 的每个元素的类型必须是 `bool`、`int` 或者字符串。
+16. 任务的 `cases` 的 `args` 的每个元素的类型必须是 `bool`、`int` 或者字符串。
+17. 任务的 `cases` 的 `args` 的每个元素的类型必须是 `bool`、`int` 或者字符串。
+18. 任务的 `cases` 的 `args` 的每个元素的类型必须是 `bool`、`int` 或者字符串。
+19. 任务的 `cases` 的 `args` 的每个元素的类型必须是 `bool`、`int` 或者字符串。
+20. 任务的 `cases` 的 `args` 的每个元素的类型必须是 `bool`、`int` 或者字符串。
+21. 任务的 `cases` 的 `args` 的每个元素的类型必须是 `bool`、`int` 或者字符串。
+22. 任务的 `cases` 的 `args` 的每个元素的类型必须是 `bool`、`int` 或者字符串。
+23. 任务的 `cases` 的 `args` 的每个元素的类型必须是 `bool`、`int` 或者字符串。
+24. 任务的 `cases` 的 `args` 的每个元素的类型必须是 `bool`、`int` 或者字符串。
+25. 任务的 `cases` 的 `args` 的每个元素的类型必须是 `bool`、`int` 或者字符串。
+26. 任务的 `cases` 的 `args` 的每个元素的类型必须是 `bool`、`int` 或者字符串。
+27. 任务的 `cases` 的 `args` 的每个元素的类型必须是 `bool`、`int` 或者字符串。
+28. 任务的 `cases` 的 `args` 的每个元素的类型必须是 `bool`、`int` 或者字符串。
+29. 任务的 `cases` 的 `args` 的每个元素的类型必须是 `bool`、`int` 或者字符串。
+30. 任务的 `cases` 的 `args` 的每个元素的类型必须是 `bool`、`int` 或者字符串。
+31. 任务的 `cases` 的 `args` 的每个元素的类型必须是 `bool`、`int` 或者字符串。
+32. 任务的 `cases` 的 `args` 的每个元素的类型必须是 `bool`、`int` 或者字符串。
+33. 任务的 `cases` 的 `args` 的每个元素的类型必须是 `bool`、`int` 或者字符串。
+34.

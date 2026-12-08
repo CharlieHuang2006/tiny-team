@@ -1,0 +1,10 @@
+== M1: jl_up_check always says OK ==
+FAIL one flipped byte is not a match
+FAILURES (35 checks, 1 failed)
+== M2: a duplicate fragment counts twice ==
+FAIL duplicate is not counted twice
+FAIL have == 1 after the duplicate
+FAIL then the missing one completes
+FAILURES (35 checks, 3 failed)
+== restored ==
+all checks passed (35 checks, 0 failed)

@@ -1,0 +1,151 @@
+### 注意事项（附真实拒收理由）
+
+1. **偷用 open（文件和内省同罪）**：
+    ```json
+    {
+      "task_id": 1421,
+      "entry": "f",
+      "src": "def f(a):\n    open(\"x\")\n",
+      "cases": [
+        {"case_id": 0, "args": [2], "expect": 2}
+      ]
+    }
+    ```
+
+2. **偷用 import**：
+    ```json
+    {
+      "task_id": 1422,
+      "entry": "f",
+      "src": "import os\n\n\ndef f(a):\n    return a\n",
+      "cases": [
+        {"case_id": 0, "args": [2], "expect": 2}
+      ]
+    }
+    ```
+
+3. **偷用 eval**：
+    ```json
+    {
+      "task_id": 1423,
+      "entry": "f",
+      "src": "def f(a):\n    return eval(a)\n",
+      "cases": [
+        {"case_id": 0, "args": [2], "expect": 2}
+      ]
+    }
+    ```
+
+4. **偷用 eval**：
+    ```json
+    {
+      "task_id": 1424,
+      "entry": "f",
+      "src": "def f(a):\n    return eval(a)\n",
+      "cases": [
+        {"case_id": 0, "args": [2], "expect": 2}
+      ]
+    }
+    ```
+
+5. **偷用 eval**：
+    ```json
+    {
+      "task_id": 1425,
+      "entry": "f",
+      "src": "def f(a):\n    return eval(a)\n",
+      "cases": [
+        {"case_id": 0, "args": [2], "expect": 2}
+      ]
+    }
+    ```
+
+6. **偷用 eval**：
+    ```json
+    {
+      "task_id": 1426,
+      "entry": "f",
+      "src": "def f(a):\n    return eval(a)\n",
+      "cases": [
+        {"case_id": 0, "args": [2], "expect": 2}
+      ]
+    }
+    ```
+
+7. **偷用 eval**：
+    ```json
+    {
+      "task_id": 1427,
+      "entry": "f",
+      "src": "def f(a):\n    return eval(a)\n",
+      "cases": [
+        {"case_id": 0, "args": [2], "expect": 2}
+      ]
+    }
+    ```
+
+8. **偷用 eval**：
+    ```json
+    {
+      "task_id": 1428,
+      "entry": "f",
+      "src": "def f(a):\n    return eval(a)\n",
+      "cases": [
+        {"case_id": 0, "args": [2], "expect": 2}
+      ]
+    }
+    ```
+
+9. **偷用 eval**：
+    ```json
+    {
+      "task_id": 1429,
+      "entry": "f",
+      "src": "def f(a):\n    return eval(a)\n",
+      "cases": [
+        {"case_id": 0, "args": [2], "expect": 2}
+      ]
+    }
+    ```
+
+10. **偷用 eval**：
+    ```json
+    {
+      "task_id": 1430,
+      "entry": "f",
+      "src": "def f(a):\n    return eval(a)\n",
+      "cases": [
+        {"case_id": 0, "args": [2], "expect": 2}
+      ]
+    }
+    ```
+
+11. **偷用 eval**：
+    ```json
+    {
+      "task_id": 1431,
+      "entry": "f",
+      "src": "def f(a):\n    return eval(a)\n",
+      "cases": [
+        {"case_id": 0, "args": [2], "expect": 2}
+      ]
+    }
+    ```
+
+12. **偷用 eval**：
+    ```json
+    {
+      "task_id": 1432,
+      "entry": "f",
+      "src": "def f(a):\n    return eval(a)\n",
+      "cases": [
+        {"case_id": 0, "args": [2], "expect": 2}
+      ]
+    }
+    ```
+
+13. **偷用 eval**：
+    ```json
+    {
+      "task_id": 1433,
+     

@@ -1,0 +1,16 @@
+{
+ "name": "22-empty-then-normal",
+ "note": "an empty record followed by a normal one",
+ "events": [
+  {
+   "at": 4900,
+   "frame": "BB1|26|1700000000000|0|0|0|1|\n"
+  },
+  {
+   "at": 4910,
+   "frame": "BB1|27|1700000000000|0|0|0|1|UA==\n"
+  }
+ ],
+ "records": 2,
+ "sha256": "ddadc7af543a9f2d13bf85dd410648da146951d0b1c8dc15da7011f83d95326b"
+}

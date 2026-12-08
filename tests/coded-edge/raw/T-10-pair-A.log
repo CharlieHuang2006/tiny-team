@@ -1,0 +1,168 @@
+# pair probe root=/dev/cu.usbserial-COORD child=/dev/cu.usbmodem-A id=4500
+>>> t=0.000 id=4500 237B
+  0.554 child I (127945) wifi:new:<1,1>, old:<1,0>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+  0.554 child I (127947) wifi:state: init -> auth (0xb0)
+  0.555 child I (127956) wifi:state: auth -> init (0x5c0)
+  0.555 child I (127959) wifi:new:<1,0>, old:<1,1>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+  0.555 child [0;32mI (127963) mesh: mesh event id=8[0m
+  0.555 child I (127963) mesh: [wifi]disconnected reason:5(too many), continuous:5/max:12, non-root, vote(,stopped)<><>
+  0.555 child I (127971) mesh: [too many]looking for a new parent, [L:0]try layer:0
+  1.419 child I (128291) mesh: [SCAN][ch:1]AP:9, other(ID:0, RD:0), MAP:1, idle:1, candidate:0, root:0, topMAP:0[c:0,i:0][02:00:00:00:00:05][FIXED-ROOT]<>
+  1.420 child I (128293) mesh: [FAIL][1]root:0, fail:1, normal:0
+  1.420 child 
+  1.420 child I (128600) mesh: [SCAN][ch:1]AP:10, other(ID:0, RD:0), MAP:2, idle:1, candidate:1, root:1, topMAP:0[c:0,i:0][02:00:00:00:00:05][FIXED-ROOT]<>
+  1.420 child I (128602) mesh: 7388[selection]try rssi_threshold:-78, backoff times:0, max:5<-78,-82,-85>
+  1.420 child I (128611) mesh: [DONE]connect to parent:ESPM_DB6718, channel:1, rssi:-23, 02:00:00:00:00:06[layer:1, assoc:1], my_vote_num:0/voter_num:0, rc[02:00:00:00:00:05/-120/1]
+  1.420 child I (128764) wifi:new:<1,1>, old:<1,0>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+  1.420 child I (128765) wifi:state: init -> auth (0xb0)
+  1.420 child I (128772) wifi:state: auth -> init (0x5c0)
+  1.421 child I (128774) wifi:new:<1,0>, old:<1,1>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+  1.421 child I (128777) mesh: [wifi]disconnected reason:5(too many), continuous:6/max:12, non-root, vote(,stopped)<><>
+  1.421 child [0;32mI (128779) mesh: mesh event id=8[0m
+  1.421 child I (128786) mesh: [too many]looking for a new parent, [L:0]try layer:0
+  3.392 child I (129110) mesh: [SCAN][ch:1]AP:9, other(ID:0, RD:0), MAP:2, idle:1, candidate:1, root:1, topMAP:0[c:0,i:0][02:00:00:00:00:05][FIXED-ROOT]<>
+  3.392 child I (129112) mesh: 7388[selection]try rssi_threshold:-78, backoff times:0, max:5<-78,-82,-85>
+  3.392 child I (129120) mesh: [DONE]connect to parent:ESPM_DB6718, channel:1, rssi:-23, 02:00:00:00:00:06[layer:1, assoc:1], my_vote_num:0/voter_num:0, rc[02:00:00:00:00:05/-120/1]
+  3.393 child [0;32mI (130650) mesh: mesh event id=8[0m
+  3.393 child I (130650) mesh: [wifi]disconnected reason:201(), continuous:0/max:12, non-root, vote(,stopped)<><>
+  3.393 child I (130652) mesh: []looking for a new parent, [L:0]try layer:0
+  4.243 child I (130999) mesh: [SCAN][ch:1]AP:10, other(ID:0, RD:0), MAP:2, idle:1, candidate:1, root:1, topMAP:0[c:0,i:0][02:00:00:00:00:05][FIXED-ROOT]<>
+  4.244 child I (131001) mesh: 7388[selection]try rssi_threshold:-78, backoff times:0, max:5<-78,-82,-85>
+  4.244 child I (131009) mesh: [DONE]connect to parent:ESPM_DB6718, channel:1, rssi:-23, 02:00:00:00:00:06[layer:1, assoc:1], my_vote_num:0/voter_num:0, rc[02:00:00:00:00:05/-120/1]
+  4.244 child I (131221) wifi:new:<1,1>, old:<1,0>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+  4.244 child I (131223) wifi:state: init -> auth (0xb0)
+  6.248 root  [route] cc -> mesh broadcast: {"t":"cc","i":4500,"o":"mv","r":0,I (138225) wifi:max connection, deauth!
+  7.101 child I (132426) wifi:state: auth -> init (0x200)
+  7.101 child I (132428) wifi:new:<1,0>, old:<1,1>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+  7.101 child [0;32mI (132430) mesh: mesh event id=8[0m
+  7.101 child I (132430) mesh: [wifi]disconnected reason:2(auth expire), continuous:1/max:12, non-root, vote(,stopped)<><>
+  7.101 child I (133679) wifi:new:<1,1>, old:<1,0>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+  7.101 child I (133680) wifi:state: init -> auth (0xb0)
+  7.101 child I (133688) wifi:state: auth -> init (0x5c0)
+  7.102 child I (133690) wifi:new:<1,0>, old:<1,1>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+  7.102 child [0;32mI (133692) mesh: mesh event id=8[0m
+  7.102 child I (133692) mesh: [wifi]disconnected reason:5(too many), continuous:2/max:12, non-root, vote(,stopped)<><>
+  7.102 child I (133704) mesh: [too many]looking for a new parent, [L:0]try layer:0
+  7.102 child I (134024) mesh: [SCAN][ch:1]AP:9, other(ID:0, RD:0), MAP:1, idle:1, candidate:0, root:0, topMAP:0[c:0,i:0][02:00:00:00:00:05][FIXED-ROOT]<>
+  7.102 child I (134027) mesh: [FAIL][1]root:0, fail:1, normal:0
+  7.102 child 
+  7.102 child I (134334) mesh: [SCAN][ch:1]AP:10, other(ID:0, RD:0), MAP:2, idle:1, candidate:1, root:1, topMAP:0[c:0,i:0][02:00:00:00:00:05][FIXED-ROOT]<>
+  7.102 child I (134336) mesh: 7388[selection]try rssi_threshold:-78, backoff times:0, max:5<-78,-82,-85>
+  7.102 child I (134344) mesh: [DONE]connect to parent:ESPM_DB6718, channel:1, rssi:-23, 02:00:00:00:00:06[layer:1, assoc:1], my_vote_num:0/voter_num:0, rc[02:00:00:00:00:05/-120/1]
+  7.102 child I (134498) wifi:new:<1,1>, old:<1,0>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+  7.102 child I (134499) wifi:state: init -> auth (0xb0)
+  7.102 child I (134506) wifi:state: auth -> init (0x5c0)
+  7.103 child I (134508) wifi:new:<1,0>, old:<1,1>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+  7.103 child [0;32mI (134511) mesh: mesh event id=8[0m
+  7.103 child I (134511) mesh: [wifi]disconnected reason:5(too many), continuous:3/max:12, non-root, vote(,stopped)<><>
+  7.103 child I (134523) mesh: [too many]looking for a new parent, [L:0]try layer:0
+  7.361 child I (134844) mesh: [SCAN][ch:1]AP:10, other(ID:0, RD:0), MAP:2, idle:1, candidate:1, root:1, topMAP:0[c:0,i:0][02:00:00:00:00:05][FIXED-ROOT]<>
+  7.361 child I (134846) mesh: 7388[selection]try rssi_threshold:-78, backoff times:0, max:5<-78,-82,-85>
+  7.362 child I (134854) mesh: [DONE]connect to parent:ESPM_DB6718, channel:1, rssi:-23, 02:00:00:00:00:06[layer:1, assoc:1], my_vote_num:0/voter_num:0, rc[02:00:00:00:00:05/-120/1]
+  9.120 child [0;32mI (136384) mesh: mesh event id=8[0m
+  9.120 child I (136384) mesh: [wifi]disconnected reason:201(), continuous:4/max:12, non-root, vote(,stopped)<><>
+  9.120 child I (136546) wifi:new:<1,1>, old:<1,0>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+  9.120 child I (136548) wifi:state: init -> auth (0xb0)
+  9.120 child I (136555) wifi:state: auth -> assoc (0x0)
+  9.120 child I (136582) wifi:state: assoc -> run (0x10)
+  9.120 child I (136583) mesh: <MESH_NWK_MIE_CHANGE><><><><ROOT ADDR><><><>
+  9.120 child I (136583) mesh: <MESH_NWK_ROOT_ADDR>from assoc, layer:2, root_addr:38:18:2b:db:67:19, root_cap:1
+  9.120 child I (136589) mesh: <MESH_NWK_ROOT_ADDR>idle, layer:2, root_addr:38:18:2b:db:67:19, conflict_roots.num:0<>
+  9.120 child [0;32mI (136598) mesh: root address: 02:00:00:00:00:06[0m
+  9.998 root  I (141905) mesh: [wifi]disconnected reason:201(), continuous:0/max:12, root, vote(,)<><>
+  9.998 root  [0;32mI (141905) mesh: mesh event id=8[0m
+  9.998 root  I (141915) wifi:max connection, deauth!
+ 12.280 root  I (144365) wifi:max connection, deauth!
+ 12.858 root  [0;32mI (144765) mesh: mesh event id=8[0m
+ 12.858 root  I (144765) mesh: [wifi]disconnected reason:201(), continuous:1/max:12, root, vote(,)<><>
+ 13.140 root  I (145085) wifi:max connection, deauth!
+ 13.140 root  I (145085) wifi:max connection, deauth!
+ 13.140 root  W (145085) wifi:no need to send deauth when softap is sending deauth
+ 13.140 root  I (145095) wifi:max connection, deauth!
+ 13.141 root  W (145105) wifi:no need to send deauth when softap is sending deauth
+ 13.141 root  I (145105) wifi:max connection, deauth!
+ 13.141 root  W (145105) wifi:no need to send deauth when softap is sending deauth
+ 13.141 root  I (145115) wifi:max connection, deauth!
+ 13.141 root  W (145115) wifi:no need to send deauth when softap is sending deauth
+ 13.141 root  I (145125) wifi:max connection, deauth!
+ 13.141 root  W (145125) wifi:no need to send deauth when softap is sending deauth
+ 13.141 root  I (145135) wifi:max connection, deauth!
+ 13.141 root  W (145135) wifi:no need to send deauth when softap is sending deauth
+ 13.141 root  I (145135) wifi:max connection, deauth!
+ 13.141 root  W (145155) wifi:no need to send deauth when softap is sending deauth
+ 13.141 root  I (145205) wifi:station: 02:00:00:00:00:02 leave, AID = 1, reason = 15, bss_flags is 34311266, bss:0x3ffff6ac
+ 13.141 root  I (145205) wifi:new:<1,0>, old:<1,1>, ap:<1,1>, sta:<0,0>, prof:1, snd_ch_cfg:0x0
+ 13.141 root  I (145215) wifi:scan in process, ignore set current channel
+ 13.142 root  [0;32mI (145225) mesh: mesh event id=4[0m
+ 15.150 root  I (147235) wifi:max connection, deauth!
+ 15.730 root  [0;32mI (147635) mesh: mesh event id=8[0m
+ 15.730 root  I (147635) mesh: [wifi]disconnected reason:201(), continuous:2/max:12, root, vote(,)<><>
+ 16.290 root  I (148265) wifi:max connection, deauth!
+ 16.849 root  I (148885) wifi:max connection, deauth!
+ 17.114 root  I (148995) wifi:new:<1,1>, old:<1,0>, ap:<1,1>, sta:<0,0>, prof:1, snd_ch_cfg:0x0
+ 17.114 root  I (148995) wifi:scan in process, ignore set current channel
+ 17.115 root  I (148995) wifi:station: 02:00:00:00:00:02 join, AID=1, bgn, 40U
+ 17.115 root  [0;32mI (149015) mesh: mesh event id=25[0m
+ 17.954 root  I (150105) wifi:max connection, deauth!
+ 18.528 root  I (150505) mesh: [wifi]disconnected reason:201(), continuous:3/max:12, root, vote(,)<><>
+ 18.528 root  [0;32mI (150505) mesh: mesh event id=8[0m
+ 19.938 child [0;32mI (137478) run: [0m
+ 19.939 child [0;32mI (137478) run: unit A  t= 136.5 s  tick 130[0m
+ 19.939 child [0;32mI (137479) run:   L    168998 steps/s     33800 sym/s  h=0.0463  H1=0.3935 dH=0.0001[0m
+ 19.939 child [0;32mI (137483) run:   R    354412 steps/s     70882 sym/s  h=1.0866  H1=3.6465 dH=1.2190[0m
+ 19.939 child [0;32mI (137492) run:   cut x[ -0.50  25.00] y[ -0.50  25.00] z[ 24.50  25.50]  g=0.05[0m
+ 19.939 child [0;32mI (137500) run:   L n=4437404 blk=33   R n=9595088 blk=73[0m
+ 19.939 child [0;32mI (137506) run:   link: sent=277338 got=270395 rej=3 gap=72 age=31491us max=1194800us ivavg=487us ivp50<0.8ms ivslow=382/270394[0m
+ 19.939 child [0;32mI (137518) run:   coupled pair: g=2.00 resid=1.096e-05 peer=live[0m
+ 19.940 child [0;32mI (137525) run:   heap int 180319  psram 4159676[0m
+ 19.940 child I (140666) wifi:state: run -> init (0xfc0)
+ 19.940 child I (140670) wifi:new:<1,0>, old:<1,1>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+ 19.940 child I (140672) mesh: [wifi]disconnected reason:15(4-way handshake timeout), continuous:5/max:12, non-root, vote(,stopped)<><>
+ 19.940 child [0;32mI (140672) mesh: mesh event id=8[0m
+ 19.940 child I (140847) wifi:new:<1,1>, old:<1,0>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+ 19.940 child I (140849) wifi:state: init -> auth (0xb0)
+ 19.940 child I (142052) wifi:state: auth -> init (0x200)
+ 19.940 child I (142054) wifi:new:<1,0>, old:<1,1>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+ 19.940 child I (142056) mesh: [wifi]disconnected reason:2(auth expire), continuous:6/max:12, non-root, vote(,stopped)<><>
+ 19.941 child [0;32mI (142056) mesh: mesh event id=8[0m
+ 19.941 child I (142690) wifi:new:<1,1>, old:<1,0>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+ 19.941 child I (142691) wifi:state: init -> auth (0xb0)
+ 19.941 child I (142700) wifi:state: auth -> assoc (0x0)
+ 19.941 child I (143702) wifi:state: assoc -> init (0x400)
+ 19.941 child I (143704) wifi:new:<1,0>, old:<1,1>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+ 19.941 child I (143706) mesh: [wifi]disconnected reason:4(disassoc due to inactivity), continuous:0/max:12, non-root, vote(,stopped)<><>
+ 19.941 child [0;32mI (143706) mesh: mesh event id=8[0m
+ 19.941 child I (143713) mesh: [disassoc due to inactivity]looking for a new parent, [L:0]try layer:0
+ 19.941 child I (144063) mesh: [SCAN][ch:1]AP:10, other(ID:0, RD:0), MAP:2, idle:1, candidate:1, root:1, topMAP:0[c:0,i:0][02:00:00:00:00:05][FIXED-ROOT]<>
+ 19.942 child I (144065) mesh: 7388[selection]try rssi_threshold:-78, backoff times:0, max:5<-78,-82,-85>
+ 19.942 child I (144074) mesh: [DONE]connect to parent:ESPM_DB6718, channel:1, rssi:-23, 02:00:00:00:00:06[layer:1, assoc:0], my_vote_num:0/voter_num:0, rc[02:00:00:00:00:05/-120/1]
+ 19.942 child I (144329) wifi:new:<1,1>, old:<1,0>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+ 19.942 child I (144330) wifi:state: init -> auth (0xb0)
+ 19.942 child I (144451) wifi:state: auth -> assoc (0x0)
+ 19.942 child I (144478) wifi:state: assoc -> run (0x10)
+ 19.942 child I (144479) mesh: <MESH_NWK_MIE_CHANGE><><><><ROOT ADDR><><><>
+ 19.942 child I (144480) mesh: <MESH_NWK_ROOT_ADDR>from assoc, layer:2, root_addr:38:18:2b:db:67:19, root_cap:1
+ 19.942 child I (144485) mesh: <MESH_NWK_ROOT_ADDR>idle, layer:2, root_addr:38:18:2b:db:67:19, conflict_roots.num:0<>
+ 19.942 child [0;32mI (144494) mesh: root address: 02:00:00:00:00:06[0m
+ 21.114 child [0;32mI (147586) run: [0m
+ 21.115 child [0;32mI (147586) run: unit A  t= 146.7 s  tick 140[0m
+ 21.115 child [0;32mI (147587) run:   L    174905 steps/s     34981 sym/s  h=0.0440  H1=0.6897 dH=0.0001[0m
+ 21.115 child [0;32mI (147591) run:   R    386106 steps/s     77221 sym/s  h=1.0881  H1=3.6459 dH=1.2182[0m
+ 21.115 child [0;32mI (147599) run:   cut x[ -0.50  23.81] y[ -0.50  23.80] z[ 25.00  33.11]  g=0.05[0m
+ 21.115 child [0;32mI (147608) run:   L n=4779993 blk=36   R n=10341910 blk=78[0m
+ 21.115 child [0;32mI (147614) run:   link: sent=298750 got=290770 rej=3 gap=79 age=31472us max=1194800us ivavg=487us ivp50<0.8ms ivslow=420/290769[0m
+ 21.115 child [0;32mI (147626) run:   coupled pair: g=2.00 resid=1.096e-05 peer=live[0m
+ 21.115 child [0;32mI (147633) run:   heap int 180499  psram 4159676[0m
+ 21.401 child I (148800) wifi:state: run -> init (0xfc0)
+ 21.402 child I (148802) wifi:new:<1,0>, old:<1,1>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+ 21.402 child [0;32mI (148805) mesh: mesh event id=8[0m
+ 21.402 child I (148805) mesh: [wifi]disconnected reason:15(4-way handshake timeout), continuous:1/max:12, non-root, vote(,stopped)<><>
+ 21.402 child I (148837) wifi:new:<1,1>, old:<1,0>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+ 21.402 child I (148838) wifi:state: init -> auth (0xb0)
+ 21.402 child I (148845) wifi:state: auth -> assoc (0x0)
+ 21.402 child I (148871) wifi:state: assoc -> run (0x10)
+ 21.403 child I (148873) mesh: <MESH_NWK_MIE_CHANGE><><><><ROOT ADDR><><><>
+ 21.403 child I (148873) mesh: <MESH_NWK_ROOT_ADDR>from assoc, layer:2, root_addr:38:18:2b:db:67:19, root_cap:1
+ 21.403 child I (148879) mesh: <MESH_NWK_ROOT_ADDR>idle, layer:2, root_addr:38:18:2b:db:67:19, conflict_roots.num:0<>
+ 21.403 child [0;32mI (148888) mesh: root address: 02:00:00:00:00:06[0m
+ 21.663 root  [route] cc -> mesh broadcast: {"t":"cc","i":4004,"o":"mv","r":0,I (153685) wifi:max connection, deauth!

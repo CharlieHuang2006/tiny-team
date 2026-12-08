@@ -1,0 +1,52 @@
+{
+ "runs": [],
+ "summary": {
+  "arrived": {
+   "n": 0
+  },
+  "block_rows": 10,
+  "coded_attempts": 0,
+  "coded_ok": 0,
+  "coded_t_all_s": {
+   "n": 0
+  },
+  "coded_t_k_s": {
+   "n": 0
+  },
+  "decode_ms": {
+   "n": 0
+  },
+  "direct_bytes": {
+   "n": 0
+  },
+  "direct_ok": 0,
+  "direct_t_s": {
+   "n": 0
+  },
+  "encoding": "parity",
+  "k": 2,
+  "line_bytes_here": 240,
+  "line_cap_bytes": 254,
+  "local_ms": {
+   "n": 0
+  },
+  "max_block_rows_here": 10,
+  "max_cells_per_shard": 64,
+  "n": 3,
+  "physical_copies": {
+   "n": 0
+  },
+  "redundancy": 1.5,
+  "rejected": {
+   "n": 0
+  },
+  "req_bytes": {
+   "n": 0
+  },
+  "runs": 0,
+  "seed": 20261128,
+  "task": "mv",
+  "to_local": [],
+  "vec_len": 4
+ }
+}

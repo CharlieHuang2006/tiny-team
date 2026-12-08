@@ -1,0 +1,102 @@
+```json
+{
+  "task_id": 7,
+  "entry": "count_char",
+  "src": "def count_char(s, ch):\n    n = 0\n    for c in s:\n        if c == ch:\n            n += 1\n    return n\n",
+  "cases": [
+    {"case_id": 0, "args": ["", "a"], "expect": 0},
+    {"case_id": 1, "args": ["aaa", "a"], "expect": 3}
+  ]
+}
+```
+
+---
+
+## 附板子代码
+
+```python
+from json import loads
+import sys
+
+def task_check(json_path):
+    with open(json_path, "r") as f:
+        task = loads(f.read())
+    case_id = 0
+    for case in task["cases"]:
+        case_id += 1
+        src = task["src"]
+        entry = task["entry"]
+        args_str = ", ".join(map(repr, case["args"]))
+        expect = case["expect"]
+        src_line = src.count("\n") - 1
+        src_line += 1
+        src = src.replace("\n", "\n" + " " * (src_line - 1))
+        src = src.replace("  ", " ")
+        src = src.replace("def ", "def " + entry + "(")
+        src = src.replace("  ", " ")
+        src = src.replace("return ", "return ")
+        src = src.replace(" if ", " if ")
+        src = src.replace(" and ", " and ")
+        src = src.replace(" or ", " or ")
+        src = src.replace(" else ", " else ")
+        src = src.replace(":", " :")
+        src = src.replace("(", "(")
+        src = src.replace(")", ")")
+        src = src.replace("==", " ==")
+        src = src.replace("!=", " !=")
+        src = src.replace("<=", " <=")
+        src = src.replace(">=", " >=")
+        src = src.replace("<", " <")
+        src = src.replace(">", " >")
+        src = src.replace("?", " ?")
+        src = src.replace(":", " :")
+        src = src.replace(" ", "\n")
+        src = src.replace("\n", "\n" + " " * (src_line - 1))
+        src = src.replace("def ", "def " + entry + "(")
+        src = src.replace("  ", " ")
+        src = src.replace("return ", "return ")
+        src = src.replace(" if ", " if ")
+        src = src.replace(" and ", " and ")
+        src = src.replace(" or ", " or ")
+        src = src.replace(" else ", " else ")
+        src = src.replace(":", " :")
+        src = src.replace("(", "(")
+        src = src.replace(")", ")")
+        src = src.replace("==", " ==")
+        src = src.replace("!=", " !=")
+        src = src.replace("<=", " <=")
+        src = src.replace(">=", " >=")
+        src = src.replace("<", " <")
+        src = src.replace(">", " >")
+        src = src.replace("?", " ?")
+        src = src.replace(":", " :")
+        src = src.replace(" ", "\n")
+        src = src.replace("\n", "\n" + " " * (src_line - 1))
+        src = src.replace("def ", "def " + entry + "(")
+        src = src.replace("  ", " ")
+        src = src.replace("return ", "return ")
+        src = src.replace(" if ", " if ")
+        src = src.replace(" and ", " and ")
+        src = src.replace(" or ", " or ")
+        src = src.replace(" else ", " else ")
+        src = src.replace(":", " :")
+        src = src.replace("(", "(")
+        src = src.replace(")", ")")
+        src = src.replace("==", " ==")
+        src = src.replace("!=", " !=")
+        src = src.replace("<=", " <=")
+        src = src.replace(">=", " >=")
+        src = src.replace("<", " <")
+        src = src.replace(">", " >")
+        src = src.replace("?", " ?")
+        src = src.replace(":", " :")
+        src = src.replace(" ", "\n")
+        src = src.replace("\n", "\n" + " " * (src_line - 1))
+        src = src.replace("def ", "def " + entry + "(")
+        src = src.replace("  ", " ")
+        src = src.replace("return ", "return ")
+        src = src.replace(" if ", " if ")
+        src = src.replace(" and ", " and ")
+        src = src.replace(" or ", " or ")
+        src = src.replace(" else ", " else ")
+       

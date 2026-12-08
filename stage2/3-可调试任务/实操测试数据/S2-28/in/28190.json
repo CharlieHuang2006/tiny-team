@@ -1,0 +1,82 @@
+{
+ "task_id": 28190,
+ "entry": "add_str",
+ "src": "def add_str(s1, s2):\n    return s1 + s2\n",
+ "cases": [
+  {
+   "case_id": 0,
+   "args": [
+    []
+   ],
+   "expect": 0
+  },
+  {
+   "case_id": 1,
+   "args": [
+    [
+     1,
+     2
+    ]
+   ],
+   "expect": 2
+  },
+  {
+   "case_id": 2,
+   "args": [
+    [
+     [
+      1
+     ],
+     [
+      2,
+      3
+     ]
+    ]
+   ],
+   "expect": 3
+  },
+  {
+   "case_id": 3,
+   "args": [
+    [
+     [],
+     []
+    ]
+   ],
+   "expect": 0
+  },
+  {
+   "case_id": 4,
+   "args": [
+    [
+     1,
+     [
+      2,
+      [
+       3
+      ]
+     ]
+    ]
+   ],
+   "expect": 3
+  },
+  {
+   "case_id": 5,
+   "args": [
+    [
+     [
+      1,
+      2
+     ],
+     [
+      3,
+      [
+       4
+      ]
+     ]
+    ]
+   ],
+   "expect": 4
+  }
+ ]
+}

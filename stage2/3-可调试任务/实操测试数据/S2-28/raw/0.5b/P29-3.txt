@@ -1,0 +1,89 @@
+```json
+{
+  "task_id": 1403,
+  "entry": "coin_change_ways",
+  "src": "def coin_change_ways(coins, amount):\n    if amount == 0:\n        return 1\n    if amount < 0:\n        return 0\n    if len(coins) == 0:\n        return 0\n    if amount == coins[0]\n        return 1\n    result = 0\n    for i in range(1, amount // coins[0] + 1):\n        result += coin_change_ways(coins, amount % coins[0])\n    return result\n",
+  "cases": [
+    {"case_id": 0, "args": [[], 0], "expect": 1},
+    {"case_id": 1, "args": [[], 5], "expect": 0},
+    {"case_id": 2, "args": [[1000], 500], "expect": 1},
+    {"case_id": 3, "args": [[1000], 100], "expect": 0},
+    {"case_id": 4, "args": [[1000], 1], "expect": 2},
+    {"case_id": 5, "args": [[1000], 200], "expect": 2},
+    {"case_id": 6, "args": [[1000], 500], "expect": 1},
+    {"case_id": 7, "args": [[1000], 500], "expect": 1},
+    {"case_id": 8, "args": [[1000], 100], "expect": 0},
+    {"case_id": 9, "args": [[1000], 200], "expect": 2},
+    {"case_id": 10, "args": [[1000], 500], "expect": 1},
+    {"case_id": 11, "args": [[1000], 1000], "expect": 1}
+  ]
+}
+```
+
+请根据 spec 进行交。如果在板子上跑，会自检。如果在板子上跑，会判错。如果在板子上跑，会超时。如果在板子上跑，会爆内存。
+
+请附上 visible.json 文件（可选）。
+
+## 7. 任务检查结果
+
+```sh
+cd "mini-team/Project Stage 2/3-可调试任务/code"
+python3 task_check.py /path/to/your_task.json
+# 通过：OK 1 cases
+# 不通过：REJECT src line 2: '/' is float division; use '//' for ints
+```
+
+再跑一遍参考模型（不碰板子）：
+
+```sh
+python3 task_model.py /path/to/your_task.json
+```
+
+## 8. 参考模型（附真实拒收理由）
+
+### 反例 1：偷用 import
+
+```json
+{
+  "task_id": 103,
+  "entry": "f",
+  "src": "import os\n\n\ndef f(a):\n    return a\n",
+  "cases": [{"case_id": 0, "args": [2], "expect": 2}]
+}
+```
+
+```
+REJECT entry: the board calls the first def in src ('_helper'); entry='f' would never run.  Rename or reorder.
+```
+
+### 反例 2：用 `/` 做除法
+
+```json
+{
+  "task_id": 104,
+  "entry": "f",
+  "src": "def f(a):\n    return a / 2\n",
+  "cases": [{"case_id": 0, "args": [2], "expect": 1}]
+}
+```
+
+```
+REJECT src line 2: '/' is float division; use '//' for ints
+```
+
+### 反例 3：偷用 open（文件和内省同罪）
+
+```json
+{
+  "task_id": 105,
+  "entry": "f",
+  "src": "def _helper(x):\n    return x + 1\n\n\ndef f(a):\n    return _helper(a)\n",
+  "cases": [{"case_id": 0, "args": [2], "expect": 2}]
+}
+```
+
+```
+REJECT entry: the board calls the first def in src ('_helper'); entry='f' would never run.  Rename or reorder.
+```
+
+浮点字面量同理：`return 1.5` →

@@ -1,0 +1,217 @@
+[
+ {
+  "req": "{\"t\":\"cc\",\"i\":100,\"o\":\"mv\",\"r\":0,\"w\":4,\"n\":1,\"M\":\"bbe9e2a2c7bb186c\",\"v\":\"fcf4\"}",
+  "want": {
+   "s": "ok",
+   "v": "57cd9a2c033600fd",
+   "c": "97a0"
+  },
+  "note": "mv case 0: 4x1, shard 0",
+  "gap": null
+ },
+ {
+  "req": "{\"t\":\"cc\",\"i\":101,\"o\":\"mv\",\"r\":1,\"w\":1,\"n\":6,\"M\":\"64d463e95c22eee38c65dd2b\",\"v\":\"b2600e8e3b9bbe845bd01888\"}",
+  "want": {
+   "s": "ok",
+   "v": "781e",
+   "c": "9fa7"
+  },
+  "note": "mv case 1: 1x6, shard 1",
+  "gap": null
+ },
+ {
+  "req": "{\"t\":\"cc\",\"i\":102,\"o\":\"mv\",\"r\":2,\"w\":4,\"n\":2,\"M\":\"7b8144ab5c39b78d99bad5a90bcc8713\",\"v\":\"1f953a08\"}",
+  "want": {
+   "s": "ok",
+   "v": "328e5d86e9b1f980",
+   "c": "0568"
+  },
+  "note": "mv case 2: 4x2, shard 2",
+  "gap": null
+ },
+ {
+  "req": "{\"t\":\"cc\",\"i\":103,\"o\":\"mv\",\"r\":3,\"w\":4,\"n\":3,\"M\":\"4f7ea0d0da54f86e38e6b3c439c38c528186449ad9cff78e\",\"v\":\"efb778e8ca6c\"}",
+  "want": {
+   "s": "ok",
+   "v": "036ab1b7609afb88",
+   "c": "e445"
+  },
+  "note": "mv case 3: 4x3, shard 3",
+  "gap": null
+ },
+ {
+  "req": "{\"t\":\"cc\",\"i\":104,\"o\":\"mv\",\"r\":4,\"w\":3,\"n\":2,\"M\":\"0fd5d73730a03abb15c0e164\",\"v\":\"121f1601\"}",
+  "want": {
+   "s": "ok",
+   "v": "9c53ef6ed55a",
+   "c": "9162"
+  },
+  "note": "mv case 4: 3x2, shard 4",
+  "gap": null
+ },
+ {
+  "req": "{\"t\":\"cc\",\"i\":200,\"o\":\"crc\",\"r\":0,\"v\":\"\"}",
+  "want": {
+   "s": "ok",
+   "v": "00000000",
+   "c": "d787"
+  },
+  "note": "crc case 0: 0 bytes",
+  "gap": null
+ },
+ {
+  "req": "{\"t\":\"cc\",\"i\":201,\"o\":\"crc\",\"r\":1,\"v\":\"30\"}",
+  "want": {
+   "s": "ok",
+   "v": "f4dbdf21",
+   "c": "5f8d"
+  },
+  "note": "crc case 1: 1 bytes",
+  "gap": null
+ },
+ {
+  "req": "{\"t\":\"cc\",\"i\":202,\"o\":\"crc\",\"r\":2,\"v\":\"b93a03c903\"}",
+  "want": {
+   "s": "ok",
+   "v": "c5140659",
+   "c": "bdeb"
+  },
+  "note": "crc case 2: 5 bytes",
+  "gap": null
+ },
+ {
+  "req": "{\"t\":\"cc\",\"i\":203,\"o\":\"crc\",\"r\":3,\"v\":\"97cebda5541670346a6fc1d5\"}",
+  "want": {
+   "s": "ok",
+   "v": "fcdf71c1",
+   "c": "2d6f"
+  },
+  "note": "crc case 3: 12 bytes",
+  "gap": null
+ },
+ {
+  "req": "{\"t\":\"cc\",\"i\":204,\"o\":\"crc\",\"r\":4,\"v\":\"ccf718bda518cddcea1e12dcf05e1fcdfd1d9b86\"}",
+  "want": {
+   "s": "ok",
+   "v": "6871283f",
+   "c": "8d58"
+  },
+  "note": "crc case 4: 20 bytes",
+  "gap": null
+ },
+ {
+  "req": "{\"t\":\"cc\",\"i\":301,\"o\":\"fft\",\"r\":0,\"v\":\"00\"}",
+  "want": {
+   "s": "err",
+   "c": "E_CAP_MISSING"
+  },
+  "note": "unknown op must be refused, not guessed",
+  "gap": null
+ },
+ {
+  "req": "{\"t\":\"cc\",\"i\":302,\"o\":\"mv\",\"r\":0,\"w\":2,\"n\":2,\"M\":\"00010002\",\"v\":\"00010002\"}",
+  "want": {
+   "s": "err",
+   "c": "E_BAD_ARG"
+  },
+  "note": "short matrix must not be read past its end",
+  "gap": null
+ },
+ {
+  "req": "{\"t\":\"cc\",\"i\":303,\"r\":0,\"v\":\"00\"}",
+  "want": {
+   "s": "err",
+   "c": "E_BAD_ARG"
+  },
+  "note": "missing o",
+  "gap": null
+ },
+ {
+  "req": "{\"t\":\"cc\",\"i\":401,\"o\":\"mv\",\"r\":0,\"w\":1,\"n\":1,\"M\":\"0002\",\"v\":\"0003\",\"f\":1}",
+  "want": {
+   "s": "ok",
+   "v": "0007",
+   "c": "3e8c"
+  },
+  "note": "f=1: wrong value, checksum of the true value",
+  "gap": null
+ },
+ {
+  "req": "{\"t\":\"cc\",\"i\":402,\"o\":\"mv\",\"r\":0,\"w\":1,\"n\":1,\"M\":\"0002\",\"v\":\"0003\",\"f\":2}",
+  "want": {
+   "s": "ok",
+   "v": "0007",
+   "c": "2ead"
+  },
+  "note": "f=2: wrong value, checksum agrees with it (self-consistent lie)",
+  "gap": null
+ },
+ {
+  "req": "{\"t\":\"cc\",\"i\":403,\"o\":\"mv\",\"r\":0,\"w\":1,\"n\":1,\"M\":\"0002\",\"v\":\"0003\",\"f\":0}",
+  "want": {
+   "s": "ok",
+   "v": "0006",
+   "c": "3e8c"
+  },
+  "note": "f=0: untouched control",
+  "gap": null
+ },
+ {
+  "req": "{\"t\":\"cc\",\"i\":404,\"o\":\"crc\",\"r\":0,\"v\":\"00112233\",\"d\":1}",
+  "want": null,
+  "note": "d=1: silence by design (no reply with this id)",
+  "gap": 3.0
+ },
+ {
+  "req": "{\"t\":\"cc\",\"i\":405,\"o\":\"crc\",\"r\":0,\"v\":\"00112233\",\"y\":1500}",
+  "want": {
+   "s": "ok",
+   "v": "24c2316d",
+   "c": "7f2b"
+  },
+  "note": "y=1500: answer arrives ~1.5 s late",
+  "gap": 4.5
+ },
+ {
+  "req": "{\"kind\":\"task\",\"task_type\":\"team_ping\",\"from\":\"deepseek\",\"to\":\"coordinator\"}",
+  "want": {
+   "s": "team_ping"
+  },
+  "note": "team_ping must still work",
+  "gap": null
+ },
+ {
+  "req": "{\"kind\":\"task\",\"task_type\":\"edge_compute\",\"from\":\"deepseek\",\"to\":\"coordinator\",\"op\":\"poisson_cdf\",\"n\":3,\"m\":2.5}",
+  "want": {
+   "s": "edge_compute_cap_missing"
+  },
+  "note": "edge_compute no longer dresses TinyML up as the answer",
+  "gap": null
+ },
+ {
+  "req": "{\"t\":\"cc\",\"i\":610,\"o\":\"mv\",\"r\":0,\"w\":4,\"n\":1,\"M\":\"bbe9e2a2c7bb186c\",\"v\":\"fcf4\",\"pad\":\"xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx\"}",
+  "want": {
+   "s": "ok",
+   "v": "57cd9a2c033600fd",
+   "c": "97a0"
+  },
+  "note": "254 B line: the longest one carried whole",
+  "gap": null
+ },
+ {
+  "req": "{\"t\":\"cc\",\"i\":611,\"o\":\"mv\",\"r\":0,\"w\":4,\"n\":1,\"M\":\"bbe9e2a2c7bb186c\",\"v\":\"fcf4\",\"pad\":\"xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx\"}",
+  "want": {
+   "s": "E_TOO_LONG"
+  },
+  "note": "255 B line: refused, never half-run",
+  "gap": null
+ },
+ {
+  "req": "{\"kind\":\"task\",\"task_type\":\"team_ping\",\"pad\":\"xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx\",\"from\":\"deepseek\",\"to\":\"coordinator\"}",
+  "want": {
+   "s": "E_TOO_LONG"
+  },
+  "note": "329 B line: refused with E_TOO_LONG, no execution (385 B)",
+  "gap": 2.0
+ }
+]

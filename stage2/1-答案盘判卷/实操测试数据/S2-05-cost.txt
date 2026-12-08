@@ -1,0 +1,6 @@
+# S2-05 cost: one judgement round trip, by submission size
+sync (B's card -> A's PSRAM): 0.42 s, reply ASYOK|1|50|6612d42cd2ba7a9176af0ffcbae1986c29a0bcacdc5b3d8caa5989591bc03c4a
+all            n=90  median  226.0 ms  p95  234.2 ms  max  238.1 ms
+<32 B          n=90  median  226.0 ms  p95  234.2 ms  max  238.1 ms
+lost replies: 0 / 90
+RESULT: PASS

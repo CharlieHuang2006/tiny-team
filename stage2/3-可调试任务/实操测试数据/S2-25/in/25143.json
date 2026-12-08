@@ -1,0 +1,63 @@
+{
+ "task_id": 25143,
+ "entry": "min_add_to_valid",
+ "src": "def min_add_to_valid(s):\n    depth = 0\n    add = 0\n    for c in s:\n        if c == '(':\n            depth += 1\n        elif depth > 0:\n            depth -= 1\n        else:\n            add += 1\n",
+ "cases": [
+  {
+   "case_id": 0,
+   "args": [
+    ""
+   ],
+   "expect": 0
+  },
+  {
+   "case_id": 1,
+   "args": [
+    "()"
+   ],
+   "expect": 0
+  },
+  {
+   "case_id": 2,
+   "args": [
+    "(()"
+   ],
+   "expect": 1
+  },
+  {
+   "case_id": 3,
+   "args": [
+    ")("
+   ],
+   "expect": 2
+  },
+  {
+   "case_id": 4,
+   "args": [
+    "())("
+   ],
+   "expect": 2
+  },
+  {
+   "case_id": 5,
+   "args": [
+    "((("
+   ],
+   "expect": 3
+  },
+  {
+   "case_id": 6,
+   "args": [
+    ")))"
+   ],
+   "expect": 3
+  },
+  {
+   "case_id": 7,
+   "args": [
+    ")()("
+   ],
+   "expect": 2
+  }
+ ]
+}

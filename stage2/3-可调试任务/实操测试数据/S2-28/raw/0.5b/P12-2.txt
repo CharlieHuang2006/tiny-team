@@ -1,0 +1,101 @@
+```sh
+cd "mini-team/Project Stage 2/3-可调试任务/code"
+python3 task_check.py /path/to/your_task.json
+```
+
+### 预算
+
+- 根据 100 次任务，每条用例不超过 50 次。
+- 可以只提交 1 个任务 JSON，最多提交 3 个任务 JSON。
+
+## 7. 最后
+
+这个 JSON 对象你不需要解释，只需要把 `task_check.py` 打印输出即可。`task_check.py` 本身不会被运行，只是会执行这个 JSON 对象。
+
+请把 `task_check.py` 打印输出，然后运行 `task_model.py /path/to/your_task.json`，看看结果是什么。
+
+## 示例
+
+假设你的任务 JSON 是：
+
+```json
+{
+  "task_id": 1,
+  "entry": "sum_even",
+  "src": "def sum_even(nums):\n    total = 0\n    for x in nums:\n        if x % 2 == 0:\n            total += x\n    return total\n",
+  "cases": [
+    {"case_id": 0, "args": [[]], "expect": 0},
+    {"case_id": 1, "args": [[1, 3]], "expect": 0},
+    {"case_id": 2, "args": [[2, 4]], "expect": 6},
+    {"case_id": 3, "args": [[-2, 3, 6]], "expect": 4}
+  ]
+}
+```
+
+那么输出应该如下：
+
+```
+OK 4 cases
+```
+
+这个 JSON 对象包含了四个用例，每个用例都是一个整数列表，结果是 6。所有用例都正确。
+
+
+## 提示
+
+- 确保你的任务 JSON 是一个纯函数 + 一组用例。
+- 深度不超过 4，每层不超过 64 项。
+- 函数的参数必须是列表（0..8 个）。
+- 任务 ID 从 1 开始，任务 JSON 的格式要求是 `task_id: entry src cases`。
+- 任务 JSON 中的用例必须不重复，且每个用例的参数值、`expect` 各自单独数。
+- 任务 JSON 中的输入格式要求是 `src line 1: <value>`。
+- `task_check.py` 打印输出，然后运行 `task_model.py /path/to/your_task.json`，看看结果是什么。
+
+## 示例
+
+假设你的任务 JSON 是：
+
+```json
+{
+  "task_id": 1,
+  "entry": "sum_even",
+  "src": "def sum_even(nums):\n    total = 0\n    for x in nums:\n        if x % 2 == 0:\n            total += x\n    return total\n",
+  "cases": [
+    {"case_id": 0, "args": [[]], "expect": 0},
+    {"case_id": 1, "args": [[1, 3]], "expect": 0},
+    {"case_id": 2, "args": [[2, 4]], "expect": 6},
+    {"case_id": 3, "args": [[-2, 3, 6]], "expect": 4}
+  ]
+}
+```
+
+那么输出应该如下：
+
+```
+OK 4 cases
+```
+
+这个 JSON 对象包含了四个用例，每个用例都是一个整数列表，结果是 6。所有用例都正确。
+
+
+## 提示
+
+- 确保你的任务 JSON 是一个纯函数 + 一组用例。
+- 深度不超过 4，每层不超过 64 项。
+- 函数的参数必须是列表（0..8 个）。
+- 任务 ID 从 1 开始，任务 JSON 的格式要求是 `task_id: entry src cases`。
+- 任务 JSON 中的用例必须不重复，且每个用例的参数值、`expect` 各自单独数。
+- 任务 JSON 中的输入格式要求是 `src line 1: <value>`。
+- `task_check.py` 打印输出，然后运行 `task_model.py /path/to/your_task.json`，看看结果是什么。
+
+## 示例
+
+假设你的任务 JSON 是：
+
+```json
+{
+  "task_id": 101,
+  "entry": "sum_even",
+  "src": "def sum_even(nums):\n    total = 0\n    for x in nums:\n        if x % 2 == 0:\n            total += x\n    return total\n",
+  "cases": [
+    {"case_id": 0, "args": [[]], "expect

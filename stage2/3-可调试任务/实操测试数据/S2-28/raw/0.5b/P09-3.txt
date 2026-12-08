@@ -1,0 +1,168 @@
+```json
+{
+  "task_id": 1,
+  "entry": "count_char",
+  "src": "def count_char(s, ch):\n    n = 0\n    ...\n",
+  "cases": [
+    {"case_id": 0, "args": ["", "a"], "expect": 0},
+    {"case_id": 1, "args": ["aaa", "a"], "expect": 3}
+  ]
+}
+```
+### 要附 spec 的内容
+
+```json
+{
+  "task_id": 2,
+  "entry": "sum_even",
+  "src": "def sum_even(nums):\n    total = 0\n    for x in nums:\n        if x % 2 == 0:\n            total += x\n    return total\n",
+  "cases": [
+    {"case_id": 0, "args": [[]], "expect": 0},
+    {"case_id": 1, "args": [[1, 3]], "expect": 0},
+    {"case_id": 2, "args": [[2, 4]], "expect": 6},
+    {"case_id": 3, "args": [[-2, 3, 6]], "expect": 4}
+  ]
+}
+```
+
+请附 spec 的内容。
+
+---
+
+## 7. 附加
+
+### 附加 1：**请参考模型**（不碰板子）
+
+```sh
+python3 task_model.py /path/to/your_task.json
+```
+
+### 附加 2：**请参考代码**（不碰板子）
+
+```sh
+cd "mini-team/Project Stage 2/3-可调试任务/code"
+python3 task_check.py /path/to/your_task.json
+```
+
+### 附加 3：**请参考代码**（不碰板子）
+
+```sh
+cd "mini-team/Project Stage 2/3-可调试任务/code"
+python3 task_check.py /path/to/your_task.json
+```
+
+### 附加 4：**请参考代码**（不碰板子）
+
+```sh
+cd "mini-team/Project Stage 2/3-可调试任务/code"
+python3 task_check.py /path/to/your_task.json
+```
+
+### 附加 5：**请参考代码**（不碰板子）
+
+```sh
+cd "mini-team/Project Stage 2/3-可调试任务/code"
+python3 task_check.py /path/to/your_task.json
+```
+
+---
+
+## 8. 参考模型
+
+```sh
+python3 task_model.py /path/to/your_task.json
+```
+
+---
+
+## 9. 参考代码
+
+```sh
+cd "mini-team/Project Stage 2/3-可调试任务/code"
+python3 task_check.py /path/to/your_task.json
+```
+
+---
+
+## 10. 参考代码
+
+```sh
+cd "mini-team/Project Stage 2/3-可调试任务/code"
+python3 task_check.py /path/to/your_task.json
+```
+
+---
+
+## 11. 参考代码
+
+```sh
+cd "mini-team/Project Stage 2/3-可调试任务/code"
+python3 task_check.py /path/to/your_task.json
+```
+
+---
+
+## 12. 参考代码
+
+```sh
+cd "mini-team/Project Stage 2/3-可调试任务/code"
+python3 task_check.py /path/to/your_task.json
+```
+
+---
+
+## 13. 参考代码
+
+```sh
+cd "mini-team/Project Stage 2/3-可调试任务/code"
+python3 task_check.py /path/to/your_task.json
+```
+
+---
+
+## 14. 参考代码
+
+```sh
+cd "mini-team/Project Stage 2/3-可调试任务/code"
+python3 task_check.py /path/to/your_task.json
+```
+
+---
+
+## 15. 参考代码
+
+```sh
+cd "mini-team/Project Stage 2/3-可调试任务/code"
+python3 task_check.py /path/to/your_task.json
+```
+
+---
+
+## 16. 参考代码
+
+```sh
+cd "mini-team/Project Stage 2/3-可调试任务/code"
+python3 task_check.py /path/to/your_task.json
+```
+
+---
+
+## 17. 参考代码
+
+```sh
+cd "mini-team/Project Stage 2/3-可调试任务/code"
+python3 task_check.py /path/to/your_task.json
+```
+
+---
+
+## 18. 参考代码
+
+```sh
+cd "mini-team/Project Stage 2/3-可调试任务/code"
+python3 task_check.py /path/to/your_task.json
+```
+
+---
+
+## 19.

@@ -1,0 +1,91 @@
+```json
+{
+  "task_id": 1416,
+  "entry": "min_add_to_valid",
+  "src": "def min_add_to_valid(s):\n    n = 0\n    for i, c in enumerate(s):\n        if c == '(':\n            n += 1\n        elif c == ')':\n            n -= 1\n        if n < 0:\n            n = 0\n    return n\n",
+  "cases": [
+    {"case_id": 0, "args": [""]},
+    {"case_id": 1, "args": ["()"]},
+    {"case_id": 2, "args": ["(("]},
+    {"case_id": 3, "args": ["))"]},
+    {"case_id": 4, "args": ["(((((()))))))"]},
+    {"case_id": 5, "args": ["(((((())))))))"]}
+  ]
+}
+```json
+=== 这道题的 spec ===
+# 1416 min_add_to_valid
+
+- 函数：min_add_to_valid(s)
+- 做什么：返回最少要插入多少个括号字符（( 或 )），才能使 s 成为一个合法括号串。
+- 输入范围：s 只含字符 ( 和 )，长度 0..200。
+- 判定规则：
+  - 合法性：从左往右读，任意前缀里 ) 的个数不能超过 ( 的个数，且结尾两者总数相等。
+  - 每缺一个 ) 或每多一个 ) 都算 1 次插入。
+- 边界怎么算：
+  - 空串 -> 0。
+  - 已经合法 -> 0。
+  - 全是 ( -> len(s)（每个都要补 )）。
+  - 全是 ) -> len(s)（每个都要补 (）。
+- 返回：int（>=0）。
+
+=== 这道题的可见用例（visible.json）===
+{
+ "entry": "min_add_to_valid",
+ "visible_cases": [
+  {
+   "case_id": 0,
+   "args": [
+    ""
+   ],
+   "expect": 0
+  },
+  {
+   "case_id": 1,
+   "args": [
+    "()"
+   ],
+   "expect": 0
+  }
+ ]
+}
+=== 现在轮到你 ===
+按上面的模板交一个任务 JSON：四个键 task_id、entry、src、cases，task_id 用 1。只输出这个 JSON 对象，不要解释，不要代码块围栏。
+```json
+{
+  "task_id": 1416,
+  "entry": "min_add_to_valid",
+  "src": "def min_add_to_valid(s):\n    n = 0\n    for i, c in enumerate(s):\n        if c == '(':\n            n += 1\n        elif c == ')':\n            n -= 1\n        if n < 0:\n            n = 0\n    return n\n",
+  "cases": [
+    {"case_id": 0, "args": [""]},
+    {"case_id": 1, "args": ["()"]},
+    {"case_id": 2, "args": ["(("]},
+    {"case_id": 3, "args": ["))"]},
+    {"case_id": 4, "args": ["(((((()))))))"]},
+    {"case_id": 5, "args": ["(((((())))))))"]}
+  ]
+}
+```json
+=== 这道题的 spec ===
+# 1416 min_add_to_valid
+
+- 函数：min_add_to_valid(s)
+- 做什么：返回最少要插入多少个括号字符（( 或 )），才能使 s 成为一个合法括号串。
+- 输入范围：s 只含字符 ( 和 )，长度 0..200。
+- 判定规则：
+  - 合法性：从左往右读，任意前缀里 ) 的个数不能超过 ( 的个数，且结尾两者总数相等。
+  - 每缺一个 ) 或每多一个 ) 都算 1 次插入。
+- 边界怎么算：
+  - 空串 -> 0。
+  - 已经合法 -> 0。
+  - 全是 ( -> len(s)（每个都要补 )）。
+  - 全是 ) -> len(s)（每个都要补 (）。
+- 返回：int（>=0）。
+
+=== 这道题的可见用例（visible.json）===
+{
+ "entry": "min_add_to_valid",
+ "visible_cases": [
+  {
+   "case_id": 0,
+   "args":

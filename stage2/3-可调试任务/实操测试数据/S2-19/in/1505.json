@@ -1,0 +1,83 @@
+{
+ "task_id": 1505,
+ "entry": "max_subarray_sum",
+ "cases": [
+  {
+   "case_id": 0,
+   "args": [
+    []
+   ],
+   "expect": 0
+  },
+  {
+   "case_id": 1,
+   "args": [
+    [
+     -1,
+     -2,
+     -3
+    ]
+   ],
+   "expect": -1
+  },
+  {
+   "case_id": 2,
+   "args": [
+    [
+     1,
+     2,
+     3
+    ]
+   ],
+   "expect": 6
+  },
+  {
+   "case_id": 3,
+   "args": [
+    [
+     -2,
+     1,
+     -3,
+     4,
+     -1,
+     2,
+     1,
+     -5,
+     4
+    ]
+   ],
+   "expect": 6
+  },
+  {
+   "case_id": 4,
+   "args": [
+    [
+     5
+    ]
+   ],
+   "expect": 5
+  },
+  {
+   "case_id": 5,
+   "args": [
+    [
+     -1,
+     0,
+     -2
+    ]
+   ],
+   "expect": 0
+  },
+  {
+   "case_id": 6,
+   "args": [
+    [
+     -3,
+     -1,
+     -2
+    ]
+   ],
+   "expect": -1
+  }
+ ]
+}

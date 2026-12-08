@@ -1,0 +1,12 @@
+{
+ "name": "01-single-short-line",
+ "note": "one heartbeat line, one frame, one record",
+ "events": [
+  {
+   "at": 1000,
+   "frame": "BB1|1|1700000000000|0|0|0|1|WzIwMjYtMTEtMjkgMDE6MzBdW0F0bGFzXVt4XVvov5vooYxd\n"
+  }
+ ],
+ "records": 1,
+ "sha256": "329f527bd783e8517766242e24f9d79929f74e4ced77aea35cc3600c937e061d"
+}

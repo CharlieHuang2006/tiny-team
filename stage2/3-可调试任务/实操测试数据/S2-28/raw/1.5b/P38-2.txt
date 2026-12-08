@@ -1,0 +1,44 @@
+```json
+{
+  "task_id": 1,
+  "entry": "count_char",
+  "src": "def count_char(s, ch):\n    n = 0\n    for c in s:\n        if c == ch:\n            n += 1\n    return n\n",
+  "cases": [
+    {"case_id": 0, "args": ["", "a"], "expect": 0},
+    {"case_id": 1, "args": ["aaa", "a"], "expect": 3}
+  ]
+}
+```
+
+---
+
+## 说明
+
+- 任务 ID 从 1 开始，不是 0。
+- `entry` 和 `src` 不是必须的。`src` 可以是空字符串，`entry` 可以是 `""` 或 `None`。
+- `cases` 不能为空，且每个 `case` 有 `case_id`、`args`、`expect` 四个键，`case_id` 从 0 起、不重复。
+- `args` 和 `expect` 的类型、长度或取值范围必须明确；特殊情形会不会出现也必须明确。
+- `src` 和用例之外，再写一到三句话说明输入；spec 不进 JSON（JSON 还是四个键），和 JSON 一起交。
+- 任务 ID 从 1 开始，不是 0。
+- `entry` 和 `src` 不是必须的。`src` 可以是空字符串，`entry` 可以是 `""` 或 `None`。
+- `cases` 不能为空，且每个 `case` 有 `case_id`、`args`、`expect` 四个键，`case_id` 从 0 起、不重复。
+- `args` 和 `expect` 的类型、长度或取值范围必须明确；特殊情形会不会出现也必须明确。
+- `src` 和用例之外，再写一到三句话说明输入；spec 不进 JSON（JSON 还是四个键），和 JSON 一起交。
+- 任务 ID 从 1 开始，不是 0。
+- `entry` 和 `src` 不是必须的。`src` 可以是空字符串，`entry` 可以是 `""` 或 `None`。
+- `cases` 不能为空，且每个 `case` 有 `case_id`、`args`、`expect` 四个键，`case_id` 从 0 起、不重复。
+- `args` 和 `expect` 的类型、长度或取值范围必须明确；特殊情形会不会出现也必须明确。
+- `src` 和用例之外，再写一到三句话说明输入；spec 不进 JSON（JSON 还是四个键），和 JSON 一起交。
+- 任务 ID 从 1 开始，不是 0。
+- `entry` 和 `src` 不是必须的。`src` 可以是空字符串，`entry` 可以是 `""` 或 `None`。
+- `cases` 不能为空，且每个 `case` 有 `case_id`、`args`、`expect` 四个键，`case_id` 从 0 起、不重复。
+- `args` 和 `expect` 的类型、长度或取值范围必须明确；特殊情形会不会出现也必须明确。
+- `src` 和用例之外，再写一到三句话说明输入；spec 不进 JSON（JSON 还是四个键），和 JSON 一起交。
+- 任务 ID 从 1 开始，不是 0。
+- `entry` 和 `src` 不是必须的。`src` 可以是空字符串，`entry` 可以是 `""` 或 `None`。
+- `cases` 不能为空，且每个 `case` 有 `case_id`、`args`、`expect` 四个键，`case_id` 从 0 起、不重复。
+- `args` 和 `expect` 的类型、长度或取值范围必须明确；特殊情形会不会出现也必须明确。
+- `src` 和用例之外，再写一到三句话说明输入；spec 不进 JSON（JSON 还是四个键），和 JSON 一起交。
+- 任务 ID 从 1 开始，不是 0。
+- `entry` 和 `src` 不是必须的。`src` 可以是空字符串，`entry` 可以是 `""` 或 `None`。
+- `cases` 不能为空，且每个 `case` 有 `case_id`、`args`、`expect` 四个键，`case_id` 从

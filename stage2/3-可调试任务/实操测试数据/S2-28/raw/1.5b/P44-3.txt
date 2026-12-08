@@ -1,0 +1,26 @@
+```json
+{
+  "task_id": 1,
+  "entry": "reverse_string",
+  "src": "def reverse_string(s):\n    return s[::-1]\n",
+  "cases": [
+    {"case_id": 0, "args": ["", "a"], "expect": 0},
+    {"case_id": 1, "args": ["aa", "a"], "expect": "a"},
+    {"case_id": 2, "args": ["abc", "cba"], "expect": "cba"},
+    {"case_id": 3, "args": ["aaa", "aaa"], "expect": "aaa"},
+    {"case_id": 4, "args": ["AaA", "AaA"], "expect": "AaA"}
+  ]
+}
+```python
+# 1) expect 套 4 层
+"cases": [{"case_id": 0, "args": [[]], "expect": [[[[1]]]]}]
+
+# 2) expect 套 5 层
+"cases": [{"case_id": 0, "args": [[]], "expect": [[[[1]]]]}]
+
+# 3) args 里那个参数套 3 层（加 args 自己这层 = 总数 4）
+"cases": [{"case_id": 0, "args": [[[[1]]]], "expect": [[[1]]]}]
+
+# 4) args 里那个参数套 4 层（总数 5）
+"cases": [{"case_id": 0, "args": [[[[[1]]]]], "expect": [[[1]]]}]
+```

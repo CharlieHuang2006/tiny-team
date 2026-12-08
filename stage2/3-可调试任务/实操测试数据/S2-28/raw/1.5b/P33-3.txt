@@ -1,0 +1,75 @@
+```json
+{
+  "task_id": 1407,
+  "entry": "roman_to_int",
+  "src": "def roman_to_int(s):\n    if s == 'M':\n        return 1000\n    elif s == 'D':\n        return 500\n    elif s == 'C':\n        return 100\n    elif s == 'L':\n        return 50\n    elif s == 'X':\n        return 10\n    elif s == 'V':\n        return 5\n    elif s == 'I':\n        return 1\n    else:\n        return 0\n",
+  "cases": [
+    {"case_id": 0, "args": ["I"], "expect": 1},
+    {"case_id": 1, "args": ["IV"], "expect": 4},
+    {"case_id": 2, "args": ["IX"], "expect": 9},
+    {"case_id": 3, "args": ["XVIII"], "expect": 18},
+    {"case_id": 4, "args": ["MCMLIV"], "expect": 1954},
+    {"case_id": 5, "args": ["MMMCMXCIX"], "expect": 3999}
+  ]
+}
+```json
+```json
+# 1) expect 套 4 层
+"cases": [{"case_id": 0, "args": [[]], "expect": [[[[1]]]]}]
+OK 1 cases
+
+# 2) expect 套 5 层
+"cases": [{"case_id": 0, "args": [[]], "expect": [[[[1]]]]}]
+REJECT cases[0].expect[0][0][0][0]: nested deeper than 4
+
+# 3) args 里那个参数套 3 层（加 args 自己这层 = 总数 4）
+"cases": [{"case_id": 0, "args": [[[[1]]]], "expect": [[[1]]]}]
+OK 1 cases
+
+# 4) args 里那个参数套 4 层（总数 5）
+"cases": [{"case_id": 0, "args": [[[[[1]]]]], "expect": [[[1]]]}]
+REJECT cases[0].args[0][0][0][0]: nested deeper than 4
+```
+
+
+```json
+# 1) expect 套 4 层
+"cases": [{"case_id": 0, "args": [[]], "expect": [[[[1]]]]}]
+OK 1 cases
+
+# 2) expect 套 5 层
+"cases": [{"case_id": 0, "args": [[]], "expect": [[[[1]]]]}]
+REJECT cases[0].expect[0][0][0][0]: nested deeper than 4
+
+# 3) args 里那个参数套 3 层（加 args 自己这层 = 总数 4）
+"cases": [{"case_id": 0, "args": [[[[1]]]], "expect": [[[1]]]}]
+OK 1 cases
+
+# 4) args 里那个参数套 4 层（总数 5）
+"cases": [{"case_id": 0, "args": [[[[[1]]]]], "expect": [[[1]]]}]
+REJECT cases[0].args[0][0][0][0]: nested deeper than 4
+```
+
+
+```json
+# 1) expect 套 4 层
+"cases": [{"case_id": 0, "args": [[]], "expect": [[[[1]]]]}]
+OK 1 cases
+
+# 2) expect 套 5 层
+"cases": [{"case_id": 0, "args": [[]], "expect": [[[[1]]]]}]
+REJECT cases[0].expect[0][0][0][0]: nested deeper than 4
+
+# 3) args 里那个参数套 3 层（加 args 自己这层 = 总数 4）
+"cases": [{"case_id": 0, "args": [[[[1]]]], "expect": [[[1]]]}]
+OK 1 cases
+
+# 4) args 里那个参数套 4 层（总数 5）
+"cases": [{"case_id": 0, "args": [[[[[1]]]]], "expect": [[[1]]]}]
+REJECT cases[0].args[0][0][0][0]: nested deeper than 4
+```
+
+
+```json
+# 1) expect 套 4 层
+"cases": [{"case_id": 

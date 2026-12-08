@@ -1,0 +1,14 @@
+{
+  "task_id": 2217,
+  "entry": "count_upper",
+  "src": "def count_upper(s):\n    n = 0\n    for c in s:\n        if \"A\" <= c <= \"Z\":\n            n += 1\n    return n\n",
+  "cases": [
+    {"case_id": 0, "args": [""], "expect": 0},
+    {"case_id": 1, "args": ["abc"], "expect": 0},
+    {"case_id": 2, "args": ["ABC"], "expect": 3},
+    {"case_id": 3, "args": ["AbC"], "expect": 2},
+    {"case_id": 4, "args": ["aBcD"], "expect": 2},
+    {"case_id": 5, "args": ["Hello World"], "expect": 2},
+    {"case_id": 6, "args": ["123"], "expect": 0}
+  ]
+}

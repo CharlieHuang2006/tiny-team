@@ -1,0 +1,256 @@
+```json
+{
+  "task_id": 1419,
+  "entry": "rotate90",
+  "src": "def rotate90(matrix):\n    return matrix[::-1]\n",
+  "cases": [
+    {"case_id": 0, "args": [[]], "expect": []},
+    {"case_id": 1, "args": [
+     [
+      [
+       1
+      ]
+     ]
+    ],
+    {"case_id": 2, "args": [
+     [
+      [
+       1
+      ]
+     ]
+    ],
+    {"case_id": 3, "args": [
+     [
+      [
+       1
+      ]
+     ]
+    ],
+    {"case_id": 4, "args": [
+     [
+      [
+       1
+      ]
+     ]
+    ],
+    {"case_id": 5, "args": [
+     [
+      [
+       1
+      ]
+     ]
+    ],
+    {"case_id": 6, "args": [
+     [
+      [
+       1
+      ]
+     ]
+    ],
+    {"case_id": 7, "args": [
+     [
+      [
+       1
+      ]
+     ]
+    ],
+    {"case_id": 8, "args": [
+     [
+      [
+       1
+      ]
+     ]
+    ],
+    {"case_id": 9, "args": [
+     [
+      [
+       1
+      ]
+     ]
+    ],
+    {"case_id": 10, "args": [
+     [
+      [
+       1
+      ]
+     ]
+    ],
+    {"case_id": 11, "args": [
+     [
+      [
+       1
+      ]
+     ]
+    ],
+    {"case_id": 12, "args": [
+     [
+      [
+       1
+      ]
+     ]
+    ],
+    {"case_id": 13, "args": [
+     [
+      [
+       1
+      ]
+     ]
+    ],
+    {"case_id": 14, "args": [
+     [
+      [
+       1
+      ]
+     ]
+    ],
+    {"case_id": 15, "args": [
+     [
+      [
+       1
+      ]
+     ]
+    ],
+    {"case_id": 16, "args": [
+     [
+      [
+       1
+      ]
+     ]
+    ],
+    {"case_id": 17, "args": [
+     [
+      [
+       1
+      ]
+     ]
+    ],
+    {"case_id": 18, "args": [
+     [
+      [
+       1
+      ]
+     ]
+    ],
+    {"case_id": 19, "args": [
+     [
+      [
+       1
+      ]
+     ]
+    ],
+    {"case_id": 20, "args": [
+     [
+      [
+       1
+      ]
+     ]
+    ],
+    {"case_id": 21, "args": [
+     [
+      [
+       1
+      ]
+     ]
+    ],
+    {"case_id": 22, "args": [
+     [
+      [
+       1
+      ]
+     ]
+    ],
+    {"case_id": 23, "args": [
+     [
+      [
+       1
+      ]
+     ]
+    ],
+    {"case_id": 24, "args": [
+     [
+      [
+       1
+      ]
+     ]
+    ],
+    {"case_id": 25, "args": [
+     [
+      [
+       1
+      ]
+     ]
+    ],
+    {"case_id": 26, "args": [
+     [
+      [
+       1
+      ]
+     ]
+    ],
+    {"case_id": 27, "args": [
+     [
+      [
+       1
+      ]
+     ]
+    ],
+    {"case_id": 28, "args": [
+     [
+      [
+       1
+      ]
+     ]
+    ],
+    {"case_id": 29, "args": [
+     [
+      [
+       1
+      ]
+     ]
+    ],
+    {"case_id": 30, "args": [
+     [
+      [
+       1
+      ]
+     ]
+    ],
+    {"case_id": 31, "args": [
+     [
+      [
+       1
+      ]
+     ]
+    ],
+    {"case_id": 32, "args": [
+     [
+      [
+       1
+      ]
+     ]
+    ],
+    {"case_id": 33, "args": [
+     [
+      [
+       1
+      ]
+     ]
+    ],
+    {"case_id": 34, "args": [
+     [
+      [
+       1
+      ]
+     ]
+    ],
+    {"case_id": 35, "args": [
+     [
+      [
+       1
+      ]
+     ]
+    ],
+    {"case_id": 36, "args": [
+     [
+      [
+       1

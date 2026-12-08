@@ -1,0 +1,38 @@
+round 1 id 1  written
+round 1 id 2  written
+round 1 id 3  written
+round 1 id 4  written
+round 1 id 5  written
+round 1 id 6  written
+round 1 id 7  written
+round 1 id 8  written
+round 1 id 9  written
+round 1 id 10 written
+round 1 id 11 written
+round 1 id 12 written
+round 1 id 13 written
+round 1 id 14 written
+round 1 id 15 written
+round 2 id 1  None
+round 2 id 2  None
+round 2 id 3  None
+round 2 id 4  None
+round 2 id 5  None
+round 2 id 6  None
+round 2 id 7  None
+round 2 id 8  None
+round 2 id 9  None
+round 2 id 10 None
+round 2 id 11 None
+round 2 id 12 None
+round 2 id 13 None
+round 2 id 14 None
+round 2 id 15 None
+Traceback (most recent call last):
+  File "~/.cline/data/workspaces/chat/learning-loop/mini-team/Project Stage 2/2-黑盒记录/code/bb_conflict.py", line 155, in <module>
+    raise SystemExit(main())
+  File "~/.cline/data/workspaces/chat/learning-loop/mini-team/Project Stage 2/2-黑盒记录/code/bb_conflict.py", line 139, in main
+    fetch=F.report(res),
+  File "~/.cline/data/workspaces/chat/learning-loop/mini-team/Project Stage 2/2-黑盒记录/code/bb_fetch.py", line 212, in report
+    res["stats"]["requests"], res["stats"]["lines"],
+KeyError: 'requests'

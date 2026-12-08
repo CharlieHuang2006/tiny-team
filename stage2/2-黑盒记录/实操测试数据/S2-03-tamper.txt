@@ -1,0 +1,10 @@
+# S2-03 tamper detection, 2026-11-29 02:40
+# source: card dump, 332 records, 66986 B, verify=True head=831d1755df0a19b3
+# the card is NOT modified: every case below edits an in-memory copy
+
+clean                  ok=True  type=None       seq=None  detail=None
+tamper one byte        ok=False type=tamper     seq=166  detail=bad crc/sha at record 166
+tamper header          ok=False type=tamper     seq=166  detail=bad crc/sha at record 166
+delete one record      ok=False type=deleted    seq=166  detail=expected seq 166, found 167
+swap two records       ok=False type=reordered  seq=166  detail=seq 166 after 167
+truncate last record   ok=False type=torn_tail  seq=330  detail=payload_truncated

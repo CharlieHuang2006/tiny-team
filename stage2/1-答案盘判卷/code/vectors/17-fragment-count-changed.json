@@ -1,0 +1,19 @@
+{
+ "name": "17-fragment-count-changed",
+ "note": "the fragment count changes mid-request",
+ "entries": [
+  [
+   4,
+   0,
+   "exact",
+   "6fd230c1641c9a40caf0f87cb4afffb8abb68d5be27433c0bd9b6e9c374c6fa0"
+  ]
+ ],
+ "frames": [
+  "ASQ|17|4|0|270|6fd230c1641c9a40caf0f87cb4afffb8abb68d5be27433c0bd9b6e9c374c6fa0\n",
+  "AS1|17|0|3|bGluZSAwMDAKbGluZSAwMDEKbGluZSAwMDIKbGluZSAwMDMKbGluZSAwMDQKbGluZSAwMDUKbGluZSAwMDYKbGluZSAwMDcKbGluZSAwMDgKbGluZSAwMDkKbGluZSAwMTAKbGluZSAwMTEKbGluZSAwMTIKbGluZSAwMTMKbGk=\n",
+  "AS1|17|1|9|QUJD\n"
+ ],
+ "reply": null,
+ "reject": "FrameError"
+}

@@ -1,0 +1,13 @@
+{
+  "task_id": 1203,
+  "entry": "sum_multiples",
+  "src": "def sum_multiples(n, k):\n    if n <= 0 or k <= 0:\n        return 0\n    total = 0\n    m = k\n    while m <= n:\n        total += m\n        m += k\n    return total\n",
+  "cases": [
+    {"case_id": 0, "args": [10, 3], "expect": 18},
+    {"case_id": 1, "args": [0, 5], "expect": 0},
+    {"case_id": 2, "args": [5, 1], "expect": 15},
+    {"case_id": 3, "args": [10, 10], "expect": 10},
+    {"case_id": 4, "args": [9, -2], "expect": 0},
+    {"case_id": 5, "args": [100, 7], "expect": 735}
+  ]
+}

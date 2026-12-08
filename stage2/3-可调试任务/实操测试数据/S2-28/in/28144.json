@@ -1,0 +1,56 @@
+{
+ "task_id": 28144,
+ "entry": "f",
+ "src": "def f(a):\n    return a",
+ "cases": [
+  {
+   "case_id": 0,
+   "args": [
+    0
+   ],
+   "expect": 0
+  },
+  {
+   "case_id": 1,
+   "args": [
+    1
+   ],
+   "expect": 0
+  },
+  {
+   "case_id": 2,
+   "args": [
+    2
+   ],
+   "expect": 0
+  },
+  {
+   "case_id": 3,
+   "args": [
+    3
+   ],
+   "expect": 1
+  },
+  {
+   "case_id": 4,
+   "args": [
+    10
+   ],
+   "expect": 4
+  },
+  {
+   "case_id": 5,
+   "args": [
+    20
+   ],
+   "expect": 8
+  },
+  {
+   "case_id": 6,
+   "args": [
+    100
+   ],
+   "expect": 25
+  }
+ ]
+}

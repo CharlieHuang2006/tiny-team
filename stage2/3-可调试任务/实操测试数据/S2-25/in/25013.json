@@ -1,0 +1,49 @@
+{
+ "task_id": 25013,
+ "entry": "digit_root",
+ "src": "def digit_root(n):\n    if n < 0:\n        n = -n\n    s = 0\n    while n > 0:\n        s += n % 10\n        n = n // 10\n    return s\n",
+ "cases": [
+  {
+   "case_id": 0,
+   "args": [
+    0
+   ],
+   "expect": 0
+  },
+  {
+   "case_id": 1,
+   "args": [
+    9
+   ],
+   "expect": 9
+  },
+  {
+   "case_id": 2,
+   "args": [
+    10
+   ],
+   "expect": 1
+  },
+  {
+   "case_id": 3,
+   "args": [
+    99999
+   ],
+   "expect": 9
+  },
+  {
+   "case_id": 4,
+   "args": [
+    -123
+   ],
+   "expect": 6
+  },
+  {
+   "case_id": 5,
+   "args": [
+    123456789
+   ],
+   "expect": 9
+  }
+ ]
+}

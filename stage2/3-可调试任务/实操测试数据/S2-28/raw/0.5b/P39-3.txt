@@ -1,0 +1,10 @@
+```json
+{
+  "task_id": 1413,
+  "entry": "total_covered",
+  "src": "def total_covered(intervals):\n\n\ndef _helper(x):\n    return x + 1\n\n\ndef f(a):\n    return _helper(a)\n",
+  "cases": [
+    {"case_id": 0, "args": [2], "expect": 2}
+  ]
+}
+```

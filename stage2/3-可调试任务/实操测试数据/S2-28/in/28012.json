@@ -1,0 +1,56 @@
+{
+ "task_id": 28012,
+ "entry": "count_primes_below",
+ "src": "def count_primes_below(n):\n    primes = [2]\n    for i in range(3, n):\n        if all(i % p != 0 for p in primes):\n            primes.append(i)\n    return len(primes)\n",
+ "cases": [
+  {
+   "case_id": 0,
+   "args": [
+    0
+   ],
+   "expect": 0
+  },
+  {
+   "case_id": 1,
+   "args": [
+    1
+   ],
+   "expect": 0
+  },
+  {
+   "case_id": 2,
+   "args": [
+    2
+   ],
+   "expect": 0
+  },
+  {
+   "case_id": 3,
+   "args": [
+    3
+   ],
+   "expect": 1
+  },
+  {
+   "case_id": 4,
+   "args": [
+    10
+   ],
+   "expect": 4
+  },
+  {
+   "case_id": 5,
+   "args": [
+    20
+   ],
+   "expect": 8
+  },
+  {
+   "case_id": 6,
+   "args": [
+    100
+   ],
+   "expect": 25
+  }
+ ]
+}

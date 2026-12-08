@@ -1,0 +1,12 @@
+# S2-06 30-minute window cross-check
+# state : S2-03-live-state.gary-copy.json
+# dump  : S2-06-card-full.dump
+# consumed prefix: 341 complete non-blank lines (91472 B, sha matches the state's prefix_sha256)
+# note  : the state stores the next msg id but not the id it started from, and msg ids are not part of a record; the card side decides.
+# card  : 4876 records; 4527 of them are heartbeat lines
+# window: card seq 4515..4855 (341 heartbeat lines expected)
+# lines 341 / card hit 341 / missing 0 / duplicated payloads 0 / mismatch none
+#   line 1 (心跳.md:1) -> card seq 4515: [2026-11-27 15:32][ARGUS][启动读取+四句汇报；00-状态/状态
+#   line 171 (心跳.md:182) -> card seq 4685: [2026-11-28 08:46][Logos][T-10 开始：先证伪（从 T-08/T-09 raw 
+#   line 341 (心跳.md:352) -> card seq 4855: [2026-11-29 04:45][Atlas][S2-03：30 min 跟踪中，补发 340/340 �
+# RESULT: PASS

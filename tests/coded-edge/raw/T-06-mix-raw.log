@@ -1,0 +1,98 @@
+=-0.006 bal=-926510094425920 h1=0.261 L=2131 C=4 R=89
+=14s wave, SCK=22 WS=33 SD=26)[0m
+I (7015) wifi:station: 44:b1:76:ba:a7I (21365) mesh: [wifi]disconnected reason:201(), continuous:0/max:12, root, vote(,)<><>
+[0;32mI (21365) mesh: mesh event id=8[0m
+REC t=15s wave=+0.041 bal=926510094425920 h1=0.508 L=2176 C=70 R=138
+REC t=16s wave=-0.055 bal=-926510094425920 h1=0.587 L=2269 C=78 R=197
+[route] task -> mesh broadcast: {"kind":"task","task_type":"team_ping","from":"deepseek","to":"coordinator"}
+REC t=17s wave=+0.144 bal=-926510094425920 h1=0.562 L=2429 C=78 R=197
+I (24235) mesh: [wifi]disconnected reason:201(), continuous:1/max:12, root, vote(,)<><>
+[0;32mI (24235) mesh: mesh event id=8[0m
+REC t=18s wave=-0.221 bal=-926510094425920 h1=0.599 L=2553 C=114 R=197
+REC t=19s wave=-0.025 bal=926510094425920 h1=0.737 L=2571 C=126 R=327
+REC t=20s wave=+0.012 bal=926510094425880 h1=0.850 L=2571 C=130 R=483
+I (27105) mesh: [wifi]disconnected reason:201(), continuous:2/max:12, root, vote(,)<><>
+[0;32mI (27105) mesh: mesh event id=8[0m
+[route] cc -> mesh broadcast: {"t":"cc","i":920,"o":"mv","r":0,"w":1,"n":1,"M":"0002","v":"0003"}
+REC t=21s wave=-0.051 bal=-141214768240 h1=0.971 L=2595 C=258 R=483
+I (27855) wifi:station: 02:00:00:00:00:02 join, AID=2, bgn, 40U
+[0;32mI (27865) mesh: mesh event id=25[0m
+REC t=22s wave=+0.005 bal=926510094425920 h1=1.003 L=2668 C=263 R=565
+REC t=23s wave=-0.047 bal=926510094425920 h1=1.068 L=2668 C=263 R=725
+[0;32mI (29965) mesh: mesh event id=8[0m
+I (29965) mesh: [wifi]disconnected reason:201(), continuous:3/max:12, root, vote(,)<><>
+REC t=24s wave=+0.012 bal=926510094425920 h1=1.116 L=2668 C=263 R=885
+[route] task -> mesh broadcast: {"kind":"task","task_type":"team_ping","from":"deepseek","to":"coordinator"}
+REC t=25s wave=-0.015 bal=926510094425920 h1=1.152 L=2668 C=263 R=1045
+I (32015) wifi:station: 02:00:00:00:00:02 leave, AID = 2, reason = 15, bss_flags is 34311266, bss:0x3fffef48
+[0;32mI (32025) mesh: mesh event id=4[0m
+I (32025) mesh: [scan]new scanning time:300ms, beacon interval:100ms
+REC t=26s wave=+0.017 bal=926510094425920 h1=1.179 L=2668 C=263 R=1205
+I (32835) mesh: [wifi]disconnected reason:201(), continuous:4/max:12, root, vote(,)<><>
+[0;32mI (32835) mesh: mesh event id=8[0m
+REC t=27s wave=-0.005 bal=926510094425920 h1=1.198 L=2668 C=263 R=1357
+REC t=28s wave=+0.004 bal=926510094425920 h1=1.213 L=2668 C=263 R=1517
+[mesh] {"kind":"result","status":"ok","task_type":"team_ping","from":"edge-debugging","to":"coordinator","unit":"B"}
+[mesh] {"k":"r","i":920,"r":0,"s":"ok","v":"0006","c":"3e8c"}
+[route] cc -> mesh broadcast: {"t":"cc","i":921,"o":"mv","r":0,"w":1,"n":1,"M":"0002","v":"0003"}
+I (35705) mesh: [wifi]disconnected reason:201(), continuous:5/max:12, root, vote(,)<><>
+[0;32mI (35705) mesh: mesh event id=8[0m
+REC t=29s wave=+0.043 bal=926510094425920 h1=1.223 L=2668 C=263 R=1669
+REC t=30s wave=+0.032 bal=926510094425920 h1=1.229 L=2668 C=263 R=1829
+REC t=31s wave=-0.004 bal=926510094425920 h1=1.233 L=2668 C=263 R=1989
+I (38565) mesh: [wifi]disconnected reason:201(), continuous:6/max:12, root, vote(,)<><>
+[0;32mI (38565) mesh: mesh event id=8[0m
+REC t=32s wave=+0.026 bal=926510094425920 h1=1.234 L=2668 C=263 R=2149
+[mesh] {"kind":"result","status":"ok","task_type":"team_ping","from":"edge-debugging","to":"coordinator","unit":"B"}
+[mesh] {"k":"r","i":921,"r":0,"s":"ok","v":"0006","c":"3e8c"}
+[route] task -> mesh broadcast: {"kind":"task","task_type":"team_ping","from":"deepseek","to":"coordinator"}
+I (39335) wifi:station: 02:00:00:00:00:02 join, AID=2, bgn, 40U
+[0;32mI (39345) mesh: mesh event id=25[0m
+REC t=33s wave=+0.011 bal=926510094425920 h1=1.252 L=2668 C=295 R=2269
+REC t=34s wave=-0.029 bal=-926510094425920 h1=1.253 L=2757 C=306 R=2321
+[0;32mI (41435) mesh: mesh event id=8[0m
+I (41435) mesh: [wifi]disconnected reason:201(), continuous:0/max:12, root, vote(,)<><>
+REC t=35s wave=+0.005 bal=-926510094425920 h1=1.244 L=2917 C=306 R=2321
+I (42045) mesh: [scan]new scanning time:600ms, beacon interval:300ms
+REC t=36s wave=+0.019 bal=-926510094425920 h1=1.270 L=3007 C=368 R=2321
+[mesh] {"kind":"result","status":"ok","task_type":"team_ping","from":"edge-debugging","to":"coordinator","unit":"B"}
+[route] cc -> mesh broadcast: {"t":"cc","i":922,"o":"mv","r":0,"w":1,"n":1,"M":"0002","v":"0003"}
+REC t=37s wave=-0.023 bal=926510094425920 h1=1.270 L=3070 C=377 R=2409
+I (44305) mesh: [wifi]disconnected reason:201(), continuous:1/max:12, root, vote(,)<><>
+[0;32mI (44305) mesh: mesh event id=8[0m
+I (44735) wifi:station: 02:00:00:00:00:02 leave, AID = 2, reason = 15, bss_flags is 34311266, bss:0x3fffef48
+[0;32mI (44745) mesh: mesh event id=4[0m
+I (44745) mesh: [scan]new scanning time:300ms, beacon interval:100ms
+REC t=38s wave=-0.009 bal=926510094425920 h1=1.270 L=3070 C=377 R=2569
+REC t=39s wave=+0.006 bal=926510094425920 h1=1.268 L=3070 C=377 R=2721
+REC t=40s wave=+0.006 bal=926510094425920 h1=1.266 L=3070 C=377 R=2881
+[0;32mI (47175) mesh: mesh event id=8[0m
+I (47175) mesh: [wifi]disconnected reason:201(), continuous:2/max:12, root, vote(,)<><>
+[mesh] {"k":"r","i":922,"r":0,"s":"ok","v":"0006","c":"3e8c"}
+[route] task -> mesh broadcast: {"kind":"task","task_type":"team_ping","from":"deepseek","to":"coordinator"}
+REC t=41s wave=+0.035 bal=926510094396396 h1=1.267 L=3070 C=387 R=3023
+REC t=42s wave=+0.016 bal=-926509513295187 h1=1.275 L=3200 C=417 R=3023
+REC t=43s wave=-0.112 bal=926494403098955 h1=1.284 L=3213 C=446 R=3141
+[0;32mI (50045) mesh: mesh event id=8[0m
+I (50045) mesh: [wifi]disconnected reason:201(), continuous:3/max:12, root, vote(,)<><>
+I (50085) wifi:station: 02:00:00:00:00:02 join, AID=2, bgn, 40U
+[0;32mI (50095) mesh: mesh event id=25[0m
+REC t=44s wave=+0.054 bal=-926510094425920 h1=1.279 L=3365 C=446 R=3141
+[mesh] {"kind":"result","status":"ok","task_type":"team_ping","from":"edge-debugging","to":"coordinator","unit":"B"}
+[route] cc -> mesh broadcast: {"t":"cc","i":923,"o":"mv","r":0,"w":1,"n":1,"M":"0002","v":"0003"}
+REC t=45s wave=+0.038 bal=0 h1=1.289 L=3479 C=484 R=3141
+REC t=46s wave=-0.011 bal=-926510094425880 h1=1.305 L=3581 C=542 R=3141
+I (52905) mesh: [wifi]disconnected reason:201(), continuous:4/max:12, root, vote(,)<><>
+[0;32mI (52905) mesh: mesh event id=8[0m
+REC t=47s wave=+0.010 bal=926510094425920 h1=1.304 L=3581 C=545 R=3298
+I (54115) wifi:station: 02:00:00:00:00:02 leave, AID = 2, reason = 15, bss_flags is 34311266, bss:0x3fffef48
+[0;32mI (54115) mesh: mesh event id=4[0m
+REC t=48s wave=-0.007 bal=926510094425920 h1=1.301 L=3581 C=545 R=3458
+I (55775) mesh: [wifi]disconnected reason:201(), continuous:5/max:12, root, vote(,)<><>
+[0;32mI (55775) mesh: mesh event id=8[0m
+REC t=49s wave=-0.028 bal=926510094425920 h1=1.297 L=3581 C=545 R=3618
+[route] cc -> mesh broadcast: {"t":"cc","i":3000,"o":"mv","r":0,"w":10,"n":4,"M":"75ff1d52bbe9e2a2c7bb186cfcf403aaa3c764d463e95c22eee38c65dd2bb2600e8e3b9bbe845bd01888a4e0e2e97ea3309e7b8144ab5c39b78d99bad5a90bcc87131f953a08e081a7d369446b5a6b88","v":"cef6c4b1359d0fd5"}
+[route] cc -> mesh broadcast: {"t":"cc","i":3001,"o":"mv","r":1,"w":10,"n":4,"M":"9d1f56df2a52c9ce161ba9865518f41f9f57393331836cc3079424e12ea2dbc06054fc43e0ec60b3e6a642274f7ea0d0da54f86e38e6b3c439c38c528186449ad9cff78eefb778e8ca6cfef15f95f031","v":"cef6c4b1359d0fd5"}
+[route] cc -> mesh broadcast: {"t":"cc","i":3002,"o":"mv","r":2,"w":10,"n":4,"M":"132d7431e63bac7fddd6c1f2521bf7c9432d9e07956cc8e5f677b1460bdc8e2f6ee237ed9f7fbc83ff2ee70732761f820b0173fe7d91100cf150261b573e506660f1173229ce5978724e6844caef5bc8","v":"cef6c4b1359d0fd5"}
+REC t=50s wave=+0.017 bal=926510094425920 h1=1.293 L=3581 C=545 R=3778
+REC t=51s wave=+0.036 bal=926510094425920 h1=1.288 L=3581 C=545 R=3930

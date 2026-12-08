@@ -1,0 +1,63 @@
+{
+ "task_id": 28241,
+ "entry": "min_add_to_valid",
+ "src": "def min_add_to_valid(s):\n    n = 0\n    for i, c in enumerate(s):\n        if c == '(':\n            n += 1\n        elif c == ')':\n            n -= 1\n        if n < 0:\n            n = 0\n    return n\n",
+ "cases": [
+  {
+   "case_id": 0,
+   "args": [
+    ""
+   ],
+   "expect": 0
+  },
+  {
+   "case_id": 1,
+   "args": [
+    "()"
+   ],
+   "expect": 0
+  },
+  {
+   "case_id": 2,
+   "args": [
+    "(()"
+   ],
+   "expect": 1
+  },
+  {
+   "case_id": 3,
+   "args": [
+    ")("
+   ],
+   "expect": 2
+  },
+  {
+   "case_id": 4,
+   "args": [
+    "())("
+   ],
+   "expect": 2
+  },
+  {
+   "case_id": 5,
+   "args": [
+    "((("
+   ],
+   "expect": 3
+  },
+  {
+   "case_id": 6,
+   "args": [
+    ")))"
+   ],
+   "expect": 3
+  },
+  {
+   "case_id": 7,
+   "args": [
+    ")()("
+   ],
+   "expect": 2
+  }
+ ]
+}

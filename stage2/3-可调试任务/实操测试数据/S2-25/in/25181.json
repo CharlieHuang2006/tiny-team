@@ -1,0 +1,56 @@
+{
+ "task_id": 25181,
+ "entry": "run_length_encode",
+ "src": "def run_length_encode(s):\n    if s == '':\n        return ''\n    out = []\n    prev = s[0]\n    count = 1\n    i = 1\n    while i < len(s):\n        c = s[i]\n        if c == prev:\n            count += 1\n        else:\n            out.append(str(count) + prev)\n            prev = c\n            count = 1\n        i += 1\n    return ''.join(out)\n",
+ "cases": [
+  {
+   "case_id": 0,
+   "args": [
+    ""
+   ],
+   "expect": ""
+  },
+  {
+   "case_id": 1,
+   "args": [
+    "a"
+   ],
+   "expect": "1a"
+  },
+  {
+   "case_id": 2,
+   "args": [
+    "aa"
+   ],
+   "expect": "2a"
+  },
+  {
+   "case_id": 3,
+   "args": [
+    "aabbb"
+   ],
+   "expect": "2a3b"
+  },
+  {
+   "case_id": 4,
+   "args": [
+    "abc"
+   ],
+   "expect": "1a1b1c"
+  },
+  {
+   "case_id": 5,
+   "args": [
+    "aabbaa"
+   ],
+   "expect": "2a2b2a"
+  },
+  {
+   "case_id": 6,
+   "args": [
+    "aaaaaaaaaa"
+   ],
+   "expect": "10a"
+  }
+ ]
+}

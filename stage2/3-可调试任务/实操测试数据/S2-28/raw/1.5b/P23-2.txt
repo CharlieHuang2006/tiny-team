@@ -1,0 +1,48 @@
+=== 马上开始检查 ===
+用 `task_check.py` 检查。如果通过，继续交。如果失败，修改 spec，直到通过为止。
+
+```json
+{
+  "task_id": 7,
+  "entry": "count_char",
+  "src": "def count_char(s, ch):\n    n = 0\n    for c in s:\n        if c == ch:\n            n += 1\n    return n\n",
+  "cases": [
+    {"case_id": 0, "args": ["", "a"], "expect": 0},
+    {"case_id": 1, "args": ["aaa", "a"], "expect": 3}
+  ]
+}
+```
+
+---
+
+## 7. 交任务时，注意
+
+1. 你交的 JSON 对象，必须和 `task_check.py`、`task_model.py` 里的样例完全相同，否则会被拒收。你交的 JSON 对象是模板，你可以根据需要修改，但必须和模板完全相同。
+2. 如果你在代码里用 `print`、`input`、`eval`、`exec`、`compile` 等函数，或者在用例里用 `import`、`open` 等函数，你的任务会被拒收。
+3. 如果你在代码里用 `sys.setrecursionlimit`，你的任务会被拒收。
+4. 如果你在代码里用 `int.bit_length()`，你的任务会被拒收。
+5. 如果你在代码里用 `str.swapcase()`、`str.ljust()`、`str.rjust()` 等函数，你的任务会被拒收。
+6. 如果你在代码里用 `str.capitalize()`、`str.title()` 等函数，你的任务会被拒收。
+7. 如果你在代码里用 `str.isupper()`、`str.islower()` 等函数，你的任务会被拒收。
+8. 如果你在代码里用 `str.isalpha()`、`str.isdigit()` 等函数，你的任务会被拒收。
+9. 如果你在代码里用 `str.isspace()`、`str.istitle()` 等函数，你的任务会被拒收。
+10. 如果你在代码里用 `str.lower()`、`str.upper()` 等函数，你的任务会被拒收。
+11. 如果你在代码里用 `str.capitalize()`、`str.title()` 等函数，你的任务会被拒收。
+12. 如果你在代码里用 `str.isupper()`、`str.islower()` 等函数，你的任务会被拒收。
+13. 如果你在代码里用 `str.isalpha()`、`str.isdigit()` 等函数，你的任务会被拒收。
+14. 如果你在代码里用 `str.isspace()`、`str.istitle()` 等函数，你的任务会被拒收。
+15. 如果你在代码里用 `str.lower()`、`str.upper()` 等函数，你的任务会被拒收。
+16. 如果你在代码里用 `str.capitalize()`、`str.title()` 等函数，你的任务会被拒收。
+17. 如果你在代码里用 `str.isupper()`、`str.islower()` 等函数，你的任务会被拒收。
+18. 如果你在代码里用 `str.isalpha()`、`str.isdigit()` 等函数，你的任务会被拒收。
+19. 如果你在代码里用 `str.isspace()`、`str.istitle()` 等函数，你的任务会被拒收。
+20. 如果你在代码里用 `str.lower()`、`str.upper()` 等函数，你的任务会被拒收。
+21. 如果你在代码里用 `str.capitalize()`、`str.title()` 等函数，你的任务会被拒收。
+22. 如果你在代码里用 `str.isupper()`、`str.islower()` 等函数，你的任务会被拒收。
+23. 如果你在代码里用 `str.isalpha()`、`str.isdigit()` 等函数，你的任务会被拒收。
+24. 如果你在代码里用 `str.isspace()`、`str.istitle()` 等函数，你的任务会被拒收。
+25. 如果你在代码里用 `str.lower()`、`str.upper()` 等函数，你的任务会被拒收。
+26. 如果你在代码里用 `str.capitalize()`、`str.title()` 等函数，你的任务会被拒收。
+27. 如果你在代码里用 `str.isupper()`、`str.islower()` 等函数，你的任务会被拒收。
+28. 如果你在代码里用 `str.isalpha()`、`str.isdigit()` 等函数，你的任务会被拒收。
+29. 如果

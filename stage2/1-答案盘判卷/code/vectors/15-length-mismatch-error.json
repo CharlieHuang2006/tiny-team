@@ -1,0 +1,17 @@
+{
+ "name": "15-length-mismatch-error",
+ "note": "header length disagrees with what arrived",
+ "entries": [
+  [
+   1,
+   0,
+   "exact",
+   "edeaaff3f1774ad2888673770c6d64097e391bc362d7d6fb34982ddf0efd18cb"
+  ]
+ ],
+ "frames": [
+  "ASQ|15|1|0|5|fc4b5fd6816f75a7c81fc8eaa9499d6a299bd803397166e8c4cf9280b801d62c\n",
+  "AS1|15|0|1|YWJjCg==\n"
+ ],
+ "reply": "ASR|15|1|0|ERROR|edeaaff3f1774ad2888673770c6d64097e391bc362d7d6fb34982ddf0efd18cb|B"
+}

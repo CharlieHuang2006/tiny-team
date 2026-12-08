@@ -1,0 +1,12 @@
+{
+ "name": "19-large-msg-id",
+ "note": "msg_id at the 32-bit ceiling",
+ "events": [
+  {
+   "at": 4400,
+   "frame": "BB1|4294967295|1700000000000|0|0|0|1|TA==\n"
+  }
+ ],
+ "records": 1,
+ "sha256": "b1a8fa8b3a79ab1411f473fbbf74b1022ad2af17b4112910b9775bb0b3d46b48"
+}

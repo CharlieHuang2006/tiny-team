@@ -1,0 +1,194 @@
+== 1201.json
+{"case_id": 0, "exc_line": null, "exc_type": null, "got_repr": "0", "ms": 0, "trunc": false, "verdict": "PASS"}
+{"case_id": 1, "exc_line": null, "exc_type": null, "got_repr": "7", "ms": 0, "trunc": false, "verdict": "PASS"}
+{"case_id": 2, "exc_line": null, "exc_type": null, "got_repr": "15", "ms": 0, "trunc": false, "verdict": "PASS"}
+{"case_id": 3, "exc_line": null, "exc_type": null, "got_repr": "24", "ms": 0, "trunc": false, "verdict": "PASS"}
+{"case_id": 4, "exc_line": null, "exc_type": null, "got_repr": "1", "ms": 0, "trunc": false, "verdict": "PASS"}
+{"case_id": 5, "exc_line": null, "exc_type": null, "got_repr": "1", "ms": 0, "trunc": false, "verdict": "PASS"}
+== 1202.json
+{"case_id": 0, "exc_line": null, "exc_type": null, "got_repr": "0", "ms": 0, "trunc": false, "verdict": "PASS"}
+{"case_id": 1, "exc_line": null, "exc_type": null, "got_repr": "0", "ms": 0, "trunc": false, "verdict": "PASS"}
+{"case_id": 2, "exc_line": null, "exc_type": null, "got_repr": "4", "ms": 0, "trunc": false, "verdict": "PASS"}
+{"case_id": 3, "exc_line": null, "exc_type": null, "got_repr": "10", "ms": 0, "trunc": false, "verdict": "PASS"}
+{"case_id": 4, "exc_line": null, "exc_type": null, "got_repr": "10", "ms": 0, "trunc": false, "verdict": "PASS"}
+{"case_id": 5, "exc_line": null, "exc_type": null, "got_repr": "0", "ms": 0, "trunc": false, "verdict": "PASS"}
+== 1203.json
+{"case_id": 0, "exc_line": null, "exc_type": null, "got_repr": "18", "ms": 0, "trunc": false, "verdict": "PASS"}
+{"case_id": 1, "exc_line": null, "exc_type": null, "got_repr": "0", "ms": 0, "trunc": false, "verdict": "PASS"}
+{"case_id": 2, "exc_line": null, "exc_type": null, "got_repr": "15", "ms": 0, "trunc": false, "verdict": "PASS"}
+{"case_id": 3, "exc_line": null, "exc_type": null, "got_repr": "10", "ms": 0, "trunc": false, "verdict": "PASS"}
+{"case_id": 4, "exc_line": null, "exc_type": null, "got_repr": "0", "ms": 0, "trunc": false, "verdict": "PASS"}
+{"case_id": 5, "exc_line": null, "exc_type": null, "got_repr": "735", "ms": 0, "trunc": false, "verdict": "PASS"}
+== 1204.json
+{"case_id": 0, "exc_line": null, "exc_type": null, "got_repr": "0", "ms": 0, "trunc": false, "verdict": "PASS"}
+{"case_id": 1, "exc_line": null, "exc_type": null, "got_repr": "0", "ms": 0, "trunc": false, "verdict": "PASS"}
+{"case_id": 2, "exc_line": null, "exc_type": null, "got_repr": "0", "ms": 0, "trunc": false, "verdict": "PASS"}
+{"case_id": 3, "exc_line": null, "exc_type": null, "got_repr": "1", "ms": 0, "trunc": false, "verdict": "PASS"}
+{"case_id": 4, "exc_line": null, "exc_type": null, "got_repr": "4", "ms": 0, "trunc": false, "verdict": "PASS"}
+{"case_id": 5, "exc_line": null, "exc_type": null, "got_repr": "8", "ms": 0, "trunc": false, "verdict": "PASS"}
+{"case_id": 6, "exc_line": null, "exc_type": null, "got_repr": "25", "ms": 0, "trunc": false, "verdict": "PASS"}
+== 1205.json
+{"case_id": 0, "exc_line": null, "exc_type": null, "got_repr": "12", "ms": 0, "trunc": false, "verdict": "PASS"}
+{"case_id": 1, "exc_line": null, "exc_type": null, "got_repr": "0", "ms": 0, "trunc": false, "verdict": "PASS"}
+{"case_id": 2, "exc_line": null, "exc_type": null, "got_repr": "7", "ms": 0, "trunc": false, "verdict": "PASS"}
+{"case_id": 3, "exc_line": null, "exc_type": null, "got_repr": "10", "ms": 0, "trunc": false, "verdict": "PASS"}
+{"case_id": 4, "exc_line": null, "exc_type": null, "got_repr": "36", "ms": 0, "trunc": false, "verdict": "PASS"}
+{"case_id": 5, "exc_line": null, "exc_type": null, "got_repr": "0", "ms": 0, "trunc": false, "verdict": "PASS"}
+{"case_id": 6, "exc_line": null, "exc_type": null, "got_repr": "42", "ms": 0, "trunc": false, "verdict": "PASS"}
+== 1206.json
+{"case_id": 0, "exc_line": null, "exc_type": null, "got_repr": "None", "ms": 0, "trunc": false, "verdict": "PASS"}
+{"case_id": 1, "exc_line": null, "exc_type": null, "got_repr": "None", "ms": 0, "trunc": false, "verdict": "PASS"}
+{"case_id": 2, "exc_line": null, "exc_type": null, "got_repr": "2", "ms": 0, "trunc": false, "verdict": "PASS"}
+{"case_id": 3, "exc_line": null, "exc_type": null, "got_repr": "-2", "ms": 0, "trunc": false, "verdict": "PASS"}
+{"case_id": 4, "exc_line": null, "exc_type": null, "got_repr": "9", "ms": 0, "trunc": false, "verdict": "PASS"}
+{"case_id": 5, "exc_line": null, "exc_type": null, "got_repr": "1", "ms": 0, "trunc": false, "verdict": "PASS"}
+== 1207.json
+{"case_id": 0, "exc_line": null, "exc_type": null, "got_repr": "0", "ms": 0, "trunc": false, "verdict": "PASS"}
+{"case_id": 1, "exc_line": null, "exc_type": null, "got_repr": "9", "ms": 0, "trunc": false, "verdict": "PASS"}
+{"case_id": 2, "exc_line": null, "exc_type": null, "got_repr": "1", "ms": 0, "trunc": false, "verdict": "PASS"}
+{"case_id": 3, "exc_line": null, "exc_type": null, "got_repr": "9", "ms": 0, "trunc": false, "verdict": "PASS"}
+{"case_id": 4, "exc_line": null, "exc_type": null, "got_repr": "6", "ms": 0, "trunc": false, "verdict": "PASS"}
+{"case_id": 5, "exc_line": null, "exc_type": null, "got_repr": "9", "ms": 0, "trunc": false, "verdict": "PASS"}
+== 1208.json
+{"case_id": 0, "exc_line": null, "exc_type": null, "got_repr": "0", "ms": 0, "trunc": false, "verdict": "PASS"}
+{"case_id": 1, "exc_line": null, "exc_type": null, "got_repr": "0", "ms": 0, "trunc": false, "verdict": "PASS"}
+{"case_id": 2, "exc_line": null, "exc_type": null, "got_repr": "3", "ms": 0, "trunc": false, "verdict": "PASS"}
+{"case_id": 3, "exc_line": null, "exc_type": null, "got_repr": "3", "ms": 0, "trunc": false, "verdict": "PASS"}
+{"case_id": 4, "exc_line": null, "exc_type": null, "got_repr": "0", "ms": 0, "trunc": false, "verdict": "PASS"}
+{"case_id": 5, "exc_line": null, "exc_type": null, "got_repr": "2", "ms": 0, "trunc": false, "verdict": "PASS"}
+{"case_id": 6, "exc_line": null, "exc_type": null, "got_repr": "6", "ms": 0, "trunc": false, "verdict": "PASS"}
+== 1209.json
+{"case_id": 0, "exc_line": null, "exc_type": null, "got_repr": "True", "ms": 0, "trunc": false, "verdict": "PASS"}
+{"case_id": 1, "exc_line": null, "exc_type": null, "got_repr": "True", "ms": 0, "trunc": false, "verdict": "PASS"}
+{"case_id": 2, "exc_line": null, "exc_type": null, "got_repr": "True", "ms": 0, "trunc": false, "verdict": "PASS"}
+{"case_id": 3, "exc_line": null, "exc_type": null, "got_repr": "True", "ms": 0, "trunc": false, "verdict": "PASS"}
+{"case_id": 4, "exc_line": null, "exc_type": null, "got_repr": "False", "ms": 0, "trunc": false, "verdict": "PASS"}
+{"case_id": 5, "exc_line": null, "exc_type": null, "got_repr": "True", "ms": 0, "trunc": false, "verdict": "PASS"}
+{"case_id": 6, "exc_line": null, "exc_type": null, "got_repr": "False", "ms": 0, "trunc": false, "verdict": "PASS"}
+== 1210.json
+{"case_id": 0, "exc_line": null, "exc_type": null, "got_repr": "[]", "ms": 0, "trunc": false, "verdict": "PASS"}
+{"case_id": 1, "exc_line": null, "exc_type": null, "got_repr": "[5]", "ms": 0, "trunc": false, "verdict": "PASS"}
+{"case_id": 2, "exc_line": null, "exc_type": null, "got_repr": "[0, 10, 3]", "ms": 0, "trunc": false, "verdict": "PASS"}
+{"case_id": 3, "exc_line": null, "exc_type": null, "got_repr": "[3, 3]", "ms": 0, "trunc": false, "verdict": "PASS"}
+{"case_id": 4, "exc_line": null, "exc_type": null, "got_repr": "[0, 0]", "ms": 0, "trunc": false, "verdict": "PASS"}
+{"case_id": 5, "exc_line": null, "exc_type": null, "got_repr": "[10, -10]", "ms": 0, "trunc": false, "verdict": "PASS"}
+== 1211.json
+{"case_id": 0, "exc_line": null, "exc_type": null, "got_repr": "0", "ms": 0, "trunc": false, "verdict": "PASS"}
+{"case_id": 1, "exc_line": null, "exc_type": null, "got_repr": "0", "ms": 0, "trunc": false, "verdict": "PASS"}
+{"case_id": 2, "exc_line": null, "exc_type": null, "got_repr": "1", "ms": 0, "trunc": false, "verdict": "PASS"}
+{"case_id": 3, "exc_line": null, "exc_type": null, "got_repr": "2", "ms": 0, "trunc": false, "verdict": "PASS"}
+{"case_id": 4, "exc_line": null, "exc_type": null, "got_repr": "1", "ms": 0, "trunc": false, "verdict": "PASS"}
+{"case_id": 5, "exc_line": null, "exc_type": null, "got_repr": "5", "ms": 0, "trunc": false, "verdict": "PASS"}
+{"case_id": 6, "exc_line": null, "exc_type": null, "got_repr": "0", "ms": 0, "trunc": false, "verdict": "PASS"}
+== 1212.json
+{"case_id": 0, "exc_line": null, "exc_type": null, "got_repr": "1", "ms": 0, "trunc": false, "verdict": "PASS"}
+{"case_id": 1, "exc_line": null, "exc_type": null, "got_repr": "2", "ms": 0, "trunc": false, "verdict": "PASS"}
+{"case_id": 2, "exc_line": null, "exc_type": null, "got_repr": "6", "ms": 0, "trunc": false, "verdict": "PASS"}
+{"case_id": 3, "exc_line": null, "exc_type": null, "got_repr": "9", "ms": 0, "trunc": false, "verdict": "PASS"}
+{"case_id": 4, "exc_line": null, "exc_type": null, "got_repr": "2", "ms": 0, "trunc": false, "verdict": "PASS"}
+{"case_id": 5, "exc_line": null, "exc_type": null, "got_repr": "0", "ms": 0, "trunc": false, "verdict": "PASS"}
+{"case_id": 6, "exc_line": null, "exc_type": null, "got_repr": "3", "ms": 0, "trunc": false, "verdict": "PASS"}
+== 1213.json
+{"case_id": 0, "exc_line": null, "exc_type": null, "got_repr": "''", "ms": 0, "trunc": false, "verdict": "PASS"}
+{"case_id": 1, "exc_line": null, "exc_type": null, "got_repr": "'a'", "ms": 0, "trunc": false, "verdict": "PASS"}
+{"case_id": 2, "exc_line": null, "exc_type": null, "got_repr": "'b a'", "ms": 0, "trunc": false, "verdict": "PASS"}
+{"case_id": 3, "exc_line": null, "exc_type": null, "got_repr": "'world hello'", "ms": 0, "trunc": false, "verdict": "PASS"}
+{"case_id": 4, "exc_line": null, "exc_type": null, "got_repr": "'three two one'", "ms": 0, "trunc": false, "verdict": "PASS"}
+{"case_id": 5, "exc_line": null, "exc_type": null, "got_repr": "'dd cc bb aa'", "ms": 0, "trunc": false, "verdict": "PASS"}
+== 1214.json
+{"case_id": 0, "exc_line": null, "exc_type": null, "got_repr": "True", "ms": 0, "trunc": false, "verdict": "PASS"}
+{"case_id": 1, "exc_line": null, "exc_type": null, "got_repr": "True", "ms": 0, "trunc": false, "verdict": "PASS"}
+{"case_id": 2, "exc_line": null, "exc_type": null, "got_repr": "True", "ms": 0, "trunc": false, "verdict": "PASS"}
+{"case_id": 3, "exc_line": null, "exc_type": null, "got_repr": "False", "ms": 0, "trunc": false, "verdict": "PASS"}
+{"case_id": 4, "exc_line": null, "exc_type": null, "got_repr": "True", "ms": 0, "trunc": false, "verdict": "PASS"}
+{"case_id": 5, "exc_line": null, "exc_type": null, "got_repr": "False", "ms": 0, "trunc": false, "verdict": "PASS"}
+== 1215.json
+{"case_id": 0, "exc_line": null, "exc_type": null, "got_repr": "0", "ms": 0, "trunc": false, "verdict": "PASS"}
+{"case_id": 1, "exc_line": null, "exc_type": null, "got_repr": "5", "ms": 0, "trunc": false, "verdict": "PASS"}
+{"case_id": 2, "exc_line": null, "exc_type": null, "got_repr": "5", "ms": 0, "trunc": false, "verdict": "PASS"}
+{"case_id": 3, "exc_line": null, "exc_type": null, "got_repr": "0", "ms": 0, "trunc": false, "verdict": "PASS"}
+{"case_id": 4, "exc_line": null, "exc_type": null, "got_repr": "3", "ms": 0, "trunc": false, "verdict": "PASS"}
+{"case_id": 5, "exc_line": null, "exc_type": null, "got_repr": "3", "ms": 0, "trunc": false, "verdict": "PASS"}
+== 1216.json
+{"case_id": 0, "exc_line": null, "exc_type": null, "got_repr": "''", "ms": 0, "trunc": false, "verdict": "PASS"}
+{"case_id": 1, "exc_line": null, "exc_type": null, "got_repr": "'1a'", "ms": 0, "trunc": false, "verdict": "PASS"}
+{"case_id": 2, "exc_line": null, "exc_type": null, "got_repr": "'2a'", "ms": 0, "trunc": false, "verdict": "PASS"}
+{"case_id": 3, "exc_line": null, "exc_type": null, "got_repr": "'2a3b'", "ms": 0, "trunc": false, "verdict": "PASS"}
+{"case_id": 4, "exc_line": null, "exc_type": null, "got_repr": "'1a1b1c'", "ms": 0, "trunc": false, "verdict": "PASS"}
+{"case_id": 5, "exc_line": null, "exc_type": null, "got_repr": "'2a2b2a'", "ms": 0, "trunc": false, "verdict": "PASS"}
+{"case_id": 6, "exc_line": null, "exc_type": null, "got_repr": "'10a'", "ms": 0, "trunc": false, "verdict": "PASS"}
+== 1217.json
+{"case_id": 0, "exc_line": null, "exc_type": null, "got_repr": "''", "ms": 0, "trunc": false, "verdict": "PASS"}
+{"case_id": 1, "exc_line": null, "exc_type": null, "got_repr": "'a'", "ms": 0, "trunc": false, "verdict": "PASS"}
+{"case_id": 2, "exc_line": null, "exc_type": null, "got_repr": "'a'", "ms": 0, "trunc": false, "verdict": "PASS"}
+{"case_id": 3, "exc_line": null, "exc_type": null, "got_repr": "'aba'", "ms": 0, "trunc": false, "verdict": "PASS"}
+{"case_id": 4, "exc_line": null, "exc_type": null, "got_repr": "'abcd'", "ms": 0, "trunc": false, "verdict": "PASS"}
+{"case_id": 5, "exc_line": null, "exc_type": null, "got_repr": "'a'", "ms": 0, "trunc": false, "verdict": "PASS"}
+{"case_id": 6, "exc_line": null, "exc_type": null, "got_repr": "'abcd'", "ms": 0, "trunc": false, "verdict": "PASS"}
+== 1218.json
+{"case_id": 0, "exc_line": null, "exc_type": null, "got_repr": "'bcd'", "ms": 0, "trunc": false, "verdict": "PASS"}
+{"case_id": 1, "exc_line": null, "exc_type": null, "got_repr": "'abc'", "ms": 0, "trunc": false, "verdict": "PASS"}
+{"case_id": 2, "exc_line": null, "exc_type": null, "got_repr": "''", "ms": 0, "trunc": false, "verdict": "PASS"}
+{"case_id": 3, "exc_line": null, "exc_type": null, "got_repr": "'bZ'", "ms": 0, "trunc": false, "verdict": "PASS"}
+{"case_id": 4, "exc_line": null, "exc_type": null, "got_repr": "'abc'", "ms": 0, "trunc": false, "verdict": "PASS"}
+{"case_id": 5, "exc_line": null, "exc_type": null, "got_repr": "'aa'", "ms": 0, "trunc": false, "verdict": "PASS"}
+{"case_id": 6, "exc_line": null, "exc_type": null, "got_repr": "'zab'", "ms": 0, "trunc": false, "verdict": "PASS"}
+== 1219.json
+{"case_id": 0, "exc_line": null, "exc_type": null, "got_repr": "''", "ms": 0, "trunc": false, "verdict": "PASS"}
+{"case_id": 1, "exc_line": null, "exc_type": null, "got_repr": "'ccc'", "ms": 0, "trunc": false, "verdict": "PASS"}
+{"case_id": 2, "exc_line": null, "exc_type": null, "got_repr": "'aa'", "ms": 0, "trunc": false, "verdict": "PASS"}
+{"case_id": 3, "exc_line": null, "exc_type": null, "got_repr": "'x'", "ms": 0, "trunc": false, "verdict": "PASS"}
+{"case_id": 4, "exc_line": null, "exc_type": null, "got_repr": "'abc'", "ms": 0, "trunc": false, "verdict": "PASS"}
+{"case_id": 5, "exc_line": null, "exc_type": null, "got_repr": "'three'", "ms": 0, "trunc": false, "verdict": "PASS"}
+== 1220.json
+{"case_id": 0, "exc_line": null, "exc_type": null, "got_repr": "''", "ms": 0, "trunc": false, "verdict": "PASS"}
+{"case_id": 1, "exc_line": null, "exc_type": null, "got_repr": "'Hello World'", "ms": 0, "trunc": false, "verdict": "PASS"}
+{"case_id": 2, "exc_line": null, "exc_type": null, "got_repr": "'Hello'", "ms": 0, "trunc": false, "verdict": "PASS"}
+{"case_id": 3, "exc_line": null, "exc_type": null, "got_repr": "'A'", "ms": 0, "trunc": false, "verdict": "PASS"}
+{"case_id": 4, "exc_line": null, "exc_type": null, "got_repr": "'Hello World'", "ms": 0, "trunc": false, "verdict": "PASS"}
+{"case_id": 5, "exc_line": null, "exc_type": null, "got_repr": "'Abc Def Ghi'", "ms": 0, "trunc": false, "verdict": "PASS"}
+== 1221.json
+{"case_id": 0, "exc_line": null, "exc_type": null, "got_repr": "0", "ms": 0, "trunc": false, "verdict": "PASS"}
+{"case_id": 1, "exc_line": null, "exc_type": null, "got_repr": "3", "ms": 0, "trunc": false, "verdict": "PASS"}
+{"case_id": 2, "exc_line": null, "exc_type": null, "got_repr": "2", "ms": 0, "trunc": false, "verdict": "PASS"}
+{"case_id": 3, "exc_line": null, "exc_type": null, "got_repr": "2", "ms": 0, "trunc": false, "verdict": "PASS"}
+{"case_id": 4, "exc_line": null, "exc_type": null, "got_repr": "0", "ms": 0, "trunc": false, "verdict": "PASS"}
+{"case_id": 5, "exc_line": null, "exc_type": null, "got_repr": "2", "ms": 0, "trunc": false, "verdict": "PASS"}
+{"case_id": 6, "exc_line": null, "exc_type": null, "got_repr": "1", "ms": 0, "trunc": false, "verdict": "PASS"}
+== 1222.json
+{"case_id": 0, "exc_line": null, "exc_type": null, "got_repr": "''", "ms": 0, "trunc": false, "verdict": "PASS"}
+{"case_id": 1, "exc_line": null, "exc_type": null, "got_repr": "'aBc'", "ms": 0, "trunc": false, "verdict": "PASS"}
+{"case_id": 2, "exc_line": null, "exc_type": null, "got_repr": "'A1'", "ms": 0, "trunc": false, "verdict": "PASS"}
+{"case_id": 3, "exc_line": null, "exc_type": null, "got_repr": "'zZ'", "ms": 0, "trunc": false, "verdict": "PASS"}
+{"case_id": 4, "exc_line": null, "exc_type": null, "got_repr": "'123'", "ms": 0, "trunc": false, "verdict": "PASS"}
+{"case_id": 5, "exc_line": null, "exc_type": null, "got_repr": "'hELLO, wORLD!'", "ms": 0, "trunc": false, "verdict": "PASS"}
+== 1223.json
+{"case_id": 0, "exc_line": null, "exc_type": null, "got_repr": "0", "ms": 0, "trunc": false, "verdict": "PASS"}
+{"case_id": 1, "exc_line": null, "exc_type": null, "got_repr": "3", "ms": 0, "trunc": false, "verdict": "PASS"}
+{"case_id": 2, "exc_line": null, "exc_type": null, "got_repr": "6", "ms": 0, "trunc": false, "verdict": "PASS"}
+{"case_id": 3, "exc_line": null, "exc_type": null, "got_repr": "10", "ms": 0, "trunc": false, "verdict": "PASS"}
+{"case_id": 4, "exc_line": null, "exc_type": null, "got_repr": "0", "ms": 0, "trunc": false, "verdict": "PASS"}
+{"case_id": 5, "exc_line": null, "exc_type": null, "got_repr": "15", "ms": 0, "trunc": false, "verdict": "PASS"}
+{"case_id": 6, "exc_line": null, "exc_type": null, "got_repr": "-2", "ms": 0, "trunc": false, "verdict": "PASS"}
+== 1224.json
+{"case_id": 0, "exc_line": null, "exc_type": null, "got_repr": "0", "ms": 0, "trunc": false, "verdict": "PASS"}
+{"case_id": 1, "exc_line": null, "exc_type": null, "got_repr": "2", "ms": 0, "trunc": false, "verdict": "PASS"}
+{"case_id": 2, "exc_line": null, "exc_type": null, "got_repr": "3", "ms": 0, "trunc": false, "verdict": "PASS"}
+{"case_id": 3, "exc_line": null, "exc_type": null, "got_repr": "0", "ms": 0, "trunc": false, "verdict": "PASS"}
+{"case_id": 4, "exc_line": null, "exc_type": null, "got_repr": "3", "ms": 0, "trunc": false, "verdict": "PASS"}
+{"case_id": 5, "exc_line": null, "exc_type": null, "got_repr": "4", "ms": 0, "trunc": false, "verdict": "PASS"}
+== 1225.json
+{"case_id": 0, "exc_line": null, "exc_type": null, "got_repr": "1", "ms": 0, "trunc": false, "verdict": "PASS"}
+{"case_id": 1, "exc_line": null, "exc_type": null, "got_repr": "1", "ms": 0, "trunc": false, "verdict": "PASS"}
+{"case_id": 2, "exc_line": null, "exc_type": null, "got_repr": "1", "ms": 0, "trunc": false, "verdict": "PASS"}
+{"case_id": 3, "exc_line": null, "exc_type": null, "got_repr": "2", "ms": 0, "trunc": false, "verdict": "PASS"}
+{"case_id": 4, "exc_line": null, "exc_type": null, "got_repr": "2", "ms": 0, "trunc": false, "verdict": "PASS"}
+{"case_id": 5, "exc_line": null, "exc_type": null, "got_repr": "3", "ms": 0, "trunc": false, "verdict": "PASS"}
+{"case_id": 6, "exc_line": null, "exc_type": null, "got_repr": "3", "ms": 0, "trunc": false, "verdict": "PASS"}
+== 1226.json
+{"case_id": 0, "exc_line": null, "exc_type": null, "got_repr": "[]", "ms": 0, "trunc": false, "verdict": "PASS"}
+{"case_id": 1, "exc_line": null, "exc_type": null, "got_repr": "[3]", "ms": 0, "trunc": false, "verdict": "PASS"}
+{"case_id": 2, "exc_line": null, "exc_type": null, "got_repr": "[1, 5]", "ms": 0, "trunc": false, "verdict": "PASS"}
+{"case_id": 3, "exc_line": null, "exc_type": null, "got_repr": "[0, 3]", "ms": 0, "trunc": false, "verdict": "PASS"}
+{"case_id": 4, "exc_line": null, "exc_type": null, "got_repr": "[1, 2, 3]", "ms": 0, "trunc": false, "verdict": "PASS"}
+{"case_id": 5, "exc_line": null, "exc_type": null, "got_repr": "[-1, 3]", "ms": 0, "trunc": false, "verdict": "PASS"}

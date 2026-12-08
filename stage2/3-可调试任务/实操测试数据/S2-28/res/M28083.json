@@ -1,0 +1,1 @@
+{"aid": "M28083", "entry": "lcs_len", "verdict": "DIFF", "witness": ["abc", "ac"], "ref_out": "int:2", "cand_out": "EXC:IndexError", "n_tried": 2012, "note": "\u7b2c 6 \u4e2a\u8f93\u5165\u7ed3\u679c\u4e0d\u540c"}

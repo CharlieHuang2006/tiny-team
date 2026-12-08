@@ -1,0 +1,17 @@
+version = 1
+SPDX-PackageName = "tiny-team"
+SPDX-PackageSupplier = "Charlie Huang (黄振豪)"
+
+# Default: documentation and test data.
+[[annotations]]
+path = ["**"]
+precedence = "closest"
+SPDX-FileCopyrightText = "2026 Charlie Huang (黄振豪)"
+SPDX-License-Identifier = "CC-BY-4.0"
+
+# Code: firmware, host tools, test harnesses.
+[[annotations]]
+path = ["firmware/**", "**/*.py", "**/*.c", "**/*.h", "**/*.sh", "**/CMakeLists.txt", ".gitignore", "REUSE.toml"]
+precedence = "closest"
+SPDX-FileCopyrightText = "2026 Charlie Huang (黄振豪)"
+SPDX-License-Identifier = "MIT"

@@ -1,0 +1,13 @@
+```json
+{
+  "task_id": 107,
+  "entry": "sum_by_depth",
+  "src": "def sum_by_depth(arr):\n    return sum(arr)\n",
+  "cases": [
+    {"case_id": 0, "args": [[]], "expect": []},
+    {"case_id": 1, "args": [[1, 2]], "expect": [3]},
+    {"case_id": 2, "args": [[2, 3]], "expect": [6]},
+    {"case_id": 3, "args": [[-2, 3, 6]], "expect": [4]}
+  ]
+}
+```

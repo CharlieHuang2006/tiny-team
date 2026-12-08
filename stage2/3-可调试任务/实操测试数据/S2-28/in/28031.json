@@ -1,0 +1,91 @@
+{
+ "task_id": 28031,
+ "entry": "clamp_list",
+ "src": "def clamp_list(lst, lo, hi):\n    if lo > hi:\n        return lst\n    return [x for x in lst if lo <= x <= hi]\n",
+ "cases": [
+  {
+   "case_id": 0,
+   "args": [
+    [],
+    0,
+    10
+   ],
+   "expect": []
+  },
+  {
+   "case_id": 1,
+   "args": [
+    [
+     5
+    ],
+    0,
+    10
+   ],
+   "expect": [
+    5
+   ]
+  },
+  {
+   "case_id": 2,
+   "args": [
+    [
+     -5,
+     15,
+     3
+    ],
+    0,
+    10
+   ],
+   "expect": [
+    0,
+    10,
+    3
+   ]
+  },
+  {
+   "case_id": 3,
+   "args": [
+    [
+     3,
+     3
+    ],
+    3,
+    3
+   ],
+   "expect": [
+    3,
+    3
+   ]
+  },
+  {
+   "case_id": 4,
+   "args": [
+    [
+     -1,
+     -2
+    ],
+    0,
+    5
+   ],
+   "expect": [
+    0,
+    0
+   ]
+  },
+  {
+   "case_id": 5,
+   "args": [
+    [
+     100,
+     -100
+    ],
+    -10,
+    10
+   ],
+   "expect": [
+    10,
+    -10
+   ]
+  }
+ ]
+}

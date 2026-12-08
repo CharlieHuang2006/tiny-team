@@ -1,0 +1,11 @@
+{
+ "ERROR": 0,
+ "FAIL": 65,
+ "JUDGE_MISMATCH": 0,
+ "PASS": 85,
+ "UNKNOWN": 0,
+ "bank_sha256": "6612d42cd2ba7a9176af0ffcbae1986c29a0bcacdc5b3d8caa5989591bc03c4a",
+ "false_pass": 0,
+ "labels": 150,
+ "truth_mismatch": 0
+}

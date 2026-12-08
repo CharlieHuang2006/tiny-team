@@ -1,0 +1,14 @@
+WARNING: Deprecated: Choice 'hard_reset' for option '--after' is deprecated. Use 'hard-reset' instead.
+WARNING: Deprecated: Command 'write_flash' is deprecated. Use 'write-flash' instead.
+esptool v5.6.0
+                                                                                                  
+ Usage: esptool write-flash [OPTIONS] <address> <filename>...                                     
+                                                                                                  
+ Try 'esptool write-flash -h' for help                                                            
+╭─ Error ────────────────────────────────────────────────────────────────────────────────────────╮
+│ Invalid value for '<address> <filename>...': [Errno 2] No such file or directory:              │
+│ '~/esp/mini-team/coordinator/firmware/build-s2-coord-mpy/chaos_coordinator.b │
+│ in'                                                                                            │
+╰────────────────────────────────────────────────────────────────────────────────────────────────╯
+                                                                                                  
+EXIT=2

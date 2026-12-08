@@ -1,0 +1,108 @@
+```json
+{
+  "task_id": 1,
+  "entry": "is_palindrome",
+  "src": "def is_palindrome(s):\n    s = s.replace(' ', '').lower()\n    return s == s[::-1]\n",
+  "cases": [
+    {"case_id": 0, "args": ["", "a"], "expect": true},
+    {"case_id": 1, "args": ["a b a", "a"], "expect": true},
+    {"case_id": 2, "args": ["abc", "a"], "expect": false},
+    {"case_id": 3, "args": ["A b a", "a"], "expect": true},
+    {"case_id": 4, "args": ["A b a", "b"], "expect": false}
+  ]
+}
+```json
+```json
+{
+  "task_id": 2,
+  "entry": "count_char",
+  "src": "def count_char(s, ch):\n    n = 0\n    for c in s:\n        if c == ch:\n            n += 1\n    return n\n",
+  "cases": [
+    {"case_id": 0, "args": ["", "a"], "expect": 0},
+    {"case_id": 1, "args": ["aaa", "a"], "expect": 3},
+    {"case_id": 2, "args": ["abc", "a"], "expect": 1},
+    {"case_id": 3, "args": ["aaa", "b"], "expect": 0},
+    {"case_id": 4, "args": ["AaA", "A"], "expect": 2}
+  ]
+}
+```json
+```json
+{
+  "task_id": 3,
+  "entry": "sum_even",
+  "src": "def sum_even(nums):\n    total = 0\n    for x in nums:\n        if x % 2 == 0:\n            total += x\n    return total\n",
+  "cases": [
+    {"case_id": 0, "args": [[]], "expect": 0},
+    {"case_id": 1, "args": [[1, 3]], "expect": 0},
+    {"case_id": 2, "args": [[2, 4]], "expect": 6},
+    {"case_id": 3, "args": [[-2, 3, 6]], "expect": 4}
+  ]
+}
+```json
+```json
+{
+  "task_id": 4,
+  "entry": "f",
+  "src": "def f(a):\n    return a\n",
+  "cases": [
+    {"case_id": 0, "args": [2], "expect": 2}
+  ]
+}
+```json
+```json
+{
+  "task_id": 5,
+  "entry": "f",
+  "src": "def f(a):\n    return a\n",
+  "cases": [
+    {"case_id": 0, "args": [2], "expect": 2}
+  ]
+}
+```json
+```json
+{
+  "task_id": 6,
+  "entry": "f",
+  "src": "def f(a):\n    return a\n",
+  "cases": [
+    {"case_id": 0, "args": [2], "expect": 2}
+  ]
+}
+```json
+```json
+{
+  "task_id": 7,
+  "entry": "count_char",
+  "src": "def count_char(s, ch):\n    n = 0\n    for c in s:\n        if c == ch:\n            n += 1\n    return n\n",
+  "cases": [
+    {"case_id": 0, "args": ["", "a"], "expect": 0},
+    {"case_id": 1, "args": ["aaa", "a"], "expect": 3}
+  ]
+}
+```json
+```json
+{
+  "task_id": 8,
+  "entry": "f",
+  "src": "def f(a):\n    return a\n",
+  "cases": [
+    {"case_id": 0, "args": [2], "expect": 2}
+  ]
+}
+```json
+```json
+{
+  "task_id": 9,
+  "entry": "f",
+  "src": "def f(a):\n    return a\n",
+  "cases": [
+    {"case_id": 0, "args": [2], "expect": 2}
+  ]
+}
+```json
+```json
+{
+  "task_id": 10,
+  "entry": "f",
+  "src": "def f(a):\n    return a\n",
+  "cases": [

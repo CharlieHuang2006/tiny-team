@@ -1,0 +1,1 @@
+{"aid": "M28060", "entry": "title_words", "verdict": "DIFF", "witness": ["hELLo wORLD"], "ref_out": "str:'Hello World'", "cand_out": "str:'HelloWorld'", "n_tried": 2013, "note": "\u7b2c 4 \u4e2a\u8f93\u5165\u7ed3\u679c\u4e0d\u540c"}

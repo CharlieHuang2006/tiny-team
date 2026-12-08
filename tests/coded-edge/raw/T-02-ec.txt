@@ -1,0 +1,4 @@
+{"kind":"task","task_type":"team_ping","from":"deepseek","to":"coordinator"}
+{"kind":"task","task_type":"edge_compute","from":"deepseek","to":"coordinator","op":"poisson_cdf","n":3,"m":2.5}
+@2 {"kind":"task","task_type":"edge_compute","from":"deepseek","to":"coordinator","op":"poisson_cdf","n":3,"m":2.5}
+{"kind":"task","task_type":"team_ping","from":"deepseek","to":"coordinator"}

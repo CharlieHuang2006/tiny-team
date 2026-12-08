@@ -1,0 +1,8 @@
+dump        : S2-09-fullcard.dump
+slice       : S2-09-fullcard.dump.window
+window      : [9817, 10190)  want 373 records
+records     : 373
+first/last  : 9817 / 10189
+chained     : True
+head        : 54c446d6303c84bcd9084d0525e3ee0e4c75ea1ea353537b04c24f753a82bacb
+verdict     : WINDOW-OK

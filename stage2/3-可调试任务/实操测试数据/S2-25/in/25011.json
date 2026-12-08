@@ -1,0 +1,63 @@
+{
+ "task_id": 25011,
+ "entry": "simplify_path",
+ "src": "def simplify_path(path):\n    stack = []\n    for p in path.split('/'):\n        if p == '' or p == '.':\n            continue\n        if p == '..':\n            if len(stack) > 0:\n                stack.pop()\n        else:\n            stack.append(p)\n",
+ "cases": [
+  {
+   "case_id": 0,
+   "args": [
+    "/"
+   ],
+   "expect": "/"
+  },
+  {
+   "case_id": 1,
+   "args": [
+    "/home/"
+   ],
+   "expect": "/home"
+  },
+  {
+   "case_id": 2,
+   "args": [
+    "/../"
+   ],
+   "expect": "/"
+  },
+  {
+   "case_id": 3,
+   "args": [
+    "/home//foo/"
+   ],
+   "expect": "/home/foo"
+  },
+  {
+   "case_id": 4,
+   "args": [
+    "/a/./b/../../c/"
+   ],
+   "expect": "/c"
+  },
+  {
+   "case_id": 5,
+   "args": [
+    "/..."
+   ],
+   "expect": "/..."
+  },
+  {
+   "case_id": 6,
+   "args": [
+    "/a/b/c/../.."
+   ],
+   "expect": "/a"
+  },
+  {
+   "case_id": 7,
+   "args": [
+    "//"
+   ],
+   "expect": "/"
+  }
+ ]
+}

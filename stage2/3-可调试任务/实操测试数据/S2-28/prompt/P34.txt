@@ -1,0 +1,263 @@
+# 派活模板：给 LLM coding agent 的任务格式
+
+你要交的是**一个纯函数 + 一组用例**，不是一整份程序。板子（ESP32-S3 上的 MicroPython 沙箱）
+会自己跑、自己判，回 `PASS / FAIL / ERROR / TIMEOUT / MEMORY / REJECTED`。
+
+## 1. 交什么
+
+一个 JSON 对象，四个键：
+
+```json
+{
+  "task_id": 7,
+  "entry": "count_char",
+  "src": "def count_char(s, ch):\n    n = 0\n    ...\n",
+  "cases": [
+    {"case_id": 0, "args": ["", "a"], "expect": 0},
+    {"case_id": 1, "args": ["aaa", "a"], "expect": 3}
+  ]
+}
+```
+
+| 键 | 规则 |
+|---|---|
+| `task_id` | int，1 .. 2**31-1 |
+| `entry` | 你要实现的函数名；`src` 里必须有 `def <entry>(`，**而且它必须是 `src` 里第一个 `def`**（板子只调第一个定义；辅助函数写在它后面） |
+| `src` | UTF-8 ≤1024 B；只能有函数和它用到的辅助函数 |
+| `cases` | 1..32 条；`case_id` 从 0 起、不重复；`args` 是列表（0..8 个） |
+
+**值的类型只有**：`bool`、`None`、`int`（|x| < 2**31）、`str`（≤256 字符）、
+`list`/`tuple`（可嵌套，深度 ≤4，每层 ≤64 项）。
+
+**嵌套深度怎么数**：从 JSON 里那个值本身开始，每套一层 `list`/`tuple` 记一层，最里面的标量不算；
+到第 5 层列表就被拒。**每个参数值、`expect` 各自单独数**，互不相加。
+
+- `expect` 从值本身数起，最多 4 层：`[[[[1]]]]` 是 4 层 → 过；`[[[[[1]]]]]` 是 5 层 → 拒。
+- `args` 外面那层列表**算一层**（`args` 整体必须是列表），所以每个参数最多再套 3 层：
+  `"args": [[[[1]]]]` 里那个参数是 3 层 → 过；`"args": [[[[[1]]]]]` 是 4 层 → 拒。
+
+（下面都是 `task_check.py` 实跑输出。四份 JSON 只差这一处：`"task_id"` 各不同，其余键同
+`{"entry": "f", "src": "def f(a):\n    return a\n"}`。）
+
+```
+# 1) expect 套 4 层
+"cases": [{"case_id": 0, "args": [[]], "expect": [[[[1]]]]}]
+OK 1 cases
+
+# 2) expect 套 5 层
+"cases": [{"case_id": 0, "args": [[]], "expect": [[[[[1]]]]]}]
+REJECT cases[0].expect[0][0][0][0]: nested deeper than 4
+
+# 3) args 里那个参数套 3 层（加 args 自己这层 = 总数 4）
+"cases": [{"case_id": 0, "args": [[[[1]]]], "expect": [[[1]]]}]
+OK 1 cases
+
+# 4) args 里那个参数套 4 层（总数 5）
+"cases": [{"case_id": 0, "args": [[[[[1]]]]], "expect": [[[1]]]}]
+REJECT cases[0].args[0][0][0][0]: nested deeper than 4
+```
+
+## 2. 不许用的东西（打包时直接拒收）
+
+| 不许 | 原因 | 换成 |
+|---|---|---|
+| `import ...` / `from ... import` | 沙箱里没有任何模块，import 也被封 | 只用内置函数和字面量 |
+| `open` | 板子不让碰文件 | — |
+| `eval` / `exec` / `compile` | 现编现跑，绕过检查 | 写清楚的代码 |
+| `getattr` / `setattr` / `delattr` / `hasattr` / `globals` / `locals` / `vars` / `dir` | 内省能绕过一切 | 直接写属性名 |
+| `class` / `__build_class__` | 类要的内建被拿掉 | 用函数 |
+| `/` | 浮点除法（板子是单精度，结果不可移植） | `//`（整除） |
+| 浮点字面量（`1.5`、`1e3`） | 同上 | 只用整数 |
+| `memoryview` / `input` / `help` / `breakpoint` | 内存视图 / 交互 | — |
+| `str.swapcase()` | 板上没有这个方法（`AttributeError: 'str' object has no attribute 'swapcase'`） | 循环里按 `c.isupper()` 选 `c.lower()` / `c.upper()` 自己拼 |
+| `str.ljust()` | 板上没有这个方法（`AttributeError: 'str' object has no attribute 'ljust'`） | `s + ' ' * (width - len(s))` |
+
+**额外注意**（MicroPython 子集，不报错但不是 CPython）：
+`sys.setrecursionlimit` 没有；`int.bit_length()` 没有；**字符串**的负步长切片没有
+（板上 `NotImplementedError: only slices with step=1 (aka None) are supported`，例 `s[::-1]`）；
+**列表**可以（`lst[::-1]` 板上可用）。反转字符串写成 `''.join(reversed(s))`；
+字符串方法只有常用的那些（`split/join/strip/upper/lower/replace/find/startswith/endswith` 可用，
+`capitalize/title` 不可用）。拿不准就别用。
+
+## 3. 交之前自检
+
+```sh
+cd "mini-team/Project Stage 2/3-可调试任务/code"
+python3 task_check.py /path/to/your_task.json
+# 通过：OK 5 cases
+# 不通过：REJECT src line 2: '/' is float division; use '//' for ints
+```
+
+再跑一遍参考模型（不碰板子）：
+
+```sh
+python3 task_model.py /path/to/your_task.json
+```
+
+## 4. 两个正例
+
+### 正例 A：整数
+
+```json
+{
+  "task_id": 101,
+  "entry": "sum_even",
+  "src": "def sum_even(nums):\n    total = 0\n    for x in nums:\n        if x % 2 == 0:\n            total += x\n    return total\n",
+  "cases": [
+    {"case_id": 0, "args": [[]], "expect": 0},
+    {"case_id": 1, "args": [[1, 3]], "expect": 0},
+    {"case_id": 2, "args": [[2, 4]], "expect": 6},
+    {"case_id": 3, "args": [[-2, 3, 6]], "expect": 4}
+  ]
+}
+```
+
+`task_check.py` → `OK 4 cases`。用例覆盖了空表、全奇、全偶、负数。
+
+### 正例 B：字符串
+
+```json
+{
+  "task_id": 102,
+  "entry": "count_char",
+  "src": "def count_char(s, ch):\n    n = 0\n    for c in s:\n        if c == ch:\n            n += 1\n    return n\n",
+  "cases": [
+    {"case_id": 0, "args": ["", "a"], "expect": 0},
+    {"case_id": 1, "args": ["aaa", "a"], "expect": 3},
+    {"case_id": 2, "args": ["abc", "a"], "expect": 1},
+    {"case_id": 3, "args": ["aaa", "b"], "expect": 0},
+    {"case_id": 4, "args": ["AaA", "A"], "expect": 2}
+  ]
+}
+```
+
+`task_check.py` → `OK 5 cases`。空串、命中、不命中、大小写都覆盖。
+
+
+## 5. 四个会被拒的反例（附真实拒收理由）
+
+### 反例 1：偷用 import
+
+```json
+{
+  "task_id": 103,
+  "entry": "f",
+  "src": "import os\n\n\ndef f(a):\n    return a\n",
+  "cases": [{"case_id": 0, "args": [2], "expect": 2}]
+}
+```
+
+```
+REJECT src line 1: 'import' is banned (no import, no IO, no introspection, no class)
+```
+
+### 反例 2：用 `/` 做除法
+
+```json
+{
+  "task_id": 104,
+  "entry": "f",
+  "src": "def f(a):\n    return a / 2\n",
+  "cases": [{"case_id": 0, "args": [2], "expect": 1}]
+}
+```
+
+```
+REJECT src line 2: '/' is float division; use '//' for ints
+```
+
+### 反例 3：偷用 open（文件和内省同罪）
+
+```json
+{
+  "task_id": 105,
+  "entry": "f",
+  "src": "def f(a):\n    return open(\"x\")\n",
+  "cases": [{"case_id": 0, "args": [2], "expect": 2}]
+}
+```
+
+```
+REJECT src line 2: 'open' is banned (no import, no IO, no introspection, no class)
+```
+
+浮点字面量同理：`return 1.5` → `REJECT src line 2: float literal '1.5'`。
+
+### 反例 4：辅助函数写在入口前面（格式全对也会被拒）
+
+```json
+{
+  "task_id": 106,
+  "entry": "f",
+  "src": "def _helper(x):\n    return x + 1\n\n\ndef f(a):\n    return _helper(a)\n",
+  "cases": [{"case_id": 0, "args": [1], "expect": 2}]
+}
+```
+
+```
+REJECT entry: the board calls the first def in src ('_helper'); entry='f' would never run.  Rename or reorder.
+```
+
+把 `f` 整个挪到 `_helper` 前面（函数体里的调用不用改），同一份 JSON 就过：`OK 1 cases`。
+
+## 6. 出题建议（来自首版题库）
+
+- 每题至少 5 个用例，**必须有边界**：空输入、0、负数、单元素、全相同、最后一段。
+- 想清楚"什么算对"：`True` 不等于 `1`，`[1]` 不等于 `(1,)`（沙箱按类型严格比）。
+- 用例不要依赖 `repr`：判的是值，不是打印。
+- 不要考浮点、大整数（|x| ≥ 2**31 会被拒）、文件、网络、随机数、时间。
+- 死循环会被判 `TIMEOUT`（200 ms），爆内存判 `MEMORY`（256 KiB 堆），抛异常判 `ERROR`——
+  这些不是你该故意交的，但 debug 任务时它们就是"这块代码有 bug"的证据。
+
+### 交任务时一起附一份 spec（一到三句）
+
+`src` 和用例之外，再写一到三句话说明输入；spec 不进 JSON（JSON 还是四个键），和 JSON 一起交。
+必须写两样：
+
+1. **每个参数的类型、长度或取值范围**；
+2. **特殊情形会不会出现**：空、重复元素、连续空格、首尾空格、负数、零、超长。
+
+用例要盖住这些范围的**两端**（最小 / 最大、空 / 满、负 / 正各来一条）。不写清，两种都说得通的
+实现就会互相判错，谁也说不清是谁错。
+
+- 坏的 spec：`把每个词反转。`——没写长度，也没说会不会有连续空格、首尾空格，"a  b" 判成
+  "b  a"（保留空格）和 "b a"（压掉空格）都能自圆其说。
+- 好的 spec：`把每个词反转、词序不变。输入只含小写字母和空格，词间恰好 1 个空格，
+  无首尾空格，长度 0..200。`
+
+=== 这道题的 spec ===
+# 1408 int_to_roman
+
+- 函数：int_to_roman(n)
+- 做什么：把 1..3999 的整数转成罗马数字字符串（大写，标准写法）。
+- 输入范围：n 是整数 1..3999。
+- 判定规则（贪心从大到小扣减，必须给出唯一的标准写法）：
+  - 符号表按顺序 1000 M, 900 CM, 500 D, 400 CD, 100 C, 90 XC, 50 L, 40 XL, 10 X, 9 IX, 5 V, 4 IV, 1 I。
+  - 从大到小反复扣减并追加符号，直到 n 为 0。
+- 边界怎么算：
+  - 1 -> I；3999 -> MMMCMXCIX。
+  - 不允许出现 IIII、VIIII、IIX 这类非标准写法；4 与 9 必须用减法形式 IV / IX，40/90/400/900 同理。
+- 返回：str。
+
+=== 这道题的可见用例（visible.json）===
+{
+ "entry": "int_to_roman",
+ "visible_cases": [
+  {
+   "case_id": 0,
+   "args": [
+    1
+   ],
+   "expect": "I"
+  },
+  {
+   "case_id": 1,
+   "args": [
+    4
+   ],
+   "expect": "IV"
+  }
+ ]
+}
+=== 现在轮到你 ===
+按上面的模板交一个任务 JSON：四个键 task_id、entry、src、cases，task_id 用 1。只输出这个 JSON 对象，不要解释，不要代码块围栏。

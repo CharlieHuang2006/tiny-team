@@ -1,0 +1,25 @@
+# S2-03 vectors over the real link, 2026-11-29 02:37
+01-single-short-line             ok    1 records, 1 B (t_board is live clock)
+02-exactly-128-bytes             ok    1 records, 1 B (t_board is live clock)
+03-129-bytes-two-fragments       ok    1 records, 1 B (t_board is live clock)
+04-300-bytes-three-fragments     ok    1 records, 1 B (t_board is live clock)
+05-empty-payload                 ok    1 records, 1 B (t_board is live clock)
+06-non-utf8-bytes                ok    1 records, 1 B (t_board is live clock)
+07-utf8-chinese                  ok    1 records, 1 B (t_board is live clock)
+08-oversize-600-bytes            ok    1 records, 1 B (t_board is live clock)
+09-exact-multiple-256            ok    1 records, 1 B (t_board is live clock)
+10-1024-bytes                    ok    1 records, 1 B (t_board is live clock)
+11-frag-lost-then-next-message   ok    2 records, 2 B (t_board is live clock)
+12-frag-lost-at-end              ok    1 records, 1 B (t_board is live clock)
+13-out-of-order-fragments        ok    1 records, 1 B (t_board is live clock)
+14-boot-count-change             skip  boot event cannot be injected
+15-no-boot-event                 ok    1 records, 1 B (t_board is live clock)
+16-twenty-lines                  ok    20 records, 20 B (t_board is live clock)
+17-mixed-sources                 ok    3 records, 3 B (t_board is live clock)
+18-long-t-host                   ok    1 records, 1 B (t_board is live clock)
+19-large-msg-id                  ok    1 records, 1 B (t_board is live clock)
+20-two-lost-messages             ok    3 records, 3 B (t_board is live clock)
+21-longest-single-frame          ok    1 records, 1 B (t_board is live clock)
+22-empty-then-normal             ok    2 records, 2 B (t_board is live clock)
+
+ok 21  fail 0  skipped 1

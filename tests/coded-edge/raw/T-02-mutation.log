@@ -1,0 +1,29 @@
+======================================================================
+FAIL: test_mv_matches_reference_over_50_seeds (test_coded_op.CodedOpTest)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "~/.cline/data/workspaces/chat/learning-loop/mini-team/测试/coded_op/test_coded_op.py", line 112, in test_mv_matches_reference_over_50_seeds
+    self.assertEqual(run_line(line), want, "case %d" % case)
+AssertionError: '{"k":"r","i":1,"r":1,"s":"ok","v":"99ad26504435c093","c":"386f"}' != '{"k":"r","i":1,"r":1,"s":"ok","v":"5f36292cc4110f58","c":"015e"}'
+- {"k":"r","i":1,"r":1,"s":"ok","v":"99ad26504435c093","c":"386f"}
++ {"k":"r","i":1,"r":1,"s":"ok","v":"5f36292cc4110f58","c":"015e"}
+ : case 0
+
+======================================================================
+FAIL: test_mv_zero_and_boundary_values (test_coded_op.CodedOpTest)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "~/.cline/data/workspaces/chat/learning-loop/mini-team/测试/coded_op/test_coded_op.py", line 121, in test_mv_zero_and_boundary_values
+    self.assertEqual(run_line(line), want)
+AssertionError: '{"k":"r","i":9,"r":0,"s":"ok","v":"00090012","c":"6c88"}' != '{"k":"r","i":9,"r":0,"s":"ok","v":"00010002","c":"5d94"}'
+- {"k":"r","i":9,"r":0,"s":"ok","v":"00090012","c":"6c88"}
+?                                       ^  ^        ^^^^
++ {"k":"r","i":9,"r":0,"s":"ok","v":"00010002","c":"5d94"}
+?                                       ^  ^        ^^^^
+
+
+----------------------------------------------------------------------
+Ran 18 tests in 0.478s
+
+FAILED (failures=2)
+MUT_EXIT=1

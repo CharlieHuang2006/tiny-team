@@ -1,0 +1,100 @@
+=======
+```
+{"task_id": 7,"entry": "count_char","src": "def count_char(s, ch):\n    n = 0\n    for c in s:\n        if c == ch:\n            n += 1\n    return n","cases": [{"case_id": 0, "args": ["", "a"], "expect": 0},{"case_id": 1, "args": ["aaa", "a"], "expect": 3}]}
+```=======
+=======
+
+---
+
+# 1421 count_islands
+
+- 函数：count_islands(grid)
+- 做什么：返回 0/1 网格里 1 的连通块（岛屿）数量。连通指上下左右四个方向相邻，斜对角不算相连。
+- 输入范围：grid 是矩形二维整数列表，行数 0..30，列数 0..30，元素只能是 0 或 1。
+- 判定规则：
+  - 每个 1 属于某个四连通块；一个块算一个岛。
+  - 0 是水，不算岛。
+- 边界怎么算：
+  - 空网格（[]）-> 0。
+  - 全是 0 -> 0。
+  - 全是 1 -> 1（整个网格连通）。
+  - 只有一行/一列时也按左右（或上下）相邻判定。
+  - 单点 1 -> 1。
+- 返回：int（>=0）。
+
+=== 这道题的可见用例（visible.json）===
+{
+ "entry": "count_islands",
+ "visible_cases": [
+  {
+   "case_id": 0,
+   "args": [
+    []
+   ],
+   "expect": 0
+  },
+  {
+   "case_id": 1,
+   "args": [
+    [
+     [
+      0
+     ]
+    ]
+   ],
+   "expect": 0
+  }
+ ]
+}
+=== 现在轮到你 ===
+按上面的模板交一个任务 JSON：四个键 task_id、entry、src、cases，task_id 用 1。只输出这个 JSON 对象，不要解释，不要代码块围栏。
+=======
+```
+{"task_id": 1421,"entry": "count_islands","src": "def count_islands(grid):\n    n = 0\n    for i in range(len(grid)):\n        for j in range(len(grid[i])):\n            if grid[i][j] == 1:\n                n += 1\n                dfs(grid, i, j)\n    return n\n\n\ndef dfs(grid, i, j):\n    if i < 0 or i >= len(grid) or j < 0 or j >= len(grid[i]) or grid[i][j] == 0:\n        return\n    grid[i][j] = 0\n    dfs(grid, i + 1, j)\n    dfs(grid, i - 1, j)\n    dfs(grid, i, j + 1)\n    dfs(grid, i, j - 1}"}
+```=======
+=======
+
+---
+
+# 1422 count_islands
+
+- 函数：count_islands(grid)
+- 做什么：返回 0/1 网格里 1 的连通块（岛屿）数量。连通指上下左右四个方向相邻，斜对角不算相连。
+- 输入范围：grid 是矩形二维整数列表，行数 0..30，列数 0..30，元素只能是 0 或 1。
+- 判定规则：
+  - 每个 1 属于某个四连通块；一个块算一个岛。
+  - 0 是水，不算岛。
+- 边界怎么算：
+  - 空网格（[]）-> 0。
+  - 全是 0 -> 0。
+  - 全是 1 -> 1（整个网格连通）。
+  - 只有一行/一列时也按左右（或上下）相邻判定。
+  - 单点 1 -> 1。
+- 返回：int（>=0）。
+
+=== 这道题的可见用例（visible.json）===
+{
+ "entry": "count_islands",
+ "visible_cases": [
+  {
+   "case_id": 0,
+   "args": [
+    []
+   ],
+   "expect": 0
+  },
+  {
+   "case_id": 1,
+   "args": [
+    [
+     [
+      0
+     ]
+    ]
+   ],
+   "expect": 0
+  }
+ ]
+}
+=== 现在轮到你 ===
+按上面的模板交一个任务 JSON：四个

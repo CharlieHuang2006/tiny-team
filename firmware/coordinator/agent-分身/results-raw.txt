@@ -1,0 +1,179 @@
+
+=== 1. largest Lyapunov exponent -- core/chaos.c lz_lyapunov_max as shipped ===
+dt=0.005 steps=20000  renorm=1  -> 0.791350
+dt=0.005 steps=20000  renorm=10 -> 0.791346
+dt=0.001 steps=100000 renorm=1  -> 0.780381
+dt=0.001 steps=100000 renorm=10 -> 0.780377
+documented reference in chaos.h: ~0.9056
+lambda_max/ln2 = 1.3065 bits per time unit  (KS entropy of the flow)
+lambda_max/ln2 * dt = 0.006533 bits per symbol at dt=0.005
+
+=== 0. flow: core/chaos.c lz_step_f, float RK4, sigma=10 rho=28 beta=8/3 ===
+dt                        = 0.0050  (200 samples per time unit)
+samples                   = 200000 after 4000 burn-in steps (1000 time units)
+x range                   = [-19.0557, +19.1434]
+y range                   = [-26.1800, +26.3497]
+z range                   = [+2.3536, +46.9804]   |z|<=delta: 0 samples (0.0000%)
+non-finite states         = 0 (float is adequate here)
+crossings of x=+-delta    = 1356  -> 1.356 per time unit, 0.00678 per sample
+
+=== 2. ternary slice at delta = 1.0, one symbol per RK4 step ===
+
+--- delta = 1.000  (200000 symbols) ---
+occupancy   L=0.4504  C=0.0985  R=0.4511   (counts 90073 / 19701 / 90226)
+transition counts, row = from, bracket = P(to|from):
+      ->L               ->C               ->R          row total
+ L    89735(0.99626)      337(0.00374)        0(0.00000)     90072
+ C      338(0.01716)    19023(0.96559)      340(0.01726)     19701
+ R        0(0.00000)      341(0.00378)    89885(0.99622)     90226
+forbidden (tri_forbidden, min_evidence=30): L->R R->L 
+H1 = 1.365733   H2 = 1.422596 bits/symbol
+H_n (joint) and H_n - H_n-1 (the entropy-rate estimate):
+  N        H_n        H_n-H_n-1     windows
+  1     1.365733     1.365733     200000
+  2     1.422596     0.056863     199999
+  3     1.479266     0.056670     199998
+  4     1.535738     0.056472     199997
+  5     1.592025     0.056287     199996
+  6     1.648099     0.056074     199995
+  7     1.704028     0.055929     199994
+  8     1.759833     0.055805     199993
+  9     1.815502     0.055670     199992
+ 10     1.871020     0.055518     199991
+ 11     1.926373     0.055352     199990
+ 12     1.981511     0.055138     199989
+LZ78, the only estimator that can span the long runs:
+        n      phrases    rate (bits/symbol)
+    10000        275            0.222840
+    25000        483            0.172255
+    50000        747            0.142602
+   100000       1218            0.124849
+   200000       2064            0.113636
+
+=== 3. dwell statistics (one symbol per 5 ms step) ===
+L: runs=   338  mean=  266.49 sym (  1.33 t.u.)  max= 1971 sym
+C: runs=   678  mean=   29.06 sym (  0.15 t.u.)  max=  167 sym
+R: runs=   341  mean=  264.59 sym (  1.32 t.u.)  max= 1843 sym
+sum of L+R runs = 679 lobe visits over 1000 time units -> 0.6790 visits per t.u.
+
+visits (C collapsed): 679 over 1000 time units (0.6790 per t.u.)
+P(next visit is the other lobe) = 0.8249 / 0.8182
+H(next lobe | current lobe) = 0.6767 bits per visit  -> 0.4594 bits per t.u.
+H(visit length, 10-sample bins, 16 occupied, last bin overflows) = 3.4633 bits per visit  [indicative only]
+dwell: mean = 1.328 t.u.  sd = 1.283  min = 0.480  max = 9.855
+note: lambda_max/ln2 = 1.3068 bits/t.u. is the flow's own ceiling;
+      the ladder above leaves the dwell times undescribed, and a
+      discrete itinerary alone cannot reach that ceiling.
+semi-Markov model rate = visits * (H_itinerary + H_dwell) / N
+                       = 679 * (0.6767 + 3.4633) / 200000 = 0.01406 bits/symbol = 2.811 bits/t.u.
+ceiling from the flow = 0.00653 bits/symbol = 1.307 bits/t.u.;
+the model sits 2.2x above it, which is the price of pretending
+that itinerary and dwell are independent.
+
+=== 4. balanced ternary encoding (L=-1, C=0, R=+1, most significant first) ===
+the run starts deep inside a lobe, so the first 30 symbols are all R.
+the encoding is therefore demonstrated from the richest 33-symbol
+window in the stream, where the word changes side three times.
+offset 357 (richest 33-symbol window), next 60 symbols: LLLLLLLLLLLLLLLLLLLLLLLLCCCCCCCCRRRRRRRRRRRRRRRRRRRRRRRRRRRR
+
+  len   tri_to_balanced()          digits (L=-1,C=0,R=+1)
+    3                      -13   -1-1-1
+    6                     -364   -1-1-1-1-1-1
+    9                    -9841   -1-1-1-1-1-1-1-1-1
+   12                  -265720   -1-1-1-1-1-1-1-1-1-1-1-1
+   15                 -7174453   -1-1-1-1-1-1-1-1-1-1-1-1-1-1-1
+   18               -193710244   -1-1-1-1-1-1-1-1-1-1-1-1-1-1-1-1-1-1
+   21              -5230176601   -1-1-1-1-1-1-1-1-1-1-1-1-1-1-1-1-1-1-1-1-1
+   24            -141214768240   -1-1-1-1-1-1-1-1-1-1-1-1-1-1-1-1-1-1-1-1-1-1-1-1
+   27           -3812798742480   -1-1-1-1-1-1-1-1-1-1-1-1-1-1-1-1-1-1-1-1-1-1-1-1000
+   30         -102945566046960   -1-1-1-1-1-1-1-1-1-1-1-1-1-1-1-1-1-1-1-1-1-1-1-1000000
+   33        -2779530283267919   -1-1-1-1-1-1-1-1-1-1-1-1-1-1-1-1-1-1-1-1-1-1-1-1000000001
+
+decode of that 33-digit integer back to symbols:
+  LLLLLLLLLLLLLLLLLLLLLLLLCCCCCCCCR
+  original  : LLLLLLLLLLLLLLLLLLLLLLLLCCCCCCCCR
+round trip over 35000 random windows (len 5..39): 0 mismatches
+
+=== 5. locating power (tri_locate_sigma on x, delta=1) ===
+unconditional sd of x = 7.9293, var = 62.8736
+
+  N   within-group sd   sd/sd_all   bits about x   bits/symbol
+  1         4.110036    0.51834        0.94804      0.948040
+  2         4.094477    0.51637        0.95351      0.005472
+  3         4.079716    0.51451        0.95872      0.005211
+  4         4.065789    0.51276        0.96366      0.004934
+  5         4.052739    0.51111        0.96829      0.004638
+  6         4.040584    0.50958        0.97263      0.004333
+  7         4.029367    0.50816        0.97664      0.004011
+  8         4.019076    0.50686        0.98033      0.003689
+  9         4.009729    0.50569        0.98369      0.003359
+ 10         4.001330    0.50463        0.98671      0.003025
+
+=== 6. tri_quant (P2) adaptive slice on the same x samples ===
+thresholds   lo =  -4.3852   hi =  +2.2743   (fixed slice: -1 / +1)
+occupancy    L=0.3318 C=0.3367 R=0.3315
+degenerate   0 samples (0 = the quantiser never went blind)
+H1 = 1.584926  H2 = 1.680001  LZ78(n=50000) = 0.183868 bits/symbol
+
+=== 7. delta sweep (same 200000 x samples, re-sliced) ===
+  delta      P(L)     P(C)     P(R)   H1      LZ78      forbidden
+   0.25   0.4866   0.0256   0.4878   1.1463  0.127968   LR RL 
+   0.50   0.4750   0.0500   0.4751   1.2363  0.134716   LR RL 
+   1.00   0.4504   0.0985   0.4511   1.3657  0.142602   LR RL 
+   2.00   0.4029   0.1945   0.4027   1.5163  0.157187   LR RL 
+   4.00   0.3100   0.3802   0.3098   1.5780  0.182286   LR RL 
+   8.00   0.1784   0.6429   0.1787   1.2973  0.178676   LR RL 
+  16.00   0.0071   0.9857   0.0071   0.1221  0.079324   LR RL 
+
+=== 8. the forbidden transition is a property of the SAMPLING RATE ===
+the 200000-symbol delta=1 stream re-sampled every k-th symbol:
+   k   samples   P(L->R)   P(R->L)   P(C)     H1      #L->R  #R->L
+   1    200000    0.00000   0.00000   0.0985  1.3657       0        0
+   2    100000    0.00000   0.00000   0.0986  1.3659       0        0
+   4     50000    0.00000   0.00000   0.0984  1.3655       0        0
+   8     25000    0.00071   0.00027   0.0987  1.3661       8        3
+  16     12500    0.00817   0.00799   0.0988  1.3664      46       45
+  32      6250    0.04230   0.03694   0.0994  1.3676     119      104
+  64      3125    0.12000   0.12473   0.1027  1.3748     168      175
+ 128      1563    0.31766   0.30769   0.1011  1.3713     223      216
+ 256       782    0.36676   0.34302   0.1125  1.3949     128      118
+ 512       391    0.37838   0.43558   0.1074  1.3819      70       71
+reading: a C passage lasts ~29 samples on average, so once the stride
+         exceeds that the sampler jumps lobe to lobe and the
+         three-letter grammar collapses to a two-letter one.
+
+=== 9. size of the admissible language ===
+   N   words seen   of 3^N   fraction   words containing LR/RL
+   1           3         3    1.00000   3 allowed by 2-gram
+   2           7         9    0.77778   7 allowed by 2-gram
+   3          11        27    0.40741   17 allowed by 2-gram
+   4          15        81    0.18519   41 allowed by 2-gram
+   5          20       243    0.08230   99 allowed by 2-gram
+   6          25       729    0.03429   239 allowed by 2-gram
+   7          33      2187    0.01509   577 allowed by 2-gram
+   8          43      6561    0.00655   1393 allowed by 2-gram
+   9          56     19683    0.00285   3363 allowed by 2-gram
+  10          72     59049    0.00122   8119 allowed by 2-gram
+  11          91    177147    0.00051   19601 allowed by 2-gram
+  12         112    531441    0.00021   47321 allowed by 2-gram
+
+=== 10. the 27-letter stream watch.c observes: sym = a*9 + b*3 + d ===
+distinct symbols seen: 9 of 27
+H1 = 2.2082 bits/symbol   H2 = 2.3302 bits (joint of 2-gram)
+top symbols (a b d -> count):
+  0 0 2 ->    76454  (0.3823)
+  2 2 2 ->    76357  (0.3818)
+  1 1 2 ->     9038  (0.0452)
+  2 1 2 ->     7838  (0.0392)
+  0 1 2 ->     7657  (0.0383)
+  2 0 2 ->     6031  (0.0302)
+watch.c LZ78 (block=2048, 97 blocks): rate = 0.6192 bits/symbol, saturated = 0
+wrote stream27.bin (200000 bytes)
+
+=== 11. symbol streams written out for an external compressor ===
+wrote stream3.bin (200000 bytes)
+
+=== 12. reference numbers for the comparison ===
+lambda_max = 0.9056 /t.u.     h_KS = 1.3068 bits/t.u.
+dt = 0.005 -> a generating partition would show 0.006534 bits/symbol
+a 200000-symbol stream therefore carries at most 1307 bits

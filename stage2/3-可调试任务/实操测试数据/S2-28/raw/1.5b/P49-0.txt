@@ -1,0 +1,89 @@
+```json
+{
+  "task_id": 1423,
+  "entry": "compress",
+  "src": "def compress(s):\n    ...\n",
+  "cases": [
+    {"case_id": 0, "args": ["", "a"], "expect": ""},
+    {"case_id": 1, "args": ["a"], "expect": "a"},
+    {"case_id": 2, "args": ["abc", "a"], "expect": "a1b"},
+    {"case_id": 3, "args": ["aaa", "b"], "expect": "a2b"},
+    {"case_id": 4, "args": ["AaA", "A"], "expect": "a1A2"}
+  ]
+}
+```json
+```json
+{
+  "task_id": 1423,
+  "entry": "compress",
+  "src": "def compress(s):\n    ...\n",
+  "cases": [
+    {"case_id": 0, "args": ["", "a"], "expect": ""},
+    {"case_id": 1, "args": ["a"], "expect": "a"},
+    {"case_id": 2, "args": ["abc", "a"], "expect": "a1b"},
+    {"case_id": 3, "args": ["aaa", "b"], "expect": "a2b"},
+    {"case_id": 4, "args": ["AaA", "A"], "expect": "a1A2"}
+  ]
+}
+```json
+```json
+{
+  "task_id": 1423,
+  "entry": "compress",
+  "src": "def compress(s):\n    ...\n",
+  "cases": [
+    {"case_id": 0, "args": ["", "a"], "expect": ""},
+    {"case_id": 1, "args": ["a"], "expect": "a"},
+    {"case_id": 2, "args": ["abc", "a"], "expect": "a1b"},
+    {"case_id": 3, "args": ["aaa", "b"], "expect": "a2b"},
+    {"case_id": 4, "args": ["AaA", "A"], "expect": "a1A2"}
+  ]
+}
+```json
+```json
+{
+  "task_id": 1423,
+  "entry": "compress",
+  "src": "def compress(s):\n    ...\n",
+  "cases": [
+    {"case_id": 0, "args": ["", "a"], "expect": ""},
+    {"case_id": 1, "args": ["a"], "expect": "a"},
+    {"case_id": 2, "args": ["abc", "a"], "expect": "a1b"},
+    {"case_id": 3, "args": ["aaa", "b"], "expect": "a2b"},
+    {"case_id": 4, "args": ["AaA", "A"], "expect": "a1A2"}
+  ]
+}
+```json
+```json
+{
+  "task_id": 1423,
+  "entry": "compress",
+  "src": "def compress(s):\n    ...\n",
+  "cases": [
+    {"case_id": 0, "args": ["", "a"], "expect": ""},
+    {"case_id": 1, "args": ["a"], "expect": "a"},
+    {"case_id": 2, "args": ["abc", "a"], "expect": "a1b"},
+    {"case_id": 3, "args": ["aaa", "b"], "expect": "a2b"},
+    {"case_id": 4, "args": ["AaA", "A"], "expect": "a1A2"}
+  ]
+}
+```json
+```json
+{
+  "task_id": 1423,
+  "entry": "compress",
+  "src": "def compress(s):\n    ...\n",
+  "cases": [
+    {"case_id": 0, "args": ["", "a"], "expect": ""},
+    {"case_id": 1, "args": ["a"], "expect": "a"},
+    {"case_id": 2, "args": ["abc", "a"], "expect": "a1b"},
+    {"case_id": 3, "args": ["aaa", "b"], "expect": "a2b"},
+    {"case_id": 4, "args": ["AaA", "A"], "expect": "a1A2"}
+  ]
+}
+```json
+```json
+{
+  "task_id": 1423,
+  "entry": "compress",
+  "src": "def compress(s):\n    ...\

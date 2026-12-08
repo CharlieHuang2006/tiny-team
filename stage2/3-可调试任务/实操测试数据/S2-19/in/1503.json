@@ -1,0 +1,78 @@
+{
+ "task_id": 1503,
+ "entry": "coin_change_ways",
+ "cases": [
+  {
+   "case_id": 0,
+   "args": [
+    [],
+    0
+   ],
+   "expect": 1
+  },
+  {
+   "case_id": 1,
+   "args": [
+    [],
+    5
+   ],
+   "expect": 0
+  },
+  {
+   "case_id": 2,
+   "args": [
+    [
+     1,
+     2,
+     5
+    ],
+    5
+   ],
+   "expect": 4
+  },
+  {
+   "case_id": 3,
+   "args": [
+    [
+     2
+    ],
+    3
+   ],
+   "expect": 0
+  },
+  {
+   "case_id": 4,
+   "args": [
+    [
+     2,
+     3,
+     5
+    ],
+    8
+   ],
+   "expect": 3
+  },
+  {
+   "case_id": 5,
+   "args": [
+    [
+     1
+    ],
+    0
+   ],
+   "expect": 1
+  },
+  {
+   "case_id": 6,
+   "args": [
+    [
+     1,
+     2,
+     5
+    ],
+    11
+   ],
+   "expect": 11
+  }
+ ]
+}

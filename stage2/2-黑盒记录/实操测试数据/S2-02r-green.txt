@@ -1,0 +1,18 @@
+# S2-02r GREEN (after the fix): rec_hash binds SHA-256(content)
+2026-11-29 01:55
+# test_forge (Gary repro as a unit test):
+
+----------------------------------------------------------------------
+Ran 2 tests in 0.000s
+
+OK
+# full suite:
+
+OK
+{"bytes_pending": 0, "frames": 2, "lines": 2, "messages": 2, "next_msg_id": 3, "offset": 96, "skipped": 0}
+
+# counts:
+Ran 47 tests in 0.017s
+OK
+Ran 2 tests in 0.000s
+OK

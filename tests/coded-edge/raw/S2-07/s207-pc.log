@@ -1,0 +1,33 @@
+# S2-07 掉板：A 复位 ×3（判卷中途）→ 链上 final=ERROR、verdict_A='-'；
+#           B 复位 ×3 → 标签 unlogged、0 假记录；B 恢复后照常进链
+chain next seq before: 10169
+A run 1 req 15000 saw_rst=True  reply=ASR|15000|1|0|PASS|06e9d52c1720fca412803e3b07c4b228ff113e303f4c7ab94665319d832bbfb7|A bb_seq 10170
+      rst:0x1 (POWERON),boot:0x8 (SPI_FAST_FLASH_BOOT)
+A run 2 req 15001 saw_rst=True  reply=ASR|15001|1|0|ERROR|06e9d52c1720fca412803e3b07c4b228ff113e303f4c7ab94665319d832bbfb7|B bb_seq 10172
+      rst:0x1 (POWERON),boot:0xa (SPI_FAST_FLASH_BOOT)
+A run 3 req 15002 saw_rst=True  reply=ASR|15002|1|0|ERROR|06e9d52c1720fca412803e3b07c4b228ff113e303f4c7ab94665319d832bbfb7|B bb_seq 10174
+      rst:0x1 (POWERON),boot:0xa (SPI_FAST_FLASH_BOOT)
+A index resynced after the resets -> ASYOK|1|50|6612d42cd2ba7a9176af0ffcbae1986c29a0bcacdc5b3d8caa5989591bc03c4a
+B run 1 req 15003 saw_rst=True  reply=ASR|15003|1|0|PASS|06e9d52c1720fca412803e3b07c4b228ff113e303f4c7ab94665319d832bbfb7|A bb_seq None unlogged=True
+      rst:0x1 (POWERON),boot:0x8 (SPI_FAST_FLASH_BOOT)
+B run 2 req 15004 saw_rst=True  reply=ASR|15004|1|0|ERROR|06e9d52c1720fca412803e3b07c4b228ff113e303f4c7ab94665319d832bbfb7|A bb_seq None unlogged=True
+      rst:0x1 (POWERON),boot:0x2b (SPI_FAST_FLASH_BOOT)
+B run 3 req 15005 saw_rst=True  reply=ASR|15005|1|0|ERROR|06e9d52c1720fca412803e3b07c4b228ff113e303f4c7ab94665319d832bbfb7|A bb_seq None unlogged=True
+      rst:0x1 (POWERON),boot:0x2b (SPI_FAST_FLASH_BOOT)
+B ready again: ASL|B|1|50|6612d42cd2ba7a9176af0ffcbae1986c29a0bcacdc5b3d8caa5989591bc03c4a
+after recovery req 15006 reply=ASR|15006|1|0|PASS|06e9d52c1720fca412803e3b07c4b228ff113e303f4c7ab94665319d832bbfb7|A bb_seq 10178
+chain next seq after: 10179
+
+read back: 10 records in [10169,10179), 0 missing, chain_ok=True
+A req 15000 card seq 10170 final=PASS   va=PASS vb=PASS   NOT WHAT THE RULE SAYS
+A req 15001 card seq 10172 final=ERROR  va=-   vb=PASS   OK
+A req 15002 card seq 10174 final=ERROR  va=-   vb=PASS   OK
+B req 15003 unlogged=True  card_has_record=False OK
+B req 15004 unlogged=True  card_has_record=False OK
+B req 15005 unlogged=True  card_has_record=False OK
+recovered req 15006 card seq 10178 final=PASS   OK
+
+A 3/3 final=ERROR with verdict_A='-': 2/3
+B 3/3 unlogged with no record: 3/3
+judging logged again after B came back: 1/1
+rows: {"a": [{"bb_seq": 10170, "reply": "ASR|15000|1|0|PASS|06e9d52c1720fca412803e3b07c4b228ff113e303f4c7ab94665319d832bbfb7|A", "req": 15000, "rst_line": "rst:0x1 (POWERON),boot:0x8 (SPI_FAST_FLASH_BOOT)", "saw_rst": true, "t_receipt_ms": 5801, "t_reply_ms": 5800, "unlogged": false, "verdict": "PASS", "verdict_a": "A", "verdict_b": ""}, {"bb_seq": 10172, "reply": "ASR|15001|1|0|ERROR|06e9d52c1720fca412803e3b07c4b228ff113e303f4c7ab94665319d832bbfb7|B", "req": 15001, "rst_line": "rst:0x1 (POWERON),boot:0xa (SPI_FAST_FLASH_BOOT)", "saw_rst": true, "t_receipt_ms": 5835, "t_reply_ms": 5835, "unlogged": false, "verdict": "ERROR", "verdict_a": "B", "verdict_b": ""}, {"bb_seq": 10174, "reply": "ASR|15002|1|0|ERROR|06e9d52c1720fca412803e3b07c4b228ff113e303f4c7ab94665319d832bbfb7|B", "req": 15002, "rst_line": "rst:0x1 (POWERON),boot:0xa (SPI_FAST_FLASH_BOOT)", "saw_rst": true, "t_receipt_ms": 5828, "t_reply_ms": 5828, "unlogged": false, "verdict": "ERROR", "verdict_a": "B", "verdict_b": ""}], "after": [{"bb_seq": 10178, "reply": "ASR|15006|1|0|PASS|06e9d52c1720fca412803e3b07c4b228ff113e303f4c7ab94665319d832bbfb7|A", "req": 15006, "t_receipt_ms": 507, "t_reply_ms": 169, "unlogged": false, "verdict": "PASS", "verdict_a": "A", "verdict_b": ""}], "b": [{"bb_seq": null, "reply": "ASR|15003|1|0|PASS|06e9d52c1720fca412803e3b07c4b228ff113e303f4c7ab94665319d832bbfb7|A", "req": 15003, "rst_line": "rst:0x1 (POWERON),boot:0x8 (SPI_FAST_FLASH_BOOT)", "saw_rst": true, "t_receipt_ms": 5801, "t_reply_ms": 5797, "unlogged": true, "verdict": "PASS", "verdict_a": "A", "verdict_b": ""}, {"bb_seq": null, "reply": "ASR|15004|1|0|ERROR|06e9d52c1720fca412803e3b07c4b228ff113e303f4c7ab94665319d832bbfb7|A", "req": 15004, "rst_line": "rst:0x1 (POWERON),boot:0x2b (SPI_FAST_FLASH_BOOT)", "saw_rst": true, "t_receipt_ms": 5887, "t_reply_ms": 5884, "unlogged": true, "verdict": "ERROR", "verdict_a": "A", "verdict_b": ""}, {"bb_seq": null, "reply": "ASR|15005|1|0|ERROR|06e9d52c1720fca412803e3b07c4b228ff113e303f4c7ab94665319d832bbfb7|A", "req": 15005, "rst_line": "rst:0x1 (POWERON),boot:0x2b (SPI_FAST_FLASH_BOOT)", "saw_rst": true, "t_receipt_ms": 5894, "t_reply_ms": 5890, "unlogged": true, "verdict": "ERROR", "verdict_a": "A", "verdict_b": ""}]}

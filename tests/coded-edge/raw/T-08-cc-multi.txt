@@ -1,0 +1,11 @@
+t=  5.0 >>> id=52000 (238 B)
+t=  5.8 task  id=52000 on=B
+t=  6.5 >>> id=52001 (238 B)
+t=  6.5 <<< reply id=52000 by=coord
+t=  7.0 task  id=52001 on=B
+t=  8.0 >>> id=52002 (238 B)
+t= 14.0 task  id=52002 on=B
+--- summary ---
+id=52000 sent=5.004429458998857 task=(5.82, 'B') reply=(6.55, 'coord')
+id=52001 sent=6.52424337499906 task=(6.98, 'B') reply=None
+id=52002 sent=8.027636625000014 task=(14.01, 'B') reply=None

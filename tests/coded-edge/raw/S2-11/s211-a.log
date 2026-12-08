@@ -1,0 +1,105 @@
+16:48:54 T_FLASH_BOOT)
+16:48:54 SPIWP:0xee
+16:48:54 mode:DIO, clock div:1
+16:48:54 load:0x3fce2810,len:0x1828
+16:48:54 load:0x403c8700,len:0x4
+16:48:54 load:0x403c8704,len:0xce8
+16:48:54 load:0x403cb700,len:0x2eb8
+16:48:54 entry 0x403c8918
+16:48:55 [0;32mI (27) boot: ESP-ID
+16:48:58 [0;32mI (1433121) s2task: feed 75 B: MTU|120|30|27a28 (q send)[0m
+16:48:58 [0;32mI (1433121) s2task: line 75 B: MTU|120|30|27a28b0c9[0m
+16:48:58 [0;32mI (1433122) s2task: ev=0 why=none[0m
+16:48:58 [0;32mI (1433327) s2task: feed 52 B: MTS|120|0|1|ZGVm (q send)[0m
+16:48:58 [0;32mI (1433327) s2task: line 52 B: MTS|120|0|1|ZGVmIGYo[0m
+16:48:58 [0;32mI (1433328) s2task: ev=1 why=none[0m
+16:48:58 [0;32mI (1433332) s2task: source ready: task 120, 30 B[0m
+16:48:58 [0;32mI (1433543) s2task: feed 77 B: MTC|120|0|13|37c (q send)[0m
+16:48:58 [0;32mI (1433543) s2task: line 77 B: MTC|120|0|13|37c9097[0m
+16:48:58 [0;32mI (1433544) s2task: ev=0 why=none[0m
+16:48:59 [0;32mI (1433748) s2task: feed 34 B: MCS|120|0|0|1|KC (q send)[0m
+16:48:59 [0;32mI (1433748) s2task: line 34 B: MCS|120|0|0|1|KChbXS[0m
+16:48:59 [0;32mI (1433748) s2task: ev=2 why=none[0m
+16:48:59 [0;32mI (1433752) s2task: case 120/0: 30 B source, 13 B payload[0m
+16:48:59 [0;32mI (1433758) s2task: S1 init[0m
+16:48:59 [0;32mI (1433762) s2task: S2 payload parse[0m
+16:48:59 [0;32mI (1433767) s2task: S3 tree check[0m
+16:48:59 [0;32mI (1433771) s2task: S4 lockdown[0m
+16:48:59 [0;32mI (1433775) s2task: S5 payload eval[0m
+16:48:59 [0;32mI (1433780) s2task: S6 src exec[0m
+16:48:59 [0;32mI (1433782) s2task: E0 globals 0x3fcadf2c[0m
+16:48:59 [0;32mI (1433787) s2task: E1 lexer up[0m
+16:48:59 [0;32mI (1433792) s2task: E2 executed[0m
+16:48:59 [0;32mI (1433794) s2task: E3 entry found[0m
+16:48:59 [0;32mI (1433798) s2task: S7 call[0m
+16:48:59 [0;32mI (1433802) s2task: S8 done rc=-1[0m
+16:48:59 [0;32mI (1433811) run: [0m
+16:48:59 [0;32mI (1433812) run: unit A  t=1432.9 s  tick 1410[0m
+16:48:59 [0;32mI (1433813) run:   L    169973 steps/s     33995 sym/s  h=0.1040  H1=2.6563 dH=0.0021[0m
+16:48:59 [0;32mI (1433822) run:   R    371515 steps/s     74302 sym/s  h=1.0870  H1=3.6446 dH=1.2173[0m
+16:48:59 [0;32mI (1433830) run:   cut x[ -8.53   0.50] y[ -8.49   0.50] z[ 25.00  27.03]  g=0.05[0m
+16:48:59 [0;32mI (1433839) run:   L n=50896974 blk=388   R n=107348699 blk=819[0m
+16:48:59 [0;32mI (1433846) run:   link: sent=3181061 got=3068926 rej=6 gap=574 age=97482us max=2422921us ivavg=465us ivp50<0.8ms ivslow=1141/3068925[0m
+16:48:59 [0;32mI (1433858) run:   coupled pair: g=2.00 resid=9.537e-07 peer=live[0m
+16:48:59 [0;32mI (1433865) run:   heap int 177927  psram 1774080[0m
+16:48:59 [0;32mI (1433957) s2task: feed 74 B: MTU|1|116|b98e0a (q send)[0m
+16:48:59 [0;32mI (1433958) s2task: line 74 B: MTU|1|116|b98e0a18af[0m
+16:48:59 [0;32mI (1433958) s2task: ev=0 why=none[0m
+16:48:59 [0;32mI (1434176) s2task: feed 166 B: MTS|1|0|1|ZGVmIH (q send)[0m
+16:48:59 [0;32mI (1434176) s2task: line 166 B: MTS|1|0|1|ZGVmIHN1bV[0m
+16:48:59 [0;32mI (1434177) s2task: ev=1 why=none[0m
+16:48:59 [0;32mI (1434180) s2task: source ready: task 1, 116 B[0m
+16:48:59 [0;32mI (1434377) s2task: feed 75 B: MTC|1|0|10|cb979 (q send)[0m
+16:48:59 [0;32mI (1434378) s2task: line 75 B: MTC|1|0|10|cb979f808[0m
+16:48:59 [0;32mI (1434378) s2task: ev=0 why=none[0m
+16:48:59 [0;32mI (1434581) s2task: feed 28 B: MCS|1|0|0|1|KChb (q send)[0m
+16:48:59 [0;32mI (1434582) s2task: line 28 B: MCS|1|0|0|1|KChbXSwp[0m
+16:48:59 [0;32mI (1434582) s2task: ev=2 why=none[0m
+16:48:59 [0;32mI (1434586) s2task: case 1/0: 116 B source, 10 B payload[0m
+16:48:59 [0;32mI (1434592) s2task: S1 init[0m
+16:48:59 [0;32mI (1434596) s2task: S2 payload parse[0m
+16:48:59 [0;32mI (1434601) s2task: S3 tree check[0m
+16:48:59 [0;32mI (1434605) s2task: S4 lockdown[0m
+16:48:59 [0;32mI (1434608) s2task: S5 payload eval[0m
+16:48:59 [0;32mI (1434613) s2task: S6 src exec[0m
+16:48:59 [0;32mI (1434616) s2task: E0 globals 0x3fcadf2c[0m
+16:48:59 [0;32mI (1434621) s2task: E1 lexer up[0m
+16:48:59 [0;32mI (1434627) s2task: E2 executed[0m
+16:48:59 [0;32mI (1434628) s2task: E3 entry found[0m
+16:48:59 [0;32mI (1434632) s2task: S7 call[0m
+16:48:59 [0;32mI (1434636) s2task: S8 done rc=0[0m
+16:49:00 [0;32mI (1435726) enow: [ENOW] tx_ok=178 tx_fail=0 rx=340 drop_unknown=0 drop_frag=0 tx_toobig=0 rxq_full=0 trunc=0[0m
+16:49:09 [0;32mI (1443925) run: [0m
+16:49:09 [0;32mI (1443926) run: unit A  t=1443.0 s  tick 1420[0m
+16:49:09 [0;32mI (1443926) run:   L    172542 steps/s     34508 sym/s  h=0.1065  H1=2.6743 dH=0.0022[0m
+16:49:09 [0;32mI (1443931) run:   R    387542 steps/s     77508 sym/s  h=1.0893  H1=3.6447 dH=1.2173[0m
+16:49:09 [0;32mI (1443939) run:   cut x[ -8.52   0.50] y[ -8.51   0.50] z[ 25.00  26.99]  g=0.05[0m
+16:49:09 [0;32mI (1443947) run:   L n=51255422 blk=391   R n=108112800 blk=824[0m
+16:49:09 [0;32mI (1443954) run:   link: sent=3203464 got=3090884 rej=6 gap=577 age=32854us max=2422921us ivavg=465us ivp50<0.8ms ivslow=1150/3090883[0m
+16:49:09 [0;32mI (1443967) run:   coupled pair: g=2.00 resid=9.537e-07 peer=live[0m
+16:49:09 [0;32mI (1443973) run:   heap int 177927  psram 1774080[0m
+16:49:10 [0;32mI (1445727) enow: [ENOW] tx_ok=178 tx_fail=0 rx=340 drop_unknown=0 drop_frag=0 tx_toobig=0 rxq_full=0 trunc=0[0m
+16:49:15 [0;32mI (1450042) s2task: line 75 B: MTU|140|26|690591900[0m
+16:49:15 [0;32mI (1450042) s2task: ev=0 why=none[0m
+16:49:15 [0;32mI (1450242) s2task: line 48 B: MTS|140|0|1|ZGVmIGYo[0m
+16:49:15 [0;32mI (1450243) s2task: ev=1 why=none[0m
+16:49:15 [0;32mI (1450243) s2task: source ready: task 140, 26 B[0m
+16:49:15 [0;32mI (1450447) s2task: line 77 B: MTC|140|0|10|bc95356[0m
+16:49:15 [0;32mI (1450448) s2task: ev=0 why=none[0m
+16:49:15 [0;32mI (1450651) s2task: line 30 B: MCS|140|0|0|1|KCgpLC[0m
+16:49:15 [0;32mI (1450652) s2task: ev=2 why=none[0m
+16:49:15 [0;32mI (1450652) s2task: case 140/0: 26 B source, 10 B payload[0m
+16:49:15 [0;32mI (1450656) s2task: S1 init[0m
+16:49:15 [0;32mI (1450660) s2task: S2 payload parse[0m
+16:49:15 [0;32mI (1450665) s2task: S3 tree check[0m
+16:49:15 [0;32mI (1450668) s2task: S4 lockdown[0m
+16:49:15 [0;32mI (1450672) s2task: S5 payload eval[0m
+16:49:15 [0;32mI (1450677) s2task: S6 src exec[0m
+16:49:15 [0;32mI (1450680) s2task: E0 globals 0x3fcadf2c[0m
+16:49:15 [0;32mI (1450685) s2task: E1 lexer up[0m
+16:49:15 [0;32mI (1450690) s2task: E2 executed[0m
+16:49:15 [0;32mI (1450692) s2task: E3 entry found[0m
+16:49:15 [0;32mI (1450696) s2task: S7 call[0m
+16:49:15 [0;32mI (1450700) s2task: S8 done rc=0[0m
+16:49:20 [0;32mI (1455728) enow: [ENOW] tx_ok=178 tx_fail=0 rx=344 drop_unknown=0 drop_frag=0 tx_toobig=0 rxq_full=0 trunc=0[0m
+16:49:30 [0;32mI (1465728) enow: [ENOW] tx_ok=178 tx_fail=0 rx=344 drop_unknown=0 drop_frag=0 tx_toobig=0 rxq_full=0 trunc=0[0m

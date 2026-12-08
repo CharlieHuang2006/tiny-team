@@ -1,0 +1,90 @@
+---
+（板子会自动跑你的 JSON 对象，板子会根据你的实现自动判：`PASS / FAIL / ERROR / TIMEOUT / MEMORY / REJECTED`。）
+
+
+---
+
+# 参考模型
+
+```python
+import json
+from task_check import check
+
+task_id = 200
+
+def count_char(s, ch):
+    n = 0
+    for c in s:
+        if c == ch:
+            n += 1
+    return n
+
+def count_inversions(nums):
+    if len(nums) < 2:
+        return 0
+    count = 0
+    for i in range(len(nums)):
+        for j in range(i + 1, len(nums)):
+            if nums[i] > nums[j]:
+                count += 1
+    return count
+
+def reverse_str(s):
+    return s[::-1]
+
+def is_palindrome(s):
+    return s == s[::-1]
+
+def count_upper_lower(s):
+    return sum(1 for c in s if c.isupper()), sum(1 for c in s if c.islower())
+
+def count_digits(s):
+    return sum(1 for c in s if c.isdigit())
+
+def count_alpha(s):
+    return sum(1 for c in s if c.isalpha())
+
+def count_upper_alpha(s):
+    return sum(1 for c in s if c.isupper() and c.isalpha())
+
+def count_lower_alpha(s):
+    return sum(1 for c in s if c.islower() and c.isalpha())
+
+def count_upper_lower_alpha(s):
+    return sum(1 for c in s if c.isupper()) + sum(1 for c in s if c.islower())
+
+def count_upper_lower_alpha_digits(s):
+    return sum(1 for c in s if c.isupper() or c.islower() or c.isdigit())
+
+def count_upper_lower_alpha_digits_alpha(s):
+    return sum(1 for c in s if c.isupper() or c.islower() or c.isdigit() or c.isalpha())
+
+def count_upper_lower_alpha_digits_alpha_alpha(s):
+    return sum(1 for c in s if c.isupper() or c.islower() or c.isdigit() or c.isalpha() or c.isalpha())
+
+def count_upper_lower_alpha_digits_alpha_alpha_alpha(s):
+    return sum(1 for c in s if c.isupper() or c.islower() or c.isdigit() or c.isalpha() or c.isalpha() or c.isalpha())
+
+def count_upper_lower_alpha_digits_alpha_alpha_alpha_alpha(s):
+    return sum(1 for c in s if c.isupper() or c.islower() or c.isdigit() or c.isalpha() or c.isalpha() or c.isalpha() or c.isalpha())
+
+def count_upper_lower_alpha_digits_alpha_alpha_alpha_alpha_alpha(s):
+    return sum(1 for c in s if c.isupper() or c.islower() or c.isdigit() or c.isalpha() or c.isalpha() or c.isalpha() or c.isalpha() or c.isalpha())
+
+def count_upper_lower_alpha_digits_alpha_alpha_alpha_alpha_alpha_alpha(s):
+    return sum(1 for c in s if c.isupper() or c.islower() or c.isdigit() or c.isalpha() or c.isalpha() or c.isalpha() or c.isalpha() or c.isalpha() or c.isalpha())
+
+def count_upper_lower_alpha_digits_alpha_alpha_alpha_alpha_alpha_alpha_alpha(s):
+    return sum(1 for c in s if c.isupper() or c.islower() or c.isdigit() or c.isalpha() or c.isalpha() or c.isalpha() or c.isalpha() or c.isalpha() or c.isalpha() or c.isalpha())
+
+def count_upper_lower_alpha_digits_alpha_alpha_alpha_alpha_alpha_alpha_alpha(s):
+    return sum(1 for c in s if c.isupper() or c.islower() or c.isdigit() or c.isalpha() or c.isalpha() or c.isalpha() or c.isalpha() or c.isalpha() or c.isalpha() or c.isalpha())
+
+def count_upper_lower_alpha_digits_alpha_alpha_alpha_alpha_alpha_alpha_alpha(s):
+    return sum(1 for c in s if c.isupper() or c.islower() or c.isdigit() or c.isalpha() or c.isalpha() or c.isalpha() or c.isalpha() or c.isalpha() or c.isalpha() or c.isalpha())
+
+def count_upper_lower_alpha_digits_alpha_alpha_alpha_alpha_alpha_alpha_alpha(s):
+    return sum(1 for c in s if c.isupper() or c.islower() or c.isdigit() or c.isalpha() or c.isalpha() or c.isalpha() or c.isalpha() or c.isalpha() or c.isalpha() or c.isalpha())
+
+def count_upper_lower_alpha_digits_alpha_alpha_alpha_alpha_alpha_alpha_alpha(s):
+    return sum(1 for c in s if c.isupper() or c.islower() or c.isdigit() or c.isalpha() or c

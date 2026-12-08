@@ -1,0 +1,13 @@
+```json
+{
+  "task_id": 1426,
+  "entry": "longest_common_prefix",
+  "src": "def longest_common_prefix(words):\n    if not words: return \'\'\n\n    prefix = words[0]\n    for word in words[1:]:\n        if not word.startswith(prefix): return prefix\n        prefix = word\n    return prefix\n",
+  "cases": [
+    {"case_id": 0, "args": [[]], "expect": ""},
+    {"case_id": 1, "args": [["a", "a", "a"]], "expect": "a"}
+  ]
+}
+```
+
+请将代码块围栏（`{}`）替换为你自己的代码。

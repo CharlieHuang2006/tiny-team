@@ -1,0 +1,58 @@
+# T-17 real-board matrix on /dev/cu.usbserial-COORD (mac 02:00:00:00:00:01)
+F1   parity      strict    ok=10/10 false_accept=0 decoded=10 refused=0/0/0 located=0 t_k=0.612
+F1   parity      accept_k  ok=10/10 false_accept=0 decoded=10 refused=0/0/0 located=0 t_k=0.611
+F1   vandermonde strict    ok=10/10 false_accept=0 decoded=10 refused=0/0/0 located=0 t_k=0.817
+F1   vandermonde accept_k  ok=10/10 false_accept=0 decoded=10 refused=0/0/0 located=0 t_k=0.817
+F2   parity      strict    ok= 0/10 false_accept=0 decoded= 0 refused=0/10/0 located=0 t_k=0.409
+F2   parity      accept_k  ok=10/10 false_accept=0 decoded=10 refused=0/0/0 located=0 t_k=0.411
+F2   vandermonde strict    ok= 0/10 false_accept=0 decoded= 0 refused=0/10/0 located=0 t_k=0.406
+F2   vandermonde accept_k  ok=10/10 false_accept=0 decoded=10 refused=0/0/0 located=0 t_k=0.408
+F3   parity      strict    ok= 0/10 false_accept=0 decoded= 0 refused=0/10/0 located=0 t_k=0.613
+F3   parity      accept_k  ok=10/10 false_accept=0 decoded=10 refused=0/0/0 located=0 t_k=0.614
+F3   vandermonde strict    ok=10/10 false_accept=0 decoded=10 refused=0/0/0 located=0 t_k=0.817
+F3   vandermonde accept_k  ok=10/10 false_accept=0 decoded=10 refused=0/0/0 located=0 t_k=0.815
+F4   parity      strict    ok= 0/10 false_accept=0 decoded= 0 refused=0/10/0 located=0 t_k=1.655
+F4   parity      accept_k  ok=10/10 false_accept=0 decoded=10 refused=0/0/0 located=0 t_k=1.754
+F4   vandermonde strict    ok=10/10 false_accept=0 decoded=10 refused=0/0/0 located=0 t_k=1.66
+F4   vandermonde accept_k  ok=10/10 false_accept=0 decoded=10 refused=0/0/0 located=0 t_k=1.726
+F5   parity      strict    ok= 0/10 false_accept=0 decoded= 0 refused=0/10/0 located=0 t_k=0.613
+F5   parity      accept_k  ok=10/10 false_accept=0 decoded=10 refused=0/0/0 located=0 t_k=0.613
+F5   vandermonde strict    ok=10/10 false_accept=0 decoded=10 refused=0/0/0 located=0 t_k=0.818
+F5   vandermonde accept_k  ok=10/10 false_accept=0 decoded=10 refused=0/0/0 located=0 t_k=0.818
+F6   parity      strict    ok=10/10 false_accept=0 decoded= 0 refused=0/0/10 located=0 t_k=0.62
+F6   parity      accept_k  ok=10/10 false_accept=0 decoded= 0 refused=0/0/10 located=0 t_k=0.619
+F6   vandermonde strict    ok=10/10 false_accept=0 decoded=10 refused=0/0/0 located=10 t_k=0.827
+F6   vandermonde accept_k  ok=10/10 false_accept=0 decoded=10 refused=0/0/0 located=10 t_k=0.828
+F7   parity      strict    ok=10/10 false_accept=0 decoded= 0 refused=10/0/0 located=0 t_k=None
+F7   parity      accept_k  ok=10/10 false_accept=0 decoded= 0 refused=10/0/0 located=0 t_k=None
+F7   vandermonde strict    ok= 0/10 false_accept=0 decoded= 0 refused=0/10/0 located=0 t_k=0.826
+F7   vandermonde accept_k  ok=10/10 false_accept=0 decoded=10 refused=0/0/0 located=0 t_k=0.829
+F8   parity      strict    ok=10/10 false_accept=0 decoded= 0 refused=10/0/0 located=0 t_k=None
+F8   parity      accept_k  ok=10/10 false_accept=0 decoded= 0 refused=10/0/0 located=0 t_k=None
+F8   vandermonde strict    ok=10/10 false_accept=0 decoded= 0 refused=10/0/0 located=0 t_k=None
+F8   vandermonde accept_k  ok=10/10 false_accept=0 decoded= 0 refused=10/0/0 located=0 t_k=None
+F9a  parity      strict    ok=10/10 false_accept=0 decoded=10 refused=0/0/0 located=0 t_k=0.622
+F9a  parity      accept_k  ok=10/10 false_accept=0 decoded=10 refused=0/0/0 located=0 t_k=0.622
+F9a  vandermonde strict    ok=10/10 false_accept=0 decoded=10 refused=0/0/0 located=0 t_k=0.826
+F9a  vandermonde accept_k  ok=10/10 false_accept=0 decoded=10 refused=0/0/0 located=0 t_k=0.83
+F9 parity      run=0 269B dispatcher=refused board=None answered=False ok=False
+F9 parity      run=1 285B dispatcher=refused board=None answered=False ok=False
+F9 parity      run=2 269B dispatcher=refused board=None answered=False ok=False
+F9 parity      run=3 285B dispatcher=refused board=None answered=False ok=False
+F9 parity      run=4 269B dispatcher=refused board=None answered=False ok=False
+F9 parity      run=5 285B dispatcher=refused board=None answered=False ok=False
+F9 parity      run=6 269B dispatcher=refused board=None answered=False ok=False
+F9 parity      run=7 285B dispatcher=refused board=None answered=False ok=False
+F9 parity      run=8 269B dispatcher=refused board=None answered=False ok=False
+F9 parity      run=9 285B dispatcher=refused board=None answered=False ok=False
+F9 vandermonde run=0 269B dispatcher=refused board=None answered=False ok=False
+F9 vandermonde run=1 285B dispatcher=refused board=None answered=False ok=False
+F9 vandermonde run=2 269B dispatcher=refused board=None answered=False ok=False
+F9 vandermonde run=3 285B dispatcher=refused board=None answered=False ok=False
+F9 vandermonde run=4 269B dispatcher=refused board=None answered=False ok=False
+F9 vandermonde run=5 285B dispatcher=refused board=None answered=False ok=False
+F9 vandermonde run=6 269B dispatcher=refused board=None answered=False ok=False
+F9 vandermonde run=7 285B dispatcher=refused board=None answered=False ok=False
+F9 vandermonde run=8 269B dispatcher=refused board=None answered=False ok=False
+F9 vandermonde run=9 285B dispatcher=refused board=None answered=False ok=False
+# summary -> raw/T-17-summary.json  (policies=strict,accept_k, runs/cell=10)

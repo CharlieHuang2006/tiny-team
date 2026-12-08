@@ -1,0 +1,76 @@
+[2026-11-30 08:05:59] orchestrate start; waiting for 0.5b client pid 35051
+[2026-11-30 08:49:41] 0.5b client exited: DONE 0.5b ok=208 fail=0 skipped=0 44.6 min
+[2026-11-30 08:49:41] 0.5b pass 1 start
+[2026-11-30 08:49:41] 0.5b pass 1 exit=0
+[2026-11-30 08:49:41] 0.5b nonempty raw=208/208
+[2026-11-30 08:49:41] 0.5b done, stopping server
+STILL RUNNING: 27205 node /opt/homebrew/bin/cline -P deepseek -m deepseek-v4-flash --yolo --json -t 14400 -c ~/.cline/data/workspaces/chat/learning-loop/mini-team/Project Stage 2/3-可调试任务/实操测试数据/S2-28 你是 Logos（终端 DeepSeek，第二层执行）。续跑工单 S2-28：Mac 06:55 强制重启，上一个 Logos 进程和 llama-server 已死。 必读（只读这些）： - ~/.cline/data/workspaces/chat/learning-loop/03-工单/S2-28.md 全文，重点是末尾「续跑（Gary，2026-11-30 08:1x）」一节，它优先于原文的冲突处。 - 工作目录（上一个 Logos 已写的脚本都在这里，接着用、按需改）：~/.cline/data/workspaces/chat/learning-loop/mini-team/Project Stage 2/3-可调试任务/实操测试数据/S2-28/ 硬规则（照这里做，不要去翻别的工单找规则）： 1. 模型文件已在 <SD_CARD>/slm-S2-28/，sha 已核。不下载、不复制、不用 llama.cpp 的 -hf；完成时 `find ~ -name '*.gguf' -newer <你开工时 touch 的标记文件>` 必须为空，贴输出。不删模型。 2. 本机 8 GB 内存。一次只开一个 llama-server（先 0.5b 后 1.5b，中间 kill 并确认 pgrep llama-server 为空），参数 -c 12288 -np 2 -ngl 99 -t 4，client workers=2。空闲内存 <20% 不起，写阻塞。 3. 小模型的输出一字不改；有内容的输出不重跑。只有 HTTP 500/超时/连接失败可补跑，且失败时不写 raw 文件。 4. 不碰任何板子、不开串口，/dev/cu.usbmodem-X 绝不碰。不读 build*/、*.bin、*.elf、*.map、node_modules/。 5. 心跳只追加：echo "[$(date '+%F %H:%M')][Logos][...][开始|进行|完成|阻塞]" >> ~/.cline/data/workspaces/chat/learning-loop/00-状态/心跳.md ；开工一行；≤15 分钟一行；长动作先写"开始 X，预计 N 分钟"。最后一行以 [Logos][S2-28 完成 或 [Logos][S2-28 阻塞 开头。 6. 推理是长任务：用 nohup 后台跑 client，然后等它。等的时候绝不能连发一模一样的命令（会触发循环检测把你自己停掉）：每次等待用一条阻塞命令，最长约 9 分钟（如 `timeout 540 sh -c 'while kill -0 <pid> 2>/dev/null; do sleep 30; done'; echo 第N次等待; ls raw/<model> | wc -l`），每次把 N 换掉。 7. 写完所有产出后，在 S2-28.md 末尾写「## 回报（Logos 续跑）」：改了哪些脚本（diff）、两次 server 命令、计数表、REJECT 理由分布、10 份 DIFF 各一句、find gguf 输出、模板 sha。 27208 /opt/homebrew/lib/node_modules/cline/bin/.cline -P deepseek -m deepseek-v4-flash --yolo --json -t 14400 -c ~/.cline/data/workspaces/chat/learning-loop/mini-team/Project Stage 2/3-可调试任务/实操测试数据/S2-28 你是 Logos（终端 DeepSeek，第二层执行）。续跑工单 S2-28：Mac 06:55 强制重启，上一个 Logos 进程和 llama-server 已死。 必读（只读这些）： - ~/.cline/data/workspaces/chat/learning-loop/03-工单/S2-28.md 全文，重点是末尾「续跑（Gary，2026-11-30 08:1x）」一节，它优先于原文的冲突处。 - 工作目录（上一个 Logos 已写的脚本都在这里，接着用、按需改）：~/.cline/data/workspaces/chat/learning-loop/mini-team/Project Stage 2/3-可调试任务/实操测试数据/S2-28/ 硬规则（照这里做，不要去翻别的工单找规则）： 1. 模型文件已在 <SD_CARD>/slm-S2-28/，sha 已核。不下载、不复制、不用 llama.cpp 的 -hf；完成时 `find ~ -name '*.gguf' -newer <你开工时 touch 的标记文件>` 必须为空，贴输出。不删模型。 2. 本机 8 GB 内存。一次只开一个 llama-server（先 0.5b 后 1.5b，中间 kill 并确认 pgrep llama-server 为空），参数 -c 12288 -np 2 -ngl 99 -t 4，client workers=2。空闲内存 <20% 不起，写阻塞。 3. 小模型的输出一字不改；有内容的输出不重跑。只有 HTTP 500/超时/连接失败可补跑，且失败时不写 raw 文件。 4. 不碰任何板子、不开串口，/dev/cu.usbmodem-X 绝不碰。不读 build*/、*.bin、*.elf、*.map、node_modules/。 5. 心跳只追加：echo "[$(date '+%F %H:%M')][Logos][...][开始|进行|完成|阻塞]" >> ~/.cline/data/workspaces/chat/learning-loop/00-状态/心跳.md ；开工一行；≤15 分钟一行；长动作先写"开始 X，预计 N 分钟"。最后一行以 [Logos][S2-28 完成 或 [Logos][S2-28 阻塞 开头。 6. 推理是长任务：用 nohup 后台跑 client，然后等它。等的时候绝不能连发一模一样的命令（会触发循环检测把你自己停掉）：每次等待用一条阻塞命令，最长约 9 分钟（如 `timeout 540 sh -c 'while kill -0 <pid> 2>/dev/null; do sleep 30; done'; echo 第N次等待; ls raw/<model> | wc -l`），每次把 N 换掉。 7. 写完所有产出后，在 S2-28.md 末尾写「## 回报（Logos 续跑）」：改了哪些脚本（diff）、两次 server 命令、计数表、REJECT 理由分布、10 份 DIFF 各一句、find gguf 输出、模板 sha。 
+REFUSE: llama-server already running
+[2026-11-30 08:50:49] phase2 start; waiting for 1.5b client pid 3557
+[2026-11-30 10:53:14] 1.5b client exited: DONE 1.5b ok=208 fail=0 skipped=0 122.3 min
+[2026-11-30 10:53:14] 1.5b pass 1 check nonempty raw=208/208
+[2026-11-30 10:53:14] stopping 1.5b server
+stopped tag=1.5b
+[2026-11-30 10:53:16] raw counts: 0.5b=208 1.5b=208
+[2026-11-30 10:53:16] extract
+OK 269 EXTRACT_FAIL 147 total 416
+[2026-11-30 10:53:17] extract exit=0
+[2026-11-30 10:53:17] assemble
+model tasks 269 controls 52 board cases 2228
+[2026-11-30 10:53:17] assemble exit=0
+[2026-11-30 10:53:17] check
+checked 321 OK 309 REJECT 12
+[2026-11-30 10:53:17] check exit=0
+[2026-11-30 10:53:17] pool
+pool dirs 269
+[2026-11-30 10:53:17] pool exit=0
+[2026-11-30 10:53:17] judge
+Traceback (most recent call last):
+  File "~/.cline/data/workspaces/chat/learning-loop/mini-team/Project Stage 2/3-可调试任务/实操测试数据/S2-28/judge.py", line 236, in <module>
+    main()
+    ~~~~^^
+  File "~/.cline/data/workspaces/chat/learning-loop/mini-team/Project Stage 2/3-可调试任务/实操测试数据/S2-28/judge.py", line 163, in main
+    assert specof[r['entry']] == r['spec'], '同题 spec 不一致: ' + r['entry']
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: 同题 spec 不一致: f
+[2026-11-30 10:53:17] judge exit=1
+[2026-11-30 10:53:17] report
+{
+ "by_model": {
+  "0.5b": {
+   "runs": 208,
+   "EXTRACT_FAIL": 71,
+   "OK": 137,
+   "check_OK": 129,
+   "check_REJECT": 8,
+   "SAME": 0,
+   "DIFF": 0,
+   "SUBSET": 0,
+   "INVALID": 0
+  },
+  "1.5b": {
+   "runs": 208,
+   "EXTRACT_FAIL": 76,
+   "OK": 132,
+   "check_OK": 128,
+   "check_REJECT": 4,
+   "SAME": 0,
+   "DIFF": 0,
+   "SUBSET": 0,
+   "INVALID": 0
+  }
+ },
+ "reject_reason": {
+  "import/class/getattr 等被封名字": 3,
+  "entry 不是第一个 def": 1,
+  "其他: entry='f' would never run.  Rename or reorder.": 1,
+  "其他: src line 2: 'eval' is banned (no import, no IO, no introspec": 3,
+  "其他: src line 2: 'open' is banned (no import, no IO, no introspec": 1,
+  "'/' 浮点除法": 3,
+  "其他: use '//' for ints": 3,
+  "浮点字面量": 3
+ },
+ "n_verdict": 0
+}
+[2026-11-30 10:53:17] report exit=0
+[2026-11-30 10:53:17] PIPELINE-DONE

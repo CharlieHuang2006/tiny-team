@@ -1,0 +1,20 @@
+# S2-02 dry-run on the real 00-状态/心跳.md
+2026-11-29 01:52
+# pass 1: --limit 20 (only the first 20 complete lines)
+lines 20  messages 18  frames 30  skipped 2  offset 2611  pending 79783 B
+# pass 2: --limit 20 again (must take the *next* 20, not the same ones)
+lines 20  messages 19  frames 43  skipped 1  offset 6851  pending 75543 B
+# pass 3: no limit (the rest)
+lines 285  messages 277  frames 726  skipped 8  offset 82394  pending 0 B
+# pass 4: no new bytes (must be 0 lines / 0 frames)
+lines 0  messages 0  frames 0  skipped 0  offset 82394  pending 0 B
+# totals
+     799 /tmp/s2fw/frames.bin
+     314 /tmp/s2fw/shadow.jsonl
+    1113 total
+# duplicate check: msg_id must be unique
+     267
+# NOTE: the earlier uniq -d count (267) is expected -- fragments of one message share msg_id.
+# The right check: msg_id is unique per *message* in the shadow, and contiguous 1..N.
+shadow messages: 314 unique: 314 first: 1 last: 314 contiguous: True
+frames total: 799 every msg fully fragmented: True

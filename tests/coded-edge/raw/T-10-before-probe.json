@@ -1,0 +1,128 @@
+{
+ "burst": [
+  {
+   "dt": null,
+   "id": 3500,
+   "note": "no reply",
+   "ok": null,
+   "rank": 0,
+   "stale": 1
+  },
+  {
+   "dt": null,
+   "id": 3501,
+   "note": "no reply",
+   "ok": null,
+   "rank": 1,
+   "stale": 1
+  },
+  {
+   "dt": null,
+   "id": 3502,
+   "note": "no reply",
+   "ok": null,
+   "rank": 2,
+   "stale": 1
+  }
+ ],
+ "mac": "02:00:00:00:00:01",
+ "port": "/dev/cu.usbserial-COORD",
+ "runs": [
+  {
+   "dt": null,
+   "id": 3000,
+   "note": "no reply within 20 s (unknown, not 0)",
+   "ok": null,
+   "req_bytes": 237,
+   "run": 0,
+   "stale": 0
+  },
+  {
+   "dt": null,
+   "id": 3001,
+   "note": "no reply within 20 s (unknown, not 0)",
+   "ok": null,
+   "req_bytes": 237,
+   "run": 1,
+   "stale": 0
+  },
+  {
+   "dt": null,
+   "id": 3002,
+   "note": "no reply within 20 s (unknown, not 0)",
+   "ok": null,
+   "req_bytes": 237,
+   "run": 2,
+   "stale": 0
+  },
+  {
+   "dt": null,
+   "id": 3003,
+   "note": "no reply within 20 s (unknown, not 0)",
+   "ok": null,
+   "req_bytes": 237,
+   "run": 3,
+   "stale": 0
+  },
+  {
+   "dt": null,
+   "id": 3004,
+   "note": "no reply within 20 s (unknown, not 0)",
+   "ok": null,
+   "req_bytes": 237,
+   "run": 4,
+   "stale": 2
+  },
+  {
+   "dt": null,
+   "id": 3005,
+   "note": "no reply within 20 s (unknown, not 0)",
+   "ok": null,
+   "req_bytes": 237,
+   "run": 5,
+   "stale": 1
+  },
+  {
+   "dt": null,
+   "id": 3006,
+   "note": "no reply within 20 s (unknown, not 0)",
+   "ok": null,
+   "req_bytes": 237,
+   "run": 6,
+   "stale": 2
+  },
+  {
+   "dt": null,
+   "id": 3007,
+   "note": "no reply within 20 s (unknown, not 0)",
+   "ok": null,
+   "req_bytes": 237,
+   "run": 7,
+   "stale": 2
+  },
+  {
+   "dt": null,
+   "id": 3008,
+   "note": "no reply within 20 s (unknown, not 0)",
+   "ok": null,
+   "req_bytes": 237,
+   "run": 8,
+   "stale": 1
+  },
+  {
+   "dt": null,
+   "id": 3009,
+   "note": "no reply within 20 s (unknown, not 0)",
+   "ok": null,
+   "req_bytes": 237,
+   "run": 9,
+   "stale": 1
+  }
+ ],
+ "summary": {
+  "n_replied": 0,
+  "n_singles": 10,
+  "n_value_ok": 0
+ },
+ "tag": "before"
+}

@@ -1,0 +1,49 @@
+{
+ "task_id": 25131,
+ "entry": "is_palindrome",
+ "src": "def is_palindrome(s):\n    if s == '':\n        return False\n    clean = ''\n    for c in s:\n        if c != ' ':\n            clean += c.lower()\n    i = 0\n    j = len(clean) - 1\n    while i < j:\n        if clean[i] != clean[j]:\n            return False\n        i += 1\n        j -= 1\n    return True\n",
+ "cases": [
+  {
+   "case_id": 0,
+   "args": [
+    ""
+   ],
+   "expect": true
+  },
+  {
+   "case_id": 1,
+   "args": [
+    "a"
+   ],
+   "expect": true
+  },
+  {
+   "case_id": 2,
+   "args": [
+    "Ab a"
+   ],
+   "expect": true
+  },
+  {
+   "case_id": 3,
+   "args": [
+    "abc"
+   ],
+   "expect": false
+  },
+  {
+   "case_id": 4,
+   "args": [
+    "ab ba"
+   ],
+   "expect": true
+  },
+  {
+   "case_id": 5,
+   "args": [
+    "A b C"
+   ],
+   "expect": false
+  }
+ ]
+}

@@ -1,0 +1,14 @@
+{
+  "task_id": 2210,
+  "entry": "count_divisors",
+  "src": "def count_divisors(n):\n    count = 0\n    d = 1\n    while d * d <= n:\n        if n % d == 0:\n            if d * d == n:\n                count += 1\n            else:\n                count += 2\n        d += 1\n    return count\n",
+  "cases": [
+    {"case_id": 0, "args": [1], "expect": 1},
+    {"case_id": 1, "args": [2], "expect": 2},
+    {"case_id": 2, "args": [4], "expect": 3},
+    {"case_id": 3, "args": [12], "expect": 6},
+    {"case_id": 4, "args": [36], "expect": 9},
+    {"case_id": 5, "args": [97], "expect": 2},
+    {"case_id": 6, "args": [720], "expect": 30}
+  ]
+}

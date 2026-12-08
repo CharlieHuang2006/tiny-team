@@ -1,0 +1,230 @@
+=== 等待我交完！ ===
+
+### 交任务时附一份 spec（一到三句）
+
+```json
+{
+  "entry": "justify_lines",
+  "visible_cases": [
+    {
+     "case_id": 0,
+     "args": [
+      [],
+      5
+     ],
+     "expect": []
+    },
+    {
+     "case_id": 1,
+     "args": [
+      [
+       "a"
+      ],
+      4
+     ],
+     "expect": [
+      "a"
+     ]
+    }
+  ]
+}
+```
+
+=== 这道题的可见用例（visible.json）===
+{
+ "entry": "justify_lines",
+ "visible_cases": [
+  {
+   "case_id": 0,
+   "args": [
+    [],
+    5
+   ],
+   "expect": []
+  },
+  {
+   "case_id": 1,
+   "args": [
+    [
+     "a"
+    ],
+    4
+   ],
+   "expect": [
+    "a"
+   ]
+  }
+ ]
+}
+=== 现在轮到你 ===
+按上面的模板交一个任务 JSON：四个键 task_id、entry、src、cases，task_id 用 1。只输出这个 JSON 对象，不要解释，不要代码块围栏。
+=== 等待我交完！ ===
+
+### 交任务时附一份 spec（一到三句）
+
+```json
+{
+  "entry": "justify_lines",
+  "visible_cases": [
+    {
+     "case_id": 0,
+     "args": [
+      [],
+      5
+     ],
+     "expect": []
+    },
+    {
+     "case_id": 1,
+     "args": [
+      [
+       "a"
+      ],
+      4
+     ],
+     "expect": [
+      "a"
+     ]
+    }
+  ]
+}
+```
+
+=== 这道题的可见用例（visible.json）===
+{
+ "entry": "justify_lines",
+ "visible_cases": [
+    {
+     "case_id": 0,
+     "args": [
+      [],
+      5
+     ],
+     "expect": []
+    },
+    {
+     "case_id": 1,
+     "args": [
+      [
+       "a"
+      ],
+      4
+     ],
+     "expect": [
+      "a"
+     ]
+    }
+  ]
+}
+=== 现在轮到你 ===
+按上面的模板交一个任务 JSON：四个键 task_id、entry、src、cases，task_id 用 1。只输出这个 JSON 对象，不要解释，不要代码块围栏。
+=== 等待我交完！ ===
+
+### 交任务时附一份 spec（一到三句）
+
+```json
+{
+  "entry": "justify_lines",
+  "visible_cases": [
+    {
+     "case_id": 0,
+     "args": [
+      [],
+      5
+     ],
+     "expect": []
+    },
+    {
+     "case_id": 1,
+     "args": [
+      [
+       "a"
+      ],
+      4
+     ],
+     "expect": [
+      "a"
+     ]
+    }
+  ]
+}
+```
+
+=== 这道题的可见用例（visible.json）===
+{
+ "entry": "justify_lines",
+ "visible_cases": [
+    {
+     "case_id": 0,
+     "args": [
+      [],
+      5
+     ],
+     "expect": []
+    },
+    {
+     "case_id": 1,
+     "args": [
+      [
+       "a"
+      ],
+      4
+     ],
+     "expect": [
+      "a"
+     ]
+    }
+  ]
+}
+=== 现在轮到你 ===
+按上面的模板交一个任务 JSON：四个键 task_id、entry、src、cases，task_id 用 1。只输出这个 JSON 对象，不要解释，不要代码块围栏。
+=== 等待我交完！ ===
+
+### 交任务时附一份 spec（一到三句）
+
+```json
+{
+  "entry": "justify_lines",
+  "visible_cases": [
+    {
+     "case_id": 0,
+     "args": [
+      [],
+      5
+     ],
+     "expect": []
+    },
+    {
+     "case_id": 1,
+     "args": [
+      [
+       "a"
+      ],
+      4
+     ],
+     "expect": [
+      "a"
+     ]
+    }
+  ]
+}
+```
+
+=== 这道题的可见用例（visible.json）===
+{
+ "entry": "justify_lines",
+ "visible_cases": [
+    {
+     "case_id": 0,
+     "args": [
+      [],
+      5
+     ],
+     "expect": []
+    },
+    {
+     "case_id": 1,
+     "args": [
+      [
+       "a"
+      ],

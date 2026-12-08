@@ -1,0 +1,41 @@
+# S2-06 host tests, 2026-11-29 06:32
+test_frames_stay_inside_the_line_limit (test_handbuilt.HandBuilt) ... ok
+test_layout_constants (test_handbuilt.HandBuilt) ... ok
+test_one_record_matches_the_spec (test_handbuilt.HandBuilt) ... ok
+test_second_record_chains_on_the_first (test_handbuilt.HandBuilt) ... ok
+test_boot_counter_is_recorded_and_carried (test_model.Records) ... ok
+test_chain_is_continuous (test_model.Records) ... ok
+test_empty_payload (test_model.Records) ... ok
+test_fragmentation_reassembles_exactly (test_model.Records) ... ok
+test_missing_fragment_becomes_frag_lost (test_model.Records) ... ok
+test_non_utf8_payload_is_bytes (test_model.Records) ... ok
+test_one_line_is_one_record (test_model.Records) ... ok
+test_out_of_order_fragments_still_reassemble (test_model.Records) ... ok
+test_unfinished_message_is_flushed_at_the_end (test_model.Records) ... ok
+test_frame_roundtrip (test_model.Wire) ... ok
+test_frames_are_at_most_240_bytes (test_model.Wire) ... ok
+test_oversize_chunk_is_refused (test_model.Wire) ... ok
+test_parser_rejects_what_it_should (test_model.Wire) ... ok
+test_at_least_twenty (test_vectors.Vectors) ... ok
+test_each_vector_matches_its_frozen_digest (test_vectors.Vectors) ... ok
+test_every_vector_verifies_clean (test_vectors.Vectors) ... ok
+test_required_cases_exist (test_vectors.Vectors) ... ok
+test_clean_image_verifies (test_verify.Clean) ... ok
+test_dump_round_trip (test_verify.Clean) ... ok
+test_deleted_record_is_named_as_deleted (test_verify.Damage) ... ok
+test_garbage_after_the_last_record_is_tamper (test_verify.Damage) ... ok
+test_half_written_tail_is_torn_not_tampered (test_verify.Damage) ... ok
+test_plausible_edit_with_fixed_crc_is_caught_by_the_chain (test_verify.Damage)
+The interesting tamper: content changed AND crc recomputed. ... ok
+test_short_garbage_tail_is_torn (test_verify.Damage) ... ok
+test_swapped_records_are_named_as_reordered (test_verify.Damage) ... ok
+test_tampered_payload_is_named (test_verify.Damage) ... ok
+test_matching_shadow_is_clean (test_verify.Shadow) ... ok
+test_shadow_disagreement_is_named (test_verify.Shadow) ... ok
+test_shadow_length_disagreement_is_named (test_verify.Shadow) ... ok
+
+----------------------------------------------------------------------
+Ran 57 tests in 0.669s
+
+OK
+{"bytes_pending": 0, "frames": 2, "lines": 2, "messages": 2, "next_msg_id": 3, "offset": 96, "skipped": 0}

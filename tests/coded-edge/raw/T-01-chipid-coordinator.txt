@@ -1,0 +1,19 @@
+WARNING: Deprecated: Command 'chip_id' is deprecated. Use 'chip-id' instead.
+esptool v5.6.0
+Serial port /dev/cu.usbserial-COORD:
+Connecting.....
+Detecting chip type... ESP32
+Connected to ESP32 on /dev/cu.usbserial-COORD:
+Chip type:          ESP32-D0WDQ6 (revision v1.1)
+Features:           Wi-Fi, BT, Dual Core + LP Core, 240MHz, Vref calibration in eFuse, Coding Scheme None
+Crystal frequency:  40MHz
+MAC:                02:00:00:00:00:01
+
+Uploading stub flasher...
+Running stub flasher...
+Stub flasher running.
+
+WARNING: ESP32 has no chip ID. Reading MAC address instead.
+MAC:                02:00:00:00:00:01
+
+Hard resetting via RTS pin...

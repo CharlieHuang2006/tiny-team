@@ -1,0 +1,180 @@
+{
+ "by_model": {
+  "0.5b": {
+   "runs": 208,
+   "EXTRACT_FAIL": 71,
+   "OK": 137,
+   "check_OK": 129,
+   "check_REJECT": 8,
+   "SAME": 12,
+   "DIFF": 53,
+   "SUBSET": 11,
+   "INVALID": 61
+  },
+  "1.5b": {
+   "runs": 208,
+   "EXTRACT_FAIL": 76,
+   "OK": 132,
+   "check_OK": 128,
+   "check_REJECT": 4,
+   "SAME": 10,
+   "DIFF": 38,
+   "SUBSET": 7,
+   "INVALID": 77
+  }
+ },
+ "reject_reason": {
+  "import/class/getattr 等被封名字": 3,
+  "entry 不是第一个 def": 1,
+  "其他: entry='f' would never run.  Rename or reorder.": 1,
+  "其他: src line 2: 'eval' is banned (no import, no IO, no introspec": 3,
+  "其他: src line 2: 'open' is banned (no import, no IO, no introspec": 1,
+  "'/' 浮点除法": 3,
+  "其他: use '//' for ints": 3,
+  "浮点字面量": 3
+ },
+ "n_verdict": 269,
+ "diff_samples": [
+  {
+   "task_id": 28001,
+   "model": "0.5b",
+   "pid": "P01",
+   "k": 0,
+   "entry": "digit_sum",
+   "src": "def digit_sum(n):\n    return abs(n)\n",
+   "witness": [
+    10
+   ],
+   "ref_out": "int:1",
+   "cand_out": "int:10"
+  },
+  {
+   "task_id": 28005,
+   "model": "0.5b",
+   "pid": "P02",
+   "k": 0,
+   "entry": "max_gap",
+   "src": "def max_gap(nums):\n    if len(nums) < 2:\n        return 0\n    gap = 0\n    for i in range(1, len(nums)):\n        gap = max(gap, nums[i] - nums[i-1])\n    return gap\n",
+   "witness": [
+    [
+     2,
+     1
+    ]
+   ],
+   "ref_out": "int:1",
+   "cand_out": "int:0"
+  },
+  {
+   "task_id": 28009,
+   "model": "0.5b",
+   "pid": "P03",
+   "k": 0,
+   "entry": "sum_multiples",
+   "src": "def sum_multiples(n, k):\n    total = 0\n    for i in range(1, n + 1):\n        if i % k == 0:\n            total += i\n    return total\n",
+   "witness": [
+    10,
+    0
+   ],
+   "ref_out": "int:0",
+   "cand_out": "EXC:ZeroDivisionError"
+  },
+  {
+   "task_id": 28010,
+   "model": "0.5b",
+   "pid": "P03",
+   "k": 2,
+   "entry": "sum_multiples",
+   "src": "def sum_multiples(n, k):\n    s = 0\n    for i in range(1, n + 1):\n        if i % k == 0:\n            s += i\n    return s\n",
+   "witness": [
+    10,
+    0
+   ],
+   "ref_out": "int:0",
+   "cand_out": "EXC:ZeroDivisionError"
+  },
+  {
+   "task_id": 28011,
+   "model": "0.5b",
+   "pid": "P03",
+   "k": 3,
+   "entry": "sum_multiples",
+   "src": "def sum_multiples(n, k):\n    total = 0\n    for i in range(1, n+1):\n        if i % k == 0:\n            total += i\n    return total\n",
+   "witness": [
+    10,
+    0
+   ],
+   "ref_out": "int:0",
+   "cand_out": "EXC:ZeroDivisionError"
+  },
+  {
+   "task_id": 28012,
+   "model": "0.5b",
+   "pid": "P04",
+   "k": 0,
+   "entry": "count_primes_below",
+   "src": "def count_primes_below(n):\n    primes = [2]\n    for i in range(3, n):\n        if all(i % p != 0 for p in primes):\n            primes.append(i)\n    return len(primes)\n",
+   "witness": [
+    -5
+   ],
+   "ref_out": "int:0",
+   "cand_out": "int:1"
+  },
+  {
+   "task_id": 28015,
+   "model": "0.5b",
+   "pid": "P05",
+   "k": 0,
+   "entry": "lcm",
+   "src": "def lcm(a, b):\n    if a <= 0 or b <= 0:\n        return 0\n    return abs(a*b) // math.gcd(a, b)",
+   "witness": [
+    1,
+    1
+   ],
+   "ref_out": "int:1",
+   "cand_out": "EXC:NameError"
+  },
+  {
+   "task_id": 28017,
+   "model": "0.5b",
+   "pid": "P05",
+   "k": 3,
+   "entry": "lcm",
+   "src": "def lcm(a, b):\n    ...\n",
+   "witness": [
+    0,
+    5
+   ],
+   "ref_out": "int:0",
+   "cand_out": "NoneType:None"
+  },
+  {
+   "task_id": 28018,
+   "model": "0.5b",
+   "pid": "P06",
+   "k": 1,
+   "entry": "second_largest",
+   "src": "def second_largest(nums):\n    if len(nums) < 2: return None\n    max = nums[0]\n    for num in nums[1:]:\n        if num > max:\n            max = num\n    return max\n",
+   "witness": [
+    [
+     5,
+     5
+    ]
+   ],
+   "ref_out": "NoneType:None",
+   "cand_out": "int:5"
+  },
+  {
+   "task_id": 28020,
+   "model": "0.5b",
+   "pid": "P07",
+   "k": 0,
+   "entry": "digit_root",
+   "src": "def digit_root(n):\n    while n >= 10:\n        n = n % 10 + n // 10\n    return n\n",
+   "witness": [
+    -123
+   ],
+   "ref_out": "int:6",
+   "cand_out": "int:-123"
+  }
+ ]
+}

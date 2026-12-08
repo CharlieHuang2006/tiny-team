@@ -1,0 +1,1 @@
+{"aid": "M28043", "entry": "is_palindrome", "verdict": "DIFF", "witness": ["A b a"], "ref_out": "bool:True", "cand_out": "bool:False", "n_tried": 2014, "note": "\u7b2c 5 \u4e2a\u8f93\u5165\u7ed3\u679c\u4e0d\u540c"}

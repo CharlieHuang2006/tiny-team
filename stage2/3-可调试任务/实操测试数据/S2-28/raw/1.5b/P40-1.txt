@@ -1,0 +1,92 @@
+你的代码在 board 上运行，自动运行，自动判，自动输出，格式与上述类似。
+== 交之前再做一次自检，确保符合要求。 ==
+
+---
+
+### 参考模型（不碰板子）
+
+```sh
+python3 task_model.py /path/to/your_task.json
+```
+
+```
+# 1) expect 套 4 层
+"cases": [{"case_id": 0, "args": [[]], "expect": [[[[1]]]]}]
+OK 1 cases
+
+# 2) expect 套 5 层
+"cases": [{"case_id": 0, "args": [[]], "expect": [[[[[1]]]]]}]
+REJECT cases[0].expect[0][0][0][0]: nested deeper than 4
+
+# 3) args 里那个参数套 3 层（加 args 自己这层 = 总数 4）
+"cases": [{"case_id": 0, "args": [[[[1]]]], "expect": [[[1]]]}]
+OK 1 cases
+
+# 4) args 里那个参数套 4 层（总数 5）
+"cases": [{"case_id": 0, "args": [[[[[1]]]]], "expect": [[[1]]]}]
+REJECT cases[0].args[0][0][0][0]: nested deeper than 4
+```
+
+---
+
+### 两个正例（附真实拒收理由）
+
+### 正例 A：整数
+
+```json
+{
+  "task_id": 101,
+  "entry": "sum_even",
+  "src": "def sum_even(nums):\n    total = 0\n    for x in nums:\n        if x % 2 == 0:\n            total += x\n    return total\n",
+  "cases": [
+    {"case_id": 0, "args": [[]], "expect": 0},
+    {"case_id": 1, "args": [[1, 3]], "expect": 0},
+    {"case_id": 2, "args": [[2, 4]], "expect": 6},
+    {"case_id": 3, "args": [[-2, 3, 6]], "expect": 4}
+  ]
+}
+```
+
+```
+# 1) expect 套 4 层
+"cases": [{"case_id": 0, "args": [[]], "expect": [[[[1]]]]}]
+OK 1 cases
+
+# 2) expect 套 5 层
+"cases": [{"case_id": 0, "args": [[]], "expect": [[[[[1]]]]]}]
+REJECT cases[0].expect[0][0][0][0]: nested deeper than 4
+
+# 3) args 里那个参数套 3 层（加 args 自己这层 = 总数 4）
+"cases": [{"case_id": 0, "args": [[[[1]]]], "expect": [[[1]]]}]
+OK 1 cases
+
+# 4) args 里那个参数套 4 层（总数 5）
+"cases": [{"case_id": 0, "args": [[[[[1]]]]], "expect": [[[1]]]}]
+REJECT cases[0].args[0][0][0][0]: nested deeper than 4
+```
+
+### 正例 B：字符串
+
+```json
+{
+  "task_id": 102,
+  "entry": "count_char",
+  "src": "def count_char(s, ch):\n    n = 0\n    for c in s:\n        if c == ch:\n            n += 1\n    return n\n",
+  "cases": [
+    {"case_id": 0, "args": ["", "a"], "expect": 0},
+    {"case_id": 1, "args": ["aaa", "a"], "expect": 3},
+    {"case_id": 2, "args": ["abc", "a"], "expect": 1},
+    {"case_id": 3, "args": ["aaa", "b"], "expect": 0},
+    {"case_id": 4, "args": ["AaA", "A"], "expect": 2}
+  ]
+}
+```
+
+```
+# 1) expect 套 4 层
+"cases": [{"case_id": 0, "args": [[]], "expect": [[[[1]]]]}]
+OK 1 cases
+
+# 2) expect 套 5 层
+"cases": [{"case_id": 0, "args": [[]], "expect": [[[[[1]]]]]}]
+REJECT cases[0].expect[0][0][0

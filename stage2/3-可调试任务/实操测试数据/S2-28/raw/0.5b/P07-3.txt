@@ -1,0 +1,13 @@
+```json
+{
+  "task_id": 1,
+  "entry": "digit_root",
+  "src": "def digit_root(n):\n    root = 0\n    while n > 0:\n        root = root * 10 + n % 10\n        n = n // 10\n    return root\n",
+  "cases": [
+    {"case_id": 0, "args": [0], "expect": 0},
+    {"case_id": 1, "args": [9], "expect": 9},
+    {"case_id": 2, "args": [123456789], "expect": 1},
+    {"case_id": 3, "args": [99999], "expect": 45}
+  ]
+}
+```

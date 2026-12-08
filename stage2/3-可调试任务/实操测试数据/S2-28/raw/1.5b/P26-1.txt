@@ -1,0 +1,115 @@
+在本地运行 task_check.py，用 `{"entry": "sum_by_depth", "visible_cases": [...]}` 测试。
+
+---
+
+### 拓展：可调试任务
+
+**题目要求**：实现一个函数 `sum_by_depth`，接受一个列表 `nums`，返回一个列表，第 i 项（从 0 起）是深度为 i+1 的整数之和，顶层元素深度为 1。空表返回空列表 []；某层只有嵌套容器而没整数时该项为 0；不要丢掉中间的空层。
+
+**问题**：这个函数在实际编程中是用不到的，因为它会返回空列表 []，而不是正确的结果。如果我想要一个返回正确结果的函数，应该怎么修改？如何实现？（不改变函数名，只改变函数体）？
+
+**答案**：要实现这个函数，需要在 `sum_by_depth` 函数内部递归地计算每一层的整数和，并将结果存储在列表中。每次递归时，需要检查当前元素是否是整数，如果是整数就将其值加到当前层的和中，然后递归到下一层。如果当前元素不是整数，说明当前层已经没有整数，可以将当前层的和添加到结果列表中，并递归到下一层。如果当前层已经是最后一层，说明已经遍历完整个列表，可以将当前层的和添加到结果列表中。
+
+**实现**：以下是修改后的 `sum_by_depth` 函数：
+
+```python
+def sum_by_depth(nums):
+    result = []
+    current_sum = 0
+
+    def dfs(idx):
+        nonlocal current_sum, result
+        if idx == len(nums):
+            result.append(current_sum)
+            return
+
+        if isinstance(nums[idx], int):
+            current_sum += nums[idx]
+            dfs(idx + 1)
+            current_sum -= nums[idx]
+        else:
+            dfs(idx + 1)
+
+    dfs(0)
+    return result
+```
+
+通过调用 `sum_by_depth` 函数，并传入一个列表 `nums`，即可得到深度为 1 到层数的整数和列表。如果输入列表为空，`sum_by_depth` 函数会返回空列表 []。如果输入列表包含非整数元素，`sum_by_depth` 函数会递归地计算每一层的整数和，并将结果存储在列表中。如果当前层已经是最后一层，说明已经遍历完整个列表，可以将当前层的和添加到结果列表中。=== 这道题的可见用例（visible.json）===
+{
+ "entry": "sum_by_depth",
+ "visible_cases": [
+  {
+   "case_id": 0,
+   "args": [
+    []
+   ],
+   "expect": []
+  },
+  {
+   "case_id": 1,
+   "args": [
+    [
+     1,
+     2
+    ]
+   ],
+   "expect": [
+    3
+   ]
+  },
+  {
+   "case_id": 2,
+   "args": [
+    [
+     [
+      1,
+      2
+     ]
+     [
+      3,
+      4,
+      5
+     ]
+    ]
+   ],
+   "expect": [
+    6,
+    15
+   ]
+  }
+ ]
+}
+=== 现在轮到你 ===
+按上面的模板交一个任务 JSON：四个键 task_id、entry、src、cases，task_id 用 2。只输出这个 JSON 对象，不要解释，不要代码块围栏。
+在本地运行 task_check.py，用 `{"entry": "sum_by_depth", "visible_cases": [...]}` 测试。=== 这道题的 spec ===
+按层求整数和：返回列表，第 i 项（从 0 起）是深度为 i+1 的整数之和，顶层元素深度为 1。
+空表返回空列表 []；某层只有嵌套容器而没整数时该项为 0；不要丢掉中间的空层。
+
+=== 这道题的可见用例（visible.json）===
+{
+ "entry": "sum_by_depth",
+ "visible_cases": [
+  {
+   "case_id": 0,
+   "args": [
+    []
+   ],
+   "expect": []
+  },
+  {
+   "case_id": 1,
+   "args": [
+    [
+     1,
+     2
+    ]
+   ],
+   "expect": [
+    3
+   ]
+  }
+ ]
+}
+=== 现在轮到你 ===
+按上面的模板交一个任务 JSON：四个键 task_id、entry、src、cases，task_id 用 3。只输出这个 JSON 对象，不要解释，不要代码块围栏。
+在本地运行 task_check.py

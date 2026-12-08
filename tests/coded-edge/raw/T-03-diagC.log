@@ -1,0 +1,15 @@
+# port=/dev/cu.usbserial-COORD baud=115200 boot=0.0s send=None duration=12.0s
+[   0.000] RX b') mesh: mesh event id=8\x1b[0m\r'
+[   0.000] RX b'root, vote(,)<><>\r'
+[   0.000] RX b'\x1b[0;32mI (116065x:12, root, vote(,)<><>\r'
+[   0.112] RX b'\x1b[0;32mI (84525) mesh: mesh event id=8\x1bI (118935) mesh: [wifi]disconnected reason:201(), continuous:6/max:12, root, vote(,)<><>\r'
+[   0.113] RX b'\x1b[0;32mI (118935) mesh: mesh event id=8\x1b[0m\r'
+[   2.984] RX b'I (121805) mesh: [wifi]disconnected reason:201(), continuous:0/max:12, root, vote(,)<><>\r'
+[   2.984] RX b'\x1b[0;32mI (121805) mesh: mesh event id=8\x1b[0m\r'
+[   5.848] RX b'I (124665) mesh: [wifi]disconnected reason:201(), continuous:1/max:12, root, vote(,)<><>\r'
+[   5.848] RX b'\x1b[0;32mI (124665) mesh: mesh event id=8\x1b[0m\r'
+[   8.710] RX b'I (127535) mesh: [wifi]disconnected reason:201(), continuous:2/max:12, root, vote(,)<><>\r'
+[   8.711] RX b'\x1b[0;32mI (127535) mesh: mesh event id=8\x1b[0m\r'
+[  11.574] RX b'I (130395) mesh: [wifi]disconnected reason:201(), continuous:3/max:12, root, vote(,)<><>\r'
+[  11.575] RX b'\x1b[0;32mI (130395) mesh: mesh event id=8\x1b[0m\r'
+# done, 803 raw bytes

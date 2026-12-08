@@ -1,0 +1,1 @@
+{"aid": "M28117", "entry": "remove_outer_parens", "verdict": "DIFF", "witness": ["()"], "ref_out": "str:''", "cand_out": "str:'()'", "n_tried": 2010, "note": "\u7b2c 2 \u4e2a\u8f93\u5165\u7ed3\u679c\u4e0d\u540c"}

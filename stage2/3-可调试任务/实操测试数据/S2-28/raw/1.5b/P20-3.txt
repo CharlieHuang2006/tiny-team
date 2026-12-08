@@ -1,0 +1,211 @@
+```json
+{
+  "task_id": 1,
+  "entry": "f",
+  "src": "def f(a):\n    return a",
+  "cases": [
+    {"case_id": 0, "args": [2], "expect": 2}
+  ]
+}
+``` === 轮到下一个人 ===
+```json
+{
+  "task_id": 2,
+  "entry": "title_words",
+  "visible_cases": [
+    {
+     "case_id": 0,
+     "args": [
+      ""
+     ],
+     "expect": ""
+    },
+    {
+     "case_id": 1,
+     "args": [
+      "hello world"
+     ],
+     "expect": "Hello World"
+    }
+  ]
+}
+``` === 轮到下一个人 ===
+```json
+{
+  "task_id": 3,
+  "entry": "title_words",
+  "visible_cases": [
+    {
+     "case_id": 0,
+     "args": [
+      ""
+     ],
+     "expect": ""
+    },
+    {
+     "case_id": 1,
+     "args": [
+      "hello world"
+     ],
+     "expect": "Hello World"
+    }
+  ]
+}
+``` === 轮到下一个人 ===
+```json
+{
+  "task_id": 4,
+  "entry": "title_words",
+  "visible_cases": [
+    {
+     "case_id": 0,
+     "args": [
+      ""
+     ],
+     "expect": ""
+    },
+    {
+     "case_id": 1,
+     "args": [
+      "hello world"
+     ],
+     "expect": "Hello World"
+    }
+  ]
+}
+``` === 轮到下一个人 ===
+```json
+{
+  "task_id": 5,
+  "entry": "title_words",
+  "visible_cases": [
+    {
+     "case_id": 0,
+     "args": [
+      ""
+     ],
+     "expect": ""
+    },
+    {
+     "case_id": 1,
+     "args": [
+      "hello world"
+     ],
+     "expect": "Hello World"
+    }
+  ]
+}
+``` === 轮到下一个人 ===
+```json
+{
+  "task_id": 6,
+  "entry": "title_words",
+  "visible_cases": [
+    {
+     "case_id": 0,
+     "args": [
+      ""
+     ],
+     "expect": ""
+    },
+    {
+     "case_id": 1,
+     "args": [
+      "hello world"
+     ],
+     "expect": "Hello World"
+    }
+  ]
+}
+``` === 轮到下一个人 ===
+```json
+{
+  "task_id": 7,
+  "entry": "count_char",
+  "src": "def count_char(s, ch):\n    n = 0\n    ...\n",
+  "cases": [
+    {"case_id": 0, "args": ["", "a"], "expect": 0},
+    {"case_id": 1, "args": ["aaa", "a"], "expect": 3}
+  ]
+}
+```
+```json
+{
+  "task_id": 8,
+  "entry": "f",
+  "src": "def f(a):\n    return a",
+  "cases": [
+    {"case_id": 0, "args": [2], "expect": 2}
+  ]
+}
+``` === 轮到下一个人 ===
+```json
+{
+  "task_id": 9,
+  "entry": "title_words",
+  "visible_cases": [
+    {
+     "case_id": 0,
+     "args": [
+      ""
+     ],
+     "expect": ""
+    },
+    {
+     "case_id": 1,
+     "args": [
+      "hello world"
+     ],
+     "expect": "Hello World"
+    }
+  ]
+}
+``` === 轮到下一个人 ===
+```json
+{
+  "task_id": 10,
+  "entry": "title_words",
+  "visible_cases": [
+    {
+     "case_id": 0,
+     "args": [
+      ""
+     ],
+     "expect": ""
+    },
+    {
+     "case_id": 1,
+     "args": [
+      "hello world"
+     ],
+     "expect": "Hello World"
+    }
+  ]
+}
+``` === 轮到下一个人 ===
+```json
+{
+  "task_id": 11,
+  "entry": "title_words",
+  "visible_cases": [
+    {
+     "case_id": 0,
+     "args": [
+      ""
+     ],
+     "expect": ""
+    },
+    {
+     "case_id": 1,
+     "args": [
+      "hello world"
+     ],
+     "expect": "Hello World"
+    }
+  ]
+}
+```
+```json
+{
+  "task_id": 12,
+ 

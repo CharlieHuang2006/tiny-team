@@ -1,0 +1,117 @@
+```json
+{
+  "task_id": 1414,
+  "entry": "longest_valid_parens",
+  "src": "def longest_valid_parens(s):\n    ...",
+  "cases": [
+    {"case_id": 0, "args": [""], "expect": 0},
+    {"case_id": 1, "args": ["("], "expect": 0},
+    {"case_id": 2, "args": [")"], "expect": 0},
+    {"case_id": 3, "args": ["()"], "expect": 2},
+    {"case_id": 4, "args": ["(()())"], "expect": 6},
+    {"case_id": 5, "args": ["()()()"], "expect": 8},
+    {"case_id": 6, "args": [")()()"], "expect": 4},
+    {"case_id": 7, "args": [")(()()"], "expect": 2},
+    {"case_id": 8, "args": ["(()())()"], "expect": 10},
+    {"case_id": 9, "args": ["(()())()()()"], "expect": 14},
+    {"case_id": 10, "args": ["((()))()())"], "expect": 12}
+  ]
+}
+```python
+# task_check.py
+import json
+
+def task_check(task_path):
+    with open(task_path, "r") as f:
+        data = json.load(f)
+
+    for case in data["cases"]:
+        try:
+            exec(data["src"])
+            exec(f"res = {data['entry']}({json.dumps(case['args'])})")
+            if res == case["expect"]:
+                print(f"OK {case['case_id']} cases")
+            else:
+                print(f"REJECT {case['case_id']} cases[{case['expect'][0]}]: {res}")
+        except Exception as e:
+            print(f"ERROR {case['case_id']} cases: {e}")
+        except MemoryError:
+            print(f"MEMORY {case['case_id']} cases")
+        except TimeoutError:
+            print(f"TIMEOUT {case['case_id']} cases")
+
+if __name__ == "__main__":
+    task_check("mini-team/Project Stage 2/3-可调试任务/code/visible.json")
+```
+```python
+# task_model.py
+import json
+from typing import *
+from collections import *
+import inspect
+
+def task_model(task_path):
+    with open(task_path, "r") as f:
+        data = json.load(f)
+
+    for case in data["cases"]:
+        src = data["src"]
+        entry = data["entry"]
+        args = case["args"]
+        expect = case["expect"]
+
+        # 找到函数定义
+        def def_of_entry(src, entry):
+            for line in src.split("\n"):
+                if line.strip().startswith(f"def {entry}"):
+                    return line.strip()
+            return None
+
+        def_of_entry_src = def_of_entry(src, entry)
+        if not def_of_entry_src:
+            print(f"ERROR {case['case_id']} cases: entry not found in src")
+            continue
+
+        def_of_entry_args = def_of_entry_src.split("(")[1].split(")")[0]
+        def_of_entry_args = def_of_entry_args.split(", ")
+
+        # 找到所有变量
+        all_vars = [v for v in def_of_entry_args if v not in ["self", "cls"]]
+
+        # 生成函数调用
+        if entry in args:
+            arg = args[entry]
+            if isinstance(arg, list):
+                arg = json.dumps(arg)
+            call = f"{entry}({arg})"
+        else:
+            call = f"{entry}()"
+
+        # 执行函数
+        try:
+            exec(src)
+            exec(call)
+            res = locals()[entry]
+            if res == expect:
+                print(f"OK {case['case_id']} cases")
+            else:
+                print(f"REJECT {case['case_id']} cases[{expect[0]}]: {res}")
+        except Exception as e:
+            print(f"ERROR {case['case_id']} cases: {e}")
+        except MemoryError:
+            print(f"MEMORY {case['case_id']} cases")
+        except TimeoutError:
+            print(f"TIMEOUT {case['case_id']} cases")
+
+if __name__ == "__main__":
+    task_model("mini-team/Project Stage 2/3-可调试任务/code/visible.json")
+```
+
+---
+
+### 交任务时一起附一份 spec（一到三句）
+
+`src` 和用例之外，再写一到三句话说明输入；spec 不进 JSON（JSON 还是四个键），和 JSON 一起交。
+必须写两样：
+
+1. **每个参数的类型、长度

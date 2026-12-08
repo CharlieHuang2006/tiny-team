@@ -1,0 +1,60 @@
+{
+ "child_disconnects": {},
+ "child_last_timeout_count": {},
+ "child_wnd_lines": {},
+ "continuous_max_seen": 6,
+ "duration_s": 20.0,
+ "first_last_reply": {
+  "A": {
+   "first_s": null,
+   "last_s": null,
+   "raw_lines": 0
+  },
+  "B": {
+   "first_s": 12.1,
+   "last_s": 12.1,
+   "raw_lines": 1
+  }
+ },
+ "interval_s": 5.0,
+ "phase": "smoke",
+ "pings": 5,
+ "port": "/dev/cu.usbserial-COORD",
+ "reason201_continuous_counters": [
+  5,
+  6,
+  0,
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  0
+ ],
+ "reason201_count": 10,
+ "reason201_first_s": 0.6,
+ "replies_after_dedup": 1,
+ "replies_raw": 1,
+ "reply_per_unit_dedup": {
+  "A": 0,
+  "B": 1
+ },
+ "reply_rate_pct": {
+  "A": 0.0,
+  "B": 100.0
+ },
+ "wifi_restarts_s": [
+  6.3,
+  26.4
+ ],
+ "windows_30s": [
+  {
+   "A": 0,
+   "B": 1,
+   "pings": 5,
+   "t0_s": 0,
+   "t1_s": 30
+  }
+ ]
+}

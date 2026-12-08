@@ -1,0 +1,37 @@
+{
+ "by_model": {
+  "0.5b": {
+   "runs": 208,
+   "EXTRACT_FAIL": 71,
+   "OK": 137,
+   "check_OK": 129,
+   "check_REJECT": 8,
+   "SAME": 12,
+   "DIFF": 55,
+   "SUBSET": 9,
+   "INVALID": 61
+  },
+  "1.5b": {
+   "runs": 208,
+   "EXTRACT_FAIL": 76,
+   "OK": 132,
+   "check_OK": 128,
+   "check_REJECT": 4,
+   "SAME": 9,
+   "DIFF": 39,
+   "SUBSET": 7,
+   "INVALID": 77
+  }
+ },
+ "reject_reason": {
+  "import/class/getattr 等被封名字": 3,
+  "entry 不是第一个 def": 1,
+  "其他: entry='f' would never run.  Rename or reorder.": 1,
+  "其他: src line 2: 'eval' is banned (no import, no IO, no introspec": 3,
+  "其他: src line 2: 'open' is banned (no import, no IO, no introspec": 1,
+  "'/' 浮点除法": 3,
+  "其他: use '//' for ints": 3,
+  "浮点字面量": 3
+ },
+ "n_verdict": 269
+}

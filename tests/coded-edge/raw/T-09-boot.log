@@ -1,0 +1,154 @@
+# port=/dev/cu.usbserial-COORD baud=115200 reset=rts duration=25.0s
+[   0.000] 016 bal=-926510094425920 h1=0.765 L=394 C=5 R=89
+[   0.001]  t=3s wave=-0.PI_FAST_FLASH_BOOT)
+[   0.001] configsip: 0, SPIWP:0xee
+[   0.009] clk_drv:0x00,q_drets Jun  8 2016 00:22:57
+[   0.009] 
+[   0.015] rst:0x1 (POWERON_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+[   0.015] configsip: 0, SPIWP:0xee
+[   0.020] clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+[   0.026] mode:DIO, clock div:2
+[   0.026] load:0x3fff0030,len:7176
+[   0.031] load:0x40078000,len:15660
+[   0.031] ho 0 tail 12 room 4
+[   0.031] load:0x40080400,len:4
+[   0.034] load:0x40080404,len:3904
+[   0.034] entry 0x40080640
+[   0.046] [0;32mI (31) boot: ESP-IDF v5.3.6-23-gc54ee794c20 2nd stage bootloader[0m
+[   0.052] [0;32mI (31) boot: compile time Nov 27 2026 06:43:16[0m
+[   0.052] [0;32mI (32) boot: Multicore bootloader[0m
+[   0.057] [0;32mI (36) boot: chip revision: v1.1[0m
+[   0.063] [0;32mI (40) boot.esp32: SPI Speed      : 40MHz[0m
+[   0.069] [0;32mI (45) boot.esp32: SPI Mode       : DIO[0m
+[   0.074] [0;32mI (49) boot.esp32: SPI Flash Size : 16MB[0m
+[   0.074] [0;32mI (54) boot: Enabling RNG early entropy source...[0m
+[   0.080] [0;32mI (59) boot: Partition Table:[0m
+[   0.085] [0;32mI (63) boot: ## Label            Usage          Type ST Offset   Length[0m
+[   0.097] [0;32mI (70) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[   0.102] [0;32mI (78) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[   0.108] [0;32mI (85) boot:  2 factory          factory app      00 00 00010000 00300000[0m
+[   0.113] [0;32mI (93) boot: End of partition table[0m
+[   0.120] [0;32mI (97) esp_image: segment 0: paddr=00010020 vaddr=3f400020 size=28988h (166280) map[0m
+[   0.177] [0;32mI (162) esp_image: segment 1: paddr=000389b0 vaddr=3ffb0000 size=04750h ( 18256) load[0m
+[   0.188] [0;32mI (169) esp_image: segment 2: paddr=0003d108 vaddr=40080000 size=02f10h ( 12048) load[0m
+[   0.192] [0;32mI (174) esp_image: segment 3: paddr=00040020 vaddr=400d0020 size=c149ch (791708) map[0m
+[   0.460] [0;32mI (448) esp_image: segment 4: paddr=001014c4 vaddr=40082f10 size=182c4h ( 99012) load[0m
+[   0.515] [0;32mI (500) boot: Loaded app from partition at offset 0x10000[0m
+[   0.516] [0;32mI (500) boot: Disabling RNG early entropy source...[0m
+[   0.522] [0;32mI (513) cpu_start: Multicore app[0m
+[   0.531] [0;32mI (521) cpu_start: Pro cpu start user code[0m
+[   0.536] [0;32mI (521) cpu_start: cpu freq: 160000000 Hz[0m
+[   0.542] [0;32mI (521) app_init: Application information:[0m
+[   0.547] [0;32mI (524) app_init: Project name:     ternary_hud[0m
+[   0.553] [0;32mI (529) app_init: App version:      dcf00ba-dirty[0m
+[   0.559] [0;32mI (535) app_init: Compile time:     Nov 28 2026 07:37:27[0m
+[   0.564] [0;32mI (541) app_init: ELF file SHA256:  b9fd6262b...[0m
+[   0.570] [0;32mI (546) app_init: ESP-IDF:          v5.3.6-23-gc54ee794c20[0m
+[   0.575] [0;32mI (552) efuse_init: Min chip rev:     v0.0[0m
+[   0.581] [0;32mI (557) efuse_init: Max chip rev:     v3.99 [0m
+[   0.586] [0;32mI (562) efuse_init: Chip rev:         v1.1[0m
+[   0.592] [0;32mI (567) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[   0.597] [0;32mI (574) heap_init: At 3FFAE6E0 len 00001920 (6 KiB): DRAM[0m
+[   0.603] [0;32mI (580) heap_init: At 3FFBB970 len 00024690 (145 KiB): DRAM[0m
+[   0.608] [0;32mI (586) heap_init: At 3FFE0440 len 00003AE0 (14 KiB): D/IRAM[0m
+[   0.620] [0;32mI (593) heap_init: At 3FFE4350 len 0001BCB0 (111 KiB): D/IRAM[0m
+[   0.625] [0;32mI (599) heap_init: At 4009B1D4 len 00004E2C (19 KiB): IRAM[0m
+[   0.625] [0;32mI (607) spi_flash: detected chip: generic[0m
+[   0.631] [0;32mI (610) spi_flash: flash io: dio[0m
+[   0.636] [0;32mI (615) main_task: Started on CPU0[0m
+[   0.642] [0;32mI (625) main_task: Calling app_main()[0m
+[   0.647] [0;32mI (625) main: ternary-hud: 三进制 Lorenz 混沌计算单元启动[0m
+[   0.658] [0;32mI (625) gpio: GPIO[4]| InputEn: 0| OutputEn: 1| OpenDrain: 0| Pullup: 0| Pulldown: 0| Intr:0 [0m
+[   0.664] [0;32mI (635) gpio: GPIO[16]| InputEn: 0| OutputEn: 1| OpenDrain: 0| Pullup: 0| Pulldown: 0| Intr:0 [0m
+[   0.672] [0;32mI (645) gpio: GPIO[23]| InputEn: 0| OutputEn: 1| OpenDrain: 0| Pullup: 0| Pulldown: 0| Intr:0 [0m
+[   0.790] [0;32mI (775) lcd: ST7789 240x135 on SPI2, MOSI=19 SCLK=18 CS=5 DC=16 RST=23 BL=4[0m
+[   0.794] [0;32mI (775) speaker: 混沌音频输出就绪 (DAC1=GPIO25, 20000Hz)[0m
+[   0.836] I (825) wifi:wifi driver task: 3ffe725c, prio:23, stack:6656, core=0
+[   0.852] I (835) wifi:wifi firmware version: d7c8292
+[   0.858] I (835) wifi:wifi certification version: v7.0
+[   0.864] I (835) wifi:config NVS flash: enabled
+[   0.864] I (835) wifi:config nano formating: disabled
+[   0.869] I (845) wifi:Init data frame dynamic rx buffer num: 32
+[   0.875] I (845) wifi:Init static rx mgmt buffer num: 5
+[   0.880] I (855) wifi:Init management short buffer num: 32
+[   0.880] I (855) wifi:Init dynamic tx buffer num: 32
+[   0.886] I (865) wifi:Init static rx buffer size: 1600
+[   0.891] I (865) wifi:Init static rx buffer num: 10
+[   0.897] I (865) wifi:Init dynamic rx buffer num: 32
+[   0.897] [0;32mI (875) wifi_init: rx ba win: 6[0m
+[   0.902] [0;32mI (875) wifi_init: accept mbox: 6[0m
+[   0.908] [0;32mI (875) wifi_init: tcpip mbox: 32[0m
+[   0.908] [0;32mI (885) wifi_init: udp mbox: 6[0m
+[   0.914] [0;32mI (885) wifi_init: tcp mbox: 6[0m
+[   0.919] [0;32mI (895) wifi_init: tcp tx win: 5760[0m
+[   0.919] [0;32mI (895) wifi_init: tcp rx win: 5760[0m
+[   0.925] [0;32mI (895) wifi_init: tcp mss: 1440[0m
+[   0.930] [0;32mI (905) wifi_init: WiFi IRAM OP enabled[0m
+[   0.936] [0;32mI (905) wifi_init: WiFi RX IRAM OP enabled[0m
+[   0.941] I (915) wifi:Set ps type: 0, coexist: 0
+[   0.941] 
+[   0.943] [0;32mI (915) phy_init: phy_version 4863,a3a4459,Oct 28 2025,14:30:06[0m
+[   1.029] I (1005) wifi:mode : sta (02:00:00:00:00:01) + softAP (02:00:00:00:00:06)
+[   1.030] I (1005) wifi:enable tsf
+[   1.035] I (1015) wifi:Total power save buffer number: 16
+[   1.040] I (1015) wifi:Init max length of beacon: 752/752
+[   1.040] I (1015) wifi:Init max length of beacon: 752/752
+[   1.046] I (1025) mesh: <nvs>read layer:0, err:0x1102
+[   1.052] I (1025) mesh: <nvs>read assoc:0, err:0x1102
+[   1.052] I (1025) wifi:Set ps type: 0, coexist: 0
+[   1.052] 
+[   1.059] I (1045) wifi:Total power save buffer number: 16
+[   1.323] [0;32mI (1305) mesh: esp_mesh_set_config 返回: ESP_OK (0x0)[0m
+[   1.323] I (1305) mesh: [IO]disable self-organizing<reconnect>
+[   1.329] I (1315) mesh: [CONFIG]connect to router:NONE, 02:00:00:00:00:05
+[   1.335] [0;32mI (1315) mesh: mesh started[0m
+[   1.340] [0;32mI (1315) mesh: esp_mesh_start 返回: ESP_OK (0x0)[0m
+[   1.346] I (1315) mesh: [IO]disable self-organizing<stop reconnect>
+[   1.351] [0;32mI (1315) mesh: ESP-MESH 启动，角色=root(中间人)，mesh_id=TMNTEA[0m
+[   1.357] E (1325) wifi:sta is connecting, cannot stop scan process
+[   1.368] [0;32mI (1335) mesh: root 固定拓扑：关闭自组网=ESP_OK，停止扫描=ESP_ERR_WIFI_STATE[0m
+[   1.374] [0;32mI (1345) main: console rx: 4096 B ring buffer[0m
+[   1.374] 
+[   1.378] [AI console ready] 输入 JSON 问题回车提交。例: {"tone":0.9,"noise":0.1,"energy":0.5}
+[   1.378] 
+[   4.191] I (4175) mesh: [wifi]disconnected reason:201(), continuous:1/max:12, root, vote(,)<><>
+[   4.196] [0;32mI (4175) mesh: mesh event id=8[0m
+[   4.207] I (4175) mesh: <mesh_nwk_task_main,4597>parent is set<stop reconnect>g_is_wifi_connecting:0, g_is_wifi_disconnecting:0, g_mesh_stop_reconnection:1
+[   4.208] [0;32mI (4185) mesh: mesh event id=21[0m
+[   4.525] I (4515) wifi:station: 02:00:00:00:00:02 join, AID=1, bgn, 40U
+[   4.534] [0;32mI (4525) mesh: mesh event id=25[0m
+[   4.565] [0;32mI (4545) mesh: mesh event id=5[0m
+[   4.568] [0;32mI (4555) mesh: child connected: 02:00:00:00:00:02[0m
+[   6.791] [0;32mI (6775) mic: 声波三进制切片就绪 (INMP441, 16kHz, SCK=22 WS=33 SD=26)[0m
+[   7.799] REC t=1s wave=+0.055 bal=-926510094425920 h1=1.130 L=73 C=4 R=91
+[   8.799] REC t=2s wave=-0.097 bal=-926510094425920 h1=0.941 L=233 C=4 R=91
+[   9.798] REC t=3s wave=+0.005 bal=-926510094425920 h1=0.760 L=393 C=4 R=91
+[  10.798] REC t=4s wave=+0.036 bal=-926510094425920 h1=0.638 L=553 C=4 R=91
+[  11.683] I (11665) wifi:station: 02:00:00:00:00:03 join, AID=2, bgn, 40U
+[  11.689] [0;32mI (11675) mesh: mesh event id=25[0m
+[  11.809] REC t=5s wave=-0.033 bal=-926510094425920 h1=0.552 L=713 C=4 R=91
+[  12.809] REC t=6s wave=+0.010 bal=-926510094425920 h1=0.488 L=873 C=4 R=91
+[  13.808] REC t=7s wave=-0.051 bal=-926510094425920 h1=0.438 L=1033 C=4 R=91
+[  14.819] REC t=8s wave=-0.088 bal=926510094424827 h1=0.816 L=1036 C=30 R=222
+[  15.725] I (15705) wifi:station: 02:00:00:00:00:03 leave, AID = 2, reason = 15, bss_flags is 34311266, bss:0x3fffedd8
+[  15.727] [0;32mI (15705) mesh: mesh event id=4[0m
+[  15.829] REC t=9s wave=+0.016 bal=-926510094424827 h1=0.854 L=1167 C=59 R=222
+[  16.829] REC t=10s wave=+0.006 bal=926510094425556 h1=1.028 L=1167 C=75 R=366
+[  17.829] REC t=11s wave=+0.186 bal=926510094425920 h1=1.191 L=1167 C=140 R=461
+[  17.882] [route] cc -> mesh broadcast: {"t":"cc","i":2000,"o":"mv","r":0,"w":10,"n":4,"M":"75ff1d52bbe9e2a2c7bb186cfcf403aaa3c764d463e95c22eee38c65dd2bb2600e8e3b9bbe845bd01888a4e0e2e97ea3309e7b8144ab5c39b78d99bad5a90bcc87131f953a08e081a7d369446b5a6b88","v":"cef6c4b1359d0fd5"}
+[  18.840] REC t=12s wave=-0.108 bal=-926510094425920 h1=1.162 L=1305 C=147 R=476
+[  19.363] [mesh] {"k":"r","i":2000,"r":0,"s":"ok","v":"365750c78f313299ed0aa6aca5019c2df28b3542","c":"f0f6"}
+[  19.392] [route] cc -> mesh broadcast: {"t":"cc","i":2001,"o":"mv","r":1,"w":10,"n":4,"M":"9d1f56df2a52c9ce161ba9865518f41f9f57393331836cc3079424e12ea2dbc06054fc43e0ec60b3e6a642274f7ea0d0da54f86e38e6b3c439c38c528186449ad9cff78eefb778e8ca6cfef15f95f031","v":"cef6c4b1359d0fd5"}
+[  19.840] REC t=13s wave=+0.037 bal=-926510094425920 h1=1.114 L=1465 C=147 R=476
+[  20.299] W (20285) wifi:no need to send deauth when softap is sending deauth
+[  20.799] REC t=14s wave=-0.003 bal=-926510094425920 h1=1.072 L=1617 C=147 R=476
+[  20.873] [mesh] {"k":"r","i":2001,"r":1,"s":"ok","v":"3e1078473ffcc14fa67c1affd3686429b04b80d3","c":"ed0c"}
+[  20.902] [route] cc -> mesh broadcast: {"t":"cc","i":2002,"o":"mv","r":2,"w":10,"n":4,"M":"132d7431e63bac7fddd6c1f2521bf7c9432d9e07956cc8e5f677b1460bdc8e2f6ee237ed9f7fbc83ff2ee70732761f820b0173fe7d91100cf150261b573e506660f1173229ce5978724e6844caef5bc8","v":"cef6c4b1359d0fd5"}
+[  21.424] I (21405) wifi:station: 02:00:00:00:00:03 join, AID=2, bgn, 40U
+[  21.431] [0;32mI (21415) mesh: mesh event id=25[0m
+[  21.829] REC t=15s wave=+0.036 bal=-926510094425920 h1=1.031 L=1777 C=147 R=476
+[  22.839]  R=476
+[  24.290] [mesh] {"k":"r","i":2002,"r":2,"s":"ok","v":"7467c90ecf2df3e89395c1ab78780065a2e5b615","c":"af20"}
+[  24.319] [route] cc -> mesh broadcast: {"t":"cc","i":2005,"o":"mv","r":0,"w":10,"n":4,"M":"75ff1d52bbe9e2a2c7bb186cfcf403aaa3c764d463e95c22eee38c65dd2bb2600e8e3b9bbe845bd01888a4e0e2e97ea3309e7b8144ab5c39b78d99bad5a90bcc87131f953a08e081a7d369446b5a6b88","v":"cef6c4b1359d0fd5"}
+[  24.809] REC t=18s wave=+0.066 bal=-926510094425920 h1=0.925 L=2249 C=147 R=476
+# done, 9812 raw bytes

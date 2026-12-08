@@ -1,0 +1,71 @@
+Executing action: app-flash
+Running ninja in directory ~/esp/mini-team/coordinator/firmware/build
+Executing "ninja app-flash"...
+[1/2] cd ~/esp/mini-team/coordinator/firmware/build/esp-idf/esptool_py && ~/.espressif/python_env/idf5.3_py3.15_env/bin/python ~/esp/esp-idf/components/partition_table/check_sizes.py --offset 0x8000 partition --type app ~/esp/mini-team/coordinator/firmware/build/partition_table/partition-table.bin ~/esp/mini-team/coordinator/firmware/build/ternary_hud.bin
+ternary_hud.bin binary size 0x1096c0 bytes. Smallest app partition is 0x300000 bytes. 0x1f6940 bytes (65%) free.
+[1/2] cd ~/esp/esp-idf/components/esptool_py && /opt/homebrew/bin/cmake -D IDF_PATH=~/esp/esp-idf -D "SERIAL_TOOL=~/.espressif/python_env/idf5.3_py3.15_env/bin/python;;~/esp/esp-idf/components/esptool_py/esptool/esptool.py;--chip;esp32" -D "SERIAL_TOOL_ARGS=--before=default_reset;--after=hard_reset;write_flash;@app-flash_args" -D WORKING_DIRECTORY=~/esp/mini-team/coordinator/firmware/build -P ~/esp/esp-idf/components/esptool_py/run_serial_tool.cmake
+esptool.py --chip esp32 -p /dev/cu.usbserial-COORD -b 230400 --before=default_reset --after=hard_reset write_flash --flash_mode dio --flash_freq 40m --flash_size 16MB 0x10000 ternary_hud.bin
+esptool.py v4.12.0
+Serial port /dev/cu.usbserial-COORD
+Connecting.....
+Chip is ESP32-D0WDQ6 (revision v1.1)
+Features: WiFi, BT, Dual Core, 240MHz, VRef calibration in efuse, Coding Scheme None
+Crystal is 40MHz
+MAC: 02:00:00:00:00:01
+Uploading stub...
+Running stub...
+Stub running...
+Changing baud rate to 230400
+Changed.
+Configuring flash size...
+Flash will be erased from 0x00010000 to 0x00119fff...
+Compressed 1087168 bytes to 684842...
+Writing at 0x00010000... (2 %)
+Writing at 0x0001dca8... (4 %)
+Writing at 0x000275be... (7 %)
+Writing at 0x00034035... (9 %)
+Writing at 0x0003eebd... (11 %)
+Writing at 0x0004485c... (14 %)
+Writing at 0x0004a6ca... (16 %)
+Writing at 0x00050284... (19 %)
+Writing at 0x0005623e... (21 %)
+Writing at 0x0005c291... (23 %)
+Writing at 0x000622c4... (26 %)
+Writing at 0x00068032... (28 %)
+Writing at 0x0006db98... (30 %)
+Writing at 0x00073233... (33 %)
+Writing at 0x00078c37... (35 %)
+Writing at 0x0007e24a... (38 %)
+Writing at 0x000838b6... (40 %)
+Writing at 0x000890ce... (42 %)
+Writing at 0x0008e969... (45 %)
+Writing at 0x00094132... (47 %)
+Writing at 0x000996e9... (50 %)
+Writing at 0x0009eb6a... (52 %)
+Writing at 0x000a47b3... (54 %)
+Writing at 0x000aa679... (57 %)
+Writing at 0x000afd96... (59 %)
+Writing at 0x000b5446... (61 %)
+Writing at 0x000bafdf... (64 %)
+Writing at 0x000c1208... (66 %)
+Writing at 0x000c69b2... (69 %)
+Writing at 0x000cc594... (71 %)
+Writing at 0x000d2295... (73 %)
+Writing at 0x000d7d62... (76 %)
+Writing at 0x000ddc32... (78 %)
+Writing at 0x000e3975... (80 %)
+Writing at 0x000e91f3... (83 %)
+Writing at 0x000ee775... (85 %)
+Writing at 0x000f7a0f... (88 %)
+Writing at 0x000fd83d... (90 %)
+Writing at 0x00103906... (92 %)
+Writing at 0x001094e3... (95 %)
+Writing at 0x0010f790... (97 %)
+Writing at 0x00114f5b... (100 %)
+Wrote 1087168 bytes (684842 compressed) at 0x00010000 in 33.3 seconds (effective 261.6 kbit/s)...
+Hash of data verified.
+
+Leaving...
+Hard resetting via RTS pin...
+Done
+EXIT=0

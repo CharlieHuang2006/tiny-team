@@ -1,0 +1,63 @@
+{
+ "task_id": 25247,
+ "entry": "lcm",
+ "src": "def lcm(a, b):\n    if a <= 0 or b <= 0:\n        return 0\n    return gcd(a, b)\n\n\ndef gcd(a, b):\n    while b != 0:\n        t = a % b\n        a = b\n        b = t\n    if a < 0:\n        a = -a\n    return a\n",
+ "cases": [
+  {
+   "case_id": 0,
+   "args": [
+    4,
+    6
+   ],
+   "expect": 12
+  },
+  {
+   "case_id": 1,
+   "args": [
+    0,
+    5
+   ],
+   "expect": 0
+  },
+  {
+   "case_id": 2,
+   "args": [
+    7,
+    7
+   ],
+   "expect": 7
+  },
+  {
+   "case_id": 3,
+   "args": [
+    1,
+    10
+   ],
+   "expect": 10
+  },
+  {
+   "case_id": 4,
+   "args": [
+    12,
+    18
+   ],
+   "expect": 36
+  },
+  {
+   "case_id": 5,
+   "args": [
+    -3,
+    6
+   ],
+   "expect": 0
+  },
+  {
+   "case_id": 6,
+   "args": [
+    21,
+    6
+   ],
+   "expect": 42
+  }
+ ]
+}

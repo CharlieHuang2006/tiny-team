@@ -1,0 +1,16 @@
+stream length =   200000 symbols
+
+stream                           gzip-9    bzip2-9      xz-9e
+stream3.bin                        2161       1266       1820   bytes
+                                0.08644    0.05064    0.07280   bits/symbol
+stream27.bin                       4002       2500       3052   bytes
+                                0.16008    0.10000    0.12208   bits/symbol
+stream3-shuffled.bin              41826      42011      39360   bytes
+                                1.67304    1.68044    1.57440   bits/symbol
+stream27-shuffled.bin             67764      68277      63896   bytes
+                                2.71056    2.73108    2.55584   bits/symbol
+
+ceiling from the flow: 0.00653 bits/symbol (lambda_max/ln2 * dt)
+a shuffled control keeps the same symbol frequencies but destroys the
+grammar, so its compressed size is H1 (1.37 bits/symbol) -- that is what
+'no structure left to find' looks like at this alphabet size.

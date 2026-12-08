@@ -1,0 +1,838 @@
+# phase=t15b-120 port=/dev/cu.usbserial-COORD baud=115200 duration=120s interval=5.0s reset=True child_logs=True
+[0.000 coord] 76 R=382
+[0.001 coord] R=382
+[0.001 coord] REC t=14s wave=+0.020 bal=0 h1=1.032 L=1690 C=1PI_FAST_FLASH_BOOT)
+[0.001 coord] configsip: 0, SPIWP:0xee
+[0.001 child] n:   heap int 179375  psraBuild:Mar 27 2021
+[0.001 child] rst:0x1 (POWERON),boot:0xa (SPI_FAST_FLASH_BOOT)
+[0.001 child] SPIWP:0xee
+[0.001 child] mode:DIO, clock div:1
+[0.001 child] load:0x3fce2810,len:0x1828
+[0.001 child] load:0x403c8700,len:0x4
+[0.001 child] load:0x403c8704,len:0xce8
+[0.001 child] load:0x403cb700,len:0x2eb8
+[0.001 child] entry 0x403c8918
+[0.001 child] [0;32mI (27) boot: ESP-IDn:   heap int 179375  psram 4159676[0m
+[0.001 child] t 182723  psram 4159676[0Build:Mar 27 2021
+[0.001 child] rst:0x1 (POWERON),boot:0x8 (SPI_FAST_FLASH_BOOT)
+[0.001 child] SPIWP:0xee
+[0.001 child] mode:DIO, clock div:1
+[0.001 child] load:0x3fce2810,len:0x1828
+[0.001 child] load:0x403c8700,len:0x4
+[0.001 child] load:0x403c8704,len:0xce8
+[0.001 child] load:0x403cb700,len:0x2eb8
+[0.001 child] entry 0x403c8918
+[0.001 child] [0;32mI (27) boot: ESP-IDt 182723  psram 4159676[0m
+[0.614 coord] clk_drv:0x00,q_drREC t=15s wave=-0.059 bal=-926510094425920 h1=1.105 L=1723 C=193 R=492
+[1.613 coord] REC t=16s wave=+0.002 bal=-926510094425920 h1=1.066 L=1883 C=193 R=492
+[2.029 tx] >>> {"kind":"task","task_type":"team_ping","to":"team"}
+[2.045 coord] [route] task -> mesh broadcast: {"kind":"task","task_type":"team_ping","to":"team"}
+[2.058 child] I (24098) wifi:<ba-add>idx:0 (ifx:0, 02:00:00:00:00:06), tid:5, ssn:0, winSize:64
+[2.058 child] [0;32mI (24101) run: mesh task: {"kind":"task","task_type":"team_ping","to":"team"}[0m
+[2.613 coord] REC t=17s wave=+0.019 bal=-926510094425920 h1=1.028 L=2043 C=193 R=492
+[2.679 child] [0;32mI (26185) run: [0m
+[2.679 child] [0;32mI (26185) run: unit A  t=  25.3 s  tick 20[0m
+[2.679 child] [0;32mI (26185) run:   L    183984 steps/s     36797 sym/s  h=0.1054  H1=2.7234 dH=0.0069[0m
+[2.679 child] [0;32mI (26189) run:   R    390742 steps/s     78148 sym/s  h=1.0888  H1=3.6478 dH=1.2200[0m
+[2.679 child] [0;32mI (26198) run:   cut x[ -8.49   0.50] y[ -8.51   0.50] z[ 25.00  27.00]  g=0.05[0m
+[2.679 child] [0;32mI (26206) run:   L n=723985 blk=5   R n=1564606 blk=11[0m
+[2.680 child] [0;32mI (26212) run:   link: sent=45250 got=39770 rej=3 gap=9 age=33866us max=1049897us ivavg=513us ivp50<0.8ms ivslow=22/39769[0m
+[2.680 child] [0;32mI (26223) run:   coupled pair: g=2.00 resid=2.336e-06 peer=live[0m
+[2.680 child] [0;32mI (26230) run:   heap int 179375  psram 4159676[0m
+[3.258 child] W (25303) mesh: [mesh_schedule.c,3127] [WND-RX]max_wnd:9, 1200 ms timeout, seqno:0, xseqno:1, no_wnd_count:0, timeout_count:0
+[3.613 coord] REC t=18s wave=+0.056 bal=-926510094425920 h1=1.055 L=2150 C=246 R=492
+[3.960 child] [0;32mI (25954) run: [0m
+[3.960 child] [0;32mI (25955) run: unit B  t=  25.0 s  tick 20[0m
+[3.960 child] [0;32mI (25956) run:   L    177946 steps/s     35589 sym/s  h=0.1060  H1=2.7260 dH=0.0058[0m
+[3.961 child] [0;32mI (25959) run:   R    389467 steps/s     77893 sym/s  h=1.0888  H1=3.6478 dH=1.2199[0m
+[3.961 child] [0;32mI (25967) run:   cut x[ -8.55   0.50] y[ -8.48   0.50] z[ 25.00  27.01]  g=0.05[0m
+[3.961 child] [0;32mI (25975) run:   L n=697965 blk=5   R n=1534026 blk=11[0m
+[3.961 child] [0;32mI (25981) run:   link: sent=43623 got=43802 rej=0 gap=12 age=30829us max=309773us ivavg=465us ivp50<0.8ms ivslow=20/43801[0m
+[3.961 child] [0;32mI (25993) run:   coupled pair: g=2.00 resid=2.336e-06 peer=live[0m
+[3.961 child] [0;32mI (25999) run:   heap int 182431  psram 4159676[0m
+[4.459 child] W (26503) mesh: [mesh_schedule.c,3127] [WND-RX]max_wnd:9, 1200 ms timeout, seqno:0, xseqno:1, no_wnd_count:0, timeout_count:1
+[4.613 coord] REC t=19s wave=-0.006 bal=926510094425920 h1=1.079 L=2231 C=255 R=562
+[5.613 coord] REC t=20s wave=-0.023 bal=926510094425920 h1=1.139 L=2231 C=255 R=722
+[5.658 child] W (27703) mesh: [mesh_schedule.c,3127] [WND-RX]max_wnd:9, 1200 ms timeout, seqno:0, xseqno:1, no_wnd_count:0, timeout_count:2
+[6.613 coord] REC t=21s wave=+0.028 bal=926510094425920 h1=1.182 L=2231 C=255 R=882
+[6.858 child] W (28903) mesh: [mesh_schedule.c,3127] [WND-RX]max_wnd:9, 1200 ms timeout, seqno:0, xseqno:1, no_wnd_count:0, timeout_count:3
+[7.031 tx] >>> {"kind":"task","task_type":"team_ping","to":"team"}
+[7.047 coord] [route] task -> mesh broadcast: {"kind":"task","task_type":"team_ping","to":"team"}
+[7.613 coord] REC t=22s wave=-0.035 bal=926510094425920 h1=1.212 L=2231 C=255 R=1042
+[8.058 child] W (30103) mesh: [mesh_schedule.c,3127] [WND-RX]max_wnd:9, 1200 ms timeout, seqno:0, xseqno:1, no_wnd_count:0, timeout_count:4
+[8.614 coord] REC t=23s wave=+0.019 bal=-926510094425920 h1=1.214 L=2346 C=279 R=1063
+[9.258 child] W (31303) mesh: [mesh_schedule.c,3127] [WND-RX]max_wnd:9, 1200 ms timeout, seqno:0, xseqno:1, no_wnd_count:0, timeout_count:5
+[9.614 coord] REC t=24s wave=-0.004 bal=926510094425920 h1=1.249 L=2365 C=314 R=1169
+[10.459 child] W (32503) mesh: [mesh_schedule.c,3127] [WND-RX]max_wnd:9, 1200 ms timeout, seqno:0, xseqno:1, no_wnd_count:0, timeout_count:6
+[10.613 coord] REC t=25s wave=+0.057 bal=-926510094425920 h1=1.242 L=2492 C=328 R=1188
+[11.613 coord] REC t=26s wave=-0.031 bal=-926510094425920 h1=1.250 L=2609 C=371 R=1188
+[11.659 child] W (33704) mesh: [mesh_schedule.c,3127] [WND-RX]max_wnd:9, 1200 ms timeout, seqno:0, xseqno:1, no_wnd_count:0, timeout_count:7
+[12.039 tx] >>> {"kind":"task","task_type":"team_ping","to":"team"}
+[12.055 coord] [route] task -> mesh broadcast: {"kind":"task","task_type":"team_ping","to":"team"}
+[12.614 coord] REC t=27s wave=+0.040 bal=926510094425920 h1=1.270 L=2621 C=381 R=1326
+[12.794 child] [0;32mI (36300) run: [0m
+[12.794 child] [0;32mI (36300) run: unit A  t=  35.4 s  tick 30[0m
+[12.794 child] [0;32mI (36301) run:   L    184143 steps/s     36830 sym/s  h=0.1093  H1=2.7396 dH=0.0065[0m
+[12.794 child] [0;32mI (36304) run:   R    391678 steps/s     78336 sym/s  h=1.0860  H1=3.6465 dH=1.2189[0m
+[12.794 child] [0;32mI (36313) run:   cut x[ -8.56   0.50] y[ -8.51   0.50] z[ 25.00  26.99]  g=0.05[0m
+[12.794 child] [0;32mI (36321) run:   L n=1085552 blk=8   R n=2324395 blk=17[0m
+[12.795 child] [0;32mI (36327) run:   link: sent=67847 got=61212 rej=3 gap=12 age=31413us max=1049897us ivavg=498us ivp50<0.8ms ivslow=29/61211[0m
+[12.795 child] [0;32mI (36338) run:   coupled pair: g=2.00 resid=2.336e-06 peer=live[0m
+[12.795 child] [0;32mI (36345) run:   heap int 179375  psram 4159676[0m
+[12.842 coord] W (34027) wifi:inactive timer: now=1f7a721 last_rx_time=15317f1 diff=2a20, aid[1]02:00:00:00:00:03 leave
+[12.853 coord] I (34037) wifi:station: 02:00:00:00:00:03 leave, AID = 1, reason = 4, bss_flags is 33786979, bss:0x3ffffa40
+[12.858 coord] I (34037) wifi:new:<1,0>, old:<1,1>, ap:<1,1>, sta:<0,0>, prof:1, snd_ch_cfg:0x0
+[12.864 coord] [0;33mW (34057) mesh: T-15a child left: 02:00:00:00:00:03 reason=4[0m
+[12.875 coord] [0;33mW (34057) mesh: T-15a[child-left] mesh_auth=0 mesh_id=02:00:00:00:00:04 ch=1/0 pass=m..m(8)[0m
+[12.883 coord] [0;33mW (34067) mesh: T-15a[child-left] AP cfg=ESP_OK ssid=ESPM_DB6718 auth=0 pwlen=8 pmf_req=0 pmf_cap=0 ap_ch=1[0m
+[12.888 coord] [0;32mI (34067) mesh: mesh event id=6[0m
+[12.908 child] I (34891) wifi:state: run -> init (0x4a0)
+[12.908 child] I (34894) wifi:pm stop, total sleep time: 0 us / 23985357 us
+[12.908 child] 
+[12.909 child] I (34895) wifi:<ba-del>idx:0, tid:5
+[12.909 child] I (34895) wifi:new:<1,0>, old:<1,1>, ap:<255,255>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+[12.909 child] I (34903) mesh: [wifi]disconnected reason:4(disassoc due to inactivity), continuous:1/max:12, non-root, vote(,stopped)<><>
+[12.909 child] [0;32mI (34903) mesh: mesh event id=8[0m
+[12.909 child] W (34904) mesh: [mesh_schedule.c,3127] [WND-RX]max_wnd:9, 1200 ms timeout, seqno:0, xseqno:1, no_wnd_count:0, timeout_count:8
+[12.909 child] [0;32mI (34927) run: mesh task: {"kind":"task","task_type":"team_ping","to":"team"}[0m
+[12.909 child] [0;32mI (34934) run: mesh task: {"kind":"task","task_type":"team_ping","to":"team"}[0m
+[12.909 child] I (34945) wifi:new:<1,1>, old:<1,0>, ap:<255,255>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+[12.909 child] I (34950) wifi:state: init -> auth (0xb0)
+[12.918 child] I (34970) wifi:state: auth -> assoc (0x0)
+[12.931 coord] I (34117) wifi:new:<1,1>, old:<1,0>, ap:<1,1>, sta:<0,0>, prof:1, snd_ch_cfg:0x0
+[12.936 coord] I (34117) wifi:station: 02:00:00:00:00:03 join, AID=1, bgn, 40U
+[12.936 coord] [0;32mI (34127) mesh: mesh event id=25[0m
+[12.942 coord] [0;32mI (34127) mesh: mesh event id=5[0m
+[12.948 coord] [0;32mI (34127) mesh: child connected: 02:00:00:00:00:03[0m
+[12.959 coord] [0;33mW (34137) mesh: T-15a[child-join] mesh_auth=0 mesh_id=02:00:00:00:00:04 ch=1/1 pass=m..m(8)[0m
+[12.965 coord] [0;33mW (34147) mesh: T-15a[child-join] AP cfg=ESP_OK ssid=ESPM_DB6718 auth=0 pwlen=8 pmf_req=0 pmf_cap=0 ap_ch=1[0m
+[13.002 child] I (34983) wifi:state: assoc -> run (0x10)
+[13.002 child] I (34985) wifi:connected with ESPM_DB6718, aid = 1, channel 1, 40U, bssid = 02:00:00:00:00:06
+[13.002 child] I (34985) wifi:security: Open Auth, phy: bgn, rssi: -48, cipher(pairwise:0x0, group:0x0), pmf:0
+[13.002 child] I (34995) wifi:pm start, type: 0
+[13.002 child] 
+[13.002 child] I (34996) wifi:set rx beacon pti, rx_bcn_pti: 0, bcn_timeout: 25000, mt_pti: 0, mt_time: 10000
+[13.002 child] I (35005) mesh: <MESH_NWK_MIE_CHANGE><><><><ROOT ADDR><><><>
+[13.002 child] I (35010) mesh: <MESH_NWK_ROOT_ADDR>from assoc, layer:2, root_addr:38:18:2b:db:67:19, root_cap:1
+[13.002 child] [0;32mI (35019) mesh: mesh event id=7[0m
+[13.002 child] I (35020) mesh: <MESH_NWK_ROOT_ADDR>node, layer:2, root_addr:38:18:2b:db:67:19, conflict_roots.num:0<>
+[13.002 child] [0;32mI (35022) mesh: mesh event id=11[0m
+[13.002 child] [0;32mI (35035) mesh: root address: 02:00:00:00:00:06[0m
+[13.002 child] I (35045) wifi:AP's beacon interval = 102400 us, DTIM period = 1
+[13.644 coord] REC t=28s wave=-0.085 bal=926510094425920 h1=1.283 L=2621 C=381 R=1486
+[14.067 child] [0;32mI (36061) run: [0m
+[14.067 child] [0;32mI (36062) run: unit B  t=  35.1 s  tick 30[0m
+[14.067 child] [0;32mI (36062) run:   L    175663 steps/s     35133 sym/s  h=0.1085  H1=2.7271 dH=0.0060[0m
+[14.068 child] [0;32mI (36066) run:   R    363943 steps/s     72789 sym/s  h=1.0860  H1=3.6464 dH=1.2188[0m
+[14.068 child] [0;32mI (36074) run:   cut x[ -8.51   0.50] y[ -8.55   0.50] z[ 25.00  27.01]  g=0.05[0m
+[14.068 child] [0;32mI (36082) run:   L n=1046614 blk=7   R n=2283758 blk=17[0m
+[14.068 child] [0;32mI (36089) run:   link: sent=65414 got=66019 rej=0 gap=16 age=30848us max=309773us ivavg=461us ivp50<0.8ms ivslow=32/66018[0m
+[14.068 child] [0;32mI (36100) run:   coupled pair: g=2.00 resid=2.336e-06 peer=live[0m
+[14.068 child] [0;32mI (36107) run:   heap int 182735  psram 4159676[0m
+[14.644 coord] REC t=29s wave=+0.016 bal=915071691023987 h1=1.296 L=2636 C=394 R=1618
+[15.644 coord] REC t=30s wave=+0.018 bal=-922697295683427 h1=1.295 L=2769 C=421 R=1618
+[16.644 coord] REC t=31s wave=-0.032 bal=-926368877266196 h1=1.297 L=2886 C=450 R=1632
+[17.038 tx] >>> {"kind":"task","task_type":"team_ping","to":"team"}
+[17.054 coord] [route] task -> mesh broadcast: {"kind":"task","task_type":"team_ping","to":"team"}
+[17.069 child] I (39109) wifi:<ba-add>idx:0 (ifx:0, 02:00:00:00:00:06), tid:5, ssn:0, winSize:64
+[17.069 child] [0;32mI (39111) run: mesh task: {"kind":"task","task_type":"team_ping","to":"team"}[0m
+[17.605 coord] REC t=32s wave=-0.004 bal=926510094425920 h1=1.305 L=2886 C=450 R=1784
+[18.269 child] W (40314) mesh: [mesh_schedule.c,3127] [WND-RX]max_wnd:9, 1200 ms timeout, seqno:0, xseqno:2, no_wnd_count:0, timeout_count:9
+[18.603 coord] REC t=33s wave=+0.080 bal=926510094425920 h1=1.310 L=2886 C=450 R=1944
+[19.470 child] W (41514) mesh: [mesh_schedule.c,3127] [WND-RX]max_wnd:9, 1200 ms timeout, seqno:0, xseqno:2, no_wnd_count:0, timeout_count:10
+[19.603 coord] REC t=34s wave=-0.057 bal=-926510094425920 h1=1.319 L=2922 C=475 R=2043
+[20.604 coord] REC t=35s wave=-0.014 bal=926510094425920 h1=1.322 L=3016 C=497 R=2087
+[20.669 child] W (42714) mesh: [mesh_schedule.c,3127] [WND-RX]max_wnd:9, 1200 ms timeout, seqno:0, xseqno:2, no_wnd_count:0, timeout_count:11
+[21.603 coord] REC t=36s wave=+0.027 bal=-47071589413 h1=1.338 L=3039 C=542 R=2179
+[21.870 child] W (43914) mesh: [mesh_schedule.c,3127] [WND-RX]max_wnd:9, 1200 ms timeout, seqno:0, xseqno:2, no_wnd_count:0, timeout_count:12
+[22.039 tx] >>> {"kind":"task","task_type":"team_ping","to":"team"}
+[22.055 coord] [route] task -> mesh broadcast: {"kind":"task","task_type":"team_ping","to":"team"}
+[22.604 coord] REC t=37s wave=+0.006 bal=926510094425920 h1=1.336 L=3137 C=554 R=2229
+[22.861 coord] I (44057) mesh: [scan]new scanning time:600ms, beacon interval:300ms
+[22.909 child] [0;32mI (46415) run: [0m
+[22.909 child] [0;32mI (46415) run: unit A  t=  45.5 s  tick 40[0m
+[22.909 child] [0;32mI (46416) run:   L    170418 steps/s     34084 sym/s  h=0.1108  H1=2.7469 dH=0.0063[0m
+[22.909 child] [0;32mI (46419) run:   R    364128 steps/s     72826 sym/s  h=1.0870  H1=3.6458 dH=1.2180[0m
+[22.909 child] [0;32mI (46428) run:   cut x[ -8.44   0.50] y[ -8.50   0.50] z[ 25.00  26.99]  g=0.05[0m
+[22.909 child] [0;32mI (46436) run:   L n=1447392 blk=11   R n=3084471 blk=23[0m
+[22.910 child] [0;32mI (46442) run:   link: sent=90463 got=82411 rej=3 gap=16 age=31609us max=1049897us ivavg=493us ivp50<0.8ms ivslow=42/82410[0m
+[22.910 child] [0;32mI (46453) run:   coupled pair: g=2.00 resid=2.336e-06 peer=live[0m
+[22.910 child] [0;32mI (46460) run:   heap int 179375  psram 4159676[0m
+[22.931 child] I (44978) wifi:dp: 1, bi: 307200, li: 1, scale listen interval from 307200 us to 307200 us
+[23.069 child] W (45114) mesh: [mesh_schedule.c,3127] [WND-RX]max_wnd:9, 1200 ms timeout, seqno:0, xseqno:2, no_wnd_count:0, timeout_count:13
+[23.604 coord] REC t=38s wave=-0.031 bal=926510094425920 h1=1.337 L=3137 C=554 R=2389
+[24.175 child] [0;32mI (46169) run: [0m
+[24.175 child] [0;32mI (46170) run: unit B  t=  45.2 s  tick 40[0m
+[24.176 child] [0;32mI (46170) run:   L    179212 steps/s     35842 sym/s  h=0.1100  H1=2.7261 dH=0.0061[0m
+[24.176 child] [0;32mI (46174) run:   R    366271 steps/s     73255 sym/s  h=1.0870  H1=3.6458 dH=1.2182[0m
+[24.176 child] [0;32mI (46182) run:   cut x[ -8.45   0.50] y[ -8.47   0.50] z[ 25.00  27.00]  g=0.05[0m
+[24.176 child] [0;32mI (46190) run:   L n=1395878 blk=10   R n=3038173 blk=23[0m
+[24.176 child] [0;32mI (46197) run:   link: sent=87243 got=88150 rej=0 gap=20 age=31182us max=309773us ivavg=460us ivp50<0.8ms ivslow=41/88149[0m
+[24.176 child] [0;32mI (46208) run:   coupled pair: g=2.00 resid=2.336e-06 peer=live[0m
+[24.176 child] [0;32mI (46215) run:   heap int 182303  psram 4159676[0m
+[24.270 child] W (46314) mesh: [mesh_schedule.c,3127] [WND-RX]max_wnd:9, 1200 ms timeout, seqno:0, xseqno:2, no_wnd_count:0, timeout_count:14
+[24.603 coord] REC t=39s wave=+0.042 bal=-926510094425920 h1=1.351 L=3169 C=601 R=2470
+[25.470 child] W (47514) mesh: [mesh_schedule.c,3127] [WND-RX]max_wnd:9, 1200 ms timeout, seqno:0, xseqno:2, no_wnd_count:0, timeout_count:15
+[25.603 coord] REC t=40s wave=-0.011 bal=926510094425920 h1=1.350 L=3258 C=615 R=2527
+[26.603 coord] REC t=41s wave=+0.008 bal=926510094425920 h1=1.349 L=3258 C=615 R=2687
+[26.669 child] W (48714) mesh: [mesh_schedule.c,3127] [WND-RX]max_wnd:9, 1200 ms timeout, seqno:0, xseqno:2, no_wnd_count:0, timeout_count:16
+[27.033 tx] >>> {"kind":"task","task_type":"team_ping","to":"team"}
+[27.049 coord] [route] task -> mesh broadcast: {"kind":"task","task_type":"team_ping","to":"team"}
+[27.604 coord] REC t=42s wave=-0.041 bal=-926510094425920 h1=1.353 L=3320 C=640 R=2760
+[27.870 child] W (49914) mesh: [mesh_schedule.c,3127] [WND-RX]max_wnd:9, 1200 ms timeout, seqno:0, xseqno:2, no_wnd_count:0, timeout_count:17
+[28.604 coord] REC t=43s wave=+0.035 bal=926510094425920 h1=1.356 L=3388 C=664 R=2828
+[28.926 coord] W (50117) wifi:inactive timer: now=2ed146a last_rx_time=2382200 diff=2e52, aid[1]02:00:00:00:00:03 leave
+[28.937 coord] I (50117) wifi:station: 02:00:00:00:00:03 leave, AID = 1, reason = 4, bss_flags is 33786979, bss:0x3ffffa40
+[28.943 coord] I (50127) wifi:new:<1,0>, old:<1,1>, ap:<1,1>, sta:<0,0>, prof:1, snd_ch_cfg:0x0
+[28.948 coord] [0;33mW (50137) mesh: T-15a child left: 02:00:00:00:00:03 reason=4[0m
+[28.954 child] I (50974) wifi:state: run -> init (0x4a0)
+[28.954 child] I (50976) wifi:pm stop, total sleep time: 0 us / 15980046 us
+[28.954 child] 
+[28.954 child] I (50977) wifi:<ba-del>idx:0, tid:5
+[28.954 child] I (50977) wifi:new:<1,0>, old:<1,1>, ap:<255,255>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+[28.954 child] [0;32mI (50985) mesh: mesh event id=8[0m
+[28.954 child] I (50985) mesh: [wifi]disconnected reason:4(disassoc due to inactivity), continuous:1/max:12, non-root, vote(,stopped)<><>
+[28.954 coord] I (50137) mesh: [scan]new scanning time:300ms, beacon interval:100ms
+[28.965 coord] [0;33mW (50137) mesh: T-15a[child-left] mesh_auth=0 mesh_id=02:00:00:00:00:04 ch=1/0 pass=m..m(8)[0m
+[28.976 coord] [0;33mW (50157) mesh: T-15a[child-left] AP cfg=ESP_OK ssid=ESPM_DB6718 auth=0 pwlen=8 pmf_req=0 pmf_cap=0 ap_ch=1[0m
+[28.976 coord] [0;32mI (50167) mesh: mesh event id=6[0m
+[29.098 child] W (51114) mesh: [mesh_schedule.c,3127] [WND-RX]max_wnd:9, 1200 ms timeout, seqno:0, xseqno:2, no_wnd_count:0, timeout_count:18
+[29.098 child] [0;32mI (51115) run: mesh task: {"kind":"task","task_type":"team_ping","to":"team"}[0m
+[29.098 child] [0;32mI (51121) mesh: mesh event id=8[0m
+[29.098 child] I (51121) mesh: [wifi]disconnected reason:201(), continuous:2/max:12, non-root, vote(,stopped)<><>
+[29.098 child] [0;32mI (51122) run: mesh task: {"kind":"task","task_type":"team_ping","to":"team"}[0m
+[29.185 child] I (51225) wifi:new:<1,1>, old:<1,0>, ap:<255,255>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+[29.185 child] I (51226) wifi:state: init -> auth (0xb0)
+[29.185 child] I (51232) wifi:state: auth -> assoc (0x0)
+[29.193 coord] I (50377) wifi:new:<1,1>, old:<1,0>, ap:<1,1>, sta:<0,0>, prof:1, snd_ch_cfg:0x0
+[29.199 coord] I (50387) wifi:station: 02:00:00:00:00:03 join, AID=1, bgn, 40U
+[29.199 coord] [0;32mI (50387) mesh: mesh event id=25[0m
+[29.204 coord] [0;32mI (50387) mesh: mesh event id=5[0m
+[29.210 coord] [0;32mI (50387) mesh: child connected: 02:00:00:00:00:03[0m
+[29.221 coord] [0;33mW (50407) mesh: T-15a[child-join] mesh_auth=0 mesh_id=02:00:00:00:00:04 ch=1/1 pass=m..m(8)[0m
+[29.227 coord] [0;33mW (50407) mesh: T-15a[child-join] AP cfg=ESP_OK ssid=ESPM_DB6718 auth=0 pwlen=8 pmf_req=0 pmf_cap=0 ap_ch=1[0m
+[29.271 child] I (51250) wifi:state: assoc -> run (0x10)
+[29.271 child] I (51251) wifi:connected with ESPM_DB6718, aid = 1, channel 1, 40U, bssid = 02:00:00:00:00:06
+[29.271 child] I (51252) wifi:security: Open Auth, phy: bgn, rssi: -48, cipher(pairwise:0x0, group:0x0), pmf:0
+[29.271 child] I (51262) wifi:pm start, type: 0
+[29.271 child] 
+[29.271 child] I (51263) wifi:dp: 1, bi: 102400, li: 3, scale listen interval from 307200 us to 307200 us
+[29.271 child] I (51271) wifi:set rx beacon pti, rx_bcn_pti: 0, bcn_timeout: 25000, mt_pti: 0, mt_time: 10000
+[29.271 child] I (51280) mesh: <MESH_NWK_MIE_CHANGE><><><><ROOT ADDR><><><>
+[29.271 child] I (51285) mesh: <MESH_NWK_ROOT_ADDR>from assoc, layer:2, root_addr:38:18:2b:db:67:19, root_cap:1
+[29.271 child] [0;32mI (51294) mesh: mesh event id=7[0m
+[29.271 child] I (51295) mesh: <MESH_NWK_ROOT_ADDR>node, layer:2, root_addr:38:18:2b:db:67:19, conflict_roots.num:0<>
+[29.271 child] [0;32mI (51297) mesh: mesh event id=11[0m
+[29.271 child] [0;32mI (51310) mesh: root address: 02:00:00:00:00:06[0m
+[29.278 child] I (51328) wifi:AP's beacon interval = 102400 us, DTIM period = 1
+[29.644 coord] REC t=44s wave=-0.066 bal=-926510094425920 h1=1.362 L=3450 C=699 R=2891
+[30.644 coord] REC t=45s wave=-0.003 bal=926510094425920 h1=1.363 L=3509 C=715 R=2976
+[31.644 coord] REC t=46s wave=+0.097 bal=926510094425920 h1=1.361 L=3509 C=715 R=3136
+[32.039 tx] >>> {"kind":"task","task_type":"team_ping","to":"team"}
+[32.055 coord] [route] task -> mesh broadcast: {"kind":"task","task_type":"team_ping","to":"team"}
+[32.070 child] [0;32mI (54110) run: mesh task: {"kind":"task","task_type":"team_ping","to":"team"}[0m
+[32.070 child] I (54116) wifi:<ba-add>idx:0 (ifx:0, 02:00:00:00:00:06), tid:5, ssn:0, winSize:64
+[32.604 coord] REC t=47s wave=-0.108 bal=-926510094425920 h1=1.360 L=3606 C=730 R=3176
+[33.024 child] [0;32mI (56530) run: [0m
+[33.025 child] [0;32mI (56530) run: unit A  t=  55.6 s  tick 50[0m
+[33.025 child] [0;32mI (56531) run:   L    182473 steps/s     36495 sym/s  h=0.1110  H1=2.7474 dH=0.0062[0m
+[33.025 child] [0;32mI (56534) run:   R    367132 steps/s     73426 sym/s  h=1.0878  H1=3.6451 dH=1.2178[0m
+[33.025 child] [0;32mI (56543) run:   cut x[ -8.49   0.50] y[ -8.48   0.50] z[ 25.00  27.02]  g=0.05[0m
+[33.025 child] [0;32mI (56551) run:   L n=1811744 blk=13   R n=3845169 blk=29[0m
+[33.025 child] [0;32mI (56557) run:   link: sent=113234 got=104024 rej=3 gap=19 age=32819us max=1049897us ivavg=488us ivp50<0.8ms ivslow=52/104023[0m
+[33.025 child] [0;32mI (56569) run:   coupled pair: g=2.00 resid=2.336e-06 peer=live[0m
+[33.025 child] [0;32mI (56575) run:   heap int 179375  psram 4159676[0m
+[33.267 child] W (55311) mesh: [mesh_schedule.c,3127] [WND-RX]max_wnd:9, 1200 ms timeout, seqno:0, xseqno:3, no_wnd_count:0, timeout_count:19
+[33.603 coord] REC t=48s wave=+0.004 bal=0 h1=1.387 L=3653 C=843 R=3176
+[34.308 child] [0;32mI (56301) run: [0m
+[34.308 child] [0;32mI (56302) run: unit B  t=  55.4 s  tick 50[0m
+[34.308 child] [0;32mI (56302) run:   L    178524 steps/s     35705 sym/s  h=0.1108  H1=2.7248 dH=0.0061[0m
+[34.308 child] [0;32mI (56306) run:   R    388305 steps/s     77661 sym/s  h=1.0872  H1=3.6450 dH=1.2178[0m
+[34.308 child] [0;32mI (56315) run:   cut x[ -8.48   0.50] y[ -8.49   0.50] z[ 25.00  27.00]  g=0.05[0m
+[34.308 child] [0;32mI (56323) run:   L n=1745052 blk=13   R n=3794864 blk=28[0m
+[34.308 child] [0;32mI (56329) run:   link: sent=109066 got=110274 rej=0 gap=25 age=31378us max=309773us ivavg=459us ivp50<0.8ms ivslow=53/110273[0m
+[34.308 child] [0;32mI (56341) run:   coupled pair: g=2.00 resid=2.336e-06 peer=live[0m
+[34.309 child] [0;32mI (56347) run:   heap int 182439  psram 4159676[0m
+[34.467 child] W (56511) mesh: [mesh_schedule.c,3127] [WND-RX]max_wnd:9, 1200 ms timeout, seqno:0, xseqno:3, no_wnd_count:0, timeout_count:20
+[34.604 coord] REC t=49s wave=+0.031 bal=926510094425920 h1=1.383 L=3751 C=850 R=3231
+[35.604 coord] REC t=50s wave=+0.058 bal=926510094425920 h1=1.381 L=3751 C=850 R=3391
+[35.666 child] W (57711) mesh: [mesh_schedule.c,3127] [WND-RX]max_wnd:9, 1200 ms timeout, seqno:0, xseqno:3, no_wnd_count:0, timeout_count:21
+[36.604 coord] REC t=51s wave=-0.024 bal=926510094425920 h1=1.378 L=3751 C=850 R=3551
+[36.867 child] W (58911) mesh: [mesh_schedule.c,3127] [WND-RX]max_wnd:9, 1200 ms timeout, seqno:0, xseqno:3, no_wnd_count:0, timeout_count:22
+[37.039 tx] >>> {"kind":"task","task_type":"team_ping","to":"team"}
+[37.055 coord] [route] task -> mesh broadcast: {"kind":"task","task_type":"team_ping","to":"team"}
+[37.604 coord] REC t=52s wave=-0.082 bal=926510094425920 h1=1.374 L=3751 C=850 R=3711
+[38.067 child] W (60111) mesh: [mesh_schedule.c,3127] [WND-RX]max_wnd:9, 1200 ms timeout, seqno:0, xseqno:3, no_wnd_count:0, timeout_count:23
+[38.604 coord] REC t=53s wave=+0.009 bal=926510094425920 h1=1.370 L=3751 C=850 R=3871
+[38.961 coord] I (60157) mesh: [scan]new scanning time:600ms, beacon interval:300ms
+[39.011 child] I (61058) wifi:dp: 1, bi: 307200, li: 1, scale listen interval from 307200 us to 307200 us
+[39.267 child] W (61311) mesh: [mesh_schedule.c,3127] [WND-RX]max_wnd:9, 1200 ms timeout, seqno:0, xseqno:3, no_wnd_count:0, timeout_count:24
+[39.604 coord] REC t=54s wave=+0.047 bal=926510094425920 h1=1.365 L=3751 C=850 R=4031
+[40.467 child] W (62511) mesh: [mesh_schedule.c,3127] [WND-RX]max_wnd:9, 1200 ms timeout, seqno:0, xseqno:3, no_wnd_count:0, timeout_count:25
+[40.603 coord] REC t=55s wave=-0.053 bal=423644304721 h1=1.371 L=3751 C=895 R=4146
+[41.604 coord] REC t=56s wave=-0.057 bal=-926510094425920 h1=1.370 L=3814 C=905 R=4233
+[41.667 child] W (63711) mesh: [mesh_schedule.c,3127] [WND-RX]max_wnd:9, 1200 ms timeout, seqno:0, xseqno:3, no_wnd_count:0, timeout_count:26
+[42.033 tx] >>> {"kind":"task","task_type":"team_ping","to":"team"}
+[42.049 coord] [route] task -> mesh broadcast: {"kind":"task","task_type":"team_ping","to":"team"}
+[42.604 coord] REC t=57s wave=+0.046 bal=-926510094425920 h1=1.367 L=3974 C=905 R=4233
+[42.867 child] W (64911) mesh: [mesh_schedule.c,3127] [WND-RX]max_wnd:9, 1200 ms timeout, seqno:0, xseqno:3, no_wnd_count:0, timeout_count:27
+[43.141 child] [0;32mI (66646) run: [0m
+[43.141 child] [0;32mI (66646) run: unit A  t=  65.7 s  tick 60[0m
+[43.141 child] [0;32mI (66647) run:   L    182565 steps/s     36513 sym/s  h=0.1113  H1=2.7504 dH=0.0061[0m
+[43.141 child] [0;32mI (66650) run:   R    366887 steps/s     73378 sym/s  h=1.0859  H1=3.6445 dH=1.2172[0m
+[43.141 child] [0;32mI (66659) run:   cut x[ -8.56   0.50] y[ -8.51   0.50] z[ 25.00  27.00]  g=0.05[0m
+[43.141 child] [0;32mI (66667) run:   L n=2173732 blk=16   R n=4605479 blk=35[0m
+[43.141 child] [0;32mI (66673) run:   link: sent=135859 got=125579 rej=3 gap=23 age=31449us max=1049897us ivavg=484us ivp50<0.8ms ivslow=60/125578[0m
+[43.141 child] [0;32mI (66685) run:   coupled pair: g=2.00 resid=2.336e-06 peer=live[0m
+[43.141 child] [0;32mI (66691) run:   heap int 179375  psram 4159676[0m
+[43.188 coord] W (64377) wifi:inactive timer: now=3c6b327 last_rx_time=31d16c4 diff=2b6b, aid[1]02:00:00:00:00:03 leave
+[43.200 coord] I (64377) wifi:station: 02:00:00:00:00:03 leave, AID = 1, reason = 4, bss_flags is 33786979, bss:0x3ffffa40
+[43.205 coord] I (64397) wifi:new:<1,0>, old:<1,1>, ap:<1,1>, sta:<0,0>, prof:1, snd_ch_cfg:0x0
+[43.210 coord] [0;33mW (64397) mesh: T-15a child left: 02:00:00:00:00:03 reason=4[0m
+[43.215 child] I (65235) wifi:state: run -> init (0x4a0)
+[43.215 child] I (65238) wifi:pm stop, total sleep time: 0 us / 13975381 us
+[43.215 child] 
+[43.215 child] I (65239) wifi:<ba-del>idx:0, tid:5
+[43.215 child] I (65239) wifi:new:<1,0>, old:<1,1>, ap:<255,255>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+[43.215 child] [0;32mI (65246) mesh: mesh event id=8[0m
+[43.215 child] I (65246) mesh: [wifi]disconnected reason:4(disassoc due to inactivity), continuous:1/max:12, non-root, vote(,stopped)<><>
+[43.216 coord] I (64397) mesh: [scan]new scanning time:300ms, beacon interval:100ms
+[43.227 coord] [0;33mW (64397) mesh: T-15a[child-left] mesh_auth=0 mesh_id=02:00:00:00:00:04 ch=1/0 pass=m..m(8)[0m
+[43.238 coord] [0;33mW (64417) mesh: T-15a[child-left] AP cfg=ESP_OK ssid=ESPM_DB6718 auth=0 pwlen=8 pmf_req=0 pmf_cap=0 ap_ch=1[0m
+[43.239 coord] [0;32mI (64427) mesh: mesh event id=6[0m
+[43.318 child] I (65358) wifi:new:<1,1>, old:<1,0>, ap:<255,255>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+[43.318 child] I (65359) wifi:state: init -> auth (0xb0)
+[43.318 child] I (65365) wifi:state: auth -> assoc (0x0)
+[43.341 coord] I (64527) wifi:new:<1,1>, old:<1,0>, ap:<1,1>, sta:<0,0>, prof:1, snd_ch_cfg:0x0
+[43.346 coord] I (64527) wifi:station: 02:00:00:00:00:03 join, AID=1, bgn, 40U
+[43.346 coord] [0;32mI (64537) mesh: mesh event id=25[0m
+[43.352 coord] [0;32mI (64537) mesh: mesh event id=5[0m
+[43.357 coord] [0;32mI (64537) mesh: child connected: 02:00:00:00:00:03[0m
+[43.368 coord] [0;33mW (64547) mesh: T-15a[child-join] mesh_auth=0 mesh_id=02:00:00:00:00:04 ch=1/1 pass=m..m(8)[0m
+[43.375 coord] [0;33mW (64557) mesh: T-15a[child-join] AP cfg=ESP_OK ssid=ESPM_DB6718 auth=0 pwlen=8 pmf_req=0 pmf_cap=0 ap_ch=1[0m
+[43.419 child] I (65393) wifi:state: assoc -> run (0x10)
+[43.419 child] I (65394) wifi:connected with ESPM_DB6718, aid = 1, channel 1, 40U, bssid = 02:00:00:00:00:06
+[43.419 child] I (65394) wifi:security: Open Auth, phy: bgn, rssi: -48, cipher(pairwise:0x0, group:0x0), pmf:0
+[43.419 child] I (65404) wifi:pm start, type: 0
+[43.419 child] 
+[43.420 child] I (65406) wifi:dp: 1, bi: 102400, li: 3, scale listen interval from 307200 us to 307200 us
+[43.420 child] I (65414) wifi:set rx beacon pti, rx_bcn_pti: 0, bcn_timeout: 25000, mt_pti: 0, mt_time: 10000
+[43.420 child] I (65423) mesh: <MESH_NWK_MIE_CHANGE><><><><ROOT ADDR><><><>
+[43.420 child] I (65428) mesh: <MESH_NWK_ROOT_ADDR>from assoc, layer:2, root_addr:38:18:2b:db:67:19, root_cap:1
+[43.420 child] [0;32mI (65437) mesh: mesh event id=7[0m
+[43.420 child] I (65437) mesh: <MESH_NWK_ROOT_ADDR>node, layer:2, root_addr:38:18:2b:db:67:19, conflict_roots.num:0<>
+[43.420 child] [0;32mI (65440) mesh: mesh event id=11[0m
+[43.420 child] [0;32mI (65453) mesh: root address: 02:00:00:00:00:06[0m
+[43.420 child] I (65459) wifi:AP's beacon interval = 102400 us, DTIM period = 1
+[43.645 coord] REC t=58s wave=+0.008 bal=-926510094425920 h1=1.364 L=4134 C=905 R=4233
+[44.067 child] W (66111) mesh: [mesh_schedule.c,3127] [WND-RX]max_wnd:9, 1200 ms timeout, seqno:0, xseqno:3, no_wnd_count:0, timeout_count:28
+[44.438 child] [0;32mI (66432) run: [0m
+[44.438 child] [0;32mI (66432) run: unit B  t=  65.5 s  tick 60[0m
+[44.438 child] [0;32mI (66432) run:   L    173247 steps/s     34649 sym/s  h=0.1112  H1=2.7247 dH=0.0062[0m
+[44.438 child] [0;32mI (66436) run:   R    379809 steps/s     75963 sym/s  h=1.0859  H1=3.6446 dH=1.2173[0m
+[44.438 child] [0;32mI (66445) run:   cut x[ -8.46   0.50] y[ -8.55   0.50] z[ 25.00  27.00]  g=0.05[0m
+[44.438 child] [0;32mI (66453) run:   L n=2096330 blk=15   R n=4549485 blk=34[0m
+[44.438 child] [0;32mI (66459) run:   link: sent=131021 got=132701 rej=0 gap=29 age=31161us max=309773us ivavg=458us ivp50<0.8ms ivslow=64/132700[0m
+[44.439 child] [0;32mI (66470) run:   coupled pair: g=2.00 resid=2.336e-06 peer=live[0m
+[44.439 child] [0;32mI (66477) run:   heap int 182219  psram 4159676[0m
+[44.644 coord] REC t=59s wave=-0.004 bal=926510094425920 h1=1.366 L=4165 C=932 R=4335
+[45.267 child] W (67311) mesh: [mesh_schedule.c,3127] [WND-RX]max_wnd:9, 1200 ms timeout, seqno:0, xseqno:3, no_wnd_count:0, timeout_count:29
+[45.645 coord] REC t=60s wave=-0.000 bal=-926510094425920 h1=1.368 L=4269 C=957 R=4366
+[45.645 coord] REC DONE
+[46.467 child] W (68511) mesh: [mesh_schedule.c,3127] [WND-RX]max_wnd:9, 1200 ms timeout, seqno:0, xseqno:3, no_wnd_count:0, timeout_count:30
+[47.035 tx] >>> {"kind":"task","task_type":"team_ping","to":"team"}
+[47.050 coord] [route] task -> mesh broadcast: {"kind":"task","task_type":"team_ping","to":"team"}
+[47.055 child] I (69103) wifi:<ba-add>idx:0 (ifx:0, 02:00:00:00:00:06), tid:5, ssn:0, winSize:64
+[47.667 child] W (69711) mesh: [mesh_schedule.c,3127] [WND-RX]max_wnd:9, 1200 ms timeout, seqno:0, xseqno:3, no_wnd_count:0, timeout_count:31
+[48.867 child] W (70911) mesh: [mesh_schedule.c,3127] [WND-RX]max_wnd:9, 1200 ms timeout, seqno:0, xseqno:3, no_wnd_count:0, timeout_count:32
+[50.067 child] W (72111) mesh: [mesh_schedule.c,3127] [WND-RX]max_wnd:9, 1200 ms timeout, seqno:0, xseqno:3, no_wnd_count:0, timeout_count:33
+[51.267 child] W (73311) mesh: [mesh_schedule.c,3127] [WND-RX]max_wnd:9, 1200 ms timeout, seqno:0, xseqno:3, no_wnd_count:0, timeout_count:34
+[52.029 tx] >>> {"kind":"task","task_type":"team_ping","to":"team"}
+[52.045 coord] [route] task -> mesh broadcast: {"kind":"task","task_type":"team_ping","to":"team"}
+[52.467 child] W (74511) mesh: [mesh_schedule.c,3127] [WND-RX]max_wnd:9, 1200 ms timeout, seqno:0, xseqno:3, no_wnd_count:0, timeout_count:35
+[53.232 coord] I (74427) mesh: [scan]new scanning time:600ms, beacon interval:300ms
+[53.248 child] I (75295) wifi:dp: 1, bi: 307200, li: 1, scale listen interval from 307200 us to 307200 us
+[53.256 child] [0;32mI (76762) run: [0m
+[53.257 child] [0;32mI (76762) run: unit A  t=  75.8 s  tick 70[0m
+[53.257 child] [0;32mI (76763) run:   L    184253 steps/s     36851 sym/s  h=0.1117  H1=2.7519 dH=0.0060[0m
+[53.257 child] [0;32mI (76766) run:   R    390841 steps/s     78168 sym/s  h=1.0876  H1=3.6446 dH=1.2173[0m
+[53.257 child] [0;32mI (76775) run:   cut x[ -8.46   0.50] y[ -8.51   0.50] z[ 25.00  26.98]  g=0.05[0m
+[53.257 child] [0;32mI (76783) run:   L n=2536054 blk=19   R n=5370463 blk=40[0m
+[53.257 child] [0;32mI (76789) run:   link: sent=158504 got=146905 rej=3 gap=27 age=31316us max=1049897us ivavg=483us ivp50<0.8ms ivslow=72/146904[0m
+[53.257 child] [0;32mI (76801) run:   coupled pair: g=2.00 resid=2.336e-06 peer=live[0m
+[53.257 child] [0;32mI (76807) run:   heap int 179375  psram 4159676[0m
+[53.667 child] W (75711) mesh: [mesh_schedule.c,3127] [WND-RX]max_wnd:9, 1200 ms timeout, seqno:0, xseqno:3, no_wnd_count:0, timeout_count:36
+[54.549 child] [0;32mI (76542) run: [0m
+[54.549 child] [0;32mI (76543) run: unit B  t=  75.6 s  tick 70[0m
+[54.549 child] [0;32mI (76543) run:   L    178255 steps/s     35650 sym/s  h=0.1113  H1=2.7249 dH=0.0062[0m
+[54.549 child] [0;32mI (76547) run:   R    366236 steps/s     73247 sym/s  h=1.0876  H1=3.6447 dH=1.2173[0m
+[54.549 child] [0;32mI (76556) run:   cut x[ -8.49   0.50] y[ -8.51   0.50] z[ 25.00  27.00]  g=0.05[0m
+[54.549 child] [0;32mI (76564) run:   L n=2445485 blk=18   R n=5304290 blk=40[0m
+[54.550 child] [0;32mI (76570) run:   link: sent=152843 got=154964 rej=1 gap=34 age=31117us max=309773us ivavg=457us ivp50<0.8ms ivslow=74/154963[0m
+[54.550 child] [0;32mI (76581) run:   coupled pair: g=2.00 resid=2.336e-06 peer=live[0m
+[54.550 child] [0;32mI (76588) run:   heap int 181843  psram 4159676[0m
+[54.867 child] W (76911) mesh: [mesh_schedule.c,3127] [WND-RX]max_wnd:9, 1200 ms timeout, seqno:0, xseqno:3, no_wnd_count:0, timeout_count:37
+[56.067 child] W (78111) mesh: [mesh_schedule.c,3127] [WND-RX]max_wnd:9, 1200 ms timeout, seqno:0, xseqno:3, no_wnd_count:0, timeout_count:38
+[57.030 tx] >>> {"kind":"task","task_type":"team_ping","to":"team"}
+[57.046 coord] [route] task -> mesh broadcast: {"kind":"task","task_type":"team_ping","to":"team"}
+[57.267 child] W (79311) mesh: [mesh_schedule.c,3127] [WND-RX]max_wnd:9, 1200 ms timeout, seqno:0, xseqno:3, no_wnd_count:0, timeout_count:39
+[57.321 coord] W (78507) wifi:inactive timer: now=49e5909 last_rx_time=401ced4 diff=2812, aid[1]02:00:00:00:00:03 leave
+[57.332 coord] I (78507) wifi:station: 02:00:00:00:00:03 leave, AID = 1, reason = 4, bss_flags is 33786979, bss:0x3ffffa40
+[57.338 coord] I (78527) wifi:new:<1,0>, old:<1,1>, ap:<1,1>, sta:<0,0>, prof:1, snd_ch_cfg:0x0
+[57.343 coord] [0;33mW (78527) mesh: T-15a child left: 02:00:00:00:00:03 reason=4[0m
+[57.348 child] I (79368) wifi:state: run -> init (0x4a0)
+[57.348 child] I (79371) wifi:pm stop, total sleep time: 0 us / 13965544 us
+[57.348 child] 
+[57.348 child] I (79372) wifi:<ba-del>idx:0, tid:5
+[57.348 child] I (79372) wifi:new:<1,0>, old:<1,1>, ap:<255,255>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+[57.348 child] [0;32mI (79379) mesh: mesh event id=8[0m
+[57.348 child] I (79379) mesh: [wifi]disconnected reason:4(disassoc due to inactivity), continuous:1/max:12, non-root, vote(,stopped)<><>
+[57.349 coord] I (78527) mesh: [scan]new scanning time:300ms, beacon interval:100ms
+[57.360 coord] [0;33mW (78527) mesh: T-15a[child-left] mesh_auth=0 mesh_id=02:00:00:00:00:04 ch=1/0 pass=m..m(8)[0m
+[57.371 coord] [0;33mW (78547) mesh: T-15a[child-left] AP cfg=ESP_OK ssid=ESPM_DB6718 auth=0 pwlen=8 pmf_req=0 pmf_cap=0 ap_ch=1[0m
+[57.372 coord] [0;32mI (78557) mesh: mesh event id=6[0m
+[57.473 child] I (79515) mesh: [wifi]disconnected reason:201(), continuous:2/max:12, non-root, vote(,stopped)<><>
+[57.473 child] [0;32mI (79515) mesh: mesh event id=8[0m
+[57.552 child] I (79592) wifi:new:<1,1>, old:<1,0>, ap:<255,255>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+[57.552 child] I (79593) wifi:state: init -> auth (0xb0)
+[57.552 child] I (79599) wifi:state: auth -> assoc (0x0)
+[57.562 coord] I (78747) wifi:new:<1,1>, old:<1,0>, ap:<1,1>, sta:<0,0>, prof:1, snd_ch_cfg:0x0
+[57.568 coord] I (78757) wifi:station: 02:00:00:00:00:03 join, AID=1, bgn, 40U
+[57.568 coord] [0;32mI (78757) mesh: mesh event id=25[0m
+[57.573 coord] [0;32mI (78757) mesh: mesh event id=5[0m
+[57.579 coord] [0;32mI (78757) mesh: child connected: 02:00:00:00:00:03[0m
+[57.590 coord] [0;33mW (78777) mesh: T-15a[child-join] mesh_auth=0 mesh_id=02:00:00:00:00:04 ch=1/1 pass=m..m(8)[0m
+[57.597 coord] [0;33mW (78777) mesh: T-15a[child-join] AP cfg=ESP_OK ssid=ESPM_DB6718 auth=0 pwlen=8 pmf_req=0 pmf_cap=0 ap_ch=1[0m
+[57.645 child] I (79618) wifi:state: assoc -> run (0x10)
+[57.645 child] I (79620) wifi:connected with ESPM_DB6718, aid = 1, channel 1, 40U, bssid = 02:00:00:00:00:06
+[57.645 child] I (79620) wifi:security: Open Auth, phy: bgn, rssi: -48, cipher(pairwise:0x0, group:0x0), pmf:0
+[57.645 child] I (79630) wifi:pm start, type: 0
+[57.645 child] 
+[57.645 child] I (79631) wifi:dp: 1, bi: 102400, li: 3, scale listen interval from 307200 us to 307200 us
+[57.645 child] I (79639) wifi:set rx beacon pti, rx_bcn_pti: 0, bcn_timeout: 25000, mt_pti: 0, mt_time: 10000
+[57.645 child] I (79648) mesh: <MESH_NWK_MIE_CHANGE><><><><ROOT ADDR><><><>
+[57.645 child] I (79653) mesh: <MESH_NWK_ROOT_ADDR>from assoc, layer:2, root_addr:38:18:2b:db:67:19, root_cap:1
+[57.645 child] [0;32mI (79663) mesh: mesh event id=7[0m
+[57.646 child] I (79663) mesh: <MESH_NWK_ROOT_ADDR>node, layer:2, root_addr:38:18:2b:db:67:19, conflict_roots.num:0<>
+[57.646 child] [0;32mI (79665) mesh: mesh event id=11[0m
+[57.646 child] [0;32mI (79678) mesh: root address: 02:00:00:00:00:06[0m
+[57.646 child] I (79692) wifi:AP's beacon interval = 102400 us, DTIM period = 1
+[58.467 child] W (80511) mesh: [mesh_schedule.c,3127] [WND-RX]max_wnd:9, 1200 ms timeout, seqno:0, xseqno:3, no_wnd_count:0, timeout_count:40
+[59.668 child] W (81712) mesh: [mesh_schedule.c,3127] [WND-RX]max_wnd:9, 1200 ms timeout, seqno:0, xseqno:3, no_wnd_count:0, timeout_count:41
+[60.868 child] W (82912) mesh: [mesh_schedule.c,3127] [WND-RX]max_wnd:9, 1200 ms timeout, seqno:0, xseqno:3, no_wnd_count:0, timeout_count:42
+[62.036 tx] >>> {"kind":"task","task_type":"team_ping","to":"team"}
+[62.051 coord] [route] task -> mesh broadcast: {"kind":"task","task_type":"team_ping","to":"team"}
+[62.068 child] I (84104) wifi:<ba-add>idx:0 (ifx:0, 02:00:00:00:00:06), tid:5, ssn:0, winSize:64
+[62.068 child] W (84112) mesh: [mesh_schedule.c,3127] [WND-RX]max_wnd:9, 1200 ms timeout, seqno:0, xseqno:3, no_wnd_count:0, timeout_count:43
+[63.268 child] W (85312) mesh: [mesh_schedule.c,3127] [WND-RX]max_wnd:9, 1200 ms timeout, seqno:0, xseqno:3, no_wnd_count:0, timeout_count:44
+[63.373 child] [0;32mI (86878) run: [0m
+[63.373 child] [0;32mI (86878) run: unit A  t=  85.9 s  tick 80[0m
+[63.373 child] [0;32mI (86879) run:   L    172455 steps/s     34491 sym/s  h=0.1110  H1=2.7515 dH=0.0060[0m
+[63.373 child] [0;32mI (86882) run:   R    387958 steps/s     77592 sym/s  h=1.0892  H1=3.6449 dH=1.2174[0m
+[63.373 child] [0;32mI (86891) run:   cut x[ -8.53   0.50] y[ -8.50   0.50] z[ 25.00  27.06]  g=0.05[0m
+[63.373 child] [0;32mI (86899) run:   L n=2897830 blk=22   R n=6130876 blk=46[0m
+[63.373 child] [0;32mI (86905) run:   link: sent=181115 got=168368 rej=3 gap=31 age=31433us max=1049897us ivavg=481us ivp50<0.8ms ivslow=84/168367[0m
+[63.373 child] [0;32mI (86917) run:   coupled pair: g=2.00 resid=2.336e-06 peer=live[0m
+[63.373 child] [0;32mI (86923) run:   heap int 179375  psram 4159676[0m
+[64.468 child] W (86512) mesh: [mesh_schedule.c,3127] [WND-RX]max_wnd:9, 1200 ms timeout, seqno:0, xseqno:3, no_wnd_count:0, timeout_count:45
+[64.683 child] [0;32mI (86677) run: [0m
+[64.683 child] [0;32mI (86677) run: unit B  t=  85.7 s  tick 80[0m
+[64.683 child] [0;32mI (86677) run:   L    176625 steps/s     35325 sym/s  h=0.1115  H1=2.7251 dH=0.0062[0m
+[64.684 child] [0;32mI (86681) run:   R    365160 steps/s     73032 sym/s  h=1.0892  H1=3.6450 dH=1.2175[0m
+[64.684 child] [0;32mI (86690) run:   cut x[ -8.56   0.50] y[ -8.48   0.50] z[ 25.00  27.01]  g=0.05[0m
+[64.684 child] [0;32mI (86698) run:   L n=2793717 blk=21   R n=6057766 blk=46[0m
+[64.684 child] [0;32mI (86704) run:   link: sent=174608 got=177113 rej=1 gap=39 age=31367us max=309773us ivavg=457us ivp50<0.8ms ivslow=88/177112[0m
+[64.684 child] [0;32mI (86715) run:   coupled pair: g=2.00 resid=2.336e-06 peer=live[0m
+[64.684 child] [0;32mI (86722) run:   heap int 181391  psram 4159676[0m
+[65.668 child] W (87712) mesh: [mesh_schedule.c,3127] [WND-RX]max_wnd:9, 1200 ms timeout, seqno:0, xseqno:3, no_wnd_count:0, timeout_count:46
+[66.868 child] W (88912) mesh: [mesh_schedule.c,3127] [WND-RX]max_wnd:9, 1200 ms timeout, seqno:0, xseqno:3, no_wnd_count:0, timeout_count:47
+[67.029 tx] >>> {"kind":"task","task_type":"team_ping","to":"team"}
+[67.045 coord] [route] task -> mesh broadcast: {"kind":"task","task_type":"team_ping","to":"team"}
+[67.362 coord] I (88557) mesh: [scan]new scanning time:600ms, beacon interval:300ms
+[67.378 child] I (89425) wifi:dp: 1, bi: 307200, li: 1, scale listen interval from 307200 us to 307200 us
+[68.069 child] W (90113) mesh: [mesh_schedule.c,3127] [WND-RX]max_wnd:9, 1200 ms timeout, seqno:0, xseqno:3, no_wnd_count:0, timeout_count:48
+[69.269 child] W (91313) mesh: [mesh_schedule.c,3127] [WND-RX]max_wnd:9, 1200 ms timeout, seqno:0, xseqno:3, no_wnd_count:0, timeout_count:49
+[70.469 child] W (92513) mesh: [mesh_schedule.c,3127] [WND-RX]max_wnd:9, 1200 ms timeout, seqno:0, xseqno:3, no_wnd_count:0, timeout_count:50
+[71.669 child] W (93713) mesh: [mesh_schedule.c,3127] [WND-RX]max_wnd:9, 1200 ms timeout, seqno:0, xseqno:3, no_wnd_count:0, timeout_count:51
+[72.035 tx] >>> {"kind":"task","task_type":"team_ping","to":"team"}
+[72.051 coord] [route] task -> mesh broadcast: {"kind":"task","task_type":"team_ping","to":"team"}
+[72.869 child] W (94913) mesh: [mesh_schedule.c,3127] [WND-RX]max_wnd:9, 1200 ms timeout, seqno:0, xseqno:3, no_wnd_count:0, timeout_count:52
+[73.489 child] [0;32mI (96994) run: [0m
+[73.489 child] [0;32mI (96994) run: unit A  t=  96.1 s  tick 90[0m
+[73.489 child] [0;32mI (96995) run:   L    182142 steps/s     36428 sym/s  h=0.1111  H1=2.7527 dH=0.0060[0m
+[73.489 child] [0;32mI (96998) run:   R    370598 steps/s     74121 sym/s  h=1.0875  H1=3.6450 dH=1.2174[0m
+[73.489 child] [0;32mI (97007) run:   cut x[ -8.56   0.50] y[ -8.48   0.50] z[ 25.00  27.02]  g=0.05[0m
+[73.489 child] [0;32mI (97015) run:   L n=3261921 blk=24   R n=6891898 blk=52[0m
+[73.489 child] [0;32mI (97021) run:   link: sent=203871 got=190086 rej=3 gap=34 age=31523us max=1049897us ivavg=479us ivp50<0.8ms ivslow=91/190085[0m
+[73.489 child] [0;32mI (97033) run:   coupled pair: g=2.00 resid=2.336e-06 peer=live[0m
+[73.489 child] [0;32mI (97039) run:   heap int 179375  psram 4159676[0m
+[73.555 coord] W (94737) wifi:inactive timer: now=5960eed last_rx_time=4e6b2f4 diff=2ce4, aid[1]02:00:00:00:00:03 leave
+[73.567 coord] I (94747) wifi:station: 02:00:00:00:00:03 leave, AID = 1, reason = 4, bss_flags is 33786979, bss:0x3ffffa40
+[73.572 coord] I (94757) wifi:new:<1,0>, old:<1,1>, ap:<1,1>, sta:<0,0>, prof:1, snd_ch_cfg:0x0
+[73.578 coord] [0;33mW (94767) mesh: T-15a child left: 02:00:00:00:00:03 reason=4[0m
+[73.582 child] I (95602) wifi:state: run -> init (0x4a0)
+[73.582 child] I (95605) wifi:pm stop, total sleep time: 0 us / 15973953 us
+[73.582 child] 
+[73.582 child] I (95606) wifi:<ba-del>idx:0, tid:5
+[73.582 child] I (95606) wifi:new:<1,0>, old:<1,1>, ap:<255,255>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+[73.582 child] [0;32mI (95613) mesh: mesh event id=8[0m
+[73.582 child] I (95613) mesh: [wifi]disconnected reason:4(disassoc due to inactivity), continuous:1/max:12, non-root, vote(,stopped)<><>
+[73.583 coord] I (94767) mesh: [scan]new scanning time:300ms, beacon interval:100ms
+[73.594 coord] [0;33mW (94767) mesh: T-15a[child-left] mesh_auth=0 mesh_id=02:00:00:00:00:04 ch=1/0 pass=m..m(8)[0m
+[73.608 coord] [0;33mW (94777) mesh: T-15a[child-left] AP cfg=ESP_OK ssid=ESPM_DB6718 auth=0 pwlen=8 pmf_req=0 pmf_cap=0 ap_ch=1[0m
+[73.608 coord] [0;32mI (94797) mesh: mesh event id=6[0m
+[73.707 child] I (95749) mesh: [wifi]disconnected reason:201(), continuous:2/max:12, non-root, vote(,stopped)<><>
+[73.707 child] [0;32mI (95749) mesh: mesh event id=8[0m
+[73.834 child] I (95874) wifi:new:<1,1>, old:<1,0>, ap:<255,255>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+[73.834 child] I (95875) wifi:state: init -> auth (0xb0)
+[73.834 child] I (95881) wifi:state: auth -> assoc (0x0)
+[73.842 coord] I (95027) wifi:new:<1,1>, old:<1,0>, ap:<1,1>, sta:<0,0>, prof:1, snd_ch_cfg:0x0
+[73.848 coord] I (95037) wifi:station: 02:00:00:00:00:03 join, AID=1, bgn, 40U
+[73.848 coord] [0;32mI (95037) mesh: mesh event id=25[0m
+[73.853 coord] [0;32mI (95037) mesh: mesh event id=5[0m
+[73.859 coord] [0;32mI (95037) mesh: child connected: 02:00:00:00:00:03[0m
+[73.870 coord] [0;33mW (95047) mesh: T-15a[child-join] mesh_auth=0 mesh_id=02:00:00:00:00:04 ch=1/1 pass=m..m(8)[0m
+[73.877 coord] [0;33mW (95057) mesh: T-15a[child-join] AP cfg=ESP_OK ssid=ESPM_DB6718 auth=0 pwlen=8 pmf_req=0 pmf_cap=0 ap_ch=1[0m
+[73.916 child] I (95896) wifi:state: assoc -> run (0x10)
+[73.916 child] I (95897) wifi:connected with ESPM_DB6718, aid = 1, channel 1, 40U, bssid = 02:00:00:00:00:06
+[73.916 child] I (95897) wifi:security: Open Auth, phy: bgn, rssi: -49, cipher(pairwise:0x0, group:0x0), pmf:0
+[73.916 child] I (95907) wifi:pm start, type: 0
+[73.917 child] 
+[73.917 child] I (95908) wifi:dp: 1, bi: 102400, li: 3, scale listen interval from 307200 us to 307200 us
+[73.917 child] I (95916) wifi:set rx beacon pti, rx_bcn_pti: 0, bcn_timeout: 25000, mt_pti: 0, mt_time: 10000
+[73.917 child] I (95925) mesh: <MESH_NWK_MIE_CHANGE><><><><ROOT ADDR><><><>
+[73.917 child] I (95930) mesh: <MESH_NWK_ROOT_ADDR>from assoc, layer:2, root_addr:38:18:2b:db:67:19, root_cap:1
+[73.917 child] [0;32mI (95940) mesh: mesh event id=7[0m
+[73.917 child] I (95940) mesh: <MESH_NWK_ROOT_ADDR>node, layer:2, root_addr:38:18:2b:db:67:19, conflict_roots.num:0<>
+[73.917 child] [0;32mI (95942) mesh: mesh event id=11[0m
+[73.917 child] [0;32mI (95955) mesh: root address: 02:00:00:00:00:06[0m
+[73.924 child] I (95973) wifi:AP's beacon interval = 102400 us, DTIM period = 1
+[74.069 child] W (96113) mesh: [mesh_schedule.c,3127] [WND-RX]max_wnd:9, 1200 ms timeout, seqno:0, xseqno:3, no_wnd_count:0, timeout_count:53
+[74.789 child] [0;32mI (96782) run: [0m
+[74.789 child] [0;32mI (96783) run: unit B  t=  95.9 s  tick 90[0m
+[74.789 child] [0;32mI (96783) run:   L    166540 steps/s     33307 sym/s  h=0.1113  H1=2.7240 dH=0.0062[0m
+[74.789 child] [0;32mI (96787) run:   R    375667 steps/s     75132 sym/s  h=1.0875  H1=3.6449 dH=1.2173[0m
+[74.789 child] [0;32mI (96795) run:   cut x[ -8.51   0.50] y[ -8.47   0.50] z[ 25.00  27.00]  g=0.05[0m
+[74.789 child] [0;32mI (96803) run:   L n=3145728 blk=24   R n=6815744 blk=52[0m
+[74.789 child] [0;32mI (96810) run:   link: sent=196608 got=199307 rej=1 gap=43 age=38735us max=309773us ivavg=457us ivp50<0.8ms ivslow=98/199306[0m
+[74.790 child] [0;32mI (96821) run:   coupled pair: g=2.00 resid=2.336e-06 peer=live[0m
+[74.790 child] [0;32mI (96828) run:   heap int 181171  psram 4159676[0m
+[75.269 child] W (97313) mesh: [mesh_schedule.c,3127] [WND-RX]max_wnd:9, 1200 ms timeout, seqno:0, xseqno:3, no_wnd_count:0, timeout_count:54
+[76.469 child] W (98513) mesh: [mesh_schedule.c,3127] [WND-RX]max_wnd:9, 1200 ms timeout, seqno:0, xseqno:3, no_wnd_count:0, timeout_count:55
+[77.038 tx] >>> {"kind":"task","task_type":"team_ping","to":"team"}
+[77.054 coord] [route] task -> mesh broadcast: {"kind":"task","task_type":"team_ping","to":"team"}
+[77.059 child] I (99106) wifi:<ba-add>idx:0 (ifx:0, 02:00:00:00:00:06), tid:5, ssn:0, winSize:64
+[77.669 child] W (99713) mesh: [mesh_schedule.c,3127] [WND-RX]max_wnd:9, 1200 ms timeout, seqno:0, xseqno:3, no_wnd_count:0, timeout_count:56
+[78.869 child] W (100913) mesh: [mesh_schedule.c,3127] [WND-RX]max_wnd:9, 1200 ms timeout, seqno:0, xseqno:3, no_wnd_count:0, timeout_count:57
+[80.069 child] W (102113) mesh: [mesh_schedule.c,3127] [WND-RX]max_wnd:9, 1200 ms timeout, seqno:0, xseqno:3, no_wnd_count:0, timeout_count:58
+[81.269 child] W (103313) mesh: [mesh_schedule.c,3127] [WND-RX]max_wnd:9, 1200 ms timeout, seqno:0, xseqno:3, no_wnd_count:0, timeout_count:59
+[82.030 tx] >>> {"kind":"task","task_type":"team_ping","to":"team"}
+[82.045 coord] [route] task -> mesh broadcast: {"kind":"task","task_type":"team_ping","to":"team"}
+[82.469 child] W (104513) mesh: [mesh_schedule.c,3127] [WND-RX]max_wnd:9, 1200 ms timeout, seqno:0, xseqno:3, no_wnd_count:0, timeout_count:60
+[82.646 child] [0;33mW (106115) run: ===== phase 1  g=0.05  T=8  1751 control steps =====[0m
+[82.646 child] [0;33mW (106116) run:   settled  x[ -8.51   0.50]  y[ -8.50   0.50]  z[ 25.00  27.01][0m
+[82.646 child] [0;33mW (106119) run:   diam   0.1239  drift   0.0392  errf 0.1932  err 0.3888  CLAMPED[0m
+[82.646 child] [0;33mW (106128) run:   h  closed 0.1116   open(R) 1.0883[0m
+[82.646 child] [0;33mW (106137) run: --- phase 2: g=0.05 T=64 for 100 s ---[0m
+[82.646 child] [0;32mI (106139) run: [0m
+[82.646 child] [0;32mI (106141) run: unit A  t= 105.2 s  tick 99[0m
+[82.646 child] [0;32mI (106146) run:   L    185160 steps/s     37032 sym/s  h=0.1116  H1=2.7530 dH=0.0059[0m
+[82.646 child] [0;32mI (106155) run:   R    391435 steps/s     78287 sym/s  h=1.0883  H1=3.6452 dH=1.2174[0m
+[82.646 child] [0;32mI (106163) run:   cut x[ -5.00   5.00] y[ -5.00   5.00] z[ 20.00  30.00]  g=0.05[0m
+[82.646 child] [0;32mI (106171) run:   L n=3586813 blk=27   R n=7580691 blk=57[0m
+[82.646 child] [0;32mI (106178) run:   link: sent=224176 got=209018 rej=3 gap=38 age=42913us max=1049897us ivavg=480us ivp50<0.8ms ivslow=104/209017[0m
+[82.646 child] [0;32mI (106189) run:   coupled pair: g=2.00 resid=2.336e-06 peer=live[0m
+[82.646 child] [0;32mI (106196) run:   heap int 179375  psram 4159676[0m
+[83.602 coord] I (104797) mesh: [scan]new scanning time:600ms, beacon interval:300ms
+[83.655 child] I (105701) wifi:dp: 1, bi: 307200, li: 1, scale listen interval from 307200 us to 307200 us
+[83.669 child] W (105713) mesh: [mesh_schedule.c,3127] [WND-RX]max_wnd:9, 1200 ms timeout, seqno:0, xseqno:3, no_wnd_count:0, timeout_count:61
+[83.724 child] [0;32mI (107228) run: [0m
+[83.724 child] [0;32mI (107229) run: unit A  t= 106.3 s  tick 100[0m
+[83.724 child] [0;32mI (107229) run:   L    166246 steps/s     33249 sym/s  h=0.1116  H1=0.7883 dH=0.0016[0m
+[83.724 child] [0;32mI (107234) run:   R    366913 steps/s     73383 sym/s  h=1.0882  H1=3.6513 dH=1.2241[0m
+[83.724 child] [0;32mI (107242) run:   cut x[ -9.72   2.60] y[ -9.71   2.60] z[ 21.78  28.21]  g=0.05[0m
+[83.724 child] [0;32mI (107250) run:   L n=3624183 blk=27   R n=7660043 blk=58[0m
+[83.725 child] [0;32mI (107256) run:   link: sent=226512 got=211320 rej=3 gap=40 age=31536us max=1049897us ivavg=480us ivp50<0.8ms ivslow=106/211319[0m
+[83.725 child] [0;32mI (107268) run:   coupled pair: g=2.00 resid=2.861e-06 peer=live[0m
+[83.725 child] [0;32mI (107275) run:   heap int 179375  psram 4159676[0m
+[83.942 child] [0;33mW (105900) run: ===== phase 1  g=0.05  T=8  1688 control steps =====[0m
+[83.942 child] [0;33mW (105900) run:   settled  x[ -8.50   0.50]  y[ -8.51   0.50]  z[ 25.00  27.01][0m
+[83.942 child] [0;33mW (105904) run:   diam   0.1082  drift   0.0309  errf 0.1873  err 0.3890  CLAMPED[0m
+[83.942 child] [0;33mW (105912) run:   h  closed 0.1112   open(R) 1.0883[0m
+[83.942 child] [0;33mW (105923) run: --- phase 2: g=0.05 T=64 for 100 s ---[0m
+[83.942 child] [0;32mI (105924) run: [0m
+[83.942 child] [0;32mI (105926) run: unit B  t= 105.0 s  tick 99[0m
+[83.942 child] [0;32mI (105931) run:   L    177915 steps/s     35583 sym/s  h=0.1112  H1=2.7250 dH=0.0063[0m
+[83.943 child] [0;32mI (105939) run:   R    364854 steps/s     72971 sym/s  h=1.0883  H1=3.6451 dH=1.2175[0m
+[83.943 child] [0;32mI (105948) run:   cut x[ -5.00   5.00] y[ -5.00   5.00] z[ 20.00  30.00]  g=0.05[0m
+[83.943 child] [0;32mI (105956) run:   L n=3458402 blk=26   R n=7493963 blk=57[0m
+[83.943 child] [0;32mI (105962) run:   link: sent=216151 got=218968 rej=1 gap=46 age=42520us max=309773us ivavg=458us ivp50<0.8ms ivslow=108/218967[0m
+[83.943 child] [0;32mI (105974) run:   coupled pair: g=2.00 resid=2.861e-06 peer=live[0m
+[83.943 child] [0;32mI (105981) run:   heap int 180795  psram 4159676[0m
+[84.869 child] W (106913) mesh: [mesh_schedule.c,3127] [WND-RX]max_wnd:9, 1200 ms timeout, seqno:0, xseqno:3, no_wnd_count:0, timeout_count:62
+[85.023 child] [0;32mI (107016) run: [0m
+[85.023 child] [0;32mI (107016) run: unit B  t= 106.1 s  tick 100[0m
+[85.023 child] [0;32mI (107016) run:   L    164272 steps/s     32854 sym/s  h=0.1112  H1=0.7746 dH=0.0016[0m
+[85.024 child] [0;32mI (107021) run:   R    387513 steps/s     77503 sym/s  h=1.0883  H1=3.6523 dH=1.2248[0m
+[85.024 child] [0;32mI (107029) run:   cut x[ -9.72   2.60] y[ -9.71   2.60] z[ 21.78  28.21]  g=0.05[0m
+[85.024 child] [0;32mI (107037) run:   L n=3495393 blk=26   R n=7578063 blk=57[0m
+[85.024 child] [0;32mI (107044) run:   link: sent=218463 got=221333 rej=1 gap=48 age=30784us max=309773us ivavg=458us ivp50<0.8ms ivslow=109/221332[0m
+[85.024 child] [0;32mI (107055) run:   coupled pair: g=2.00 resid=1.032e-05 peer=live[0m
+[85.024 child] [0;32mI (107062) run:   heap int 180795  psram 4159676[0m
+[86.069 child] W (108113) mesh: [mesh_schedule.c,3127] [WND-RX]max_wnd:9, 1200 ms timeout, seqno:0, xseqno:3, no_wnd_count:0, timeout_count:63
+[87.039 tx] >>> {"kind":"task","task_type":"team_ping","to":"team"}
+[87.054 coord] [route] task -> mesh broadcast: {"kind":"task","task_type":"team_ping","to":"team"}
+[87.269 child] W (109313) mesh: [mesh_schedule.c,3127] [WND-RX]max_wnd:9, 1200 ms timeout, seqno:0, xseqno:3, no_wnd_count:0, timeout_count:64
+[87.838 coord] W (109027) wifi:inactive timer: now=66ffb30 last_rx_time=5cb9bec diff=2a14, aid[1]02:00:00:00:00:03 leave
+[87.849 coord] I (109027) wifi:station: 02:00:00:00:00:03 leave, AID = 1, reason = 4, bss_flags is 33786979, bss:0x3ffffa40
+[87.854 coord] I (109037) wifi:new:<1,0>, old:<1,1>, ap:<1,1>, sta:<0,0>, prof:1, snd_ch_cfg:0x0
+[87.860 coord] [0;33mW (109047) mesh: T-15a child left: 02:00:00:00:00:03 reason=4[0m
+[87.865 child] I (109884) wifi:state: run -> init (0x4a0)
+[87.865 child] I (109887) wifi:pm stop, total sleep time: 0 us / 13978881 us
+[87.865 child] 
+[87.865 child] I (109888) wifi:<ba-del>idx:0, tid:5
+[87.865 child] I (109888) wifi:new:<1,0>, old:<1,1>, ap:<255,255>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+[87.865 child] I (109896) mesh: [wifi]disconnected reason:4(disassoc due to inactivity), continuous:1/max:12, non-root, vote(,stopped)<><>
+[87.865 child] [0;32mI (109896) mesh: mesh event id=8[0m
+[87.865 coord] I (109047) mesh: [scan]new scanning time:300ms, beacon interval:100ms
+[87.876 coord] [0;33mW (109047) mesh: T-15a[child-left] mesh_auth=0 mesh_id=02:00:00:00:00:04 ch=1/0 pass=m..m(8)[0m
+[87.887 coord] [0;33mW (109057) mesh: T-15a[child-left] AP cfg=ESP_OK ssid=ESPM_DB6718 auth=0 pwlen=8 pmf_req=0 pmf_cap=0 ap_ch=1[0m
+[87.889 coord] [0;32mI (109077) mesh: mesh event id=6[0m
+[87.966 child] I (110006) wifi:new:<1,1>, old:<1,0>, ap:<255,255>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+[87.967 child] I (110007) wifi:state: init -> auth (0xb0)
+[87.967 child] I (110013) wifi:state: auth -> assoc (0x0)
+[87.979 coord] I (109167) wifi:new:<1,1>, old:<1,0>, ap:<1,1>, sta:<0,0>, prof:1, snd_ch_cfg:0x0
+[87.985 coord] I (109167) wifi:station: 02:00:00:00:00:03 join, AID=1, bgn, 40U
+[87.989 coord] [0;32mI (109177) mesh: mesh event id=25[0m
+[87.989 coord] [0;32mI (109177) mesh: mesh event id=5[0m
+[87.997 coord] [0;32mI (109187) mesh: child connected: 02:00:00:00:00:03[0m
+[88.008 coord] [0;33mW (109187) mesh: T-15a[child-join] mesh_auth=0 mesh_id=02:00:00:00:00:04 ch=1/1 pass=m..m(8)[0m
+[88.016 coord] [0;33mW (109197) mesh: T-15a[child-join] AP cfg=ESP_OK ssid=ESPM_DB6718 auth=0 pwlen=8 pmf_req=0 pmf_cap=0 ap_ch=1[0m
+[88.059 child] I (110031) wifi:state: assoc -> run (0x10)
+[88.059 child] I (110032) wifi:connected with ESPM_DB6718, aid = 1, channel 1, 40U, bssid = 02:00:00:00:00:06
+[88.059 child] I (110033) wifi:security: Open Auth, phy: bgn, rssi: -50, cipher(pairwise:0x0, group:0x0), pmf:0
+[88.059 child] I (110043) wifi:pm start, type: 0
+[88.059 child] 
+[88.059 child] I (110044) wifi:dp: 1, bi: 102400, li: 3, scale listen interval from 307200 us to 307200 us
+[88.059 child] I (110052) wifi:set rx beacon pti, rx_bcn_pti: 0, bcn_timeout: 25000, mt_pti: 0, mt_time: 10000
+[88.059 child] I (110061) mesh: <MESH_NWK_MIE_CHANGE><><><><ROOT ADDR><><><>
+[88.059 child] I (110066) mesh: <MESH_NWK_ROOT_ADDR>from assoc, layer:2, root_addr:38:18:2b:db:67:19, root_cap:1
+[88.059 child] [0;32mI (110076) mesh: mesh event id=7[0m
+[88.059 child] I (110076) mesh: <MESH_NWK_ROOT_ADDR>node, layer:2, root_addr:38:18:2b:db:67:19, conflict_roots.num:0<>
+[88.059 child] [0;32mI (110079) mesh: mesh event id=11[0m
+[88.059 child] [0;32mI (110092) mesh: root address: 02:00:00:00:00:06[0m
+[88.059 child] I (110105) wifi:AP's beacon interval = 102400 us, DTIM period = 1
+[88.469 child] W (110513) mesh: [mesh_schedule.c,3127] [WND-RX]max_wnd:9, 1200 ms timeout, seqno:0, xseqno:3, no_wnd_count:0, timeout_count:65
+[89.670 child] W (111714) mesh: [mesh_schedule.c,3127] [WND-RX]max_wnd:9, 1200 ms timeout, seqno:0, xseqno:3, no_wnd_count:0, timeout_count:66
+[90.870 child] W (112914) mesh: [mesh_schedule.c,3127] [WND-RX]max_wnd:9, 1200 ms timeout, seqno:0, xseqno:3, no_wnd_count:0, timeout_count:67
+[92.039 tx] >>> {"kind":"task","task_type":"team_ping","to":"team"}
+[92.055 coord] [route] task -> mesh broadcast: {"kind":"task","task_type":"team_ping","to":"team"}
+[92.070 child] I (114107) wifi:<ba-add>idx:0 (ifx:0, 02:00:00:00:00:06), tid:5, ssn:0, winSize:64
+[92.070 child] W (114114) mesh: [mesh_schedule.c,3127] [WND-RX]max_wnd:9, 1200 ms timeout, seqno:0, xseqno:3, no_wnd_count:0, timeout_count:68
+[93.271 child] W (115315) mesh: [mesh_schedule.c,3127] [WND-RX]max_wnd:9, 1200 ms timeout, seqno:0, xseqno:3, no_wnd_count:0, timeout_count:69
+[93.826 child] [0;32mI (117331) run: [0m
+[93.827 child] [0;32mI (117331) run: unit A  t= 116.4 s  tick 110[0m
+[93.827 child] [0;32mI (117331) run:   L    182226 steps/s     36445 sym/s  h=0.0800  H1=1.3400 dH=0.0003[0m
+[93.827 child] [0;32mI (117336) run:   R    366572 steps/s     73314 sym/s  h=1.0888  H1=3.6492 dH=1.2206[0m
+[93.827 child] [0;32mI (117344) run:   cut x[ -8.39   0.50] y[ -8.36   0.50] z[ 25.00  28.92]  g=0.05[0m
+[93.827 child] [0;32mI (117352) run:   L n=3984177 blk=30   R n=8417787 blk=64[0m
+[93.827 child] [0;32mI (117359) run:   link: sent=249012 got=232567 rej=3 gap=43 age=30744us max=1049897us ivavg=479us ivp50<0.8ms ivslow=118/232566[0m
+[93.827 child] [0;32mI (117370) run:   coupled pair: g=2.00 resid=1.032e-05 peer=live[0m
+[93.827 child] [0;32mI (117377) run:   heap int 179375  psram 4159676[0m
+[94.471 child] W (116515) mesh: [mesh_schedule.c,3127] [WND-RX]max_wnd:9, 1200 ms timeout, seqno:0, xseqno:3, no_wnd_count:0, timeout_count:70
+[95.130 child] [0;32mI (117122) run: [0m
+[95.130 child] [0;32mI (117122) run: unit B  t= 116.2 s  tick 110[0m
+[95.130 child] [0;32mI (117123) run:   L    176037 steps/s     35207 sym/s  h=0.0799  H1=1.3087 dH=0.0003[0m
+[95.130 child] [0;32mI (117127) run:   R    365359 steps/s     73072 sym/s  h=1.0893  H1=3.6495 dH=1.2208[0m
+[95.130 child] [0;32mI (117135) run:   cut x[ -9.26   0.50] y[ -9.23   0.50] z[ 25.00  29.19]  g=0.05[0m
+[95.130 child] [0;32mI (117144) run:   L n=3840933 blk=29   R n=8328531 blk=63[0m
+[95.130 child] [0;32mI (117150) run:   link: sent=240059 got=243466 rej=1 gap=52 age=31411us max=309773us ivavg=458us ivp50<0.8ms ivslow=121/243465[0m
+[95.130 child] [0;32mI (117162) run:   coupled pair: g=2.00 resid=1.032e-05 peer=live[0m
+[95.130 child] [0;32mI (117168) run:   heap int 180491  psram 4159676[0m
+[95.671 child] W (117715) mesh: [mesh_schedule.c,3127] [WND-RX]max_wnd:9, 1200 ms timeout, seqno:0, xseqno:3, no_wnd_count:0, timeout_count:71
+[96.871 child] W (118915) mesh: [mesh_schedule.c,3127] [WND-RX]max_wnd:9, 1200 ms timeout, seqno:0, xseqno:3, no_wnd_count:0, timeout_count:72
+[97.039 tx] >>> {"kind":"task","task_type":"team_ping","to":"team"}
+[97.055 coord] [route] task -> mesh broadcast: {"kind":"task","task_type":"team_ping","to":"team"}
+[97.883 coord] I (119077) mesh: [scan]new scanning time:600ms, beacon interval:300ms
+[98.071 child] W (120115) mesh: [mesh_schedule.c,3127] [WND-RX]max_wnd:9, 1200 ms timeout, seqno:0, xseqno:3, no_wnd_count:0, timeout_count:73
+[98.196 child] I (120243) wifi:dp: 1, bi: 307200, li: 1, scale listen interval from 307200 us to 307200 us
+[99.271 child] W (121315) mesh: [mesh_schedule.c,3127] [WND-RX]max_wnd:9, 1200 ms timeout, seqno:0, xseqno:3, no_wnd_count:0, timeout_count:74
+[100.471 child] W (122515) mesh: [mesh_schedule.c,3127] [WND-RX]max_wnd:9, 1200 ms timeout, seqno:0, xseqno:3, no_wnd_count:0, timeout_count:75
+[101.671 child] W (123715) mesh: [mesh_schedule.c,3127] [WND-RX]max_wnd:9, 1200 ms timeout, seqno:0, xseqno:3, no_wnd_count:0, timeout_count:76
+[102.035 tx] >>> {"kind":"task","task_type":"team_ping","to":"team"}
+[102.051 coord] [route] task -> mesh broadcast: {"kind":"task","task_type":"team_ping","to":"team"}
+[102.871 child] W (124915) mesh: [mesh_schedule.c,3127] [WND-RX]max_wnd:9, 1200 ms timeout, seqno:0, xseqno:3, no_wnd_count:0, timeout_count:77
+[103.933 child] [0;32mI (127437) run: [0m
+[103.933 child] [0;32mI (127437) run: unit A  t= 126.5 s  tick 120[0m
+[103.933 child] [0;32mI (127438) run:   L    170663 steps/s     34133 sym/s  h=0.0790  H1=1.8659 dH=0.0004[0m
+[103.933 child] [0;32mI (127442) run:   R    363524 steps/s     72704 sym/s  h=1.0885  H1=3.6478 dH=1.2199[0m
+[103.933 child] [0;32mI (127450) run:   cut x[ -8.91   0.50] y[ -8.70   0.50] z[ 25.00  27.29]  g=0.05[0m
+[103.933 child] [0;32mI (127458) run:   L n=4345623 blk=33   R n=9176630 blk=70[0m
+[103.933 child] [0;32mI (127465) run:   link: sent=271602 got=254125 rej=3 gap=47 age=31042us max=1049897us ivavg=478us ivp50<0.8ms ivslow=126/254124[0m
+[103.933 child] [0;32mI (127477) run:   coupled pair: g=2.00 resid=1.032e-05 peer=live[0m
+[103.933 child] [0;32mI (127483) run:   heap int 179375  psram 4159676[0m
+[103.970 coord] W (125157) wifi:inactive timer: now=766229b last_rx_time=6b07d01 diff=2e80, aid[1]02:00:00:00:00:03 leave
+[103.981 coord] I (125157) wifi:station: 02:00:00:00:00:03 leave, AID = 1, reason = 4, bss_flags is 33786979, bss:0x3ffffa40
+[103.986 coord] I (125177) wifi:new:<1,0>, old:<1,1>, ap:<1,1>, sta:<0,0>, prof:1, snd_ch_cfg:0x0
+[103.992 coord] [0;33mW (125177) mesh: T-15a child left: 02:00:00:00:00:03 reason=4[0m
+[103.997 child] I (126017) wifi:state: run -> init (0x4a0)
+[103.997 child] I (126019) wifi:pm stop, total sleep time: 0 us / 15975059 us
+[103.997 child] 
+[103.997 child] I (126020) wifi:<ba-del>idx:0, tid:5
+[103.997 child] I (126020) wifi:new:<1,0>, old:<1,1>, ap:<255,255>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+[103.997 child] I (126028) mesh: [wifi]disconnected reason:4(disassoc due to inactivity), continuous:1/max:12, non-root, vote(,stopped)<><>
+[103.997 child] [0;32mI (126028) mesh: mesh event id=8[0m
+[103.998 coord] I (125177) mesh: [scan]new scanning time:300ms, beacon interval:100ms
+[104.009 coord] [0;33mW (125177) mesh: T-15a[child-left] mesh_auth=0 mesh_id=02:00:00:00:00:04 ch=1/0 pass=m..m(8)[0m
+[104.020 coord] [0;33mW (125197) mesh: T-15a[child-left] AP cfg=ESP_OK ssid=ESPM_DB6718 auth=0 pwlen=8 pmf_req=0 pmf_cap=0 ap_ch=1[0m
+[104.021 coord] [0;32mI (125207) mesh: mesh event id=6[0m
+[104.041 child] I (126081) wifi:new:<1,1>, old:<1,0>, ap:<255,255>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+[104.042 child] I (126082) wifi:state: init -> auth (0xb0)
+[104.042 child] I (126088) wifi:state: auth -> assoc (0x0)
+[104.057 coord] I (125247) wifi:new:<1,1>, old:<1,0>, ap:<1,1>, sta:<0,0>, prof:1, snd_ch_cfg:0x0
+[104.063 coord] I (125247) wifi:station: 02:00:00:00:00:03 join, AID=1, bgn, 40U
+[104.068 coord] [0;32mI (125247) mesh: mesh event id=25[0m
+[104.068 coord] [0;32mI (125257) mesh: mesh event id=5[0m
+[104.074 coord] [0;32mI (125257) mesh: child connected: 02:00:00:00:00:03[0m
+[104.085 coord] [0;33mW (125267) mesh: T-15a[child-join] mesh_auth=0 mesh_id=02:00:00:00:00:04 ch=1/1 pass=m..m(8)[0m
+[104.092 coord] [0;33mW (125267) mesh: T-15a[child-join] AP cfg=ESP_OK ssid=ESPM_DB6718 auth=0 pwlen=8 pmf_req=0 pmf_cap=0 ap_ch=1[0m
+[104.188 child] I (126109) wifi:state: assoc -> run (0x10)
+[104.188 child] I (126110) wifi:connected with ESPM_DB6718, aid = 1, channel 1, 40U, bssid = 02:00:00:00:00:06
+[104.188 child] I (126110) wifi:security: Open Auth, phy: bgn, rssi: -47, cipher(pairwise:0x0, group:0x0), pmf:0
+[104.188 child] W (126115) mesh: [mesh_schedule.c,3127] [WND-RX]max_wnd:9, 1200 ms timeout, seqno:0, xseqno:3, no_wnd_count:0, timeout_count:78
+[104.188 child] I (126121) wifi:I (126121) mesh: <MESH_NWK_MIE_CHANGE><><><><ROOT ADDR><><><>
+[104.188 child] pm start, type: 0
+[104.188 child] I (126137) mesh: <MESH_NWK_ROOT_ADDR>from assoc, layer:2, root_addr:38:18:2b:db:67:19, root_cap:1
+[104.188 child] 
+[104.188 child] [0;32mI (126137) run: mesh task: {"kind":"task","task_type":"team_ping","to":"team"}[0m
+[104.188 child] I (126147) wifi:dp: 1, bi: 102400, li: 3, scale listen interval from 307200 us to 307200 us
+[104.188 child] [0;32mI (126156) run: mesh task: {"kind":"task","task_type":"team_ping","to":"team"}[0m
+[104.188 child] I (126163) wifi:set rx beacon pti, rx_bcn_pti: 0, bcn_timeout: 25000, mt_pti: 0, mt_time: 10000[0;32mI (126171) run: mesh task: {"kind":"task","task_type":"team_ping","to":"team"}[0m
+[104.188 child] 
+[104.188 child] [0;32mI (126188) run: mesh task: {"kind":"task","task_type":"team_ping","to":"team"}[0m
+[104.189 child] I (126189) wifi:AP's beacon interval = 102400 us, DTIM period = 1
+[104.189 child] [0;32mI (126196) run: mesh task: {"kind":"task","task_type":"team_ping","to":"team"}[0m
+[104.189 child] I (126203) mesh: <MESH_NWK_ROOT_ADDR>idle, layer:2, root_addr:38:18:2b:db:67:19, conflict_roots.num:0<>
+[104.189 child] [0;32mI (126218) mesh: root address: 02:00:00:00:00:06[0m
+[104.189 child] [0;32mI (126224) mesh: mesh event id=7[0m
+[104.189 child] [0;32mI (126227) mesh: mesh event id=11[0m
+[105.246 child] [0;32mI (127238) run: [0m
+[105.246 child] [0;32mI (127238) run: unit B  t= 126.3 s  tick 120[0m
+[105.246 child] [0;32mI (127239) run:   L    175197 steps/s     35039 sym/s  h=0.0737  H1=1.8845 dH=0.0004[0m
+[105.246 child] [0;32mI (127243) run:   R    363643 steps/s     72729 sym/s  h=1.0884  H1=3.6479 dH=1.2200[0m
+[105.246 child] [0;32mI (127251) run:   cut x[ -9.03   0.50] y[ -8.95   0.50] z[ 25.00  27.20]  g=0.05[0m
+[105.246 child] [0;32mI (127259) run:   L n=4192807 blk=31   R n=9077476 blk=69[0m
+[105.246 child] [0;32mI (127266) run:   link: sent=262051 got=265755 rej=2 gap=55 age=31368us max=309773us ivavg=457us ivp50<0.8ms ivslow=133/265754[0m
+[105.246 child] [0;32mI (127277) run:   coupled pair: g=2.00 resid=1.032e-05 peer=live[0m
+[105.246 child] [0;32mI (127284) run:   heap int 181011  psram 4159676[0m
+[105.377 child] W (127421) mesh: [mesh_schedule.c,3127] [WND-RX]max_wnd:9, 1200 ms timeout, seqno:0, xseqno:4, no_wnd_count:0, timeout_count:79
+[106.577 child] W (128621) mesh: [mesh_schedule.c,3127] [WND-RX]max_wnd:9, 1200 ms timeout, seqno:0, xseqno:4, no_wnd_count:0, timeout_count:80
+[107.030 tx] >>> {"kind":"task","task_type":"team_ping","to":"team"}
+[107.046 coord] [route] task -> mesh broadcast: {"kind":"task","task_type":"team_ping","to":"team"}
+[107.056 child] I (129103) wifi:<ba-add>idx:0 (ifx:0, 02:00:00:00:00:06), tid:5, ssn:0, winSize:64
+[107.777 child] W (129821) mesh: [mesh_schedule.c,3127] [WND-RX]max_wnd:9, 1200 ms timeout, seqno:0, xseqno:4, no_wnd_count:0, timeout_count:81
+[108.977 child] W (131021) mesh: [mesh_schedule.c,3127] [WND-RX]max_wnd:9, 1200 ms timeout, seqno:0, xseqno:4, no_wnd_count:0, timeout_count:82
+[110.177 child] W (132221) mesh: [mesh_schedule.c,3127] [WND-RX]max_wnd:9, 1200 ms timeout, seqno:0, xseqno:4, no_wnd_count:0, timeout_count:83
+[111.377 child] W (133421) mesh: [mesh_schedule.c,3127] [WND-RX]max_wnd:9, 1200 ms timeout, seqno:0, xseqno:4, no_wnd_count:0, timeout_count:84
+[112.034 tx] >>> {"kind":"task","task_type":"team_ping","to":"team"}
+[112.050 coord] [route] task -> mesh broadcast: {"kind":"task","task_type":"team_ping","to":"team"}
+[112.577 child] W (134621) mesh: [mesh_schedule.c,3127] [WND-RX]max_wnd:9, 1200 ms timeout, seqno:0, xseqno:4, no_wnd_count:0, timeout_count:85
+[113.777 child] W (135821) mesh: [mesh_schedule.c,3127] [WND-RX]max_wnd:9, 1200 ms timeout, seqno:0, xseqno:4, no_wnd_count:0, timeout_count:86
+[114.013 coord] I (135207) mesh: [scan]new scanning time:600ms, beacon interval:300ms
+[114.040 child] [0;32mI (137544) run: [0m
+[114.040 child] [0;32mI (137544) run: unit A  t= 136.6 s  tick 130[0m
+[114.040 child] [0;32mI (137545) run:   L    183888 steps/s     36778 sym/s  h=0.0860  H1=2.4612 dH=0.0007[0m
+[114.040 child] [0;32mI (137549) run:   R    390663 steps/s     78133 sym/s  h=1.0876  H1=3.6464 dH=1.2188[0m
+[114.040 child] [0;32mI (137557) run:   cut x[ -8.53   0.50] y[ -8.57   0.50] z[ 25.00  27.06]  g=0.05[0m
+[114.040 child] [0;32mI (137565) run:   L n=4710511 blk=35   R n=9941782 blk=75[0m
+[114.040 child] [0;32mI (137572) run:   link: sent=294407 got=275423 rej=3 gap=50 age=31223us max=1049897us ivavg=478us ivp50<0.8ms ivslow=140/275422[0m
+[114.040 child] [0;32mI (137584) run:   coupled pair: g=2.00 resid=1.032e-05 peer=live[0m
+[114.040 child] [0;32mI (137590) run:   heap int 179375  psram 4159676[0m
+[114.068 child] I (136114) wifi:dp: 1, bi: 307200, li: 1, scale listen interval from 307200 us to 307200 us
+[114.977 child] W (137021) mesh: [mesh_schedule.c,3127] [WND-RX]max_wnd:9, 1200 ms timeout, seqno:0, xseqno:4, no_wnd_count:0, timeout_count:87
+[115.355 child] [0;32mI (137347) run: [0m
+[115.356 child] [0;32mI (137348) run: unit B  t= 136.4 s  tick 130[0m
+[115.356 child] [0;32mI (137348) run:   L    179881 steps/s     35975 sym/s  h=0.0857  H1=2.4412 dH=0.0007[0m
+[115.356 child] [0;32mI (137353) run:   R    365668 steps/s     73133 sym/s  h=1.0869  H1=3.6462 dH=1.2187[0m
+[115.356 child] [0;32mI (137361) run:   cut x[ -8.51   0.50] y[ -8.52   0.50] z[ 25.00  26.98]  g=0.05[0m
+[115.356 child] [0;32mI (137369) run:   L n=4542654 blk=34   R n=9831938 blk=75[0m
+[115.356 child] [0;32mI (137375) run:   link: sent=283916 got=287824 rej=2 gap=59 age=33456us max=309773us ivavg=457us ivp50<0.8ms ivslow=141/287823[0m
+[115.356 child] [0;32mI (137387) run:   coupled pair: g=2.00 resid=1.032e-05 peer=live[0m
+[115.356 child] [0;32mI (137394) run:   heap int 180635  psram 4159676[0m
+[116.177 child] W (138221) mesh: [mesh_schedule.c,3127] [WND-RX]max_wnd:9, 1200 ms timeout, seqno:0, xseqno:4, no_wnd_count:0, timeout_count:88
+[117.038 tx] >>> {"kind":"task","task_type":"team_ping","to":"team"}
+[117.054 coord] [route] task -> mesh broadcast: {"kind":"task","task_type":"team_ping","to":"team"}
+[117.377 child] W (139421) mesh: [mesh_schedule.c,3127] [WND-RX]max_wnd:9, 1200 ms timeout, seqno:0, xseqno:4, no_wnd_count:0, timeout_count:89
+[118.045 coord] W (139227) wifi:inactive timer: now=83ce6e9 last_rx_time=7955118 diff=2ae6, aid[1]02:00:00:00:00:03 leave
+[118.056 coord] I (139237) wifi:station: 02:00:00:00:00:03 leave, AID = 1, reason = 4, bss_flags is 33786979, bss:0x3ffffa40
+[118.062 coord] I (139247) wifi:new:<1,0>, old:<1,1>, ap:<1,1>, sta:<0,0>, prof:1, snd_ch_cfg:0x0
+[118.067 coord] [0;33mW (139257) mesh: T-15a child left: 02:00:00:00:00:03 reason=4[0m
+[118.072 child] I (140092) wifi:state: run -> init (0x4a0)
+[118.072 child] I (140094) wifi:pm stop, total sleep time: 0 us / 13946994 us
+[118.072 child] 
+[118.072 child] I (140095) wifi:<ba-del>idx:0, tid:5
+[118.072 child] I (140095) wifi:new:<1,0>, old:<1,1>, ap:<255,255>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+[118.072 child] [0;32mI (140103) mesh: mesh event id=8[0m
+[118.072 child] I (140103) mesh: [wifi]disconnected reason:4(disassoc due to inactivity), continuous:1/max:12, non-root, vote(,stopped)<><>
+[118.073 coord] I (139257) mesh: [scan]new scanning time:300ms, beacon interval:100ms
+[118.086 coord] [0;33mW (139257) mesh: T-15a[child-left] mesh_auth=0 mesh_id=02:00:00:00:00:04 ch=1/0 pass=m..m(8)[0m
+[118.097 coord] [0;33mW (139267) mesh: T-15a[child-left] AP cfg=ESP_OK ssid=ESPM_DB6718 auth=0 pwlen=8 pmf_req=0 pmf_cap=0 ap_ch=1[0m
+[118.098 coord] [0;32mI (139287) mesh: mesh event id=6[0m
+[118.197 child] I (140239) mesh: [wifi]disconnected reason:201(), continuous:2/max:12, non-root, vote(,stopped)<><>
+[118.198 child] [0;32mI (140239) mesh: mesh event id=8[0m
+[118.321 child] I (140363) mesh: [wifi]disconnected reason:201(), continuous:3/max:12, non-root, vote(,stopped)<><>
+[118.321 child] [0;32mI (140363) mesh: mesh event id=8[0m
+[118.379 child] I (140418) wifi:new:<1,1>, old:<1,0>, ap:<255,255>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+[118.379 child] I (140419) wifi:state: init -> auth (0xb0)
+[118.379 child] I (140425) wifi:state: auth -> assoc (0x0)
+[118.389 coord] I (139577) wifi:new:<1,1>, old:<1,0>, ap:<1,1>, sta:<0,0>, prof:1, snd_ch_cfg:0x0
+[118.394 coord] I (139577) wifi:station: 02:00:00:00:00:03 join, AID=1, bgn, 40U
+[118.400 coord] [0;32mI (139587) mesh: mesh event id=25[0m
+[118.400 coord] [0;32mI (139587) mesh: mesh event id=5[0m
+[118.405 coord] [0;32mI (139587) mesh: child connected: 02:00:00:00:00:03[0m
+[118.416 coord] [0;33mW (139597) mesh: T-15a[child-join] mesh_auth=0 mesh_id=02:00:00:00:00:04 ch=1/1 pass=m..m(8)[0m
+[118.424 coord] [0;33mW (139597) mesh: T-15a[child-join] AP cfg=ESP_OK ssid=ESPM_DB6718 auth=0 pwlen=8 pmf_req=0 pmf_cap=0 ap_ch=1[0m
+[118.463 child] I (140440) wifi:state: assoc -> run (0x10)
+[118.463 child] I (140442) wifi:connected with ESPM_DB6718, aid = 1, channel 1, 40U, bssid = 02:00:00:00:00:06
+[118.463 child] I (140442) wifi:security: Open Auth, phy: bgn, rssi: -48, cipher(pairwise:0x0, group:0x0), pmf:0
+[118.463 child] I (140452) wifi:pm start, type: 0
+[118.463 child] 
+[118.463 child] I (140454) wifi:dp: 1, bi: 102400, li: 3, scale listen interval from 307200 us to 307200 us
+[118.463 child] I (140462) wifi:set rx beacon pti, rx_bcn_pti: 0, bcn_timeout: 25000, mt_pti: 0, mt_time: 10000
+[118.463 child] I (140471) mesh: <MESH_NWK_MIE_CHANGE><><><><ROOT ADDR><><><>
+[118.463 child] I (140476) mesh: <MESH_NWK_ROOT_ADDR>from assoc, layer:2, root_addr:38:18:2b:db:67:19, root_cap:1
+[118.463 child] I (140485) mesh: <MESH_NWK_ROOT_ADDR>node, layer:2, root_addr:38:18:2b:db:67:19, conflict_roots.num:0<>
+[118.463 child] [0;32mI (140485) mesh: mesh event id=7[0m
+[118.463 child] [0;32mI (140497) mesh: mesh event id=11[0m
+[118.463 child] [0;32mI (140501) mesh: root address: 02:00:00:00:00:06[0m
+[118.470 child] I (140519) wifi:AP's beacon interval = 102400 us, DTIM period = 1
+[118.577 child] W (140621) mesh: [mesh_schedule.c,3127] [WND-RX]max_wnd:9, 1200 ms timeout, seqno:0, xseqno:4, no_wnd_count:0, timeout_count:90
+[119.777 child] W (141821) mesh: [mesh_schedule.c,3127] [WND-RX]max_wnd:9, 1200 ms timeout, seqno:0, xseqno:4, no_wnd_count:0, timeout_count:91
+[120.977 child] W (143021) mesh: [mesh_schedule.c,3127] [WND-RX]max_wnd:9, 1200 ms timeout, seqno:0, xseqno:4, no_wnd_count:0, timeout_count:92
+[122.029 tx] >>> {"kind":"task","task_type":"team_ping","to":"team"}
+[122.045 coord] [route] task -> mesh broadcast: {"kind":"task","task_type":"team_ping","to":"team"}
+[122.050 child] I (144098) wifi:<ba-add>idx:0 (ifx:0, 02:00:00:00:00:06), tid:5, ssn:0, winSize:64
+[122.177 child] W (144221) mesh: [mesh_schedule.c,3127] [WND-RX]max_wnd:9, 1200 ms timeout, seqno:0, xseqno:4, no_wnd_count:0, timeout_count:93
+[123.377 child] W (145421) mesh: [mesh_schedule.c,3127] [WND-RX]max_wnd:9, 1200 ms timeout, seqno:0, xseqno:4, no_wnd_count:0, timeout_count:94
+[124.147 child] [0;32mI (147651) run: [0m
+[124.147 child] [0;32mI (147651) run: unit A  t= 146.7 s  tick 140[0m
+[124.147 child] [0;32mI (147652) run:   L    184282 steps/s     36856 sym/s  h=0.0929  H1=2.6093 dH=0.0012[0m
+[124.147 child] [0;32mI (147656) run:   R    392069 steps/s     78414 sym/s  h=1.0866  H1=3.6458 dH=1.2181[0m
+[124.147 child] [0;32mI (147665) run:   cut x[ -8.49   0.50] y[ -8.52   0.50] z[ 25.00  27.00]  g=0.05[0m
+[124.147 child] [0;32mI (147673) run:   L n=5070970 blk=38   R n=10697876 blk=81[0m
+[124.148 child] [0;32mI (147679) run:   link: sent=316936 got=296757 rej=3 gap=54 age=31666us max=1049897us ivavg=478us ivp50<0.8ms ivslow=151/296756[0m
+[124.148 child] [0;32mI (147691) run:   coupled pair: g=2.00 resid=1.032e-05 peer=live[0m
+[124.148 child] [0;32mI (147698) run:   heap int 179375  psram 4159676[0m
+[124.577 child] W (146621) mesh: [mesh_schedule.c,3127] [WND-RX]max_wnd:9, 1200 ms timeout, seqno:0, xseqno:4, no_wnd_count:0, timeout_count:95
+[125.462 child] [0;32mI (147454) run: [0m
+[125.462 child] [0;32mI (147454) run: unit B  t= 146.5 s  tick 140[0m
+[125.463 child] [0;32mI (147455) run:   L    179018 steps/s     35804 sym/s  h=0.0922  H1=2.5989 dH=0.0011[0m
+[125.463 child] [0;32mI (147459) run:   R    389392 steps/s     77878 sym/s  h=1.0873  H1=3.6458 dH=1.2181[0m
+[125.463 child] [0;32mI (147468) run:   cut x[ -8.49   0.50] y[ -8.47   0.50] z[ 25.00  26.99]  g=0.05[0m
+[125.463 child] [0;32mI (147476) run:   L n=4890375 blk=37   R n=10588319 blk=80[0m
+[125.463 child] [0;32mI (147482) run:   link: sent=305649 got=309961 rej=2 gap=64 age=31698us max=309773us ivavg=457us ivp50<0.8ms ivslow=153/309960[0m
+[125.463 child] [0;32mI (147494) run:   coupled pair: g=2.00 resid=1.032e-05 peer=live[0m
+[125.463 child] [0;32mI (147501) run:   heap int 180327  psram 4159676[0m
+[125.777 child] W (147821) mesh: [mesh_schedule.c,3127] [WND-RX]max_wnd:9, 1200 ms timeout, seqno:0, xseqno:4, no_wnd_count:0, timeout_count:96
+[126.978 child] W (149021) mesh: [mesh_schedule.c,3127] [WND-RX]max_wnd:9, 1200 ms timeout, seqno:0, xseqno:4, no_wnd_count:0, timeout_count:97
+# done, 25 pings, 0 replies

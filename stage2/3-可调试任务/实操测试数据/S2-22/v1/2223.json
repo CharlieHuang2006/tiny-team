@@ -1,0 +1,13 @@
+{
+  "task_id": 2223,
+  "entry": "max_depth",
+  "src": "def max_depth(value):\n    if not isinstance(value, (list, tuple)):\n        return 0\n    best = 0\n    for item in value:\n        d = max_depth(item)\n        if d > best:\n            best = d\n    return best + 1\n",
+  "cases": [
+    {"case_id": 0, "args": [5], "expect": 0},
+    {"case_id": 1, "args": [[]], "expect": 1},
+    {"case_id": 2, "args": [[1, 2]], "expect": 1},
+    {"case_id": 3, "args": [[[]]], "expect": 2},
+    {"case_id": 4, "args": [[[1], [2, [3]]]], "expect": 3},
+    {"case_id": 5, "args": [[[[]]]], "expect": 3}
+  ]
+}

@@ -1,0 +1,21 @@
+# T-17a line-length probe port=/dev/cu.usbserial-COORD mac=02:00:00:00:00:01 lengths=[240, 241, 254]
+
+[0] sent 240 B -> answered
+    request: {"t":"cc","i":8100,"o":"mv","r":0,"w":4,"n":4,"M":"75ff1d52bbe9e2a2c7bb186cfcf403aaa3c764d463e95c22eee38c65dd2bb260","v":"87131f953a08e081","p":"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"}
+    reply @0.074s: {"k": "r", "i": 8100, "r": 0, "s": "ok", "v": "d7e769da65bb6d78", "c": "605f", "via": "mesh"}
+    reply @0.076s: {"k": "r", "i": 8100, "r": 0, "s": "ok", "v": "d7e769da65bb6d78", "c": "605f", "via": "mesh"}
+    other   : [route] cc -> mesh broadcast: {"t":"cc","i":8100,"o":"mv","r":0,"w":4,"n":4,"M":"75ff1d52bbe9e2a2c7bb186cfcf403aaa3c764d463e95c22eee38c65dd2bb260","v":"87131f95
+    other   : [mesh] {"k":"r","i":8100,"r":0,"s":"ok","v":"d7e769da65bb6d78","c":"605f"}
+    other   : [mesh] {"k":"r","i":8100,"r":0,"s":"ok","v":"d7e769da65bb6d78","c":"605f"}
+    other   : [0;32mI (160976) enow: [ENOW] tx_ok=52 tx_fail=0 rx=52 drop_unknown=0 drop_frag=0 tx_toobig=0 rxq_full=0 trunc=0[0m
+
+[1] sent 241 B -> E_TOO_LONG limit=240
+    request: {"t":"cc","i":8101,"o":"mv","r":0,"w":4,"n":4,"M":"75ff1d52bbe9e2a2c7bb186cfcf403aaa3c764d463e95c22eee38c65dd2bb260","v":"87131f953a08e081","p":"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"}
+    console : {"kind":"result","status":"rejected","error":{"code":"E_TOO_LONG"},"from":"coordinator","to":"sender","limit":240}
+
+[2] sent 254 B -> E_TOO_LONG limit=240
+    request: {"t":"cc","i":8102,"o":"mv","r":0,"w":4,"n":4,"M":"75ff1d52bbe9e2a2c7bb186cfcf403aaa3c764d463e95c22eee38c65dd2bb260","v":"87131f953a08e081","p":"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"}
+    console : {"kind":"result","status":"rejected","error":{"code":"E_TOO_LONG"},"from":"coordinator","to":"sender","limit":240}
+    other   : [0;32mI (170976) enow: [ENOW] tx_ok=52 tx_fail=0 rx=52 drop_unknown=0 drop_frag=0 tx_toobig=0 rxq_full=0 trunc=0[0m
+
+RESULT: PASS

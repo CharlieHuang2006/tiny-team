@@ -1,0 +1,7 @@
+# S2-05 index sync: B's card -> coordinator -> A's PSRAM
+status before: ['ASL|A|1|50|6612d42cd2ba7a9176af0ffcbae1986c29a0bcacdc5b3d8caa5989591bc03c4a', 'ASL|B|1|50|6612d42cd2ba7a9176af0ffcbae1986c29a0bcacdc5b3d8caa5989591bc03c4a']
+reply after 0.42 s: ASYOK|1|50|6612d42cd2ba7a9176af0ffcbae1986c29a0bcacdc5b3d8caa5989591bc03c4a
+status after: ['ASL|A|1|50|6612d42cd2ba7a9176af0ffcbae1986c29a0bcacdc5b3d8caa5989591bc03c4a', 'ASL|B|1|50|6612d42cd2ba7a9176af0ffcbae1986c29a0bcacdc5b3d8caa5989591bc03c4a']
+both boards ready with the same digest: True
+extra: ASS|1|2432|6612d42cd2ba7a9176af0ffcbae1986c29a0bcacdc5b3d8caa5989591bc03c4a
+RESULT: PASS

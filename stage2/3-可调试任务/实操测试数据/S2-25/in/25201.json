@@ -1,0 +1,63 @@
+{
+ "task_id": 25201,
+ "entry": "remove_outer_parens",
+ "src": "def remove_outer_parens(s):\n    while len(s) >= 2 and s[0] == '(' and s[-1] == ')':\n        s = s.replace('(())', '()')\n        s = s[1:-1]\n    return s\n",
+ "cases": [
+  {
+   "case_id": 0,
+   "args": [
+    ""
+   ],
+   "expect": ""
+  },
+  {
+   "case_id": 1,
+   "args": [
+    "()"
+   ],
+   "expect": ""
+  },
+  {
+   "case_id": 2,
+   "args": [
+    "(())"
+   ],
+   "expect": "()"
+  },
+  {
+   "case_id": 3,
+   "args": [
+    "(()())"
+   ],
+   "expect": "()()"
+  },
+  {
+   "case_id": 4,
+   "args": [
+    "()()"
+   ],
+   "expect": ""
+  },
+  {
+   "case_id": 5,
+   "args": [
+    "(()())(())"
+   ],
+   "expect": "()()()"
+  },
+  {
+   "case_id": 6,
+   "args": [
+    "(()())(())(()(()))"
+   ],
+   "expect": "()()()()(())"
+  },
+  {
+   "case_id": 7,
+   "args": [
+    "(())()"
+   ],
+   "expect": "()"
+  }
+ ]
+}

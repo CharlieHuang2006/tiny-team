@@ -1,0 +1,10 @@
+B_EXIT=0
+or
+ python -m esptool --chip esp32s3 -b 460800 --before default_reset --after hard_reset write_flash --flash_mode dio --flash_size 8MB --flash_freq 80m 0x0 build-s2-judge2-B/bootloader/bootloader.bin 0x8000 build-s2-judge2-B/partition_table/partition-table.bin 0x10000 build-s2-judge2-B/chaos_bench.bin
+or from the "~/esp/mini-team/edge/bench/build-s2-judge2-B" directory
+ python -m esptool --chip esp32s3 -b 460800 --before default_reset --after hard_reset write_flash "@flash_args"
+COORD_EXIT=0
+or
+ python -m esptool --chip esp32 -b 460800 --before default_reset --after hard_reset write_flash --flash_mode dio --flash_size 16MB --flash_freq 40m 0x1000 build-s2-coord-judge2/bootloader/bootloader.bin 0x8000 build-s2-coord-judge2/partition_table/partition-table.bin 0x10000 build-s2-coord-judge2/ternary_hud.bin
+or from the "~/esp/mini-team/coordinator/firmware/build-s2-coord-judge2" directory
+ python -m esptool --chip esp32 -b 460800 --before default_reset --after hard_reset write_flash "@flash_args"

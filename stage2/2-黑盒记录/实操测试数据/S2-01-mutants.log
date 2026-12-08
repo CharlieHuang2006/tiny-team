@@ -1,0 +1,22 @@
+# S2-01 mutations, 2026-11-29 01:44
+--- M1
+== s2_probe self-check ==
+  FAIL payload: does not depend on prior contents
+  FAIL sha256: matches python hashlib
+== FAIL (2 failed) ==
+--- M2
+== s2_probe self-check ==
+  FAIL length: a short write is not equal to the full one
+  FAIL length: the short write is caught at its last byte
+  FAIL compare: flip at the last byte is caught
+  FAIL compare: flip at the last byte reports n-1
+  FAIL compare: NULL offset pointer is allowed
+== FAIL (5 failed) ==
+--- M3
+== s2_probe self-check ==
+  FAIL payload: not a constant byte
+  FAIL payload: does not depend on prior contents
+  FAIL length: a short write is not equal to the full one
+  FAIL length: the short write is caught at its last byte
+  FAIL sha256: matches python hashlib
+== FAIL (5 failed) ==

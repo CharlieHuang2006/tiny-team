@@ -1,0 +1,17 @@
+samples   : 803
+duration  : 6698 s = 1.86 h
+L         : 481858455 steps, 71927 steps/s
+R         : 490218551 steps, 73175 steps/s
+R-L drift : 8360096 steps (1.73%)
+blocks    : L=3676 R=3740 (diff 64)
+
+rate by segment (~20 min):
+  t=     9s  L    71945/s  R    73183/s  drift +1489473
+  t=  1212s  L    71927/s  R    73180/s  drift +1508862
+  t=  2417s  L    71927/s  R    73172/s  drift +1497782
+  t=  3620s  L    71922/s  R    73172/s  drift +1507090
+  t=  4825s  L    71922/s  R    73170/s  drift +1503108
+  t=  6029s  L    71918/s  R    73173/s  drift +851146
+
+verdict:
+  counters monotonic, no segment stalled

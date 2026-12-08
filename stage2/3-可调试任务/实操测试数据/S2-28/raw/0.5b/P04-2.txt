@@ -1,0 +1,82 @@
+```sh
+cd "mini-team/Project Stage 2/3-可调试任务/code"
+python3 task_check.py /path/to/your_task.json
+```
+
+### 预设任务
+
+```
+{
+  "task_id": 456,
+  "entry": "f",
+  "src": "def f(a):\n    return 1\n",
+  "cases": [
+    {"case_id": 0, "args": [0], "expect": 0},
+    {"case_id": 1, "args": [1, 2], "expect": 0},
+    {"case_id": 2, "args": [3, 4], "expect": 1},
+    {"case_id": 3, "args": [5, 6], "expect": 0},
+    {"case_id": 4, "args": [2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14], "expect": 14}
+  ]
+}
+```
+
+### 预设任务 JSON 对象
+```json
+{
+  "task_id": 456,
+  "entry": "f",
+  "src": "def f(a):\n    return 1\n",
+  "cases": [
+    {"case_id": 0, "args": [0], "expect": 0},
+    {"case_id": 1, "args": [1, 2], "expect": 0},
+    {"case_id": 2, "args": [3, 4], "expect": 1},
+    {"case_id": 3, "args": [5, 6], "expect": 0},
+    {"case_id": 4, "args": [2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14], "expect": 14}
+  ]
+}
+```
+
+### 预设任务 JSON 对象
+```json
+{
+  "task_id": 456,
+  "entry": "f",
+  "src": "def f(a):\n    return 1\n",
+  "cases": [
+    {"case_id": 0, "args": [0], "expect": 0},
+    {"case_id": 1, "args": [1, 2], "expect": 0},
+    {"case_id": 2, "args": [3, 4], "expect": 1},
+    {"case_id": 3, "args": [5, 6], "expect": 0},
+    {"case_id": 4, "args": [2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14], "expect": 14}
+  ]
+}
+```
+
+### 预设任务 JSON 对象
+```json
+{
+  "task_id": 456,
+  "entry": "f",
+  "src": "def f(a):\n    return 1\n",
+  "cases": [
+    {"case_id": 0, "args": [0], "expect": 0},
+    {"case_id": 1, "args": [1, 2], "expect": 0},
+    {"case_id": 2, "args": [3, 4], "expect": 1},
+    {"case_id": 3, "args": [5, 6], "expect": 0},
+    {"case_id": 4, "args": [2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14], "expect": 14}
+  ]
+}
+```
+
+### 预设任务 JSON 对象
+```json
+{
+  "task_id": 456,
+  "entry": "f",
+  "src": "def f(a):\n    return 1\n",
+  "cases": [
+    {"case_id": 0, "args": [0], "expect": 0},
+    {"case_id": 1, "args": [1, 2], "expect": 0},
+    {"case_id": 2, "args": [3, 4], "expect": 1},
+    {"case_id": 3, "args": [5, 6], "expect": 0},
+    {"case_id": 4, "args": [2, 3, 4,

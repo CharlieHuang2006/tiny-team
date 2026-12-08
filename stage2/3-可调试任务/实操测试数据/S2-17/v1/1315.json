@@ -1,0 +1,8 @@
+{"task_id": 1315, "entry": "count_vowels", "src": "def count_vowels(s):\n    count = 0\n    for c in s:\n        c = c.lower()\n        if c == 'a' or c == 'e' or c == 'i' or c == 'o' or c == 'u':\n            count += 1\n    return count\n", "cases": [
+{"case_id": 0, "args": [""], "expect": 0},
+{"case_id": 1, "args": ["aeiou"], "expect": 5},
+{"case_id": 2, "args": ["AEIOU"], "expect": 5},
+{"case_id": 3, "args": ["xyz"], "expect": 0},
+{"case_id": 4, "args": ["Hello World"], "expect": 3},
+{"case_id": 5, "args": ["Programming"], "expect": 3}
+]}

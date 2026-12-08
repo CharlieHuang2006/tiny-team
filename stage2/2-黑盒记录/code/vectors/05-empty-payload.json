@@ -1,0 +1,12 @@
+{
+ "name": "05-empty-payload",
+ "note": "an empty line still gets one frame and one record",
+ "events": [
+  {
+   "at": 1400,
+   "frame": "BB1|5|1700000000000|0|0|0|1|\n"
+  }
+ ],
+ "records": 1,
+ "sha256": "05b93c1c4614f384664f57c5efb218a33564b47dfa86d5d0e50d69e5a8daaa58"
+}

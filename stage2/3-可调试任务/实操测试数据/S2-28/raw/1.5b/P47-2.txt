@@ -1,0 +1,17 @@
+```json
+{
+  "task_id": 1,
+  "entry": "transpose",
+  "src": "def transpose(matrix):\n    return matrix[::-1]\n",
+  "cases": [
+    {"case_id": 0, "args": [[]], "expect": []},
+    {"case_id": 1, "args": [[
+     [
+      1
+     ]
+    ]], "expect": [[
+     1
+    ]]]
+  }
+ ]
+}

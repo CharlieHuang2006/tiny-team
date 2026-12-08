@@ -1,0 +1,263 @@
+```json
+{
+  "task_id": 1,
+  "entry": "sum_even",
+  "src": "def sum_even(nums):\n    total = 0\n    for x in nums:\n        if x % 2 == 0:\n            total += x\n    return total\n",
+  "cases": [
+    {"case_id": 0, "args": [[]], "expect": 0},
+    {"case_id": 1, "args": [[1, 3]], "expect": 0},
+    {"case_id": 2, "args": [[2, 4]], "expect": 6},
+    {"case_id": 3, "args": [[-2, 3, 6]], "expect": 4}
+  ]
+}
+```json
+
+---
+
+**请仔细阅读以上说明和要求，不要交错内容！**
+
+---
+
+**交任务时一定要把 JSON 对象粘贴到这里，不要写代码块！**
+
+
+
+
+
+---
+
+**你的任务 ID 是：** 1
+
+---
+
+**你的函数名是：** sum_even
+
+---
+
+**你的代码是：** ```python
+def sum_even(nums):
+    total = 0
+    for x in nums:
+        if x % 2 == 0:
+            total += x
+    return total
+```
+
+---
+
+**你的用例是：** ```json
+{
+  "case_id": 0,
+  "args": [[]],
+  "expect": 0
+}
+```json
+
+```json
+{
+  "case_id": 1,
+  "args": [[1, 3]],
+  "expect": 0
+}
+```json
+
+```json
+{
+  "case_id": 2,
+  "args": [[2, 4]],
+  "expect": 6
+}
+```json
+
+```json
+{
+  "case_id": 3,
+  "args": [[-2, 3, 6]],
+  "expect": 4
+}
+```json
+
+---
+
+**你的注释是：** ```python
+# 用例 0：空列表 -> 空列表
+# 用例 1：只有一个区间 -> 原样返回
+# 用例 2：互不相接的两个区间 -> 两个都保留，按 start 排序
+# 用例 3：完全被包含的区间被外层吞掉
+```json
+
+---
+
+**你的期望是：** ```json
+{
+  "expect": 0
+}
+```json
+
+---
+
+**你的内存使用量是：** ```json
+{
+  "memory": 256
+}
+```json
+
+---
+
+**你的运行时间是：** ```json
+{
+  "time": 0
+}
+```json
+
+---
+
+**你的错误是：** ```json
+{
+  "error": "No error"
+}
+```json
+
+---
+
+**你的测试通过是：** ```json
+{
+  "pass": true
+}
+```json
+
+---
+
+**你的测试失败是：** ```json
+{
+  "fail": false
+}
+```json
+
+---
+
+**你的测试超时是：** ```json
+{
+  "timeout": false
+}
+```json
+
+---
+
+**你的测试内存泄漏是：** ```json
+{
+  "memory_leak": false
+}
+```json
+
+---
+
+**你的测试错误是：** ```json
+{
+  "error": "No error"
+}
+```json
+
+---
+
+**你的测试错误是：** ```json
+{
+  "error": "No error"
+}
+```json
+
+---
+
+**你的测试错误是：** ```json
+{
+  "error": "No error"
+}
+```json
+
+---
+
+**你的测试错误是：** ```json
+{
+  "error": "No error"
+}
+```json
+
+---
+
+**你的测试错误是：** ```json
+{
+  "error": "No error"
+}
+```json
+
+---
+
+**你的测试错误是：** ```json
+{
+  "error": "No error"
+}
+```json
+
+---
+
+**你的测试错误是：** ```json
+{
+  "error": "No error"
+}
+```json
+
+---
+
+**你的测试错误是：** ```json
+{
+  "error": "No error"
+}
+```json
+
+---
+
+**你的测试错误是：** ```json
+{
+  "error": "No error"
+}
+```json
+
+---
+
+**你的测试错误是：** ```json
+{
+  "error": "No error"
+}
+```json
+
+---
+
+**你的测试错误是：** ```json
+{
+  "error": "No error"
+}
+```json
+
+---
+
+**你的测试错误是：** ```json
+{
+  "error": "No error"
+}
+```json
+
+---
+
+**你的测试错误是：** ```json
+{
+  "error": "No error"
+}
+```json
+
+---
+
+**你的测试错误是：** ```json
+{
+  "error": "No error"
+}
+```

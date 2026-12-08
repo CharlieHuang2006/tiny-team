@@ -1,0 +1,66 @@
+# pair probe root=/dev/cu.usbserial-COORD child=/dev/cu.usbmodem-A id=4500
+>>> t=0.000 id=4500 237B
+  0.281 root  I (96445) wifi:max connection, deauth!
+  0.282 root  [route] cc -> mesh broadcast: {"t":"cc","i":4500,"o":"mv","r":0,"w":10,"n":4,"M":"244ee71bf79a3fcb261d3bce31722a43fe53ff3f114de427edc515d23ac523eb5280f4a3e2f909c9d3e17440d76f2cc99ff3a94618c14dfcc8352a16dc3f89fb9b048e82f530a5ea545599038d89d755","v":"d7a8b80240826530"}
+  0.282 root  I (97055) wifi:max connection, deauth!
+  0.541 root  I (97205) wifi:station: 02:00:00:00:00:02 leave, AID = 1, reason = 15, bss_flags is 34311266, bss:0x3ffff6ac
+  0.542 root  I (97205) wifi:new:<1,0>, old:<1,1>, ap:<1,1>, sta:<0,0>, prof:1, snd_ch_cfg:0x0
+  0.542 root  I (97215) wifi:scan in process, ignore set current channel
+  0.542 root  [0;32mI (97225) mesh: mesh event id=4[0m
+  0.797 root  I (97375) wifi:new:<1,1>, old:<1,0>, ap:<1,1>, sta:<0,0>, prof:1, snd_ch_cfg:0x0
+  0.797 root  I (97375) wifi:scan in process, ignore set current channel
+  0.797 root  I (97375) wifi:station: 02:00:00:00:00:02 join, AID=1, bgn, 40U
+  0.798 root  [0;32mI (97395) mesh: mesh event id=25[0m
+  1.367 root  I (98085) wifi:max connection, deauth!
+  2.238 root  [0;32mI (98875) mesh: mesh event id=8[0m
+  2.239 root  I (98875) mesh: [wifi]disconnected reason:201(), continuous:6/max:12, root, vote(,)<><>
+  2.239 root  I (98905) wifi:max connection, deauth!
+  4.243 root  I (100945) wifi:max connection, deauth!
+  4.243 root  I (100955) wifi:station: 02:00:00:00:00:02 join, AID=1, bgn, 40U
+  4.243 root  [0;32mI (100965) mesh: mesh event id=25[0m
+  5.113 root  I (101745) mesh: [wifi]disconnected reason:201(), continuous:0/max:12, root, vote(,)<><>
+  5.113 root  [0;32mI (101745) mesh: mesh event id=8[0m
+  5.113 root  I (101765) wifi:max connection, deauth!
+  7.153 root  I (103815) wifi:max connection, deauth!
+  8.030 root  [0;32mI (104615) mesh: mesh event id=8[0m
+  8.030 root  I (104615) mesh: [wifi]disconnected reason:201(), continuous:1/max:12, root, vote(,)<><>
+  8.030 root  I (104635) wifi:max connection, deauth!
+  8.295 root  I (105045) wifi:station: 02:00:00:00:00:02 leave, AID = 1, reason = 15, bss_flags is 34311266, bss:0x3ffff6ac
+  8.295 root  I (105045) wifi:new:<1,0>, old:<1,1>, ap:<1,1>, sta:<0,0>, prof:1, snd_ch_cfg:0x0
+  8.295 root  I (105065) wifi:scan in process, ignore set current channel
+  8.295 root  [0;32mI (105065) mesh: mesh event id=4[0m
+  9.999 root  I (106685) wifi:new:<1,1>, old:<1,0>, ap:<1,1>, sta:<0,0>, prof:1, snd_ch_cfg:0x0
+ 10.000 root  I (106695) wifi:scan in process, ignore set current channel
+ 10.000 root  I (106695) wifi:station: 02:00:00:00:00:03 join, AID=1, bgn, 40U
+ 10.000 root  [0;32mI (106715) mesh: mesh event id=25[0m
+ 10.842 root  I (107475) mesh: [wifi]disconnected reason:201(), continuous:2/max:12, root, vote(,)<><>
+ 10.842 root  [0;32mI (107475) mesh: mesh event id=8[0m
+ 10.843 root  I (107505) wifi:max connection, deauth!
+ 12.891 root  I (109545) wifi:max connection, deauth!
+ 13.171 root  I (109925) wifi:station: 02:00:00:00:00:03 leave, AID = 1, reason = 15, bss_flags is 34311266, bss:0x3ffff6ac
+ 13.171 root  I (109925) wifi:new:<1,0>, old:<1,1>, ap:<1,1>, sta:<0,0>, prof:1, snd_ch_cfg:0x0
+ 13.171 root  I (109935) wifi:scan in process, ignore set current channel
+ 13.171 root  [0;32mI (109935) mesh: mesh event id=4[0m
+ 13.738 root  I (110335) mesh: [wifi]disconnected reason:201(), continuous:3/max:12, root, vote(,)<><>
+ 13.738 root  [0;32mI (110335) mesh: mesh event id=8[0m
+ 13.738 root  I (110375) wifi:new:<1,1>, old:<1,0>, ap:<1,1>, sta:<0,0>, prof:1, snd_ch_cfg:0x0
+ 13.738 root  I (110375) wifi:scan in process, ignore set current channel
+ 13.738 root  I (110375) wifi:station: 02:00:00:00:00:03 join, AID=1, bgn, 40U
+ 13.738 root  [0;32mI (110395) mesh: mesh event id=25[0m
+ 14.870 root  I (111705) wifi:max connection, deauth!
+ 15.693 root  I (112415) wifi:max connection, deauth!
+ 16.539 root  I (113205) mesh: [wifi]disconnected reason:201(), continuous:4/max:12, root, vote(,)<><>
+ 16.539 root  [0;32mI (113205) mesh: mesh event id=8[0m
+ 16.791 root  I (113485) wifi:station: 02:00:00:00:00:03 leave, AID = 1, reason = 15, bss_flags is 34311266, bss:0x3ffff6ac
+ 16.791 root  I (113495) wifi:new:<1,0>, old:<1,1>, ap:<1,1>, sta:<0,0>, prof:1, snd_ch_cfg:0x0
+ 16.791 root  I (113505) wifi:scan in process, ignore set current channel
+ 16.791 root  [0;32mI (113505) mesh: mesh event id=4[0m
+ 17.381 root  I (113955) wifi:max connection, deauth!
+ 17.382 root  I (113955) wifi:new:<1,1>, old:<1,0>, ap:<1,1>, sta:<0,0>, prof:1, snd_ch_cfg:0x0
+ 17.382 root  I (113965) wifi:scan in process, ignore set current channel
+ 17.382 root  I (113965) wifi:station: 02:00:00:00:00:03 join, AID=1, bgn, 40U
+ 17.382 root  [0;32mI (113985) mesh: mesh event id=25[0m
+ 18.531 root  I (115295) wifi:station: 02:00:00:00:00:03 join, AID=1, bgn, 40U
+ 18.531 root  [0;32mI (115295) mesh: mesh event id=25[0m
+ 19.374 root  [0;32mI (116085) mesh: mesh event id=8[0m
+ 19.375 root  I (116085) mesh: [wifi]disconnected reason:201(), continuous:5/max:12, root, vote(,)<><>

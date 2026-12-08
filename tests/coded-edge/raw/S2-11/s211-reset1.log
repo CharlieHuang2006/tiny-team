@@ -1,0 +1,2 @@
+A: up ['rst:0x1 (POWERON),boot:0xa (SPI_FAST_FLASH_BOOT)', '\x1b[0;32mI (5637) s2task: MPYBOOT|micropython|heap=262144|limit_ms=200|ready=1\x1b[0m']
+B: up ['rst:0x1 (POWERON),boot:0x2b (SPI_FAST_FLASH_BOOT)', '\x1b[0;32mI (7717) s2task: MPYBOOT|micropython|heap=262144|limit_ms=200|ready=1\x1b[0m']

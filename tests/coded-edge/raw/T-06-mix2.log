@@ -1,0 +1,217 @@
+# port=/dev/cu.usbserial-COORD baud=115200 boot=20.0s requests=8
+[   0.00s boot] e ST Offset   Length[0m
+[   0.00s] [0;32mI (70) boot:  0 nvs          ypPI_FAST_FLASH_BOOT)
+[   0.00s] configsip: 0, SPIWP:0xee
+[   0.01s] clk_drv:0x00,q_dr  Wi��������ʂ�����������[0m
+[   0.01s] [0;32mI (77) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[   0.02s] [0;32mI (85) boot:  2 factory          factory app      00 00 00010000 00300000[0m
+[   0.02s] [0;32mI (92) boot: End of partition table[0m
+[   0.03s] [0;32mI (97) esp_image: segment 0: paddr=00010020 vaddr=3f400020 size=28938h (166200) map[0m
+[   0.09s] [0;32mI (162) esp_image: segment 1: paddr=00038960 vaddr=3ffb0000 size=04750h ( 18256) load[0m
+[   0.10s] [0;32mI (169) esp_image: segment 2: paddr=0003d0b8 vaddr=40080000 size=02f60h ( 12128) load[0m
+[   0.10s] [0;32mI (174) esp_image: segment 3: paddr=00040020 vaddr=400d0020 size=c13f8h (791544) map[0m
+[   0.37s] [0;32mI (448) esp_image: segment 4: paddr=00101420 vaddr=40082f60 size=18274h ( 98932) load[0m
+[   0.43s] [0;32mI (500) boot: Loaded app from partition at offset 0x10000[0m
+[   0.43s] [0;32mI (500) boot: Disabling RNG early entropy source...[0m
+[   0.43s] [0;32mI (513) cpu_start: Multicore app[0m
+[   0.44s] [0;32mI (521) cpu_start: Pro cpu start user code[0m
+[   0.45s] [0;32mI (521) cpu_start: cpu freq: 160000000 Hz[0m
+[   0.45s] [0;32mI (521) app_init: Application information:[0m
+[   0.46s] [0;32mI (524) app_init: Project name:     ternary_hud[0m
+[   0.46s] [0;32mI (529) app_init: App version:      6b21e34-dirty[0m
+[   0.47s] [0;32mI (535) app_init: Compile time:     Nov 28 2026 05:53:19[0m
+[   0.47s] [0;32mI (541) app_init: ELF file SHA256:  1b157c759...[0m
+[   0.48s] [0;32mI (546) app_init: ESP-IDF:          v5.3.6-23-gc54ee794c20[0m
+[   0.48s] [0;32mI (552) efuse_init: Min chip rev:     v0.0[0m
+[   0.49s] [0;32mI (557) efuse_init: Max chip rev:     v3.99 [0m
+[   0.50s] [0;32mI (562) efuse_init: Chip rev:         v1.1[0m
+[   0.50s] [0;32mI (567) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[   0.51s] [0;32mI (574) heap_init: At 3FFAE6E0 len 00001920 (6 KiB): DRAM[0m
+[   0.51s] [0;32mI (580) heap_init: At 3FFBB968 len 00024698 (145 KiB): DRAM[0m
+[   0.52s] [0;32mI (586) heap_init: At 3FFE0440 len 00003AE0 (14 KiB): D/IRAM[0m
+[   0.53s] [0;32mI (592) heap_init: At 3FFE4350 len 0001BCB0 (111 KiB): D/IRAM[0m
+[   0.53s] [0;32mI (599) heap_init: At 4009B1D4 len 00004E2C (19 KiB): IRAM[0m
+[   0.53s] [0;32mI (607) spi_flash: detected chip: generic[0m
+[   0.54s] [0;32mI (610) spi_flash: flash io: dio[0m
+[   0.55s] [0;32mI (615) main_task: Started on CPU0[0m
+[   0.55s] [0;32mI (625) main_task: Calling app_main()[0m
+[   0.56s] [0;32mI (625) main: ternary-hud: 三进制 Lorenz 混沌计算单元启动[0m
+[   0.57s] [0;32mI (625) gpio: GPIO[4]| InputEn: 0| OutputEn: 1| OpenDrain: 0| Pullup: 0| Pulldown: 0| Intr:0 [0m
+[   0.57s] [0;32mI (635) gpio: GPIO[16]| InputEn: 0| OutputEn: 1| OpenDrain: 0| Pullup: 0| Pulldown: 0| Intr:0 [0m
+[   0.58s] [0;32mI (645) gpio: GPIO[23]| InputEn: 0| OutputEn: 1| OpenDrain: 0| Pullup: 0| Pulldown: 0| Intr:0 [0m
+[   0.70s] [0;32mI (775) lcd: ST7789 240x135 on SPI2, MOSI=19 SCLK=18 CS=5 DC=16 RST=23 BL=4[0m
+[   0.70s] [0;32mI (775) speaker: 混沌音频输���就绪 (DAC1=GPIO25, 20000Hz)[0m
+[   0.75s] I (825) wifi:wifi driver task: 3ffe725c, prio:23, stack:6656, core=0
+[   0.76s] I (835) wifi:wifi firmware version: d7c8292
+[   0.77s] I (835) wifi:wifi certification version: v7.0
+[   0.77s] I (835) wifi:config NVS flash: enabled
+[   0.77s] I (835) wifi:config nano formating: disabled
+[   0.78s] I (845) wifi:Init data frame dynamic rx buffer num: 32
+[   0.78s] I (845) wifi:Init static rx mgmt buffer num: 5
+[   0.79s] I (855) wifi:Init management short buffer num: 32
+[   0.79s] I (855) wifi:Init dynamic tx buffer num: 32
+[   0.80s] I (865) wifi:Init static rx buffer size: 1600
+[   0.80s] I (865) wifi:Init static rx buffer num: 10
+[   0.81s] I (865) wifi:Init dynamic rx buffer num: 32
+[   0.81s] [0;32mI (875) wifi_init: rx ba win: 6[0m
+[   0.81s] [0;32mI (875) wifi_init: accept mbox: 6[0m
+[   0.82s] [0;32mI (875) wifi_init: tcpip mbox: 32[0m
+[   0.82s] [0;32mI (885) wifi_init: udp mbox: 6[0m
+[   0.82s] [0;32mI (885) wifi_init: tcp mbox: 6[0m
+[   0.83s] [0;32mI (895) wifi_init: tcp tx win: 5760[0m
+[   0.83s] [0;32mI (895) wifi_init: tcp rx win: 5760[0m
+[   0.83s] [0;32mI (895) wifi_init: tcp mss: 1440[0m
+[   0.84s] [0;32mI (905) wifi_init: WiFi IRAM OP enabled[0m
+[   0.85s] [0;32mI (905) wifi_init: WiFi RX IRAM OP enabled[0m
+[   0.85s] I (915) wifi:Set ps type: 0, coexist: 0
+[   0.85s] 
+[   0.85s] [0;32mI (915) phy_init: phy_version 4863,a3a4459,Oct 28 2025,14:30:06[0m
+[   0.94s] [0;32mI (1005) phy_init: Saving new calibration data due to checksum failure or outdated calibration data, mode(0)[0m
+[   0.95s] I (1025) wifi:mode : sta (02:00:00:00:00:01) + softAP (02:00:00:00:00:06)
+[   0.95s] I (1025) wifi:enable tsf
+[   0.96s] I (1035) wifi:Total power save buffer number: 16
+[   0.97s] I (1035) wifi:Init max length of beacon: 752/752
+[   0.97s] I (1035) wifi:Init max length of beacon: 752/752
+[   0.97s] I (1045) mesh: <nvs>read layer:0, err:0x1102
+[   0.98s] I (1045) mesh: <nvs>read assoc:0, err:0x1102
+[   0.98s] I (1045) wifi:Set ps type: 0, coexist: 0
+[   0.98s] 
+[   0.98s] I (1055) wifi:Total power save buffer number: 16
+[   1.25s] [0;32mI (1315) mesh: esp_mesh_set_config 返回: ESP_OK (0x0)[0m
+[   1.25s] I (1315) mesh: [IO]disable self-organizing<reconnect>
+[   1.26s] I (1325) mesh: [CONFIG]connect to router:NONE, 02:00:00:00:00:05
+[   1.26s] [0;32mI (1335) mesh: mesh started[0m
+[   1.27s] [0;32mI (1335) mesh: esp_mesh_start 返回: ESP_OK (0x0)[0m
+[   1.27s] [0;32mI (1335) mesh: ESP-MESH 启动，角色=root(中间人)，mesh_id=TMNTEA[0m
+[   1.28s] [0;32mI (1345) main: console rx: 4096 B ring buffer[0m
+[   1.28s] 
+[   1.29s] [AI console ready] 输入 JSON 问题回车提交。例: {"tone":0.9,"noise":0.1,"energy":0.5}
+[   1.29s] 
+[   4.11s] [0;32mI (4185) mesh: mesh event id=8[0m
+[   4.11s] I (4185) mesh: [wifi]disconnected reason:201(), continuous:1/max:12, root, vote(,)<><>
+[   6.71s] [0;32mI (6785) mic: 声波三进制切片就绪 (INMP441, 16kHz, SCK=22 WS=33 SD=26)[0m
+[   6.97s] I (7035) mesh: [wifi]disconnected reason:201(), continuous:2/max:12, root, vote(,)<><>
+[   6.97s] [0;32mI (7035) mesh: mesh event id=8[0m
+[   7.23s] W (7305) wifi:no need to send deauth when softap is sending deauth
+[   7.72s] REC t=1s wave=+0.040 bal=-926510094425920 h1=1.156 L=73 C=5 R=90
+[   8.73s] REC t=2s wave=+0.126 bal=-926510094425920 h1=0.954 L=233 C=5 R=90
+[   9.73s] REC t=3s wave=+0.021 bal=-926510094425920 h1=0.769 L=393 C=5 R=90
+[   9.83s] I (9905) mesh: [wifi]disconnected reason:201(), continuous:3/max:12, root, vote(,)<><>
+[   9.83s] [0;32mI (9905) mesh: mesh event id=8[0m
+[  10.74s] REC t=4s wave=+0.003 bal=-926510094425920 h1=0.645 L=553 C=5 R=90
+[  11.50s] I (11575) wifi:station: 02:00:00:00:00:03 join, AID=2, bgn, 40U
+[  11.51s] I (11585) wifi:station: 02:00:00:00:00:02 join, AID=1, bgn, 40U
+[  11.52s] [0;32mI (11595) mesh: mesh event id=25[0m
+[  11.53s] [0;32mI (11605) mesh: mesh event id=25[0m
+[  11.73s] REC t=5s wave=+0.020 bal=-926510094425920 h1=0.561 L=705 C=5 R=90
+[  12.69s] [0;32mI (12765) mesh: mesh event id=5[0m
+[  12.69s] [0;32mI (12765) mesh: child connected: 02:00:00:00:00:03[0m
+[  12.70s] [0;32mI (12765) mesh: mesh event id=5[0m
+[  12.70s] [0;32mI (12765) mesh: child connected: 02:00:00:00:00:02[0m
+[  12.71s] I (12785) mesh: [wifi]disconnected reason:201(), continuous:4/max:12, root, vote(,)<><>
+[  12.71s] [0;32mI (12785) mesh: mesh event id=8[0m
+[  12.76s] REC t=6s wave=-0.012 bal=-926510094425920 h1=0.495 L=865 C=5 R=90
+[  13.72s] REC t=7s wave=+0.024 bal=-926510094425920 h1=0.446 L=1017 C=5 R=90
+[  14.73s] REC t=8s wave=-0.034 bal=-926510094425920 h1=0.405 L=1177 C=5 R=90
+[  15.58s] I (15645) mesh: [wifi]disconnected reason:201(), continuous:5/max:12, root, vote(,)<><>
+[  15.58s] [0;32mI (15645) mesh: mesh event id=8[0m
+[  15.73s] REC t=9s wave=+0.066 bal=-926510094425920 h1=0.372 L=1337 C=5 R=90
+[  16.74s] REC t=10s wave=+0.030 bal=926510094425920 h1=0.499 L=1445 C=21 R=126
+[  17.75s] REC t=11s wave=-0.007 bal=797161 h1=0.796 L=1445 C=61 R=246
+[  18.44s] I (18505) mesh: [wifi]disconnected reason:201(), continuous:6/max:12, root, vote(,)<><>
+[  18.44s] [0;32mI (18505) mesh: mesh event id=8[0m
+[  18.75s] REC t=12s wave=-0.027 bal=-926510094425920 h1=0.906 L=1490 C=71 R=351
+[  19.76s] REC t=13s wave=-0.026 bal=-926510094425920 h1=0.862 L=1650 C=71 R=351
+[  20.09s req00] >>> {"kind":"task","task_type":"team_ping","from":"deepseek","to":"coordinator"}
+[  20.11s req00] [route] task -> mesh broadcast: {"kind":"task","task_type":"team_ping","from":"deepseek","to":"coordinator"}
+[  20.73s] REC t=14s wave=+0.124 bal=-926510094425920 h1=0.825 L=1802 C=71 R=351
+[  21.31s] I (21375) mesh: [wifi]disconnected reason:201(), continuous:0/max:12, root, vote(,)<><>
+[  21.31s] [0;32mI (21375) mesh: mesh event id=8[0m
+[  21.76s] REC t=15s wave=-0.013 bal=102945566047324 h1=0.915 L=1879 C=124 R=381
+[  22.74s] REC t=16s wave=-0.013 bal=-926510094425920 h1=0.972 L=1935 C=135 R=466
+[  23.74s] REC t=17s wave=+0.026 bal=-926510094425920 h1=0.937 L=2095 C=135 R=466
+[  24.17s req01] >>> {"t":"cc","i":920,"o":"mv","r":0,"w":1,"n":1,"M":"0002","v":"0003"}
+[  24.17s req01] I (24245) mesh: [wifi]disconnected reason:201(), continuous:1/max:12, root, vote(,)<><>
+[  24.17s] [0;32mI (24245) mesh: mesh event id=8[0m
+[  24.19s] [route] cc -> mesh broadcast: {"t":"cc","i":920,"o":"mv","r":0,"w":1,"n":1,"M":"0002","v":"0003"}
+[  24.76s] REC t=18s wave=+0.000 bal=-926510094425920 h1=0.904 L=2255 C=135 R=466
+[  25.75s] REC t=19s wave=+0.020 bal=926510094425920 h1=0.967 L=2310 C=170 R=528
+[  26.75s] REC t=20s wave=-0.023 bal=-926510094425920 h1=0.995 L=2394 C=184 R=590
+[  27.04s] I (27105) mesh: [wifi]disconnected reason:201(), continuous:2/max:12, root, vote(,)<><>
+[  27.04s] [0;32mI (27105) mesh: mesh event id=8[0m
+[  27.63s] I (27695) mesh: 1293[recv]cidx[1]02:00:00:00:00:03, xseqno duplicate check failure, new xseqno:2, in:0, out:0, pending:0
+[  27.64s] I (27705) mesh: 1302[recv]cidx[1]02:00:00:00:00:03 xseqno loss, current/new:0/2, in:0, out:0, pending:0
+[  27.73s] REC t=21s wave=-0.105 bal=926510094425920 h1=1.039 L=2440 C=200 R=680
+[  28.26s req02] >>> {"kind":"task","task_type":"team_ping","from":"deepseek","to":"coordinator"}
+[  28.29s req02] [mesh] {"k":"r","i":1022,"r":2,"s":"ok","v":"87bad3f1b1cec3f40154b96260de003505b7ed33","c":"820d"}
+[  28.29s] [route] task -> mesh broadcast: {"kind":"task","task_type":"team_ping","from":"deepseek","to":"coordinator"}
+[  28.72s] REC t=22s wave=+0.039 bal=-926510094425920 h1=1.046 L=2542 C=212 R=718
+[  29.73s] REC t=23s wave=-0.021 bal=-926510094425920 h1=1.019 L=2702 C=212 R=718
+[  29.91s] I (29975) mesh: [wifi]disconnected reason:201(), continuous:3/max:12, root, vote(,)<><>
+[  29.91s] [0;32mI (29975) mesh: mesh event id=8[0m
+[  29.95s] I (30015) mesh: 1293[recv]cidx[0]02:00:00:00:00:02, xseqno duplicate check failure, new xseqno:2, in:0, out:0, pending:0
+[  29.96s] I (30025) mesh: 1302[recv]cidx[0]02:00:00:00:00:02 xseqno loss, current/new:0/2, in:0, out:0, pending:0
+[  30.72s] REC t=24s wave=+0.048 bal=-926510094425920 h1=1.029 L=2818 C=248 R=718
+[  31.73s] REC t=25s wave=+0.029 bal=926510094425920 h1=1.070 L=2852 C=258 R=834
+[  32.36s req03] >>> {"t":"cc","i":921,"o":"mv","r":0,"w":1,"n":1,"M":"0002","v":"0003"}
+[  32.38s req03] [mesh] {"k":"r","i":1012,"r":2,"s":"ok","v":"199e37222c3ab446a7361ba1706fab56779d6b49","c":"cc3d"}
+[  32.39s] [mesh] {"k":"r","i":1015,"r":0,"s":"ok","v":"9c034e5d91d21322f68d2398438c2d22559ce5c9","c":"98c2"}
+[  32.39s] [route] cc -> mesh broadcast: {"t":"cc","i":921,"o":"mv","r":0,"w":1,"n":1,"M":"0002","v":"0003"}
+[  32.73s] REC t=26s wave=+0.024 bal=926510094425920 h1=1.111 L=2852 C=258 R=994
+[  32.78s] I (32845) mesh: [wifi]disconnected reason:201(), continuous:4/max:12, root, vote(,)<><>
+[  32.78s] [0;32mI (32845) mesh: mesh event id=8[0m
+[  33.74s] REC t=27s wave=-0.086 bal=926510094425880 h1=1.145 L=2852 C=262 R=1150
+[  34.74s] REC t=28s wave=-0.024 bal=-926510094425916 h1=1.136 L=2997 C=277 R=1150
+[  35.64s] I (35715) mesh: [wifi]disconnected reason:201(), continuous:5/max:12, root, vote(,)<><>
+[  35.64s] [0;32mI (35715) mesh: mesh event id=8[0m
+[  35.75s] REC t=29s wave=+0.006 bal=926510094425920 h1=1.188 L=2997 C=336 R=1251
+[  36.38s req04] >>> {"kind":"task","task_type":"team_ping","from":"deepseek","to":"coordinator"}
+[  36.40s req04] [mesh] {"k":"r","i":1016,"r":1,"s":"ok","v":"7d8ce8b69a59a124b09af7fa2ce37e3422018571","c":"0334"}
+[  36.40s] [route] task -> mesh broadcast: {"kind":"task","task_type":"team_ping","from":"deepseek","to":"coordinator"}
+[  36.72s] REC t=30s wave=+0.024 bal=-926510094425920 h1=1.178 L=3131 C=345 R=1260
+[  37.75s] REC t=31s wave=-0.044 bal=-926510094425920 h1=1.159 L=3291 C=345 R=1260
+[  38.50s] [0;32mI (38575) mesh: mesh event id=8[0m
+[  38.51s] I (38575) mesh: [wifi]disconnected reason:201(), continuous:6/max:12, root, vote(,)<><>
+[  38.76s] REC t=32s wave=+0.012 bal=-926508351033716 h1=1.152 L=3431 C=363 R=1262
+[  39.72s] REC t=33s wave=-0.021 bal=926510029855839 h1=1.181 L=3431 C=380 R=1397
+[  40.47s req05] >>> {"t":"cc","i":922,"o":"mv","r":0,"w":1,"n":1,"M":"0002","v":"0003"}
+[  40.49s req05] [mesh] {"k":"r","i":1020,"r":0,"s":"ok","v":"27f417d400abc339fcf5d7b0ab0a5d90221e656b","c":"374c"}
+[  40.50s] [route] cc -> mesh broadcast: {"t":"cc","i":922,"o":"mv","r":0,"w":1,"n":1,"M":"0002","v":"0003"}
+[  40.75s] REC t=34s wave=+0.009 bal=-926510094416079 h1=1.190 L=3546 C=425 R=1397
+[  41.37s] [0;32mI (41445) mesh: mesh event id=8[0m
+[  41.37s] I (41445) mesh: [wifi]disconnected reason:201(), continuous:0/max:12, root, vote(,)<><>
+[  41.72s] REC t=35s wave=-0.023 bal=926510094425920 h1=1.210 L=3546 C=426 R=1548
+[  42.72s] REC t=36s wave=+0.034 bal=926510094425920 h1=1.226 L=3546 C=426 R=1708
+[  43.74s] REC t=37s wave=-0.031 bal=0 h1=1.253 L=3546 C=467 R=1827
+[  44.24s] I (44305) mesh: [wifi]disconnected reason:201(), continuous:1/max:12, root, vote(,)<><>
+[  44.24s] [0;32mI (44305) mesh: mesh event id=8[0m
+[  44.56s req06] >>> {"kind":"task","task_type":"team_ping","from":"deepseek","to":"coordinator"}
+[  44.58s req06] [mesh] {"k":"r","i":1021,"r":1,"s":"ok","v":"5fc6bc1db12300bb0450e1a3b5c5a296e38a87c8","c":"6a08"}
+[  44.59s] [mesh] {"k":"r","i":1025,"r":0,"s":"ok","v":"27f417d400abc339fcf5d7b0ab0a5d90221e656b","c":"374c"}
+[  44.60s] [route] task -> mesh broadcast: {"kind":"task","task_type":"team_ping","from":"deepseek","to":"coordinator"}
+[  44.75s] REC t=38s wave=-0.004 bal=-102945566047324 h1=1.264 L=3576 C=482 R=1942
+[  45.76s] REC t=39s wave=+0.022 bal=-926510094425920 h1=1.250 L=3736 C=482 R=1942
+[  46.72s] REC t=40s wave=-0.030 bal=-926510094425920 h1=1.237 L=3888 C=482 R=1942
+[  47.11s] I (47175) mesh: [wifi]disconnected reason:201(), continuous:2/max:12, root, vote(,)<><>
+[  47.11s] [0;32mI (47175) mesh: mesh event id=8[0m
+[  47.73s] REC t=41s wave=-0.002 bal=926510094425920 h1=1.243 L=3979 C=508 R=1985
+[  48.57s req07] >>> {"t":"cc","i":923,"o":"mv","r":0,"w":1,"n":1,"M":"0002","v":"0003"}
+[  48.59s req07] [mesh] {"k":"r","i":1026,"r":1,"s":"ok","v":"5fc6bc1db12300bb0450e1a3b5c5a296e38a87c8","c":"6a08"}
+[  48.60s] [mesh] {"k":"r","i":1030,"r":0,"s":"ok","v":"2a36bc87a19fe1a98900ccd98f8b5358f0cd050a","c":"c1d8"}
+[  48.60s] [route] cc -> mesh broadcast: {"t":"cc","i":923,"o":"mv","r":0,"w":1,"n":1,"M":"0002","v":"0003"}
+[  48.75s] REC t=42s wave=-0.030 bal=-926510094425920 h1=1.249 L=4037 C=522 R=2073
+[  49.76s] REC t=43s wave=+0.051 bal=-926510094425920 h1=1.236 L=4197 C=522 R=2073
+[  49.97s] I (50045) mesh: [wifi]disconnected reason:201(), continuous:3/max:12, root, vote(,)<><>
+[  49.97s] [0;32mI (50045) mesh: mesh event id=8[0m
+[  50.73s] REC t=44s wave=-0.059 bal=926510094425920 h1=1.238 L=4274 C=533 R=2137
+[  51.76s] REC t=45s wave=+0.023 bal=926510094425920 h1=1.248 L=4274 C=533 R=2297
+[  52.76s tail] REC t=46s wave=+0.013 bal=926510094425920 h1=1.264 L=4274 C=561 R=2429
+[  52.83s] [0;32mI (52905) mesh: mesh event id=8[0m
+[  52.84s] I (52905) mesh: [wifi]disconnected reason:201(), continuous:4/max:12, root, vote(,)<><>
+[  52.86s] [mesh] {"k":"r","i":1031,"r":1,"s":"ok","v":"1efca3f9809a1a7236605274365875f5dd487c1c","c":"91fa"}
+[  52.87s] [mesh] {"k":"r","i":1022,"r":2,"s":"ok","v":"87bad3f1b1cec3f40154b96260de003505b7ed33","c":"820d"}
+[  52.88s] [mesh] {"k":"r","i":1032,"r":2,"s":"ok","v":"4932608f2248fc1bbf601f5cc5e3c94dce248126","c":"5731"}
+[  52.90s] [route] cc -> mesh broadcast: {"t":"cc","i":5000,"o":"mv","r":0,"w":10,"n":4,"M":"75ff1d52bbe9e2a2c7bb186cfcf403aaa3c764d463e95c22eee38c65dd2bb2600e8e3b9bbe845bd01888a4e0e2e97ea3309e7b8144ab5c39b78d99bad5a90bcc87131f953a08e081a7d369446b5a6b88","v":"cef6c4b1359d0fd5"}
+[  53.09s] [route] cc -> mesh broadcast: {"t":"cc","i":5001,"o":"mv","r":1,"w":10,"n":4,"M":"9d1f56df2a52c9ce161ba9865518f41f9f57393331836cc3079424e12ea2dbc06054fc43e0ec60b3e6a642274f7ea0d0da54f86e38e6b3c439c38c528186449ad9cff78eefb778e8ca6cfef15f95f031","v":"cef6c4b1359d0fd5"}
+[  53.30s] [route] cc -> mesh broadcast: {"t":"cc","i":5002,"o":"mv","r":2,"w":10,"n":4,"M":"132d7431e63bac7fddd6c1f2521bf7c9432d9e07956cc8e5f677b1460bdc8e2f6ee237ed9f7fbc83ff2ee70732761f820b0173fe7d91100cf150261b573e506660f1173229ce5978724e6844caef5bc8","v":"cef6c4b1359d0fd5"}
+# done, pending=8

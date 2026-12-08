@@ -1,0 +1,45 @@
+# S2-05 power cut: A and B really reset mid-request, 3 times each
+run 1: reset A, req 9300
+  A boot: rst:0x1 (POWERON),boot:0xa (SPI_FAST_FLASH_BOOT)
+  saw_rst=True, replies for req: ['ASR|9300|1|0|ERROR|06e9d52c1720fca412803e3b07c4b228ff113e303f4c7ab94665319d832bbfb7|B']
+  never a PASS: True
+  re-sync A: ASYOK|1|50|6612d42cd2ba7a9176af0ffcbae1986c29a0bcacdc5b3d8caa5989591bc03c4a
+  judge after recovery: {'t': 'ASR', 'req': 9301, 'task': 1, 'case': 0, 'verdict': 'PASS', 'got_sha': b'\x06\xe9\xd5,\x17 \xfc\xa4\x12\x80>;\x07\xc4\xb2(\xff\x11>0?Lz\xb9Fe1\x9d\x83+\xbf\xb7', 'judge': 'A'}
+  recovered: True
+run 2: reset A, req 9302
+  A boot: rst:0x1 (POWERON),boot:0xa (SPI_FAST_FLASH_BOOT)
+  saw_rst=True, replies for req: ['ASR|9302|1|0|ERROR|06e9d52c1720fca412803e3b07c4b228ff113e303f4c7ab94665319d832bbfb7|B']
+  never a PASS: True
+  re-sync A: ASYOK|1|50|6612d42cd2ba7a9176af0ffcbae1986c29a0bcacdc5b3d8caa5989591bc03c4a
+  judge after recovery: {'t': 'ASR', 'req': 9303, 'task': 1, 'case': 0, 'verdict': 'PASS', 'got_sha': b'\x06\xe9\xd5,\x17 \xfc\xa4\x12\x80>;\x07\xc4\xb2(\xff\x11>0?Lz\xb9Fe1\x9d\x83+\xbf\xb7', 'judge': 'A'}
+  recovered: True
+run 3: reset A, req 9304
+  A boot: rst:0x1 (POWERON),boot:0xa (SPI_FAST_FLASH_BOOT)
+  saw_rst=True, replies for req: ['ASR|9304|1|0|ERROR|06e9d52c1720fca412803e3b07c4b228ff113e303f4c7ab94665319d832bbfb7|B']
+  never a PASS: True
+  re-sync A: ASYOK|1|50|6612d42cd2ba7a9176af0ffcbae1986c29a0bcacdc5b3d8caa5989591bc03c4a
+  judge after recovery: {'t': 'ASR', 'req': 9305, 'task': 1, 'case': 0, 'verdict': 'PASS', 'got_sha': b'\x06\xe9\xd5,\x17 \xfc\xa4\x12\x80>;\x07\xc4\xb2(\xff\x11>0?Lz\xb9Fe1\x9d\x83+\xbf\xb7', 'judge': 'A'}
+  recovered: True
+run 4: reset B, req 9306
+  B boot: rst:0x1 (POWERON),boot:0x2b (SPI_FAST_FLASH_BOOT)
+  saw_rst=True, replies for req: ['ASR|9306|1|0|ERROR|06e9d52c1720fca412803e3b07c4b228ff113e303f4c7ab94665319d832bbfb7|A']
+  never a PASS: True
+  B reloaded its own index: ASL|B|1|50|6612d42cd2ba7a9176af0ffcbae1986c29a0bcacdc5b3d8caa5989591bc03c4a
+  judge after recovery: {'t': 'ASR', 'req': 9307, 'task': 1, 'case': 0, 'verdict': 'PASS', 'got_sha': b'\x06\xe9\xd5,\x17 \xfc\xa4\x12\x80>;\x07\xc4\xb2(\xff\x11>0?Lz\xb9Fe1\x9d\x83+\xbf\xb7', 'judge': 'A'}
+  recovered: True
+run 5: reset B, req 9308
+  B boot: rst:0x1 (POWERON),boot:0x8 (SPI_FAST_FLASH_BOOT)
+  saw_rst=True, replies for req: ['ASR|9308|1|0|ERROR|06e9d52c1720fca412803e3b07c4b228ff113e303f4c7ab94665319d832bbfb7|A']
+  never a PASS: True
+  B reloaded its own index: ASL|B|1|50|6612d42cd2ba7a9176af0ffcbae1986c29a0bcacdc5b3d8caa5989591bc03c4a
+  judge after recovery: {'t': 'ASR', 'req': 9309, 'task': 1, 'case': 0, 'verdict': 'PASS', 'got_sha': b'\x06\xe9\xd5,\x17 \xfc\xa4\x12\x80>;\x07\xc4\xb2(\xff\x11>0?Lz\xb9Fe1\x9d\x83+\xbf\xb7', 'judge': 'A'}
+  recovered: True
+run 6: reset B, req 9310
+  B boot: rst:0x1 (POWERON),boot:0x2b (SPI_FAST_FLASH_BOOT)
+  saw_rst=True, replies for req: ['ASR|9310|1|0|ERROR|06e9d52c1720fca412803e3b07c4b228ff113e303f4c7ab94665319d832bbfb7|A']
+  never a PASS: True
+  B reloaded its own index: ASL|B|1|50|6612d42cd2ba7a9176af0ffcbae1986c29a0bcacdc5b3d8caa5989591bc03c4a
+  judge after recovery: {'t': 'ASR', 'req': 9311, 'task': 1, 'case': 0, 'verdict': 'PASS', 'got_sha': b'\x06\xe9\xd5,\x17 \xfc\xa4\x12\x80>;\x07\xc4\xb2(\xff\x11>0?Lz\xb9Fe1\x9d\x83+\xbf\xb7', 'judge': 'A'}
+  recovered: True
+runs with rst evidence, no silent PASS, and recovery: 6/6
+RESULT: PASS

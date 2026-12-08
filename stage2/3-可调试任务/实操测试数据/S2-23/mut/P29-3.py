@@ -1,0 +1,6 @@
+def coin_change_ways(coins, amount):
+    ways = [0] * (amount + 1)
+    for c in coins:
+        for t in range(c, amount + 1):
+            ways[t] += ways[t - c]
+    return ways[amount]

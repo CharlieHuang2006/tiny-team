@@ -1,0 +1,82 @@
+{
+ "task_id": 28072,
+ "entry": "max_depth",
+ "src": "def max_depth(lst):\n    max_depth = 0\n    for x in lst:\n        if isinstance(x, list):\n            max_depth = max(max_depth, max_depth(lst))\n        else:\n            max_depth = max(max_depth, 1)\n    return max_depth\n",
+ "cases": [
+  {
+   "case_id": 0,
+   "args": [
+    []
+   ],
+   "expect": 1
+  },
+  {
+   "case_id": 1,
+   "args": [
+    [
+     1
+    ]
+   ],
+   "expect": 1
+  },
+  {
+   "case_id": 2,
+   "args": [
+    [
+     1,
+     2
+    ]
+   ],
+   "expect": 1
+  },
+  {
+   "case_id": 3,
+   "args": [
+    [
+     [
+      1
+     ]
+    ]
+   ],
+   "expect": 2
+  },
+  {
+   "case_id": 4,
+   "args": [
+    [
+     1,
+     [
+      2
+     ]
+    ]
+   ],
+   "expect": 2
+  },
+  {
+   "case_id": 5,
+   "args": [
+    [
+     [
+      []
+     ]
+    ]
+   ],
+   "expect": 3
+  },
+  {
+   "case_id": 6,
+   "args": [
+    [
+     1,
+     [
+      2,
+      [
+       3
+      ]
+     ]
+    ]
+   ],
+   "expect": 3
+  }
+ ]
+}

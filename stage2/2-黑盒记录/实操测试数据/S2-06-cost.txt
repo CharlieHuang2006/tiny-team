@@ -1,0 +1,4 @@
+# S2-06 cost, 2026-11-29 06:28 (firmware build-s2-bb + build-s2-coord3)
+# single line (Mac write -> BBA ack): n=50 median=0.198 s p95=0.246 s max=0.333 s
+# sustained 60 s, window 8 unacked: 352 sent, 344 acked, 8 still open, 0 E_BUSY -> 5.7 lines/s acked
+# read-back 200 records (seq 5480..5679): 10.4 s -> 19.31 records/s, 400 fragments, first pass 0 holes, repaired 0, missing 0

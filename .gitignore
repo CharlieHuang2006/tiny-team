@@ -1,0 +1,10 @@
+build/
+build-*/
+managed_components/
+*.bin
+*.dump
+__pycache__/
+*.pyc
+.DS_Store
+s234_keys.h
+**/s234_keys.h

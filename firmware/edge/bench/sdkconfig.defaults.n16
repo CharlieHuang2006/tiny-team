@@ -1,0 +1,12 @@
+# chaos-bench, unit 2: ESP32-S3-WROOM-1-N16R8.
+#
+# 16 MB quad flash (the eFuse says quad, though the board links as DIO), 8 MB
+# octal PSRAM.  Only the flash size differs from sdkconfig.defaults; the octal
+# PSRAM mode, the 240 MHz clock and the watchdog settings the closed loop needs
+# are all inherited, so both units run the same experiment.
+#
+# The 15 MB above the 1 MB factory partition is deliberately left unused:
+# keeping the partitions_singleapp layout means nvs sits at 0x9000 and the app
+# at 0x10000 on both units, so one copy of the saved-record instructions works
+# on either board without a per-unit offset table.
+CONFIG_ESPTOOLPY_FLASHSIZE_16MB=y

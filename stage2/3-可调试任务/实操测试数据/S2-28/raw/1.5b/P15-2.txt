@@ -1,0 +1,81 @@
+=== 注意：你交的是一个纯函数 + 一组用例，不是一整份程序。板子（ESP32-S3 上的 MicroPython 沙箱）会自己跑、自己判，回 `PASS / FAIL / ERROR / TIMEOUT / MEMORY / REJECTED`。===
+
+=== 交完记得查查 board 的运行结果和 spec 的说明，看你的实现是否符合。如果有问题，及时联系你的教练，或在代码上做调整，直到能通过。===
+
+---
+
+**题目说明**
+
+1. 每个函数只有一个参数。
+2. 函数名必须是 `entry` 的值。
+3. 函数的实现必须在 `src` 的第一个 `def` 后面（包括第一个 `def`）。
+4. 函数的实现可以使用内置函数和字面量，但不能用 `import` / `open` / `eval` / `exec` / `compile`。
+5. 函数的实现不能用 `class` / `__build_class__`。
+6. 函数的实现不能用浮点、大整数（|x| ≥ 2**31 会被拒）、文件、网络、随机数、时间。
+7. 函数的实现不能用 `str.swapcase()` / `str.ljust()` / `str.rjust()`。
+8. 函数的实现不能用 `str.capitalize()` / `str.title()`。
+9. 函数的实现不能用 `str.split()` / `str.join()`。
+10. 函数的实现不能用 `str.strip()` / `str.lstrip()` / `str.rstrip()`。
+
+### 示例
+
+```json
+{
+  "task_id": 1,
+  "entry": "count_char",
+  "src": "def count_char(s, ch):\n    n = 0\n    for c in s:\n        if c == ch:\n            n += 1\n    return n\n",
+  "cases": [
+    {"case_id": 0, "args": ["", "a"], "expect": 0},
+    {"case_id": 1, "args": ["aaa", "a"], "expect": 3}
+  ]
+}
+```
+
+
+---
+
+---
+
+**题目说明**
+
+1. 每个函数只有一个参数。
+2. 函数名必须是 `entry` 的值。
+3. 函数的实现必须在 `src` 的第一个 `def` 后面（包括第一个 `def`）。
+4. 函数的实现可以使用内置函数和字面量，但不能用 `import` / `open` / `eval` / `exec` / `compile`。
+5. 函数的实现不能用 `class` / `__build_class__`。
+6. 函数的实现不能用浮点、大整数（|x| ≥ 2**31 会被拒）、文件、网络、随机数、时间。
+7. 函数的实现不能用 `str.swapcase()` / `str.ljust()` / `str.rjust()`。
+8. 函数的实现不能用 `str.capitalize()` / `str.title()`。
+9. 函数的实现不能用 `str.split()` / `str.join()`。
+10. 函数的实现不能用 `str.strip()` / `str.lstrip()` / `str.rstrip()`。
+
+### 示例
+
+```json
+{
+  "task_id": 1,
+  "entry": "count_char",
+  "src": "def count_char(s, ch):\n    n = 0\n    for c in s:\n        if c == ch:\n            n += 1\n    return n\n",
+  "cases": [
+    {"case_id": 0, "args": ["", "a"], "expect": 0},
+    {"case_id": 1, "args": ["aaa", "a"], "expect": 3}
+  ]
+}
+```
+
+
+---
+
+---
+
+**题目说明**
+
+1. 每个函数只有一个参数。
+2. 函数名必须是 `entry` 的值。
+3. 函数的实现必须在 `src` 的第一个 `def` 后面（包括第一个 `def`）。
+4. 函数的实现可以使用内置函数和字面量，但不能用 `import` / `open` / `eval` / `exec` / `compile`。
+5. 函数的实现不能用 `class` / `__build_class__`。
+6. 函数的实现不能用浮点、大整数（|x| ≥ 2**31 会被拒）、文件、网络、随机数、时间。
+7. 函数的实现不能用 `str.swapcase()` / `str.ljust()` / `str.rjust()`。
+8. 函数的实现不能用 `str.capitalize()` / `str.title()`。
+9. 函数的实现不能

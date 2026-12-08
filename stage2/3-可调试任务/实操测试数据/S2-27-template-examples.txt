@@ -1,0 +1,53 @@
+# 1-expect-4
+args=[[[1,2]]] expect=[[[[1]]]]
+OK 1 cases
+
+# 2-expect-5
+args=[[[1,2]]] expect=[[[[[1]]]]]
+REJECT cases[0].expect[0][0][0][0]: nested deeper than 4
+
+# 3-arg-3
+args=[[[[1]]]] expect=[[[1]]]
+OK 1 cases
+
+# 4-arg-4
+args=[[[[[1]]]]] expect=[[[1]]]
+OK 1 cases
+
+# 5-arg-5
+args=[[[[[[1]]]]]] expect=[[[1]]]
+REJECT cases[0].args[0][0][0][0][0]: nested deeper than 4
+
+# 5-nine-args
+args=[[],[],[],[],[],[],[],[],[]] expect=0
+REJECT cases[0].args: 9 items, limit 8
+
+# 6-eight-args-4deep
+args=[[[[1]]],[[[1]]],[[[1]]],[[[1]]],[[[1]]],[[[1]]],[[[1]]],[[[1]]]] expect=[[[[1]]]]
+OK 1 cases
+
+=== 模板 §1 六条示例（按模板原文 JSON 逐条实跑）===
+# 1
+"cases": [{"case_id": 0, "args": [[]], "expect": [[[[1]]]]}]
+OK 1 cases
+
+# 2
+"cases": [{"case_id": 0, "args": [[]], "expect": [[[[[1]]]]]}]
+REJECT cases[0].expect[0][0][0][0]: nested deeper than 4
+
+# 3
+"cases": [{"case_id": 0, "args": [[[[[1]]]]], "expect": [[[1]]]}]
+OK 1 cases
+
+# 4
+"cases": [{"case_id": 0, "args": [[[[[[1]]]]]], "expect": [[[1]]]}]
+REJECT cases[0].args[0][0][0][0][0]: nested deeper than 4
+
+# 5
+"cases": [{"case_id": 0, "args": [[],[],[],[],[],[],[],[],[]], "expect": 0}]
+REJECT cases[0].args: 9 items, limit 8
+
+# 6
+"cases": [{"case_id": 0, "args": [[[[1]]],[[[1]]],[[[1]]],[[[1]]],[[[1]]],[[[1]]],[[[1]]],[[[1]]]], "expect": [[[[1]]]]}]
+OK 1 cases
+

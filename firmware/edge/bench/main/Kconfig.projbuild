@@ -1,0 +1,206 @@
+menu "Chaos bench"
+
+    config BENCH_USBMEM
+        bool "Cache cells to a USB mass-storage stick (USB-OTG host)"
+        default n
+        help
+            Mounts a FAT-formatted USB stick on the OTG port and appends one
+            fixed 128-byte record per finished cell.
+
+            HARDWARE CONSTRAINT.  On the ESP32-S3 the USB PHY is shared between
+            the USB-Serial-JTAG console and the USB-OTG controller: they cannot
+            be used at the same time.  Enabling this moves the console to UART0
+            only, so the USB cable that used to carry the log must move to the
+            board's UART port, and the stick goes in the OTG port.
+
+            This does not touch the matrix framework: the cell protocol, the
+            NVS record and the verdict estimator are unchanged.  The stick is
+            an additional sink, never a replacement for NVS.
+
+    config BENCH_USBMEM_SEED
+        bool "Seed the first cell of a run from the stick's best remembered cut"
+        depends on BENCH_USBMEM
+        default n
+        help
+            Reads every valid cell back from the stick, picks the one with the
+            lowest errf (the sharpest the eye ever got) and starts phase 0 of a
+            new run from that partition instead of the cold box.
+
+            Only phase 0 is ever seeded.  Later cells keep starting cold, so a
+            seeded run is still a valid row of the matrix -- the cell records
+            which partition it started from, so the two kinds cannot be
+            confused after the fact.
+
+    config BENCH_BB
+        bool "Black-box log lane (S2-03): store BB1| frames, answer BBQ| dumps"
+        depends on BENCH_USBMEM && BENCH_MESH
+        default n
+        help
+            Project Stage 2, subproject 2 on the board: every BB1| line that
+            arrives over ESP-NOW is reassembled (128-byte fragments), written
+            as one hashed-chain record on the card under /usb/s2/bb/, and
+            acknowledged with BBA|msg_id|seq.  BBQ|from|n dumps records back as
+            BBD|seq|i|n|base64 fragments.
+
+            The record format and the frame parser live in bb_rec.c, which the
+            host test tools/test_bb_rec.c compiles from the same source and
+            replays the Python model's 22 vectors through, byte for byte.
+
+            Power cuts are handled by a 64-byte sidecar (bb/state.bin): the
+            file is truncated back to the last committed record on boot, so a
+            torn write never becomes a permanent hole in the chain.
+
+    config BENCH_JUDGE
+        bool "S2-05 answer-card judge: ASU/ASS upload and sync, ASQ/AS1 -> ASR"
+        depends on BENCH_MESH
+        default n
+        help
+            Project Stage 2, subproject 1 on the board.  B takes the library
+            from the Mac (ASU + AS2 fragments), checks the whole-bank sha256,
+            writes /usb/s2/ans/ans.bin + ans.man, and judges submissions
+            against it.  A takes the same bytes only as ASS from B (relayed by
+            the coordinator), verifies the same digest in PSRAM, and only then
+            starts judging.  A submission is ASQ + AS1 fragments; the verdict
+            is ASR, and the coordinator turns the two judges' ASRs into one
+            reply (ASM when they disagree -- never a PASS).
+
+            judge_lib.c holds every byte of the formats and is compiled into
+            the Mac tests (tools/test_judge_lib.c, tools/test_judge_proto.c)
+            from this same source; judge.c owns only RAM, card and radio.
+
+    config BENCH_S2_PROBE
+        bool "S2-01: report the card's identity and read back a 4 KB block"
+        depends on BENCH_USBMEM
+        default n
+        help
+            Probe only, and only for the Project Stage 2 enquiry "can unit B
+            keep a log on the 64 GB card?"  After a successful mount it prints
+            total/free space, writes 4096 bytes of fixed-seed data to
+            /usb/s2/probe.bin, reads them back and prints both SHA-256 digests
+            plus the first differing offset.  When the mount fails it prints
+            the MSC descriptor (VID/PID, sector count and size) and the
+            filesystem signature in sector 0, so a card that is exFAT can be
+            told apart from a reader that never answered.
+
+            It never formats and never deletes; the only file it creates lives
+            under /usb/s2/.  The payload and the comparison are in s2_probe.c,
+            which the host test tools/test_s2_probe.c compiles from the same
+            source.
+
+    config BENCH_WATCH
+        bool "Run the ternary watcher alongside the engines (M1 experiment)"
+        default n
+        help
+            Starts a third lane: each engine's own trajectory is pushed through
+            a ring buffer into an independent observer, which quantises it with
+            its own sample-rate quantiser (P2), builds the 27-symbol product
+            code and runs four counting rules over it (forbidden transition,
+            entropy-rate drop, alphabet growth, silence).
+
+            This is the M1 experiment, not a feature of the matrix run: it
+            measures whether two independent quantisers see the same ternary
+            code in the same stream.  It does not touch the cell protocol, the
+            NVS record, the verdict estimator or the USB lane, and the engines
+            keep priority 6.
+
+            Cost: one task at priority 7 pinned to core 0, two rings of 2048
+            samples, and a 64 KB LZ78 table per engine (PSRAM).
+
+    config BENCH_COUPLE
+        bool "Couple this board to a second unit over UART1 (one flow, two units)"
+        default n
+        help
+            Runs a diffusive coupling term between this board's engine L and the
+            same engine on a second board, over a 16-byte CRC-protected frame.
+
+            This is the experiment the design doc calls "two coupled Lorenz":
+            the joint state stops factoring, mutual information between the two
+            symbol streams goes from ~0 to ~H(A), and the two trajectories
+            collapse onto one.  The host side of that claim is already proved --
+            see main/couple.c and bench/tools/test_couple.c (C1-C9).
+
+            WIRING.  Three wires, and they must be crossed: this board's TX to
+            the peer's RX, the peer's TX to this board's RX, and GND to GND.
+            UART1 is used because UART0 carries the console.  No USB stick is
+            required on the second unit: it only has to produce and consume
+            states, so the FAT-concurrency problem does not arise.
+
+            TIMING.  A frame takes 80 us at 2 Mbaud, which is ~57 engine steps.
+            The peer state is therefore tens of steps stale, always.  That is
+            measured and reported (clink_report), not hidden: the critical gain
+            for a delayed coupling is HIGHER than the zero-delay 0.5 measured on
+            the host, so the gain must be re-found by sweep on the bench.
+
+    config BENCH_COUPLE_GPIO_TX
+        int "UART1 TX pin"
+        depends on BENCH_COUPLE
+        default 8
+        help
+            17 and 18 are NOT free on this board.  bench_main.c drives the
+            SSD1306 there (measured: SCL=18, SDA=17), so pointing the link at
+            them leaves two drivers fighting over the same pads.  The failure
+            is quiet and misleading: uart_set_pin() succeeds, the I2C scan has
+            already finished, `sent` climbs at the full rate -- and `got` stays
+            exactly 0 with `rejected` also 0, because nothing ever reaches the
+            RX pad.  It looks like a wiring fault and is not one.
+
+            8 and 9 avoid every reservation on the S3: no strapping
+            (0/3/45/46), no USB (19/20), no flash/PSRAM (26-37), no JTAG
+            (39-42), no UART0 (43/44).  4/5 were tried first and are equally
+            free in silicon, but they are not free on every carrier board, so
+            the default lives here instead.
+
+    config BENCH_COUPLE_GPIO_RX
+        int "UART1 RX pin"
+        depends on BENCH_COUPLE
+        default 9
+
+    config BENCH_COUPLE_BAUD
+        int "UART1 baud rate"
+        depends on BENCH_COUPLE
+        default 2000000
+        range 115200 5000000
+
+    config BENCH_COUPLE_GAIN_X100
+        int "Coupling gain g x 100"
+        depends on BENCH_COUPLE
+        default 200
+        range 0 2000
+        help
+            0 keeps the control arm: the two boards run the same firmware, the
+            same frames still cross the wire, and the only difference is the
+            coupling term.  That is the cleanest A/B this rig can produce, so
+            the default is deliberately NOT zero but the experiments should
+            start there.
+
+    config BENCH_COUPLE_EVERY
+        int "Exchange one frame every N symbols"
+        depends on BENCH_COUPLE
+        default 16
+        range 1 4096
+        help
+            Fresher peer state costs wire time.  At ~72k symbols/s, one symbol
+            is 14 us; a frame is 80 us at 2 Mbaud, so N must be at least 6 just
+            to keep up, and 16 leaves headroom for the return path.
+
+    config BENCH_MESH
+        bool "Join the mini-team ESP-MESH as a child + run a TinyML (wireless harness)"
+        default n
+        help
+            Adds the wireless mini-team layer on top of the existing Lorenz
+            core.  This board joins the ESP-MESH network as a CHILD of the
+            coordinator (classic ESP32 root), and runs a 4-parameter perceptron
+            (TinyML) over the ternary symbol stream it already computes.
+
+            This does NOT touch the engines: engine L/R keep priority 6 on
+            core 0/1 and never yield.  The mesh + TinyML work happens once a
+            second in the reporter loop (priority 7), which already sleeps
+            1000 ms between reports.  Enabling Wi-Fi WILL cost some Lorenz
+            throughput (RF interrupts + the mesh stack), which is expected and
+            not measured here.
+
+            Cost: mesh stack (Wi-Fi + ESP-MESH tasks), one TinyML struct, one
+            1 Hz report path.  The core (chaos.c/ternary.c/couple.c/watch.c)
+            is untouched.
+
+endmenu

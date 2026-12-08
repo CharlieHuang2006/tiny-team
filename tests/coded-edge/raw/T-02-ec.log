@@ -1,0 +1,37 @@
+# port=/dev/cu.usbserial-COORD baud=115200 boot=3.0s requests=4
+[   0.00s boot] 5) mesh: child connected: 02:00:00:00:00:03[0m
+[   2.05s] [0;32mI (12178i]disconnected reason:201(), continuous:1/max:12, root, vote(,)<[0;32mI (124545) mesh: mesh event id=8[0m
+[   2.05s] I (124545) mesh: [wifi]disconnected reason:201(), continuous:1/max:12, root, vote(,)<><>
+[   3.09s req00] >>> {"kind":"task","task_type":"team_ping","from":"deepseek","to":"coordinator"}
+[   3.11s req00] [mesh] {"kind":"result","status":"ok","task_type":"team_ping","from":"edge-debugging","to":"coordinator","unit":"B"}
+[   3.13s] [mesh] {"kind":"result","status":"rejected","task_type":"edge_compute","from":"edge-coding","to":"coordinator","unit":"A","error":{"code":"E_CAP_MISSING"}}
+[   3.14s] [mesh] {"kind":"result","status":"ok","task_type":"edge_compute","from":"edge-debugging","to":"coordinator","unit":"B","ml":0.372,"H1":1.502,"dH":0.000}
+[   3.15s] [route] task -> mesh broadcast: {"kind":"task","task_type":"team_ping","from":"deepseek","to":"coordinator"}
+[   4.91s] [0;32mI (127415) mesh: mesh event id=8[0m
+[   4.92s] I (127415) mesh: [wifi]disconnected reason:201(), continuous:2/max:12, root, vote(,)<><>
+[   4.93s] [0;32mI (127435) mesh: mesh event id=5[0m
+[   5.06s] I (127555) mesh: 1293[recv]cidx[0]02:00:00:00:00:03, xseqno duplicate check failure, new xseqno:41, in:40, out:40, pending:0
+[   5.07s] I (127565) mesh: 1302[recv]cidx[0]02:00:00:00:00:03 xseqno loss, current/new:0/41, in:40, out:40, pending:0
+[   7.14s req01] >>> {"kind":"task","task_type":"edge_compute","from":"deepseek","to":"coordinator","op":"poisson_cdf","n":3,"m":2.5}
+[   7.17s req01] [mesh] {"kind":"result","status":"ok","task_type":"team_ping","from":"edge-debugging","to":"coordinator","unit":"B"}
+[   7.18s] [route] task -> mesh broadcast: {"kind":"task","task_type":"edge_compute","from":"deepseek","to":"coordinator","op":"poisson_cdf","n":3,"m":2.5}
+[   7.78s] [0;32mI (130285) mesh: mesh event id=8[0m
+[   7.79s] I (130285) mesh: [wifi]disconnected reason:201(), continuous:3/max:12, root, vote(,)<><>
+[   8.40s] I (130905) mesh: [scan]new scanning time:600ms, beacon interval:300ms
+[  10.65s] I (133155) mesh: [wifi]disconnected reason:201(), continuous:4/max:12, root, vote(,)<><>
+[  10.65s] [0;32mI (133155) mesh: mesh event id=8[0m
+[  11.18s req02] >>> {"kind":"task","task_type":"edge_compute","from":"deepseek","to":"coordinator","op":"poisson_cdf","n":3,"m":2.5}
+[  11.21s req02] [mesh] {"kind":"result","status":"ok","task_type":"edge_compute","from":"edge-debugging","to":"coordinator","unit":"B","ml":0.439,"H1":2.567,"dH":0.002}
+[  11.22s] [mesh] {"kind":"result","status":"rejected","task_type":"edge_compute","from":"edge-coding","to":"coordinator","unit":"A","error":{"code":"E_CAP_MISSING"}}
+[  11.24s] [route] task -> mesh broadcast: {"kind":"task","task_type":"edge_compute","from":"deepseek","to":"coordinator","op":"poisson_cdf","n":3,"m":2.5}
+[  13.22s req03] >>> {"kind":"task","task_type":"team_ping","from":"deepseek","to":"coordinator"}
+[  13.24s req03] [route] task -> mesh broadcast: {"kind":"task","task_type":"team_ping","from":"deepseek","to":"coordinator"}
+[  13.51s] [0;32mI (136015) mesh: mesh event id=8[0m
+[  13.52s] I (136015) mesh: [wifi]disconnected reason:201(), continuous:5/max:12, root, vote(,)<><>
+[  16.39s] I (138885) mesh: [wifi]disconnected reason:201(), continuous:6/max:12, root, vote(,)<><>
+[  16.39s] [0;32mI (138885) mesh: mesh event id=8[0m
+[  19.25s tail] I (141745) mesh: [wifi]disconnected reason:201(), continuous:0/max:12, root, vote(,)<><>
+[  19.25s] [0;32mI (141745) mesh: mesh event id=8[0m
+[  22.11s] I (144615) mesh: [wifi]disconnected reason:201(), continuous:1/max:12, root, vote(,)<><>
+[  22.11s] [0;32mI (144615) mesh: mesh event id=8[0m
+# done, pending=4

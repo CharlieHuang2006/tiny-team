@@ -1,0 +1,103 @@
+T-10 step 1: does the application drain one mesh packet per 1 s tick?
+Offline only: reads existing T-08 logs, touches no board, changes no code.
+
+==============================================================================
+T-08-before.log   (raw/T-08-before.log)
+  lines: routes=121  child 'mesh task'=242  coord '[mesh]' replies=240
+
+  DOWNLINK  route -> child 'mesh task'
+    n=228  median=0.637 s  p95=1.107 s  max=2.456 s  min=0.025 s
+    histogram (0.1 s bins, then 1.0-1.5 / 1.5-2.5 / >2.5):
+      0.0-0.1     6  ######
+      0.1-0.2    19  ###################
+      0.2-0.3    12  ############
+      0.3-0.4    24  ########################
+      0.4-0.5    21  #####################
+      0.5-0.6    25  #########################
+      0.6-0.7    21  #####################
+      0.7-0.8    24  ########################
+      0.8-0.9    22  ######################
+      0.9-1.0    31  ###############################
+      1.0-1.5    20  ####################
+      1.5-2.5     3  ###
+    share >= 1.0 s: 23/228 = 10.1%  (a 1 s poll cuts hard here)
+    broadcasts seen by both children: 107/121, by one: 14, by none: 0
+    route spacing: median=5.00 s (queue is empty at each send here; growth needs the burst probe)
+
+  UPLINK  child answer -> coord '[mesh]' print
+    reply sits until the next console line, then prints:  median=0.015 s  max=0.037 s  n=240
+    replies printed within 0.10 s BEFORE the next [route]: 240/240 = 100.0%
+    reply age since the route it answers: median=4.990 s  max=5.042 s  n=240
+
+  30 s windows (routes / child tasks / downlink median / replies)
+      0- 30 s  routes= 6  child_tasks=10  dl_median=0.723  replies=9
+     30- 60 s  routes= 6  child_tasks=12  dl_median=0.836  replies=13
+     60- 90 s  routes= 6  child_tasks=12  dl_median=0.537  replies=12
+     90-120 s  routes= 6  child_tasks=11  dl_median=0.827  replies=12
+    120-150 s  routes= 6  child_tasks=12  dl_median=0.771  replies=12
+    150-180 s  routes= 6  child_tasks=11  dl_median=0.551  replies=12
+    180-210 s  routes= 6  child_tasks=12  dl_median=0.543  replies=12
+    210-240 s  routes= 6  child_tasks=12  dl_median=0.347  replies=12
+    240-270 s  routes= 6  child_tasks=12  dl_median=0.674  replies=10
+    270-300 s  routes= 6  child_tasks=11  dl_median=0.901  replies=14
+    300-330 s  routes= 6  child_tasks=11  dl_median=0.671  replies=12
+    330-360 s  routes= 6  child_tasks=12  dl_median=0.637  replies=12
+    360-390 s  routes= 6  child_tasks=11  dl_median=0.530  replies=12
+    390-420 s  routes= 6  child_tasks=12  dl_median=0.761  replies=12
+    420-450 s  routes= 6  child_tasks=12  dl_median=0.513  replies=12
+    450-480 s  routes= 6  child_tasks= 6  dl_median=0.747  replies=11
+    480-510 s  routes= 6  child_tasks=12  dl_median=0.693  replies=13
+    510-540 s  routes= 6  child_tasks=12  dl_median=0.433  replies=12
+    540-570 s  routes= 6  child_tasks=12  dl_median=0.579  replies=12
+    570-600 s  routes= 6  child_tasks=11  dl_median=0.545  replies=12
+    600-630 s  routes= 1  child_tasks= 2  dl_median=0.547  replies=2
+==============================================================================
+T-08-after.log   (raw/T-08-after.log)
+  lines: routes=121  child 'mesh task'=239  coord '[mesh]' replies=229
+
+  DOWNLINK  route -> child 'mesh task'
+    n=233  median=0.489 s  p95=0.985 s  max=2.131 s  min=0.023 s
+    histogram (0.1 s bins, then 1.0-1.5 / 1.5-2.5 / >2.5):
+      0.0-0.1    20  ####################
+      0.1-0.2    24  ########################
+      0.2-0.3    23  #######################
+      0.3-0.4    28  ############################
+      0.4-0.5    26  ##########################
+      0.5-0.6    21  #####################
+      0.6-0.7    25  #########################
+      0.7-0.8    16  ################
+      0.8-0.9    20  ####################
+      0.9-1.0    20  ####################
+      1.0-1.5     8  ########
+      1.5-2.5     2  ##
+    share >= 1.0 s: 10/233 = 4.3%  (a 1 s poll cuts hard here)
+    broadcasts seen by both children: 114/121, by one: 4, by none: 3
+    route spacing: median=5.00 s (queue is empty at each send here; growth needs the burst probe)
+
+  UPLINK  child answer -> coord '[mesh]' print
+    reply sits until the next console line, then prints:  median=0.009 s  max=4.996 s  n=229
+    replies printed within 0.10 s BEFORE the next [route]: 228/229 = 99.6%
+    reply age since the route it answers: median=4.990 s  max=5.015 s  n=229
+
+  30 s windows (routes / child tasks / downlink median / replies)
+      0- 30 s  routes= 6  child_tasks= 6  dl_median=0.592  replies=2
+     30- 60 s  routes= 6  child_tasks= 9  dl_median=0.697  replies=12
+     60- 90 s  routes= 6  child_tasks=12  dl_median=0.467  replies=11
+     90-120 s  routes= 6  child_tasks=12  dl_median=0.674  replies=12
+    120-150 s  routes= 6  child_tasks=12  dl_median=0.498  replies=12
+    150-180 s  routes= 6  child_tasks=12  dl_median=0.459  replies=11
+    180-210 s  routes= 6  child_tasks=12  dl_median=0.537  replies=12
+    210-240 s  routes= 6  child_tasks=12  dl_median=0.448  replies=12
+    240-270 s  routes= 6  child_tasks=12  dl_median=0.382  replies=12
+    270-300 s  routes= 6  child_tasks=12  dl_median=0.389  replies=12
+    300-330 s  routes= 6  child_tasks=12  dl_median=0.548  replies=12
+    330-360 s  routes= 6  child_tasks=12  dl_median=0.833  replies=12
+    360-390 s  routes= 6  child_tasks=12  dl_median=0.334  replies=11
+    390-420 s  routes= 6  child_tasks=12  dl_median=0.608  replies=12
+    420-450 s  routes= 6  child_tasks=12  dl_median=0.527  replies=12
+    450-480 s  routes= 6  child_tasks=12  dl_median=0.506  replies=12
+    480-510 s  routes= 6  child_tasks=12  dl_median=0.342  replies=12
+    510-540 s  routes= 6  child_tasks=12  dl_median=0.527  replies=12
+    540-570 s  routes= 6  child_tasks=12  dl_median=0.438  replies=12
+    570-600 s  routes= 6  child_tasks=12  dl_median=0.382  replies=12
+    600-630 s  routes= 1  child_tasks= 2  dl_median=0.197  replies=2

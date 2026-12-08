@@ -1,0 +1,9 @@
+{"task_id": 1309, "entry": "is_armstrong", "src": "def is_armstrong(n):\n    if n < 0:\n        return False\n    if n == 0:\n        return True\n    m = n\n    digits = 0\n    while m > 0:\n        digits += 1\n        m //= 10\n    m = n\n    total = 0\n    while m > 0:\n        d = m % 10\n        power = 1\n        i = 0\n        while i < digits:\n            power *= d\n            i += 1\n        total += power\n        m //= 10\n    return total == n\n", "cases": [
+{"case_id": 0, "args": [0], "expect": true},
+{"case_id": 1, "args": [9], "expect": true},
+{"case_id": 2, "args": [153], "expect": true},
+{"case_id": 3, "args": [9474], "expect": true},
+{"case_id": 4, "args": [100], "expect": false},
+{"case_id": 5, "args": [1634], "expect": true},
+{"case_id": 6, "args": [10], "expect": false}
+]}

@@ -1,0 +1,12 @@
+# S2-07 去重：同一个 req 连发 3 次，链上只允许 1 条最终判定
+chain next seq before: 10165
+send 1 req 13000 -> reply ASR|13000|1|0|PASS|06e9d52c1720fca412803e3b07c4b228ff113e303f4c7ab94665319d832bbfb7|A bb_seq 10166
+send 2 req 13000 -> reply ASR|13000|1|0|PASS|06e9d52c1720fca412803e3b07c4b228ff113e303f4c7ab94665319d832bbfb7|A bb_seq 10166
+send 3 req 13000 -> reply ASR|13000|1|0|PASS|06e9d52c1720fca412803e3b07c4b228ff113e303f4c7ab94665319d832bbfb7|A bb_seq 10166
+chain next seq after: 10169
+
+read back: 4 records in [10165,10169), 0 missing, chain_ok=True
+JUDGEFINAL records for req 13000: 1 (must be 1)
+MINIREPLY records in the window: 3 (B answered 3 times; its own S2-05 records are kept unchanged)
+receipts: [10166, 10166, 10166]
+all three receipts name the same record: True

@@ -1,0 +1,99 @@
+=== 好的 ===
+```
+{
+  "task_id": 107,
+  "entry": "flatten_sum",
+  "src": "def flatten_sum(nums):\n    total = 0\n    for x in nums:\n        if isinstance(x, list):\n            total += flatten_sum(x)\n        else:\n            total += x\n    return total\n",
+  "cases": [
+    {"case_id": 0, "args": [[]], "expect": 0},
+    {"case_id": 1, "args": [[1, 2], [3], [4, 5]]], "expect": 15}
+  ]
+}
+``` === 不好的 ===
+```
+{
+  "task_id": 108,
+  "entry": "f",
+  "src": "def f(a):\n    return a + 1\n",
+  "cases": [
+    {"case_id": 0, "args": [1], "expect": 2}
+  ]
+}
+``` === 不好的（格式全对也能被拒） ===
+```
+{
+  "task_id": 109,
+  "entry": "f",
+  "src": "import os\n\n\ndef f(a):\n    return a\n",
+  "cases": [{"case_id": 0, "args": [2], "expect": 2}]
+}
+``` === 不好的（偷用 import，格式全对也能被拒） ===
+```
+{
+  "task_id": 110,
+  "entry": "f",
+  "src": "def f(a):\n    return a / 2\n",
+  "cases": [{"case_id": 0, "args": [2], "expect": 1}]
+}
+``` === 不好的（偷用 open，格式全对也能被拒） ===
+```
+{
+  "task_id": 111,
+  "entry": "f",
+  "src": "def f(a):\n    return open(\"x\")\n",
+  "cases": [{"case_id": 0, "args": [2], "expect": 2}]
+}
+``` === 不好的（偷用类，格式全对也能被拒） ===
+```
+{
+  "task_id": 112,
+  "entry": "f",
+  "src": "def _helper(x):\n    return x + 1\n\n\ndef f(a):\n    return _helper(a)\n",
+  "cases": [{"case_id": 0, "args": [1], "expect": 2}]
+}
+``` === 不好的（偷用 input，格式全对也能被拒） ===
+```
+{
+  "task_id": 113,
+  "entry": "f",
+  "src": "def f(a):\n    return input(a)\n",
+  "cases": [{"case_id": 0, "args": ["hello"], "expect": "hello\n"}]
+}
+``` === 不好的（偷用 help，格式全对也能被拒） ===
+```
+{
+  "task_id": 114,
+  "entry": "f",
+  "src": "def f(a):\n    return help(a)\n",
+  "cases": [{"case_id": 0, "args": ["hello"], "expect": "help('hello')\n"}]
+}
+``` === 不好的（偷用 breakpoint，格式全对也能被拒） ===
+```
+{
+  "task_id": 115,
+  "entry": "f",
+  "src": "def f(a):\n    return breakpoint(a)\n",
+  "cases": [{"case_id": 0, "args": ["hello"], "expect": "breakpoint('hello')\n"}]
+}
+``` === 不好的（偷用 sys.setrecursionlimit，格式全对也能被拒） ===
+```
+{
+  "task_id": 116,
+  "entry": "f",
+  "src": "def f(a):\n    return sys.setrecursionlimit(a)\n",
+  "cases": [{"case_id": 0, "args": [1], "expect": 1}]
+}
+``` === 不好的（偷用 eval，格式全对也能被拒） ===
+```
+{
+  "task_id": 117,
+  "entry": "f",
+  "src": "def f(a):\n    return eval(a)\n",
+  "cases": [{"case_id": 0, "args": ["2 + 3"], "expect": 5}]
+}
+``` === 不好的（偷用 exec，格式全对也能被拒） ===
+```
+{
+  "task_id": 118,
+  "entry": "f",
+  "src": "def f(a):\n    return exec(a)\n

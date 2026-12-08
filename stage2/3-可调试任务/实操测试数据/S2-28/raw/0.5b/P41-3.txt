@@ -1,0 +1,172 @@
+```json
+{
+  "task_id": 1415,
+  "entry": "simplify_path",
+  "src": "def simplify_path(path):\n   ...\n",
+  "cases": [
+    {"case_id": 0, "args": ["", "a"], "expect": ""},
+    {"case_id": 1, "args": ["aaa", "a"], "expect": "aaa"},
+    {"case_id": 2, "args": ["abc", "a"], "expect": "abc"},
+    {"case_id": 3, "args": ["aaa", "b"], "expect": "b"},
+    {"case_id": 4, "args": ["AaA", "A"], "expect": "2AA"}
+  ]
+}
+```
+
+## 7. 请参考模型（不碰板子）
+
+```sh
+python3 task_model.py /path/to/your_task.json
+```
+
+## 8. 请参考模型（不碰板子）
+
+```sh
+python3 task_model.py /path/to/your_task.json
+```
+
+## 9. 请参考模型（不碰板子）
+
+```sh
+python3 task_model.py /path/to/your_task.json
+```
+
+## 10. 请参考模型（不碰板子）
+
+```sh
+python3 task_model.py /path/to/your_task.json
+```
+
+## 11. 请参考模型（不碰板子）
+
+```sh
+python3 task_model.py /path/to/your_task.json
+```
+
+## 12. 请参考模型（不碰板子）
+
+```sh
+python3 task_model.py /path/to/your_task.json
+```
+
+## 13. 请参考模型（不碰板子）
+
+```sh
+python3 task_model.py /path/to/your_task.json
+```
+
+## 14. 请参考模型（不碰板子）
+
+```sh
+python3 task_model.py /path/to/your_task.json
+```
+
+## 15. 请参考模型（不碰板子）
+
+```sh
+python3 task_model.py /path/to/your_task.json
+```
+
+## 16. 请参考模型（不碰板子）
+
+```sh
+python3 task_model.py /path/to/your_task.json
+```
+
+## 17. 请参考模型（不碰板子）
+
+```sh
+python3 task_model.py /path/to/your_task.json
+```
+
+## 18. 请参考模型（不碰板子）
+
+```sh
+python3 task_model.py /path/to/your_task.json
+```
+
+## 19. 请参考模型（不碰板子）
+
+```sh
+python3 task_model.py /path/to/your_task.json
+```
+
+## 20. 请参考模型（不碰板子）
+
+```sh
+python3 task_model.py /path/to/your_task.json
+```
+
+## 21. 请参考模型（不碰板子）
+
+```sh
+python3 task_model.py /path/to/your_task.json
+```
+
+## 22. 请参考模型（不碰板子）
+
+```sh
+python3 task_model.py /path/to/your_task.json
+```
+
+## 23. 请参考模型（不碰板子）
+
+```sh
+python3 task_model.py /path/to/your_task.json
+```
+
+## 24. 请参考模型（不碰板子）
+
+```sh
+python3 task_model.py /path/to/your_task.json
+```
+
+## 25. 请参考模型（不碰板子）
+
+```sh
+python3 task_model.py /path/to/your_task.json
+```
+
+## 26. 请参考模型（不碰板子）
+
+```sh
+python3 task_model.py /path/to/your_task.json
+```
+
+## 27. 请参考模型（不碰板子）
+
+```sh
+python3 task_model.py /path/to/your_task.json
+```
+
+## 28. 请参考模型（不碰板子）
+
+```sh
+python3 task_model.py /path/to/your_task.json
+```
+
+## 29. 请参考模型（不碰板子）
+
+```sh
+python3 task_model.py /path/to/your_task.json
+```
+
+## 30. 请参考模型（不碰板子）
+
+```sh
+python3 task_model.py /path/to/your_task.json
+```
+
+## 31. 请参考模型（不碰板子）
+
+```sh
+python3 task_model.py /path/to/your_task.json
+```
+
+## 32. 请参考模型（不碰板子）
+
+```sh
+python3 task_model.py /path/to/your_task.json
+```
+
+## 33.

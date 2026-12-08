@@ -1,0 +1,14 @@
+{
+ "median_ms": {
+  "A": 29.9,
+  "B": 38.9
+ },
+ "pass_a": true,
+ "pass_b": true,
+ "replies": {
+  "A": 24,
+  "B": 24
+ },
+ "seconds": 121.9,
+ "sent": 24
+}

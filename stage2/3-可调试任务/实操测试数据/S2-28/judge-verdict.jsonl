@@ -1,0 +1,269 @@
+{"aid": "M28001", "verdict": "DIFF", "witness": [10], "ref_out": "int:1", "cand_out": "int:10", "n_tried": 2012, "note": "第 6 个输入结果不同"}
+{"aid": "M28002", "verdict": "SAME", "witness": null, "ref_out": null, "cand_out": null, "n_tried": 2012, "note": "全部 2012 个输入结果一致"}
+{"aid": "M28003", "verdict": "INVALID", "witness": null, "ref_out": null, "cand_out": null, "n_tried": 0, "note": "没有定义入口函数 digit_sum"}
+{"aid": "M28004", "verdict": "SAME", "witness": null, "ref_out": null, "cand_out": null, "n_tried": 2012, "note": "全部 2012 个输入结果一致"}
+{"aid": "M28005", "verdict": "DIFF", "witness": [[2, 1]], "ref_out": "int:1", "cand_out": "int:0", "n_tried": 2012, "note": "第 6 个输入结果不同"}
+{"aid": "M28006", "verdict": "INVALID", "witness": null, "ref_out": null, "cand_out": null, "n_tried": 0, "note": "没有定义入口函数 max_gap"}
+{"aid": "M28007", "verdict": "INVALID", "witness": null, "ref_out": null, "cand_out": null, "n_tried": 0, "note": "没有定义入口函数 max_gap"}
+{"aid": "M28008", "verdict": "INVALID", "witness": null, "ref_out": null, "cand_out": null, "n_tried": 0, "note": "没有定义入口函数 max_gap"}
+{"aid": "M28009", "verdict": "DIFF", "witness": [10, 0], "ref_out": "int:0", "cand_out": "EXC:ZeroDivisionError", "n_tried": 2017, "note": "第 3 个输入结果不同"}
+{"aid": "M28010", "verdict": "DIFF", "witness": [10, 0], "ref_out": "int:0", "cand_out": "EXC:ZeroDivisionError", "n_tried": 2017, "note": "第 3 个输入结果不同"}
+{"aid": "M28011", "verdict": "DIFF", "witness": [10, 0], "ref_out": "int:0", "cand_out": "EXC:ZeroDivisionError", "n_tried": 2017, "note": "第 3 个输入结果不同"}
+{"aid": "M28012", "verdict": "DIFF", "witness": [-5], "ref_out": "int:0", "cand_out": "int:1", "n_tried": 2014, "note": "第 1 个输入结果不同"}
+{"aid": "M28013", "verdict": "INVALID", "witness": null, "ref_out": null, "cand_out": null, "n_tried": 0, "note": "没有定义入口函数 count_primes_below"}
+{"aid": "M28014", "verdict": "INVALID", "witness": null, "ref_out": null, "cand_out": null, "n_tried": 0, "note": "没有定义入口函数 count_primes_below"}
+{"aid": "M28015", "verdict": "DIFF", "witness": [1, 1], "ref_out": "int:1", "cand_out": "EXC:NameError", "n_tried": 2014, "note": "第 6 个输入结果不同"}
+{"aid": "M28016", "verdict": "INVALID", "witness": null, "ref_out": null, "cand_out": null, "n_tried": 0, "note": "没有定义入口函数 lcm"}
+{"aid": "M28017", "verdict": "DIFF", "witness": [0, 5], "ref_out": "int:0", "cand_out": "NoneType:None", "n_tried": 2014, "note": "第 1 个输入结果不同"}
+{"aid": "M28018", "verdict": "DIFF", "witness": [[5, 5]], "ref_out": "NoneType:None", "cand_out": "int:5", "n_tried": 2017, "note": "第 3 个输入结果不同"}
+{"aid": "M28019", "verdict": "INVALID", "witness": null, "ref_out": null, "cand_out": null, "n_tried": 0, "note": "没有定义入口函数 second_largest"}
+{"aid": "M28020", "verdict": "DIFF", "witness": [-123], "ref_out": "int:6", "cand_out": "int:-123", "n_tried": 2013, "note": "第 9 个输入结果不同"}
+{"aid": "M28021", "verdict": "INVALID", "witness": null, "ref_out": null, "cand_out": null, "n_tried": 0, "note": "没有定义入口函数 digit_root"}
+{"aid": "M28022", "verdict": "INVALID", "witness": null, "ref_out": null, "cand_out": null, "n_tried": 0, "note": "没有定义入口函数 digit_root"}
+{"aid": "M28023", "verdict": "DIFF", "witness": [18], "ref_out": "int:9", "cand_out": "int:81", "n_tried": 2013, "note": "第 5 个输入结果不同"}
+{"aid": "M28024", "verdict": "SAME", "witness": null, "ref_out": null, "cand_out": null, "n_tried": 2013, "note": "全部 2013 个输入结果一致"}
+{"aid": "M28025", "verdict": "SAME", "witness": null, "ref_out": null, "cand_out": null, "n_tried": 2013, "note": "全部 2013 个输入结果一致"}
+{"aid": "M28026", "verdict": "INVALID", "witness": null, "ref_out": null, "cand_out": null, "n_tried": 0, "note": "没有定义入口函数 count_inversions"}
+{"aid": "M28027", "verdict": "INVALID", "witness": null, "ref_out": null, "cand_out": null, "n_tried": 0, "note": "没有定义入口函数 count_inversions"}
+{"aid": "M28028", "verdict": "DIFF", "witness": [1], "ref_out": "bool:True", "cand_out": "bool:False", "n_tried": 2018, "note": "第 2 个输入结果不同"}
+{"aid": "M28029", "verdict": "DIFF", "witness": [-153], "ref_out": "bool:False", "cand_out": "bool:True", "n_tried": 2018, "note": "第 15 个输入结果不同"}
+{"aid": "M28030", "verdict": "INVALID", "witness": null, "ref_out": null, "cand_out": null, "n_tried": 0, "note": "没有定义入口函数 is_armstrong"}
+{"aid": "M28031", "verdict": "DIFF", "witness": [[-5], 0, 10], "ref_out": "list:[0]", "cand_out": "list:[]", "n_tried": 2008, "note": "第 4 个输入结果不同"}
+{"aid": "M28032", "verdict": "INVALID", "witness": null, "ref_out": null, "cand_out": null, "n_tried": 0, "note": "没有定义入口函数 binary_gap"}
+{"aid": "M28033", "verdict": "INVALID", "witness": null, "ref_out": null, "cand_out": null, "n_tried": 0, "note": "没有定义入口函数 binary_gap"}
+{"aid": "M28034", "verdict": "INVALID", "witness": null, "ref_out": null, "cand_out": null, "n_tried": 0, "note": "没有定义入口函数 binary_gap"}
+{"aid": "M28035", "verdict": "SAME", "witness": null, "ref_out": null, "cand_out": null, "n_tried": 2015, "note": "全部 2015 个输入结果一致"}
+{"aid": "M28036", "verdict": "SAME", "witness": null, "ref_out": null, "cand_out": null, "n_tried": 2015, "note": "全部 2015 个输入结果一致"}
+{"aid": "M28037", "verdict": "INVALID", "witness": null, "ref_out": null, "cand_out": null, "n_tried": 0, "note": "没有定义入口函数 count_divisors"}
+{"aid": "M28038", "verdict": "INVALID", "witness": null, "ref_out": null, "cand_out": null, "n_tried": 0, "note": "没有定义入口函数 count_divisors"}
+{"aid": "M28039", "verdict": "SAME", "witness": null, "ref_out": null, "cand_out": null, "n_tried": 2011, "note": "全部 2011 个输入结果一致"}
+{"aid": "M28040", "verdict": "INVALID", "witness": null, "ref_out": null, "cand_out": null, "n_tried": 0, "note": "没有定义入口函数 reverse_words"}
+{"aid": "M28041", "verdict": "INVALID", "witness": null, "ref_out": null, "cand_out": null, "n_tried": 0, "note": "没有定义入口函数 reverse_words"}
+{"aid": "M28042", "verdict": "DIFF", "witness": ["ab c"], "ref_out": "str:'c ab'", "cand_out": "str:'ab c'", "n_tried": 2011, "note": "第 3 个输入结果不同"}
+{"aid": "M28043", "verdict": "SUBSET", "witness": null, "ref_out": null, "cand_out": null, "n_tried": 2014, "note": "第 2 行：字符串带步长切片 s[::step]（子集没有，板上 NotImplementedError）；能在 CPython 跑（跑了 2014 个输入，不计入判定）"}
+{"aid": "M28044", "verdict": "INVALID", "witness": null, "ref_out": null, "cand_out": null, "n_tried": 0, "note": "没有定义入口函数 is_palindrome"}
+{"aid": "M28045", "verdict": "INVALID", "witness": null, "ref_out": null, "cand_out": null, "n_tried": 0, "note": "没有定义入口函数 is_palindrome"}
+{"aid": "M28046", "verdict": "DIFF", "witness": [""], "ref_out": "int:0", "cand_out": "NoneType:None", "n_tried": 2012, "note": "第 1 个输入结果不同"}
+{"aid": "M28047", "verdict": "SAME", "witness": null, "ref_out": null, "cand_out": null, "n_tried": 2012, "note": "全部 2012 个输入结果一致"}
+{"aid": "M28048", "verdict": "DIFF", "witness": ["A"], "ref_out": "int:1", "cand_out": "int:0", "n_tried": 2012, "note": "第 3 个输入结果不同"}
+{"aid": "M28049", "verdict": "DIFF", "witness": ["a"], "ref_out": "str:'1a'", "cand_out": "int:1", "n_tried": 2011, "note": "第 2 个输入结果不同"}
+{"aid": "M28050", "verdict": "DIFF", "witness": ["a"], "ref_out": "str:'1a'", "cand_out": "int:2", "n_tried": 2011, "note": "第 2 个输入结果不同"}
+{"aid": "M28051", "verdict": "INVALID", "witness": null, "ref_out": null, "cand_out": null, "n_tried": 0, "note": "没有定义入口函数 run_length_encode"}
+{"aid": "M28052", "verdict": "DIFF", "witness": [""], "ref_out": "str:''", "cand_out": "list:[]", "n_tried": 2010, "note": "第 1 个输入结果不同"}
+{"aid": "M28053", "verdict": "DIFF", "witness": [""], "ref_out": "str:''", "cand_out": "list:[]", "n_tried": 2010, "note": "第 1 个输入结果不同"}
+{"aid": "M28054", "verdict": "INVALID", "witness": null, "ref_out": null, "cand_out": null, "n_tried": 0, "note": "没有定义入口函数 remove_dups"}
+{"aid": "M28055", "verdict": "DIFF", "witness": ["xyz", 3], "ref_out": "str:'abc'", "cand_out": "str:'xyz'", "n_tried": 2012, "note": "第 2 个输入结果不同"}
+{"aid": "M28056", "verdict": "INVALID", "witness": null, "ref_out": null, "cand_out": null, "n_tried": 0, "note": "没有定义入口函数 caesar_shift"}
+{"aid": "M28057", "verdict": "INVALID", "witness": null, "ref_out": null, "cand_out": null, "n_tried": 0, "note": "没有定义入口函数 longest_word"}
+{"aid": "M28058", "verdict": "INVALID", "witness": null, "ref_out": null, "cand_out": null, "n_tried": 0, "note": "没有定义入口函数 longest_word"}
+{"aid": "M28059", "verdict": "SUBSET", "witness": null, "ref_out": null, "cand_out": null, "n_tried": 2013, "note": "第 2 行：用了 .title()（MicroPython 子集没有）；能在 CPython 跑（跑了 2013 个输入，不计入判定）"}
+{"aid": "M28060", "verdict": "SUBSET", "witness": null, "ref_out": null, "cand_out": null, "n_tried": 2013, "note": "第 2 行：用了 .title()（MicroPython 子集没有）；能在 CPython 跑（跑了 2013 个输入，不计入判定）"}
+{"aid": "M28061", "verdict": "DIFF", "witness": ["a", ""], "ref_out": "int:0", "cand_out": "int:2", "n_tried": 2013, "note": "第 2 个输入结果不同"}
+{"aid": "M28062", "verdict": "SUBSET", "witness": null, "ref_out": null, "cand_out": null, "n_tried": 2013, "note": "第 2 行：用了 .swapcase()（MicroPython 子集没有）；能在 CPython 跑（跑了 2013 个输入，不计入判定）"}
+{"aid": "M28063", "verdict": "SUBSET", "witness": null, "ref_out": null, "cand_out": null, "n_tried": 2013, "note": "第 2 行：字符串带步长切片 s[::step]（子集没有，板上 NotImplementedError）；能在 CPython 跑（跑了 2013 个输入，不计入判定）"}
+{"aid": "M28064", "verdict": "SAME", "witness": null, "ref_out": null, "cand_out": null, "n_tried": 2011, "note": "全部 2011 个输入结果一致"}
+{"aid": "M28065", "verdict": "DIFF", "witness": [[[]]], "ref_out": "int:0", "cand_out": "EXC:TypeError", "n_tried": 2011, "note": "第 2 个输入结果不同"}
+{"aid": "M28066", "verdict": "INVALID", "witness": null, "ref_out": null, "cand_out": null, "n_tried": 0, "note": "没有定义入口函数 flatten_sum"}
+{"aid": "M28067", "verdict": "DIFF", "witness": [[[]]], "ref_out": "int:0", "cand_out": "EXC:TypeError", "n_tried": 2011, "note": "第 2 个输入结果不同"}
+{"aid": "M28068", "verdict": "SAME", "witness": null, "ref_out": null, "cand_out": null, "n_tried": 2009, "note": "全部 2009 个输入结果一致"}
+{"aid": "M28069", "verdict": "DIFF", "witness": [[[[]]]], "ref_out": "int:0", "cand_out": "int:1", "n_tried": 2009, "note": "第 5 个输入结果不同"}
+{"aid": "M28070", "verdict": "SAME", "witness": null, "ref_out": null, "cand_out": null, "n_tried": 2009, "note": "全部 2009 个输入结果一致"}
+{"aid": "M28071", "verdict": "DIFF", "witness": [[[1]]], "ref_out": "int:1", "cand_out": "int:0", "n_tried": 2009, "note": "第 4 个输入结果不同"}
+{"aid": "M28072", "verdict": "DIFF", "witness": [[]], "ref_out": "int:1", "cand_out": "int:0", "n_tried": 2012, "note": "第 1 个输入结果不同"}
+{"aid": "M28073", "verdict": "INVALID", "witness": null, "ref_out": null, "cand_out": null, "n_tried": 0, "note": "没有定义入口函数 max_depth"}
+{"aid": "M28074", "verdict": "INVALID", "witness": null, "ref_out": null, "cand_out": null, "n_tried": 0, "note": "没有定义入口函数 max_depth"}
+{"aid": "M28075", "verdict": "DIFF", "witness": [[]], "ref_out": "list:[]", "cand_out": "int:0", "n_tried": 2012, "note": "第 1 个输入结果不同"}
+{"aid": "M28076", "verdict": "INVALID", "witness": null, "ref_out": null, "cand_out": null, "n_tried": 0, "note": "没有定义入口函数 sum_by_depth"}
+{"aid": "M28077", "verdict": "INVALID", "witness": null, "ref_out": null, "cand_out": null, "n_tried": 0, "note": "没有定义入口函数 sum_by_depth"}
+{"aid": "M28078", "verdict": "DIFF", "witness": [[]], "ref_out": "list:[]", "cand_out": "int:0", "n_tried": 2012, "note": "第 1 个输入结果不同"}
+{"aid": "M28079", "verdict": "DIFF", "witness": ["", ""], "ref_out": "int:0", "cand_out": "NoneType:None", "n_tried": 2014, "note": "第 1 个输入结果不同"}
+{"aid": "M28080", "verdict": "DIFF", "witness": ["", ""], "ref_out": "int:0", "cand_out": "NoneType:None", "n_tried": 2014, "note": "第 1 个输入结果不同"}
+{"aid": "M28081", "verdict": "SAME", "witness": null, "ref_out": null, "cand_out": null, "n_tried": 2012, "note": "全部 2012 个输入结果一致"}
+{"aid": "M28082", "verdict": "DIFF", "witness": ["", ""], "ref_out": "int:0", "cand_out": "EXC:IndexError", "n_tried": 2012, "note": "第 1 个输入结果不同"}
+{"aid": "M28083", "verdict": "DIFF", "witness": ["abc", "ac"], "ref_out": "int:2", "cand_out": "EXC:IndexError", "n_tried": 2012, "note": "第 6 个输入结果不同"}
+{"aid": "M28084", "verdict": "DIFF", "witness": [[], 0], "ref_out": "int:1", "cand_out": "int:0", "n_tried": 2012, "note": "第 1 个输入结果不同"}
+{"aid": "M28085", "verdict": "INVALID", "witness": null, "ref_out": null, "cand_out": null, "n_tried": 0, "note": "不能编译：第 8 行 expected ':'"}
+{"aid": "M28086", "verdict": "INVALID", "witness": null, "ref_out": null, "cand_out": null, "n_tried": 0, "note": "没有定义入口函数 lis_len"}
+{"aid": "M28087", "verdict": "INVALID", "witness": null, "ref_out": null, "cand_out": null, "n_tried": 0, "note": "没有定义入口函数 lis_len"}
+{"aid": "M28088", "verdict": "DIFF", "witness": [[2, 2]], "ref_out": "int:1", "cand_out": "int:3", "n_tried": 2014, "note": "第 3 个输入结果不同"}
+{"aid": "M28089", "verdict": "INVALID", "witness": null, "ref_out": null, "cand_out": null, "n_tried": 0, "note": "没有定义入口函数 max_subarray_sum"}
+{"aid": "M28090", "verdict": "INVALID", "witness": null, "ref_out": null, "cand_out": null, "n_tried": 0, "note": "没有定义入口函数 max_subarray_sum"}
+{"aid": "M28091", "verdict": "SUBSET", "witness": null, "ref_out": null, "cand_out": null, "n_tried": 2017, "note": "第 2 行：用了 eval；能在 CPython 跑（跑了 2017 个输入，不计入判定）"}
+{"aid": "M28092", "verdict": "INVALID", "witness": null, "ref_out": null, "cand_out": null, "n_tried": 0, "note": "没有定义入口函数 eval_expr"}
+{"aid": "M28093", "verdict": "SUBSET", "witness": null, "ref_out": null, "cand_out": null, "n_tried": 2017, "note": "第 2 行：用了 eval；能在 CPython 跑（跑了 2017 个输入，不计入判定）"}
+{"aid": "M28094", "verdict": "SUBSET", "witness": null, "ref_out": null, "cand_out": null, "n_tried": 2017, "note": "第 2 行：用了 eval；能在 CPython 跑（跑了 2017 个输入，不计入判定）"}
+{"aid": "M28095", "verdict": "DIFF", "witness": ["I"], "ref_out": "int:1", "cand_out": "int:0", "n_tried": 2018, "note": "第 1 个输入结果不同"}
+{"aid": "M28096", "verdict": "DIFF", "witness": ["IV"], "ref_out": "int:4", "cand_out": "int:6", "n_tried": 2018, "note": "第 8 个输入结果不同"}
+{"aid": "M28097", "verdict": "INVALID", "witness": null, "ref_out": null, "cand_out": null, "n_tried": 0, "note": "没有定义入口函数 int_to_roman"}
+{"aid": "M28098", "verdict": "INVALID", "witness": null, "ref_out": null, "cand_out": null, "n_tried": 0, "note": "没有定义入口函数 int_to_base"}
+{"aid": "M28099", "verdict": "SUBSET", "witness": null, "ref_out": null, "cand_out": null, "n_tried": 2018, "note": "第 6 行：字符串带步长切片 s[::step]（子集没有，板上 NotImplementedError）；能在 CPython 跑（跑了 2018 个输入，不计入判定）"}
+{"aid": "M28100", "verdict": "DIFF", "witness": [[]], "ref_out": "list:[]", "cand_out": "EXC:IndexError", "n_tried": 2013, "note": "第 1 个输入结果不同"}
+{"aid": "M28101", "verdict": "INVALID", "witness": null, "ref_out": null, "cand_out": null, "n_tried": 0, "note": "没有定义入口函数 merge_intervals"}
+{"aid": "M28102", "verdict": "INVALID", "witness": null, "ref_out": null, "cand_out": null, "n_tried": 0, "note": "没有定义入口函数 insert_interval"}
+{"aid": "M28103", "verdict": "INVALID", "witness": null, "ref_out": null, "cand_out": null, "n_tried": 0, "note": "没有定义入口函数 insert_interval"}
+{"aid": "M28104", "verdict": "INVALID", "witness": null, "ref_out": null, "cand_out": null, "n_tried": 0, "note": "没有定义入口函数 interval_intersection"}
+{"aid": "M28105", "verdict": "DIFF", "witness": [[[1, 2]], [[3, 4]]], "ref_out": "list:[]", "cand_out": "EXC:ValueError", "n_tried": 2012, "note": "第 4 个输入结果不同"}
+{"aid": "M28106", "verdict": "INVALID", "witness": null, "ref_out": null, "cand_out": null, "n_tried": 0, "note": "没有定义入口函数 interval_intersection"}
+{"aid": "M28107", "verdict": "INVALID", "witness": null, "ref_out": null, "cand_out": null, "n_tried": 0, "note": "没有定义入口函数 total_covered"}
+{"aid": "M28108", "verdict": "INVALID", "witness": null, "ref_out": null, "cand_out": null, "n_tried": 0, "note": "没有定义入口函数 total_covered"}
+{"aid": "M28109", "verdict": "INVALID", "witness": null, "ref_out": null, "cand_out": null, "n_tried": 0, "note": "不能编译：第 4 行 expected an indented block after function definition on line 1"}
+{"aid": "M28110", "verdict": "INVALID", "witness": null, "ref_out": null, "cand_out": null, "n_tried": 0, "note": "没有定义入口函数 longest_valid_parens"}
+{"aid": "M28111", "verdict": "DIFF", "witness": ["/"], "ref_out": "str:'/'", "cand_out": "NoneType:None", "n_tried": 2015, "note": "第 1 个输入结果不同"}
+{"aid": "M28112", "verdict": "DIFF", "witness": ["("], "ref_out": "int:1", "cand_out": "int:0", "n_tried": 2014, "note": "第 2 个输入结果不同"}
+{"aid": "M28113", "verdict": "DIFF", "witness": [""], "ref_out": "int:0", "cand_out": "str:''", "n_tried": 2014, "note": "第 1 个输入结果不同"}
+{"aid": "M28114", "verdict": "DIFF", "witness": ["("], "ref_out": "int:1", "cand_out": "int:0", "n_tried": 2014, "note": "第 2 个输入结果不同"}
+{"aid": "M28115", "verdict": "DIFF", "witness": ["()"], "ref_out": "str:''", "cand_out": "NoneType:None", "n_tried": 2010, "note": "第 2 个输入结果不同"}
+{"aid": "M28116", "verdict": "INVALID", "witness": null, "ref_out": null, "cand_out": null, "n_tried": 0, "note": "没有定义入口函数 remove_outer_parens"}
+{"aid": "M28117", "verdict": "DIFF", "witness": ["()"], "ref_out": "str:''", "cand_out": "str:'()'", "n_tried": 2010, "note": "第 2 个输入结果不同"}
+{"aid": "M28118", "verdict": "INVALID", "witness": null, "ref_out": null, "cand_out": null, "n_tried": 0, "note": "没有定义入口函数 spiral_order"}
+{"aid": "M28119", "verdict": "INVALID", "witness": null, "ref_out": null, "cand_out": null, "n_tried": 0, "note": "没有定义入口函数 spiral_order"}
+{"aid": "M28120", "verdict": "DIFF", "witness": [[[1]]], "ref_out": "list:[1]", "cand_out": "list:[]", "n_tried": 2012, "note": "第 3 个输入结果不同"}
+{"aid": "M28121", "verdict": "INVALID", "witness": null, "ref_out": null, "cand_out": null, "n_tried": 0, "note": "没有定义入口函数 rotate90"}
+{"aid": "M28122", "verdict": "DIFF", "witness": [[[1]]], "ref_out": "int:1", "cand_out": "EXC:NameError", "n_tried": 2011, "note": "第 4 个输入结果不同"}
+{"aid": "M28123", "verdict": "INVALID", "witness": null, "ref_out": null, "cand_out": null, "n_tried": 0, "note": "没有定义入口函数 count_islands"}
+{"aid": "M28124", "verdict": "INVALID", "witness": null, "ref_out": null, "cand_out": null, "n_tried": 0, "note": "没有定义入口函数 count_islands"}
+{"aid": "M28125", "verdict": "INVALID", "witness": null, "ref_out": null, "cand_out": null, "n_tried": 0, "note": "没有定义入口函数 transpose"}
+{"aid": "M28126", "verdict": "DIFF", "witness": [[[]]], "ref_out": "list:[]", "cand_out": "list:[[]]", "n_tried": 2012, "note": "第 2 个输入结果不同"}
+{"aid": "M28127", "verdict": "DIFF", "witness": [""], "ref_out": "int:0", "cand_out": "NoneType:None", "n_tried": 2012, "note": "第 1 个输入结果不同"}
+{"aid": "M28128", "verdict": "INVALID", "witness": null, "ref_out": null, "cand_out": null, "n_tried": 0, "note": "没有定义入口函数 longest_palindrome_len"}
+{"aid": "M28129", "verdict": "DIFF", "witness": [""], "ref_out": "int:0", "cand_out": "NoneType:None", "n_tried": 2012, "note": "第 1 个输入结果不同"}
+{"aid": "M28130", "verdict": "DIFF", "witness": [""], "ref_out": "str:''", "cand_out": "NoneType:None", "n_tried": 2013, "note": "第 1 个输入结果不同"}
+{"aid": "M28131", "verdict": "INVALID", "witness": null, "ref_out": null, "cand_out": null, "n_tried": 0, "note": "没有定义入口函数 compress"}
+{"aid": "M28132", "verdict": "DIFF", "witness": [""], "ref_out": "str:''", "cand_out": "NoneType:None", "n_tried": 2013, "note": "第 1 个输入结果不同"}
+{"aid": "M28133", "verdict": "DIFF", "witness": [""], "ref_out": "str:''", "cand_out": "NoneType:None", "n_tried": 2014, "note": "第 1 个输入结果不同"}
+{"aid": "M28134", "verdict": "INVALID", "witness": null, "ref_out": null, "cand_out": null, "n_tried": 0, "note": "没有定义入口函数 collapse_adjacent"}
+{"aid": "M28135", "verdict": "DIFF", "witness": ["aa"], "ref_out": "str:''", "cand_out": "str:'a'", "n_tried": 2014, "note": "第 3 个输入结果不同"}
+{"aid": "M28136", "verdict": "INVALID", "witness": null, "ref_out": null, "cand_out": null, "n_tried": 0, "note": "没有定义入口函数 longest_common_prefix"}
+{"aid": "M28137", "verdict": "INVALID", "witness": null, "ref_out": null, "cand_out": null, "n_tried": 0, "note": "没有定义入口函数 longest_common_prefix"}
+{"aid": "M28138", "verdict": "INVALID", "witness": null, "ref_out": null, "cand_out": null, "n_tried": 0, "note": "没有定义入口函数 max_gap"}
+{"aid": "M28139", "verdict": "DIFF", "witness": [[2, 1]], "ref_out": "int:1", "cand_out": "int:0", "n_tried": 2012, "note": "第 6 个输入结果不同"}
+{"aid": "M28140", "verdict": "INVALID", "witness": null, "ref_out": null, "cand_out": null, "n_tried": 0, "note": "没有定义入口函数 sum_multiples"}
+{"aid": "M28141", "verdict": "DIFF", "witness": [10, -1], "ref_out": "int:0", "cand_out": "int:-55", "n_tried": 2017, "note": "第 4 个输入结果不同"}
+{"aid": "M28142", "verdict": "INVALID", "witness": null, "ref_out": null, "cand_out": null, "n_tried": 0, "note": "没有定义入口函数 count_primes_below"}
+{"aid": "M28143", "verdict": "INVALID", "witness": null, "ref_out": null, "cand_out": null, "n_tried": 0, "note": "没有定义入口函数 count_primes_below"}
+{"aid": "M28144", "verdict": "INVALID", "witness": null, "ref_out": null, "cand_out": null, "n_tried": 0, "note": "没有定义入口函数 count_primes_below"}
+{"aid": "M28145", "verdict": "INVALID", "witness": null, "ref_out": null, "cand_out": null, "n_tried": 0, "note": "没有定义入口函数 lcm"}
+{"aid": "M28146", "verdict": "INVALID", "witness": null, "ref_out": null, "cand_out": null, "n_tried": 0, "note": "没有定义入口函数 lcm"}
+{"aid": "M28147", "verdict": "INVALID", "witness": null, "ref_out": null, "cand_out": null, "n_tried": 0, "note": "没有定义入口函数 second_largest"}
+{"aid": "M28148", "verdict": "INVALID", "witness": null, "ref_out": null, "cand_out": null, "n_tried": 0, "note": "没有定义入口函数 digit_root"}
+{"aid": "M28149", "verdict": "INVALID", "witness": null, "ref_out": null, "cand_out": null, "n_tried": 0, "note": "没有定义入口函数 digit_root"}
+{"aid": "M28150", "verdict": "INVALID", "witness": null, "ref_out": null, "cand_out": null, "n_tried": 0, "note": "没有定义入口函数 count_inversions"}
+{"aid": "M28151", "verdict": "INVALID", "witness": null, "ref_out": null, "cand_out": null, "n_tried": 0, "note": "没有定义入口函数 count_inversions"}
+{"aid": "M28152", "verdict": "SAME", "witness": null, "ref_out": null, "cand_out": null, "n_tried": 2018, "note": "全部 2018 个输入结果一致"}
+{"aid": "M28153", "verdict": "INVALID", "witness": null, "ref_out": null, "cand_out": null, "n_tried": 0, "note": "没有定义入口函数 is_armstrong"}
+{"aid": "M28154", "verdict": "INVALID", "witness": null, "ref_out": null, "cand_out": null, "n_tried": 0, "note": "没有定义入口函数 is_armstrong"}
+{"aid": "M28155", "verdict": "INVALID", "witness": null, "ref_out": null, "cand_out": null, "n_tried": 0, "note": "没有定义入口函数 is_armstrong"}
+{"aid": "M28156", "verdict": "INVALID", "witness": null, "ref_out": null, "cand_out": null, "n_tried": 0, "note": "没有定义入口函数 clamp_list"}
+{"aid": "M28157", "verdict": "INVALID", "witness": null, "ref_out": null, "cand_out": null, "n_tried": 0, "note": "没有定义入口函数 clamp_list"}
+{"aid": "M28158", "verdict": "INVALID", "witness": null, "ref_out": null, "cand_out": null, "n_tried": 0, "note": "没有定义入口函数 clamp_list"}
+{"aid": "M28159", "verdict": "INVALID", "witness": null, "ref_out": null, "cand_out": null, "n_tried": 0, "note": "没有定义入口函数 binary_gap"}
+{"aid": "M28160", "verdict": "INVALID", "witness": null, "ref_out": null, "cand_out": null, "n_tried": 0, "note": "没有定义入口函数 binary_gap"}
+{"aid": "M28161", "verdict": "SUBSET", "witness": null, "ref_out": null, "cand_out": null, "n_tried": 2015, "note": "第 5 行：浮点字面量 0.5；能在 CPython 跑（跑了 2015 个输入，不计入判定）"}
+{"aid": "M28162", "verdict": "INVALID", "witness": null, "ref_out": null, "cand_out": null, "n_tried": 0, "note": "没有定义入口函数 count_divisors"}
+{"aid": "M28163", "verdict": "INVALID", "witness": null, "ref_out": null, "cand_out": null, "n_tried": 0, "note": "没有定义入口函数 count_divisors"}
+{"aid": "M28164", "verdict": "INVALID", "witness": null, "ref_out": null, "cand_out": null, "n_tried": 0, "note": "没有定义入口函数 count_divisors"}
+{"aid": "M28165", "verdict": "SAME", "witness": null, "ref_out": null, "cand_out": null, "n_tried": 2011, "note": "全部 2011 个输入结果一致"}
+{"aid": "M28166", "verdict": "SUBSET", "witness": null, "ref_out": null, "cand_out": null, "n_tried": 2014, "note": "第 3 行：字符串带步长切片 s[::step]（子集没有，板上 NotImplementedError）；能在 CPython 跑（跑了 2014 个输入，不计入判定）"}
+{"aid": "M28167", "verdict": "INVALID", "witness": null, "ref_out": null, "cand_out": null, "n_tried": 0, "note": "没有定义入口函数 is_palindrome"}
+{"aid": "M28168", "verdict": "INVALID", "witness": null, "ref_out": null, "cand_out": null, "n_tried": 0, "note": "没有定义入口函数 is_palindrome"}
+{"aid": "M28169", "verdict": "SUBSET", "witness": null, "ref_out": null, "cand_out": null, "n_tried": 2014, "note": "第 3 行：字符串带步长切片 s[::step]（子集没有，板上 NotImplementedError）；能在 CPython 跑（跑了 2014 个输入，不计入判定）"}
+{"aid": "M28170", "verdict": "SAME", "witness": null, "ref_out": null, "cand_out": null, "n_tried": 2012, "note": "全部 2012 个输入结果一致"}
+{"aid": "M28171", "verdict": "INVALID", "witness": null, "ref_out": null, "cand_out": null, "n_tried": 0, "note": "没有定义入口函数 count_vowels"}
+{"aid": "M28172", "verdict": "INVALID", "witness": null, "ref_out": null, "cand_out": null, "n_tried": 0, "note": "没有定义入口函数 run_length_encode"}
+{"aid": "M28173", "verdict": "INVALID", "witness": null, "ref_out": null, "cand_out": null, "n_tried": 0, "note": "没有定义入口函数 run_length_encode"}
+{"aid": "M28174", "verdict": "DIFF", "witness": ["aa"], "ref_out": "str:'a'", "cand_out": "str:'aa'", "n_tried": 2010, "note": "第 3 个输入结果不同"}
+{"aid": "M28175", "verdict": "INVALID", "witness": null, "ref_out": null, "cand_out": null, "n_tried": 0, "note": "没有定义入口函数 remove_dups"}
+{"aid": "M28176", "verdict": "INVALID", "witness": null, "ref_out": null, "cand_out": null, "n_tried": 0, "note": "没有定义入口函数 remove_dups"}
+{"aid": "M28177", "verdict": "INVALID", "witness": null, "ref_out": null, "cand_out": null, "n_tried": 0, "note": "没有定义入口函数 caesar_shift"}
+{"aid": "M28178", "verdict": "INVALID", "witness": null, "ref_out": null, "cand_out": null, "n_tried": 0, "note": "没有定义入口函数 caesar_shift"}
+{"aid": "M28179", "verdict": "SAME", "witness": null, "ref_out": null, "cand_out": null, "n_tried": 2013, "note": "全部 2013 个输入结果一致"}
+{"aid": "M28180", "verdict": "SUBSET", "witness": null, "ref_out": null, "cand_out": null, "n_tried": 2013, "note": "第 2 行：用了 .title()（MicroPython 子集没有）；能在 CPython 跑（跑了 2013 个输入，不计入判定）"}
+{"aid": "M28181", "verdict": "INVALID", "witness": null, "ref_out": null, "cand_out": null, "n_tried": 0, "note": "没有定义入口函数 title_words"}
+{"aid": "M28182", "verdict": "INVALID", "witness": null, "ref_out": null, "cand_out": null, "n_tried": 0, "note": "没有定义入口函数 title_words"}
+{"aid": "M28183", "verdict": "DIFF", "witness": ["aaaa", "aa"], "ref_out": "int:2", "cand_out": "int:3", "n_tried": 2013, "note": "第 4 个输入结果不同"}
+{"aid": "M28184", "verdict": "DIFF", "witness": ["a", ""], "ref_out": "int:0", "cand_out": "TIMEOUT", "n_tried": 18, "note": "候选调用超过 1 秒未返回（第 2 个输入）；跑满 18/2013 个输入后因超时/用时上限提前停"}
+{"aid": "M28185", "verdict": "SUBSET", "witness": null, "ref_out": null, "cand_out": null, "n_tried": 2013, "note": "第 2 行：用了 .swapcase()（MicroPython 子集没有）；能在 CPython 跑（跑了 2013 个输入，不计入判定）"}
+{"aid": "M28186", "verdict": "INVALID", "witness": null, "ref_out": null, "cand_out": null, "n_tried": 0, "note": "没有定义入口函数 swap_case"}
+{"aid": "M28187", "verdict": "SAME", "witness": null, "ref_out": null, "cand_out": null, "n_tried": 2013, "note": "全部 2013 个输入结果一致"}
+{"aid": "M28188", "verdict": "INVALID", "witness": null, "ref_out": null, "cand_out": null, "n_tried": 0, "note": "没有定义入口函数 flatten_sum"}
+{"aid": "M28189", "verdict": "INVALID", "witness": null, "ref_out": null, "cand_out": null, "n_tried": 0, "note": "没有定义入口函数 flatten_sum"}
+{"aid": "M28190", "verdict": "INVALID", "witness": null, "ref_out": null, "cand_out": null, "n_tried": 0, "note": "没有定义入口函数 count_leaves"}
+{"aid": "M28191", "verdict": "INVALID", "witness": null, "ref_out": null, "cand_out": null, "n_tried": 0, "note": "没有定义入口函数 max_depth"}
+{"aid": "M28192", "verdict": "INVALID", "witness": null, "ref_out": null, "cand_out": null, "n_tried": 0, "note": "没有定义入口函数 max_depth"}
+{"aid": "M28193", "verdict": "DIFF", "witness": ["", "a"], "ref_out": "int:1", "cand_out": "int:0", "n_tried": 2014, "note": "第 2 个输入结果不同"}
+{"aid": "M28194", "verdict": "INVALID", "witness": null, "ref_out": null, "cand_out": null, "n_tried": 0, "note": "没有定义入口函数 edit_distance"}
+{"aid": "M28195", "verdict": "DIFF", "witness": ["", ""], "ref_out": "int:0", "cand_out": "NoneType:None", "n_tried": 2014, "note": "第 1 个输入结果不同"}
+{"aid": "M28196", "verdict": "DIFF", "witness": ["aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa", "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb"], "ref_out": "int:0", "cand_out": "TIMEOUT", "n_tried": 14, "note": "候选调用超过 1 秒未返回（第 9 个输入）；跑满 14/2012 个输入后因超时/用时上限提前停"}
+{"aid": "M28197", "verdict": "DIFF", "witness": ["", ""], "ref_out": "int:0", "cand_out": "NoneType:None", "n_tried": 2012, "note": "第 1 个输入结果不同"}
+{"aid": "M28198", "verdict": "DIFF", "witness": ["aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa", "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb"], "ref_out": "int:0", "cand_out": "TIMEOUT", "n_tried": 14, "note": "候选调用超过 1 秒未返回（第 9 个输入）；跑满 14/2012 个输入后因超时/用时上限提前停"}
+{"aid": "M28199", "verdict": "INVALID", "witness": null, "ref_out": null, "cand_out": null, "n_tried": 0, "note": "没有定义入口函数 coin_change_ways"}
+{"aid": "M28200", "verdict": "INVALID", "witness": null, "ref_out": null, "cand_out": null, "n_tried": 0, "note": "没有定义入口函数 coin_change_ways"}
+{"aid": "M28201", "verdict": "DIFF", "witness": [[], 0], "ref_out": "int:1", "cand_out": "int:0", "n_tried": 2012, "note": "第 1 个输入结果不同"}
+{"aid": "M28202", "verdict": "INVALID", "witness": null, "ref_out": null, "cand_out": null, "n_tried": 0, "note": "没有定义入口函数 coin_change_ways"}
+{"aid": "M28203", "verdict": "DIFF", "witness": [[]], "ref_out": "int:0", "cand_out": "NoneType:None", "n_tried": 2014, "note": "第 1 个输入结果不同"}
+{"aid": "M28204", "verdict": "DIFF", "witness": [[2, 2]], "ref_out": "int:1", "cand_out": "int:2", "n_tried": 2014, "note": "第 3 个输入结果不同"}
+{"aid": "M28205", "verdict": "SAME", "witness": null, "ref_out": null, "cand_out": null, "n_tried": 2014, "note": "全部 2014 个输入结果一致"}
+{"aid": "M28206", "verdict": "SAME", "witness": null, "ref_out": null, "cand_out": null, "n_tried": 2013, "note": "全部 2013 个输入结果一致"}
+{"aid": "M28207", "verdict": "SAME", "witness": null, "ref_out": null, "cand_out": null, "n_tried": 2013, "note": "全部 2013 个输入结果一致"}
+{"aid": "M28208", "verdict": "INVALID", "witness": null, "ref_out": null, "cand_out": null, "n_tried": 0, "note": "没有定义入口函数 eval_expr"}
+{"aid": "M28209", "verdict": "INVALID", "witness": null, "ref_out": null, "cand_out": null, "n_tried": 0, "note": "没有定义入口函数 eval_expr"}
+{"aid": "M28210", "verdict": "INVALID", "witness": null, "ref_out": null, "cand_out": null, "n_tried": 0, "note": "没有定义入口函数 eval_expr"}
+{"aid": "M28211", "verdict": "INVALID", "witness": null, "ref_out": null, "cand_out": null, "n_tried": 0, "note": "没有定义入口函数 eval_expr"}
+{"aid": "M28212", "verdict": "DIFF", "witness": ["I"], "ref_out": "int:1", "cand_out": "NoneType:None", "n_tried": 2018, "note": "第 1 个输入结果不同"}
+{"aid": "M28213", "verdict": "INVALID", "witness": null, "ref_out": null, "cand_out": null, "n_tried": 0, "note": "没有定义入口函数 roman_to_int"}
+{"aid": "M28214", "verdict": "DIFF", "witness": ["IV"], "ref_out": "int:4", "cand_out": "int:0", "n_tried": 2018, "note": "第 8 个输入结果不同"}
+{"aid": "M28215", "verdict": "INVALID", "witness": null, "ref_out": null, "cand_out": null, "n_tried": 0, "note": "没有定义入口函数 int_to_roman"}
+{"aid": "M28216", "verdict": "DIFF", "witness": [1], "ref_out": "str:'I'", "cand_out": "NoneType:None", "n_tried": 2018, "note": "第 1 个输入结果不同"}
+{"aid": "M28217", "verdict": "DIFF", "witness": [1], "ref_out": "str:'I'", "cand_out": "NoneType:None", "n_tried": 2018, "note": "第 1 个输入结果不同"}
+{"aid": "M28218", "verdict": "DIFF", "witness": [255, 16], "ref_out": "str:'ff'", "cand_out": "str:'1515'", "n_tried": 2018, "note": "第 10 个输入结果不同"}
+{"aid": "M28219", "verdict": "INVALID", "witness": null, "ref_out": null, "cand_out": null, "n_tried": 0, "note": "没有定义入口函数 int_to_base"}
+{"aid": "M28220", "verdict": "DIFF", "witness": [255, 16], "ref_out": "str:'ff'", "cand_out": "str:'FF'", "n_tried": 2018, "note": "第 10 个输入结果不同"}
+{"aid": "M28221", "verdict": "INVALID", "witness": null, "ref_out": null, "cand_out": null, "n_tried": 0, "note": "没有定义入口函数 merge_intervals"}
+{"aid": "M28222", "verdict": "INVALID", "witness": null, "ref_out": null, "cand_out": null, "n_tried": 0, "note": "没有定义入口函数 merge_intervals"}
+{"aid": "M28223", "verdict": "INVALID", "witness": null, "ref_out": null, "cand_out": null, "n_tried": 0, "note": "没有定义入口函数 merge_intervals"}
+{"aid": "M28224", "verdict": "INVALID", "witness": null, "ref_out": null, "cand_out": null, "n_tried": 0, "note": "没有定义入口函数 insert_interval"}
+{"aid": "M28225", "verdict": "INVALID", "witness": null, "ref_out": null, "cand_out": null, "n_tried": 0, "note": "没有定义入口函数 insert_interval"}
+{"aid": "M28226", "verdict": "INVALID", "witness": null, "ref_out": null, "cand_out": null, "n_tried": 0, "note": "没有定义入口函数 insert_interval"}
+{"aid": "M28227", "verdict": "DIFF", "witness": [[[1, 2]], [[2, 3]]], "ref_out": "list:[[2, 2]]", "cand_out": "list:[]", "n_tried": 2012, "note": "第 5 个输入结果不同"}
+{"aid": "M28228", "verdict": "INVALID", "witness": null, "ref_out": null, "cand_out": null, "n_tried": 0, "note": "没有定义入口函数 interval_intersection"}
+{"aid": "M28229", "verdict": "INVALID", "witness": null, "ref_out": null, "cand_out": null, "n_tried": 0, "note": "没有定义入口函数 interval_intersection"}
+{"aid": "M28230", "verdict": "INVALID", "witness": null, "ref_out": null, "cand_out": null, "n_tried": 0, "note": "没有定义入口函数 interval_intersection"}
+{"aid": "M28231", "verdict": "DIFF", "witness": [[[1, 3]]], "ref_out": "int:2", "cand_out": "int:0", "n_tried": 2012, "note": "第 5 个输入结果不同"}
+{"aid": "M28232", "verdict": "DIFF", "witness": [[]], "ref_out": "int:0", "cand_out": "NoneType:None", "n_tried": 2012, "note": "第 1 个输入结果不同"}
+{"aid": "M28233", "verdict": "DIFF", "witness": [[[1, 3]]], "ref_out": "int:2", "cand_out": "int:0", "n_tried": 2012, "note": "第 5 个输入结果不同"}
+{"aid": "M28234", "verdict": "INVALID", "witness": null, "ref_out": null, "cand_out": null, "n_tried": 0, "note": "没有定义入口函数 longest_valid_parens"}
+{"aid": "M28235", "verdict": "DIFF", "witness": [""], "ref_out": "int:0", "cand_out": "NoneType:None", "n_tried": 2015, "note": "第 1 个输入结果不同"}
+{"aid": "M28236", "verdict": "INVALID", "witness": null, "ref_out": null, "cand_out": null, "n_tried": 0, "note": "不能编译：第 2 行 expected an indented block after function definition on line 1"}
+{"aid": "M28237", "verdict": "INVALID", "witness": null, "ref_out": null, "cand_out": null, "n_tried": 0, "note": "没有定义入口函数 simplify_path"}
+{"aid": "M28238", "verdict": "INVALID", "witness": null, "ref_out": null, "cand_out": null, "n_tried": 0, "note": "没有定义入口函数 simplify_path"}
+{"aid": "M28239", "verdict": "DIFF", "witness": ["/"], "ref_out": "str:'/'", "cand_out": "NoneType:None", "n_tried": 2015, "note": "第 1 个输入结果不同"}
+{"aid": "M28240", "verdict": "DIFF", "witness": [")"], "ref_out": "int:1", "cand_out": "int:-1", "n_tried": 2014, "note": "第 3 个输入结果不同"}
+{"aid": "M28241", "verdict": "DIFF", "witness": [")"], "ref_out": "int:1", "cand_out": "int:0", "n_tried": 2014, "note": "第 3 个输入结果不同"}
+{"aid": "M28242", "verdict": "DIFF", "witness": [""], "ref_out": "str:''", "cand_out": "NoneType:None", "n_tried": 2010, "note": "第 1 个输入结果不同"}
+{"aid": "M28243", "verdict": "SUBSET", "witness": null, "ref_out": null, "cand_out": null, "n_tried": 2010, "note": "第 7 行：字符串带步长切片 s[::step]（子集没有，板上 NotImplementedError）；能在 CPython 跑（跑了 2010 个输入，不计入判定）"}
+{"aid": "M28244", "verdict": "INVALID", "witness": null, "ref_out": null, "cand_out": null, "n_tried": 0, "note": "没有定义入口函数 spiral_order"}
+{"aid": "M28245", "verdict": "INVALID", "witness": null, "ref_out": null, "cand_out": null, "n_tried": 0, "note": "没有定义入口函数 spiral_order"}
+{"aid": "M28246", "verdict": "DIFF", "witness": [[]], "ref_out": "list:[]", "cand_out": "EXC:IndexError", "n_tried": 2012, "note": "第 1 个输入结果不同"}
+{"aid": "M28247", "verdict": "INVALID", "witness": null, "ref_out": null, "cand_out": null, "n_tried": 0, "note": "没有定义入口函数 spiral_order"}
+{"aid": "M28248", "verdict": "DIFF", "witness": [[]], "ref_out": "list:[]", "cand_out": "EXC:IndexError", "n_tried": 2011, "note": "第 1 个输入结果不同"}
+{"aid": "M28249", "verdict": "DIFF", "witness": [[]], "ref_out": "list:[]", "cand_out": "EXC:IndexError", "n_tried": 2011, "note": "第 1 个输入结果不同"}
+{"aid": "M28250", "verdict": "INVALID", "witness": null, "ref_out": null, "cand_out": null, "n_tried": 0, "note": "没有定义入口函数 count_islands"}
+{"aid": "M28251", "verdict": "INVALID", "witness": null, "ref_out": null, "cand_out": null, "n_tried": 0, "note": "没有定义入口函数 count_islands"}
+{"aid": "M28252", "verdict": "INVALID", "witness": null, "ref_out": null, "cand_out": null, "n_tried": 0, "note": "没有定义入口函数 count_islands"}
+{"aid": "M28253", "verdict": "DIFF", "witness": [[]], "ref_out": "list:[]", "cand_out": "EXC:IndexError", "n_tried": 2012, "note": "第 1 个输入结果不同"}
+{"aid": "M28254", "verdict": "DIFF", "witness": [[]], "ref_out": "list:[]", "cand_out": "EXC:IndexError", "n_tried": 2012, "note": "第 1 个输入结果不同"}
+{"aid": "M28255", "verdict": "SUBSET", "witness": null, "ref_out": null, "cand_out": null, "n_tried": 2012, "note": "第 5 行：字符串带步长切片 s[::step]（子集没有，板上 NotImplementedError）；能在 CPython 跑（跑了 2012 个输入，不计入判定）"}
+{"aid": "M28256", "verdict": "INVALID", "witness": null, "ref_out": null, "cand_out": null, "n_tried": 0, "note": "没有定义入口函数 longest_palindrome_len"}
+{"aid": "M28257", "verdict": "DIFF", "witness": [""], "ref_out": "int:0", "cand_out": "NoneType:None", "n_tried": 2012, "note": "第 1 个输入结果不同"}
+{"aid": "M28258", "verdict": "DIFF", "witness": [""], "ref_out": "str:''", "cand_out": "NoneType:None", "n_tried": 2013, "note": "第 1 个输入结果不同"}
+{"aid": "M28259", "verdict": "INVALID", "witness": null, "ref_out": null, "cand_out": null, "n_tried": 0, "note": "没有定义入口函数 compress"}
+{"aid": "M28260", "verdict": "DIFF", "witness": ["aa"], "ref_out": "str:'a2'", "cand_out": "str:'aa'", "n_tried": 2013, "note": "第 3 个输入结果不同"}
+{"aid": "M28261", "verdict": "INVALID", "witness": null, "ref_out": null, "cand_out": null, "n_tried": 0, "note": "没有定义入口函数 justify_lines"}
+{"aid": "M28262", "verdict": "INVALID", "witness": null, "ref_out": null, "cand_out": null, "n_tried": 0, "note": "没有定义入口函数 justify_lines"}
+{"aid": "M28263", "verdict": "INVALID", "witness": null, "ref_out": null, "cand_out": null, "n_tried": 0, "note": "没有定义入口函数 justify_lines"}
+{"aid": "M28264", "verdict": "INVALID", "witness": null, "ref_out": null, "cand_out": null, "n_tried": 0, "note": "没有定义入口函数 justify_lines"}
+{"aid": "M28265", "verdict": "DIFF", "witness": ["aa"], "ref_out": "str:''", "cand_out": "str:'aa'", "n_tried": 2014, "note": "第 3 个输入结果不同"}
+{"aid": "M28266", "verdict": "DIFF", "witness": [""], "ref_out": "str:''", "cand_out": "NoneType:None", "n_tried": 2014, "note": "第 1 个输入结果不同"}
+{"aid": "M28267", "verdict": "INVALID", "witness": null, "ref_out": null, "cand_out": null, "n_tried": 0, "note": "没有定义入口函数 longest_common_prefix"}
+{"aid": "M28268", "verdict": "SAME", "witness": null, "ref_out": null, "cand_out": null, "n_tried": 2013, "note": "全部 2013 个输入结果一致"}
+{"aid": "M28269", "verdict": "DIFF", "witness": [["", "a"]], "ref_out": "str:''", "cand_out": "TIMEOUT", "n_tried": 10, "note": "候选调用超过 1 秒未返回（第 3 个输入）；跑满 10/2013 个输入后因超时/用时上限提前停"}

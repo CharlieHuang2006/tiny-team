@@ -1,0 +1,11 @@
+# S2-05 upload: ASU + AS2 -> B's card, then ASV reads it back
+library bytes = 2432, entries = 50, sha256 = 6612d42cd2ba7a9176af0ffcbae1986c29a0bcacdc5b3d8caa5989591bc03c4a
+sent 20 frames in 5.56 s (3.6 frames/s)
+reply: ASUOK|1|50|6612d42cd2ba7a9176af0ffcbae1986c29a0bcacdc5b3d8caa5989591bc03c4a
+ASUOK matches the Mac digest: True
+read-back from the card: ASV|B|50|2432|6612d42cd2ba7a9176af0ffcbae1986c29a0bcacdc5b3d8caa5989591bc03c4a
+read-back matches what was uploaded: True
+status after upload: ['ASL|A|1|50|6612d42cd2ba7a9176af0ffcbae1986c29a0bcacdc5b3d8caa5989591bc03c4a', 'ASL|B|1|50|6612d42cd2ba7a9176af0ffcbae1986c29a0bcacdc5b3d8caa5989591bc03c4a']
+extra: [0;32mI (1050998) enow: [ENOW] tx_ok=1826 tx_fail=10 rx=1127 drop_unknown=0 drop_frag=0 tx_toobig=0 rxq_full=0 trunc=0[0m
+extra: [RX] bytes=57647 pend=0 pend_max=0 up=1050s
+RESULT: PASS

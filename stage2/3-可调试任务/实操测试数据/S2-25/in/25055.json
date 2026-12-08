@@ -1,0 +1,63 @@
+{
+ "task_id": 25055,
+ "entry": "count_substr",
+ "src": "def count_substr(s, sub):\n    if sub == '':\n        return 0\n    return len(s) - len(sub) + 1\n",
+ "cases": [
+  {
+   "case_id": 0,
+   "args": [
+    "",
+    "a"
+   ],
+   "expect": 0
+  },
+  {
+   "case_id": 1,
+   "args": [
+    "aaa",
+    "a"
+   ],
+   "expect": 3
+  },
+  {
+   "case_id": 2,
+   "args": [
+    "aaaa",
+    "aa"
+   ],
+   "expect": 2
+  },
+  {
+   "case_id": 3,
+   "args": [
+    "abab",
+    "ab"
+   ],
+   "expect": 2
+  },
+  {
+   "case_id": 4,
+   "args": [
+    "abc",
+    "d"
+   ],
+   "expect": 0
+  },
+  {
+   "case_id": 5,
+   "args": [
+    "abcabc",
+    "abc"
+   ],
+   "expect": 2
+  },
+  {
+   "case_id": 6,
+   "args": [
+    "aaa",
+    "aa"
+   ],
+   "expect": 1
+  }
+ ]
+}

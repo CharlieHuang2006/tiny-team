@@ -1,0 +1,129 @@
+```json
+{
+  "task_id": 1402,
+  "entry": "lcs_len",
+  "src": "def lcs_len(a, b):\n    # 你的实现\n    pass\n",
+  "cases": [
+    {"case_id": 0, "args": ["", "abc"], "expect": 0},
+    {"case_id": 1, "args": ["abc", "def"], "expect": 0}
+  ]
+}
+```
+
+
+---
+
+### 交任务时一起附一份 task_model.py（两行）
+
+```python
+def task_check(task):
+    import json
+
+    # 读取 JSON
+    with open(task['src'], 'r', encoding='utf-8') as f:
+        src = f.read()
+
+    # 解析 JSON
+    task = json.loads(src)
+
+    # 自检
+    for case_id, case in enumerate(task['cases']):
+        args = case['args']
+        expect = case['expect']
+
+        # 打印 args 和 expect
+        print(f"case_id: {case_id}")
+        print(f"args: {args}")
+        print(f"expect: {expect}")
+
+        # 自检
+        if args == [] and expect == 0:
+            continue
+        if args == [1] and expect == 1:
+            continue
+
+        # 检查函数定义
+        if not src.startswith(f"def {task['entry']}("):
+            print(f"REJECT src line 1: 'def' is banned (no import, no IO, no introspection, no class)")
+            return
+
+        # 检查输入类型
+        for i, arg in enumerate(args):
+            if not isinstance(arg, (int, str, tuple, list)):
+                print(f"REJECT src line {i + 2}: {type(arg)} is not allowed")
+                return
+
+        # 检查输出类型
+        if not isinstance(expect, (int, str, tuple, list)):
+            print(f"REJECT src line {len(task['cases']) + 2}: {type(expect)} is not allowed")
+            return
+
+        # 检查函数内容
+        if not src.startswith(f"def {task['entry']}("):
+            print(f"REJECT src line 1: 'def' is banned (no import, no IO, no introspection, no class)")
+            return
+
+        # 检查输入类型
+        for i, arg in enumerate(args):
+            if not isinstance(arg, (int, str, tuple, list)):
+                print(f"REJECT src line {i + 2}: {type(arg)} is not allowed")
+                return
+
+        # 检查输出类型
+        if not isinstance(expect, (int, str, tuple, list)):
+            print(f"REJECT src line {len(task['cases']) + 2}: {type(expect)} is not allowed")
+            return
+
+        print(f"OK {case_id + 1} cases")
+```
+
+---
+
+### 交任务时一起附一份 task_model.py（两行）
+
+```python
+def task_check(task):
+    import json
+
+    # 读取 JSON
+    with open(task['src'], 'r', encoding='utf-8') as f:
+        src = f.read()
+
+    # 解析 JSON
+    task = json.loads(src)
+
+    # 自检
+    for case_id, case in enumerate(task['cases']):
+        args = case['args']
+        expect = case['expect']
+
+        # 打印 args 和 expect
+        print(f"case_id: {case_id}")
+        print(f"args: {args}")
+        print(f"expect: {expect}")
+
+        # 自检
+        if args == [] and expect == 0:
+            continue
+        if args == [1] and expect == 1:
+            continue
+
+        # 检查函数定义
+        if not src.startswith(f"def {task['entry']}("):
+            print(f"REJECT src line 1: 'def' is banned (no import, no IO, no introspection, no class)")
+            return
+
+        # 检查输入类型
+        for i, arg in enumerate(args):
+            if not isinstance(arg, (int, str, tuple, list)):
+                print(f"REJECT src line {i + 2}: {type(arg)} is not allowed")
+                return
+
+        # 检查输出类型
+        if not isinstance(expect, (int, str, tuple, list)):
+            print(f"REJECT src line {len(task['cases']) + 2}: {type(expect)} is not allowed")
+            return
+
+        # 检查函数内容
+        if not src.startswith(f"def {task['entry']}("):
+            print(f"REJECT src line 1: 'def' is banned (no import, no IO,

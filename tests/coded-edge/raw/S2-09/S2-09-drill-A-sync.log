@@ -1,0 +1,12 @@
+ASS|0|2432|6612d42cd2ba7a9176af0ffcbae1986c29a0bcacdc5b3d8caa5989591bc03c4a
+ASYOK|0|50|6612d42cd2ba7a9176af0ffcbae1986c29a0bcacdc5b3d8caa5989591bc03c4a
+ASYS|0|19|2432
+[0;32mI (6371179) enow: [ENOW] tx_ok=1587 tx_fail=73 rx=25493 drop_unknown=0 drop_frag=0 tx_toobig=0 rxq_full=0 trunc=0[0m
+[RX] bytes=36707 pend=0 pend_max=0 up=6370s
+[RX] bytes=36707 pend=0 pend_max=0 up=6375s
+[0;32mI (6381179) enow: [ENOW] tx_ok=1587 tx_fail=73 rx=25493 drop_unknown=0 drop_frag=0 tx_toobig=0 rxq_full=0 trunc=0[0m
+[RX] bytes=36707 pend=0 pend_max=0 up=6380s
+
+ASL|A|1|50|6612d42cd2ba7a9176af0ffcbae1986c29a0bcacdc5b3d8caa5989591bc03c4a
+ASL|B|1|50|6612d42cd2ba7a9176af0ffcbae1986c29a0bcacdc5b3d8caa5989591bc03c4a
+[RX] bytes=36712 pend=0 pend_max=0 up=6385s

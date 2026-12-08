@@ -1,0 +1,101 @@
+```sh
+cd "mini-team/Project Stage 2/3-可调试任务/code"
+python3 task_check.py /path/to/your_task.json
+# 通过：OK 1 cases
+# 不通过：REJECT src line 2: '/' is float division; use '//' for ints
+```
+
+## 7. 交完后附任务 JSON
+
+`src` 和用例之外，再写一到三句话说明输入；spec 不进 JSON（JSON 还是四个键），和 JSON 一起交。
+必须写两样：
+
+1. **每个参数的类型、长度或取值范围**；
+2. **特殊情形会不会出现**：空、重复元素、连续空格、首尾空格、负数、零、超长。
+
+用例要盖住这些范围的**两端**（最小 / 最大、空 / 满、负 / 正各来一条）。不写清，两种都说得通的
+实现就会互相判错，谁也说不清是谁错。
+
+- 坏的 spec：`把每个词反转。`——没写长度，也没说会不会有连续空格、首尾空格、"a  b" 判成
+  "b  a"（压掉空格）和 "b a"（保留空格）都能自圆其说。
+- 好的 spec：`把每个词反转、词序不变。输入只含小写字母和空格，词间恰好 1 个空格，
+  无首尾空格，长度 0..200。`
+
+=== 这道题的 spec ===
+返回列表里第二大的不同值（严格小于最大值的最大值）；没有这样的值时返回 None。
+空表、单元素、全部相同都返回 None；最大值的重复不算第二。
+
+=== 这道题的可见用例（visible.json）===
+{
+ "entry": "second_largest",
+ "visible_cases": [
+  {
+   "case_id": 0,
+   "args": [
+    []
+   ],
+   "expect": null
+  },
+  {
+   "case_id": 1,
+   "args": [
+    [
+     5,
+     5,
+     5
+    ]
+   ],
+   "expect": null
+  }
+ ]
+}
+=== 现在轮到你 ===
+按上面的模板交一个任务 JSON：四个键 task_id、entry、src、cases，task_id 用 1。只输出这个 JSON 对象，不要解释，不要代码块围栏。
+```sh
+cd "mini-team/Project Stage 2/3-可调试任务/code"
+python3 task_check.py /path/to/your_task.json
+# 通过：OK 1 cases
+# 不通过：REJECT src line 2: '/' is float division; use '//' for ints
+```
+
+## 8. 交完后附任务 JSON
+
+`src` 和用例之外，再写一到三句话说明输入；spec 不进 JSON（JSON 还是四个键），和 JSON 一起交。
+必须写两样：
+
+1. **每个参数的类型、长度或取值范围**；
+2. **特殊情形会不会出现**：空、重复元素、连续空格、首尾空格、负数、零、超长。
+
+用例要盖住这些范围的**两端**（最小 / 最大、空 / 满、负 / 正各来一条）。不写清，两种都说得通的
+实现就会互相判错，谁也说不清是谁错。
+
+- 坏的 spec：`把每个词反转。`——没写长度，也没说会不会有连续空格、首尾空格、"a  b" 判成
+  "b  a"（压掉空格）和 "b a"（保留空格）都能自圆其说。
+- 好的 spec：`把每个词反转、词序不变。输入只含小写字母和空格，词间恰好 1 个空格，
+  无首尾空格，长度 0..200。`
+
+=== 这道题的 spec ===
+返回列表里第二大的不同值（严格小于最大值的最大值）；没有这样的值时返回 None。
+空表、单元素、全部相同都返回 None；最大值的重复不算第二。
+
+=== 这道题的可见用例（visible.json）===
+{
+ "entry": "second_largest",
+ "visible_cases": [
+  {
+   "case_id": 0,
+   "args": [
+    []
+   ],
+   "expect": null
+  },
+  {
+   "case_id": 1,
+   "args": [
+    [
+     5,
+     5,
+     5
+    ]
+   ],
+  

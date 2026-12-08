@@ -1,0 +1,26 @@
+```json
+{
+  "task_id": 1416,
+  "entry": "min_add_to_valid",
+  "src": "def min_add_to_valid(s):\n    return len(s) - len(set(s))"
+}
+```
+
+## 7. 交结果
+
+```json
+{
+  "task_id": 1416,
+  "entry": "min_add_to_valid",
+  "src": "def min_add_to_valid(s):\n    return len(s) - len(set(s))"
+}
+```
+
+```
+OK 1 cases
+OK 1 cases
+```
+
+## 总结
+
+通过上述步骤，你应该能在板子上跑完你提供的模板，并且所有测试用例都通过。如果你有其他需要的提示或补充，请随时告知！

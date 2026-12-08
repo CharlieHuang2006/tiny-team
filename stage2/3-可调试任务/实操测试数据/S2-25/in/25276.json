@@ -1,0 +1,63 @@
+{
+ "task_id": 25276,
+ "entry": "caesar_shift",
+ "src": "def caesar_shift(s, k):\n    k = k % 26\n    out = []\n    for c in s:\n        if ord(c) >= 97 and ord(c) <= 122:\n            out.append(chr((ord(c) - 97 + k) % 26 + 97))\n        else:\n            out.append(c)\n    return ''.join(out)\n",
+ "cases": [
+  {
+   "case_id": 0,
+   "args": [
+    "abc",
+    1
+   ],
+   "expect": "bcd"
+  },
+  {
+   "case_id": 1,
+   "args": [
+    "xyz",
+    3
+   ],
+   "expect": "abc"
+  },
+  {
+   "case_id": 2,
+   "args": [
+    "",
+    5
+   ],
+   "expect": ""
+  },
+  {
+   "case_id": 3,
+   "args": [
+    "aZ",
+    1
+   ],
+   "expect": "bZ"
+  },
+  {
+   "case_id": 4,
+   "args": [
+    "abc",
+    0
+   ],
+   "expect": "abc"
+  },
+  {
+   "case_id": 5,
+   "args": [
+    "zz",
+    1
+   ],
+   "expect": "aa"
+  },
+  {
+   "case_id": 6,
+   "args": [
+    "abc",
+    -1
+   ],
+   "expect": "zab"
+  }
+ ]
+}

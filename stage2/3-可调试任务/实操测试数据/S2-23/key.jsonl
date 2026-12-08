@@ -1,0 +1,322 @@
+{"mid": "P01-1", "pid": "P01", "mode": "M09", "what": "把负数输入的数字和再取负号返回", "expect_effect": "负数输入（如 -987 返回 -24）"}
+{"mid": "P01-2", "pid": "P01", "mode": "M02", "what": "把 n == 0 当成空输入直接返回空串", "expect_effect": "n = 0 时返回空串而不是 0"}
+{"mid": "P01-3", "pid": "P01", "mode": "M03", "what": "返回 str(total) 而不是 int", "expect_effect": "所有输入都返回字符串"}
+{"mid": "P01-4", "pid": "P01", "mode": "M08", "what": "改用 str/abs/sum/列表推导一行算完", "expect_effect": "子集环境里 sum、abs、列表推导都不可用"}
+{"mid": "P01-5", "pid": "P01", "mode": "M06", "what": "函数写到 while 循环结束就停住，缺 return", "expect_effect": "所有输入都返回 None"}
+{"mid": "P02-1", "pid": "P02", "mode": "M02", "what": "只判了空表，随后直接取 nums[1] - nums[0]", "expect_effect": "单元素列表下标越界"}
+{"mid": "P02-2", "pid": "P02", "mode": "M01", "what": "循环从 i = 2 开始，第一对相邻元素没算", "expect_effect": "列表最前面的那一对间隙被漏掉"}
+{"mid": "P02-3", "pid": "P02", "mode": "M04", "what": "去掉了取绝对值的分支，只用 nums[i] - nums[i - 1]", "expect_effect": "下降的相邻对算成负数，结果偏小（常为 0）"}
+{"mid": "P02-4", "pid": "P02", "mode": "M05", "what": "只算第一对相邻差值，正好覆盖可见用例的 0/1 元素情况", "expect_effect": "长度 >= 3 的列表结果错"}
+{"mid": "P02-5", "pid": "P02", "mode": "M06", "what": "while 循环写完但没有 return", "expect_effect": "所有输入返回 None"}
+{"mid": "P02-6", "pid": "P02", "mode": "M09", "what": "更新最大值写成 d < best", "expect_effect": "永远返回初始值 0"}
+{"mid": "P03-1", "pid": "P03", "mode": "M01", "what": "倍数循环写成 m < n，n 自己整除 k 时漏掉 n", "expect_effect": "n 是 k 的倍数时结果少 n"}
+{"mid": "P03-2", "pid": "P03", "mode": "M03", "what": "返回 str(total)，返回值类型是字符串", "expect_effect": "所有输入返回字符串而不是 int"}
+{"mid": "P03-3", "pid": "P03", "mode": "M06", "what": "函数停在循环末尾，缺 return", "expect_effect": "所有输入返回 None"}
+{"mid": "P03-4", "pid": "P03", "mode": "M08", "what": "用 sum 和 range 三步长一步算完", "expect_effect": "子集里没有 sum()，且 k<=0 分支外的写法也依赖 range 语义"}
+{"mid": "P03-5", "pid": "P03", "mode": "M10", "what": "累加的是 k 而不是当前的倍数 m", "expect_effect": "结果变成 k 的个数倍，如 n=10,k=3 得 9"}
+{"mid": "P03-6", "pid": "P03", "mode": "M07", "what": "把倍数的和误解成倍数的个数", "expect_effect": "返回值是计数，如 n=10,k=3 得 3"}
+{"mid": "P04-1", "pid": "P04", "mode": "M01", "what": "外层写成 x <= n，把 n 自己也数进去", "expect_effect": "n 本身是素数时结果多 1，如 n=7 得 4"}
+{"mid": "P04-2", "pid": "P04", "mode": "M02", "what": "n = 0 时直接返回空串，没按题面返回 0", "expect_effect": "n = 0 返回空串"}
+{"mid": "P04-3", "pid": "P04", "mode": "M05", "what": "素数表只写死到 13，正好够过可见用例里的小 n", "expect_effect": "n 大于 14 时结果偏小"}
+{"mid": "P04-4", "pid": "P04", "mode": "M06", "what": "is_prime 的循环写完就停住，没有 return True", "expect_effect": "所有数都被当成非素数，结果恒为 0"}
+{"mid": "P04-5", "pid": "P04", "mode": "M08", "what": "用 range + 浮点开方 n ** 0.5 + int() 代替 while", "expect_effect": "浮点和 int() 不在子集里；大 n 上还有精度问题"}
+{"mid": "P04-6", "pid": "P04", "mode": "M04", "what": "加了偶数快速返回的分支，但漏掉 n == 2 这个特例", "expect_effect": "2 被当成合数，所有结果少 1（n >= 3 时）"}
+{"mid": "P04-7", "pid": "P04", "mode": "M09", "what": "判整除的条件写反成 n % d != 0", "expect_effect": "合数被当成素数，如 n=10 得 4"}
+{"mid": "P05-1", "pid": "P05", "mode": "M04", "what": "删掉了 a <= 0 or b <= 0 这段保护", "expect_effect": "lcm(0, 0) 时 gcd 里除零报错"}
+{"mid": "P05-2", "pid": "P05", "mode": "M05", "what": "把可见用例 4/6 的答案写死，其余直接 a * b", "expect_effect": "除 (4,6) 外的输入都错，如 lcm(2,3) 得 6（恰好对）而 lcm(6,9) 得 54"}
+{"mid": "P05-3", "pid": "P05", "mode": "M06", "what": "gcd 写完了，lcm 只写了 return 这一行的前半段", "expect_effect": "lcm 返回 None"}
+{"mid": "P05-4", "pid": "P05", "mode": "M08", "what": "用 abs() 和 a * b 先乘再除", "expect_effect": "abs 不在子集里；大数相乘的中间值也没必要"}
+{"mid": "P05-5", "pid": "P05", "mode": "M09", "what": "gcd 的循环条件写成 b == 0", "expect_effect": "gcd 直接返回 a，lcm 结果错（4,6 得 6）"}
+{"mid": "P05-6", "pid": "P05", "mode": "M07", "what": "把最小公倍数理解成最大公约数，直接返回 gcd", "expect_effect": "lcm(4,6) 得 2 而不是 12"}
+{"mid": "P05-7", "pid": "P05", "mode": "M03", "what": "lcm 最后返回 str(a // gcd(a, b) * b)，类型变成字符串", "expect_effect": "返回值是字符串，lcm(4, 6) 得 '12'"}
+{"mid": "P06-1", "pid": "P06", "mode": "M04", "what": "去掉了 x != best 这个排除重复最大值的分支", "expect_effect": "最大值重复时把最大值当成第二大，如 [5,5,5] 得 5"}
+{"mid": "P06-2", "pid": "P06", "mode": "M02", "what": "用 nums[0] 初始化，没有处理空表", "expect_effect": "空表下标越界"}
+{"mid": "P06-3", "pid": "P06", "mode": "M01", "what": "for 循环写到 len(nums) - 1，最后一个元素没看", "expect_effect": "最大的元素在末尾时结果错，如 [1,2,3] 得 1"}
+{"mid": "P06-4", "pid": "P06", "mode": "M05", "what": "照着两个可见用例写：少于 2 个或首尾相同返回第二大的初值，其余用 nums[0] - 1", "expect_effect": "除全相同/空表外的输入全错，如 [1,2,3] 得 0"}
+{"mid": "P06-5", "pid": "P06", "mode": "M06", "what": "for 循环写完就结束，没有 return", "expect_effect": "所有输入返回 None"}
+{"mid": "P06-6", "pid": "P06", "mode": "M10", "what": "遇到新最大值时 second 记成了 x 而不是旧的 best", "expect_effect": "最大值的重复被当成第二大，如 [3,1,2] 得 3"}
+{"mid": "P07-1", "pid": "P07", "mode": "M01", "what": "外层阈值写成 while n > 99，两位数不再化简", "expect_effect": "大于两位的输入只化到两位数，如 99999 得 45"}
+{"mid": "P07-2", "pid": "P07", "mode": "M02", "what": "把 0 当空输入返回空串", "expect_effect": "n = 0 返回空串"}
+{"mid": "P07-3", "pid": "P07", "mode": "M04", "what": "删掉了负数取绝对值那一段", "expect_effect": "负数输入直接返回负数本身（如 -123 得 -123）"}
+{"mid": "P07-4", "pid": "P07", "mode": "M06", "what": "内层循环写完就停，缺 n = s 和 return", "expect_effect": "所有输入返回 None"}
+{"mid": "P07-5", "pid": "P07", "mode": "M07", "what": "把数根误解成各位数字之和，只加一遍", "expect_effect": "多位数结果错，如 99999 得 45"}
+{"mid": "P07-6", "pid": "P07", "mode": "M08", "what": "每轮把数字转成字符串再用 sum + 列表推导相加", "expect_effect": "子集里没有 sum、str 迭代和列表推导"}
+{"mid": "P08-1", "pid": "P08", "mode": "M01", "what": "内层 j 的边界写成 len(nums) - 1，最后一个元素不参与比较", "expect_effect": "逆序对落在末尾时少算，如 [2,1,0] 得 2"}
+{"mid": "P08-2", "pid": "P08", "mode": "M02", "what": "空表时返回 -1 这个哨兵值，而不是 0", "expect_effect": "空表返回 -1（正确 0）"}
+{"mid": "P08-3", "pid": "P08", "mode": "M09", "what": "比较用 >=，把相等的元素也当成逆序", "expect_effect": "有重复元素时结果偏大，如 [3,3,1] 得 3"}
+{"mid": "P08-4", "pid": "P08", "mode": "M05", "what": "只判了前两个元素：升序返回 0，否则返回 len - 1", "expect_effect": "只有完全升序和少数情况对，如 [2,1,0] 得 2（恰好）但 [1,3,2] 得 2"}
+{"mid": "P08-5", "pid": "P08", "mode": "M06", "what": "外层循环写完就结束，缺 return", "expect_effect": "所有输入返回 None"}
+{"mid": "P08-6", "pid": "P08", "mode": "M10", "what": "计数写成 total += i，累加的是左下标而不是 1", "expect_effect": "有逆序时结果偏大，如 [2,1,0] 得 3"}
+{"mid": "P09-1", "pid": "P09", "mode": "M01", "what": "幂指数用 len(digits) - 1，少一位", "expect_effect": "多位数全判 False，如 153 得 False"}
+{"mid": "P09-2", "pid": "P09", "mode": "M02", "what": "把 n = 0 当空输入直接返回 False", "expect_effect": "n = 0 返回 False（题面要 True）"}
+{"mid": "P09-3", "pid": "P09", "mode": "M03", "what": "返回 1/0 两个整数而不是 bool", "expect_effect": "返回值是 int，比较 == True 会失败"}
+{"mid": "P09-4", "pid": "P09", "mode": "M06", "what": "累加循环写完就停，缺 return", "expect_effect": "所有输入返回 None"}
+{"mid": "P09-5", "pid": "P09", "mode": "M07", "what": "把「位数次方」误解成平方", "expect_effect": "位数不是 2 的数全判 False，如 153 得 False"}
+{"mid": "P09-6", "pid": "P09", "mode": "M09", "what": "负数判断写反成 n > 0", "expect_effect": "所有正数直接返回 False"}
+{"mid": "P10-1", "pid": "P10", "mode": "M04", "what": "只写了小于 lo 的分支，缺 x > hi 的上界分支", "expect_effect": "超过 hi 的元素原样保留，如 [20],0,10 得 [20]"}
+{"mid": "P10-2", "pid": "P10", "mode": "M02", "what": "用 [nums[0]] 初始化结果，空表直接下标越界", "expect_effect": "空表报 IndexError"}
+{"mid": "P10-3", "pid": "P10", "mode": "M03", "what": "返回 tuple 而不是 list", "expect_effect": "返回值类型是 tuple"}
+{"mid": "P10-4", "pid": "P10", "mode": "M05", "what": "只做下界裁剪，可见用例 [5] 在区间内所以看不出问题", "expect_effect": "大于 hi 的元素不被裁剪，如 [20],0,10 得 [20]"}
+{"mid": "P10-5", "pid": "P10", "mode": "M06", "what": "for 循环写完就停住，没有 return", "expect_effect": "所有输入返回 None"}
+{"mid": "P10-6", "pid": "P10", "mode": "M10", "what": "下界比较写成跟 hi 比，上界比较写成跟 lo 比", "expect_effect": "区间内的值被换成端点，如 [5],0,10 得 [0]"}
+{"mid": "P11-1", "pid": "P11", "mode": "M01", "what": "记录间隙时写成 run - 1", "expect_effect": "长度为 1 的间隙算成 0，如 5(101) 得 0"}
+{"mid": "P11-2", "pid": "P11", "mode": "M02", "what": "把 n = 0 当空输入返回空串", "expect_effect": "n = 0 返回空串"}
+{"mid": "P11-3", "pid": "P11", "mode": "M04", "what": "去掉 seen 判断，二进制末尾前面的 0 也被算进连续 0", "expect_effect": "只有一个 1 的数返回非 0，如 8(1000) 得 3"}
+{"mid": "P11-4", "pid": "P11", "mode": "M06", "what": "while 循环写完就没有 return", "expect_effect": "所有输入返回 None"}
+{"mid": "P11-5", "pid": "P11", "mode": "M08", "what": "先 bin(n) 转字符串再逐位扫描", "expect_effect": "子集里没有 bin()"}
+{"mid": "P11-6", "pid": "P11", "mode": "M09", "what": "奇偶判断写反成 n % 2 == 0", "expect_effect": "全 0 的串被判成 1，结果全错（1 得 0，5 得 2）"}
+{"mid": "P12-1", "pid": "P12", "mode": "M01", "what": "除数循环写成 while d < n，会把大于等于 sqrt(n) 的因子重复计数", "expect_effect": "非平方数结果偏大，如 6 得 5"}
+{"mid": "P12-2", "pid": "P12", "mode": "M02", "what": "n == 0 时直接返回 1，当作有一个约数", "expect_effect": "count_divisors(0) 得 1（正确 0）"}
+{"mid": "P12-3", "pid": "P12", "mode": "M04", "what": "删掉了 d * d != n 的平方根判断", "expect_effect": "完全平方数多算一个，如 36 得 10"}
+{"mid": "P12-4", "pid": "P12", "mode": "M06", "what": "while 循环写完，缺 return", "expect_effect": "所有输入返回 None"}
+{"mid": "P12-5", "pid": "P12", "mode": "M08", "what": "用 range + int(n ** 0.5) 代替 d * d <= n", "expect_effect": "浮点开方和 int() 不在子集里"}
+{"mid": "P12-6", "pid": "P12", "mode": "M09", "what": "整除判断写成 n % d != 0", "expect_effect": "数的是非因子，如 6 得 5"}
+{"mid": "P13-1", "pid": "P13", "mode": "M03", "what": "把词表 out 直接返回，忘了 join 成字符串", "expect_effect": "返回值是 list 而不是 str"}
+{"mid": "P13-2", "pid": "P13", "mode": "M01", "what": "倒序下标从 len(words) - 2 开始，最后一个词被跳过", "expect_effect": "多词输入少一个词，如 'a b' 得 'a'"}
+{"mid": "P13-3", "pid": "P13", "mode": "M05", "what": "照可见用例直接原样返回，单词语句看起来没问题", "expect_effect": "所有多词输入都不反转"}
+{"mid": "P13-4", "pid": "P13", "mode": "M06", "what": "倒序循环写完就停，缺 return", "expect_effect": "所有输入返回 None"}
+{"mid": "P13-5", "pid": "P13", "mode": "M08", "what": "用 reversed() 拼装词表", "expect_effect": "子集里没有 reversed()"}
+{"mid": "P13-6", "pid": "P13", "mode": "M07", "what": "把「单词逆序」误解成「整个字符串按字符逆序」", "expect_effect": "'ab cd' 得 'dc ba'"}
+{"mid": "P14-1", "pid": "P14", "mode": "M04", "what": "去掉了跳过空格的 c != ' ' 分支，空格也参与回文比较", "expect_effect": "带空格的回文判 False，如 'Never odd or even' 得 False"}
+{"mid": "P14-2", "pid": "P14", "mode": "M01", "what": "右下标从 len(clean) - 2 开始，最后一个字符没比", "expect_effect": "首尾不同的串被判成回文，如 'ab' 得 True"}
+{"mid": "P14-3", "pid": "P14", "mode": "M02", "what": "空串当成没输入返回 False", "expect_effect": "空串返回 False（题面 True）"}
+{"mid": "P14-4", "pid": "P14", "mode": "M03", "what": "返回 1/0 而不是 bool", "expect_effect": "返回值是 int"}
+{"mid": "P14-5", "pid": "P14", "mode": "M06", "what": "while 循环写完，缺 return True", "expect_effect": "回文输入返回 None"}
+{"mid": "P14-6", "pid": "P14", "mode": "M07", "what": "没做大小写归一，误解成只忽略空格", "expect_effect": "'AbBa' 判 False"}
+{"mid": "P15-1", "pid": "P15", "mode": "M04", "what": "元音表只写了小写 aeiou，漏了大写分支", "expect_effect": "大写元音不计数，如 'AEIOU' 得 0"}
+{"mid": "P15-2", "pid": "P15", "mode": "M01", "what": "for 循环写到 len(s) - 1，最后一个字符没数", "expect_effect": "末位是元音时少 1，如 'ae' 得 0"}
+{"mid": "P15-3", "pid": "P15", "mode": "M06", "what": "for 循环写完，缺 return", "expect_effect": "所有输入返回 None"}
+{"mid": "P15-4", "pid": "P15", "mode": "M05", "what": "直接返回字符串长度，两个可见用例（'' 与 'aeiou'）都能过", "expect_effect": "含辅音的输入结果偏大，如 'abc' 得 3"}
+{"mid": "P15-5", "pid": "P15", "mode": "M08", "what": "用 str.count() 逐个元音相加", "expect_effect": "子集里没有 str.count()"}
+{"mid": "P15-6", "pid": "P15", "mode": "M09", "what": "判断写成 not in，数的成了非元音", "expect_effect": "'abc' 得 2（b、c）"}
+{"mid": "P16-1", "pid": "P16", "mode": "M01", "what": "外层循环写成 i < len(s) - 1，最后一个字符没处理", "expect_effect": "最后一段丢失，如 'aaabb' 得 '3a'"}
+{"mid": "P16-2", "pid": "P16", "mode": "M02", "what": "没判空，直接拿 s[0] 当初始字符", "expect_effect": "空串下标越界"}
+{"mid": "P16-3", "pid": "P16", "mode": "M04", "what": "循环后没有再 append 最后一段（漏了收尾分支）", "expect_effect": "最后一段总是丢失，'a' 得 ''，'aaabb' 得 '3a'"}
+{"mid": "P16-4", "pid": "P16", "mode": "M06", "what": "while 循环写到 i += 1 就停住，缺收尾和 return", "expect_effect": "所有输入返回 None"}
+{"mid": "P16-5", "pid": "P16", "mode": "M08", "what": "import itertools.groupby 来分段", "expect_effect": "子集不允许 import，groupby 也不在子集里"}
+{"mid": "P16-6", "pid": "P16", "mode": "M07", "what": "压成「字符+个数」而不是「个数+字符」", "expect_effect": "输出顺序反了，'aaabb' 得 'a3b2'"}
+{"mid": "P17-1", "pid": "P17", "mode": "M02", "what": "没判空，直接用 s[0] 初始化结果表", "expect_effect": "空串下标越界"}
+{"mid": "P17-2", "pid": "P17", "mode": "M01", "what": "i 从 2 开始，第二个字符永远没检查", "expect_effect": "'aab' 得 'ab' 之外的串出错，如 'abc' 得 'ac'"}
+{"mid": "P17-3", "pid": "P17", "mode": "M05", "what": "直接原样返回，可见用例只有 '' 和 'a'", "expect_effect": "所有有重复的输入都不变，如 'aabbaa' 得 'aabbaa'"}
+{"mid": "P17-4", "pid": "P17", "mode": "M06", "what": "while 循环写完，缺 return", "expect_effect": "所有输入返回 None"}
+{"mid": "P17-5", "pid": "P17", "mode": "M08", "what": "import itertools.groupby 取每段第一个", "expect_effect": "子集不允许 import"}
+{"mid": "P17-6", "pid": "P17", "mode": "M09", "what": "保留条件写反成 s[i] == s[i - 1]", "expect_effect": "只留下连续重复的字符，'aabbaa' 得 'abbaa'"}
+{"mid": "P18-1", "pid": "P18", "mode": "M01", "what": "k 先对 25 取模而不是 26", "expect_effect": "k 是 26 的倍数或较大时偏移错，如 'abc',26 得 'bcd'"}
+{"mid": "P18-2", "pid": "P18", "mode": "M10", "what": "查小写表时用了 upper.find(c)", "expect_effect": "小写字母查表得 -1，原样输出不位移"}
+{"mid": "P18-3", "pid": "P18", "mode": "M04", "what": "只写了字母分支，没有 else 保留非字母", "expect_effect": "数字、空格、大写全被丢掉，如 'a1' 得 'b'"}
+{"mid": "P18-4", "pid": "P18", "mode": "M06", "what": "for 循环写完，缺 return", "expect_effect": "所有输入返回 None"}
+{"mid": "P18-5", "pid": "P18", "mode": "M08", "what": "用 ord()/chr() 直接算 ASCII", "expect_effect": "ord、chr 不在子集里"}
+{"mid": "P18-6", "pid": "P18", "mode": "M09", "what": "偏移量写成 pos - k，整体左移", "expect_effect": "'abc',1 得 'zab' 而不是 'bcd'"}
+{"mid": "P19-1", "pid": "P19", "mode": "M01", "what": "比较用 len(w) >= len(best)，并列时取最后一个", "expect_effect": "等长时违反「取最靠前」，如 'ab cd' 得 'cd'"}
+{"mid": "P19-2", "pid": "P19", "mode": "M10", "what": "更新分支里写成 best = words[0]，永远停在第一个词", "expect_effect": "返回第一个词，如 'a bb' 得 'a'"}
+{"mid": "P19-3", "pid": "P19", "mode": "M05", "what": "直接返回最后一个词，正好命中可见用例 'a bb ccc'", "expect_effect": "最长词不在末尾时错，如 'ccc bb a' 得 'a'"}
+{"mid": "P19-4", "pid": "P19", "mode": "M06", "what": "for 循环写完，缺 return", "expect_effect": "所有输入返回 None"}
+{"mid": "P19-5", "pid": "P19", "mode": "M08", "what": "用 max(words, key=len)", "expect_effect": "max 的 key 参数不在子集里"}
+{"mid": "P19-6", "pid": "P19", "mode": "M07", "what": "把「最长」误解成「最短」", "expect_effect": "返回最短的词，如 'a bb ccc' 得 'a'"}
+{"mid": "P20-1", "pid": "P20", "mode": "M10", "what": "首字母之后用了 w[2:]，第二个字符被吃掉", "expect_effect": "'hello' 得 'hllo'"}
+{"mid": "P20-2", "pid": "P20", "mode": "M04", "what": "删掉了 w == '' 的分支，空词直接取 w[0]", "expect_effect": "连续两个空格时下标越界，如 'a  b'"}
+{"mid": "P20-3", "pid": "P20", "mode": "M05", "what": "只把首字母大写，没有把其余字母转小写（例子里的词本来就全小写）", "expect_effect": "大小写混杂的词错，'hELLo' 得 'HELLo'"}
+{"mid": "P20-4", "pid": "P20", "mode": "M06", "what": "for 循环写完，缺 return", "expect_effect": "所有输入返回 None"}
+{"mid": "P20-5", "pid": "P20", "mode": "M08", "what": "直接用 str.title()", "expect_effect": "title() 不在子集里，且会把 'a-b' 变成 'A-B'"}
+{"mid": "P20-6", "pid": "P20", "mode": "M07", "what": "理解成「首字母小写、其余大写」", "expect_effect": "'hello' 得 'hELLO'"}
+{"mid": "P21-1", "pid": "P21", "mode": "M01", "what": "外层边界写成 i < len(s) - n，最后一个可能的起点被漏掉", "expect_effect": "子串出现在结尾时少算，如 'xa' 找 'a' 得 0"}
+{"mid": "P21-2", "pid": "P21", "mode": "M10", "what": "比较对象写成 s[i] 单字符，不是 s[i:i + n] 切片", "expect_effect": "多字符子串永远匹配不到，'abc' 找 'bc' 得 0"}
+{"mid": "P21-3", "pid": "P21", "mode": "M04", "what": "匹配后没有跳过整个 sub，只 i += 1", "expect_effect": "重叠匹配被重复计数，'aaaa' 找 'aa' 得 3"}
+{"mid": "P21-4", "pid": "P21", "mode": "M06", "what": "while 循环写完，缺 return", "expect_effect": "所有输入返回 None"}
+{"mid": "P21-5", "pid": "P21", "mode": "M05", "what": "直接返回 len(s) - len(sub) + 1，正好过两个可见用例", "expect_effect": "子串不相邻时结果偏大，如 'abab' 找 'aa' 得 3"}
+{"mid": "P21-6", "pid": "P21", "mode": "M09", "what": "比较写成 != sub", "expect_effect": "数的成了不匹配的位置数，'aaa' 找 'a' 得 0"}
+{"mid": "P22-1", "pid": "P22", "mode": "M03", "what": "把 out 列表直接返回，忘了 join", "expect_effect": "返回值是 list 而不是 str"}
+{"mid": "P22-2", "pid": "P22", "mode": "M04", "what": "只处理小写字母，缺大写和非字母两个分支", "expect_effect": "大写字母和数字被丢掉，'AbC' 得 'b'"}
+{"mid": "P22-3", "pid": "P22", "mode": "M01", "what": "查大写表时用了 find(c) + 1，整体错一位", "expect_effect": "小写变大写时后移一个字母，'a' 得 'B'"}
+{"mid": "P22-4", "pid": "P22", "mode": "M06", "what": "for 循环写完，缺 return", "expect_effect": "所有输入返回 None"}
+{"mid": "P22-5", "pid": "P22", "mode": "M08", "what": "直接用 str.swapcase()", "expect_effect": "swapcase() 不在子集里"}
+{"mid": "P22-6", "pid": "P22", "mode": "M09", "what": "两个分支的目标表写反（小写映射到小写表）", "expect_effect": "返回值不变，'AbC' 得 'AbC'"}
+{"mid": "P23-1", "pid": "P23", "mode": "M03", "what": "isinstance 只判 list，tuple 元素被当整数相加", "expect_effect": "嵌套 tuple 时报 TypeError"}
+{"mid": "P23-2", "pid": "P23", "mode": "M02", "what": "用 values[0] 初始化累加值，空表越界", "expect_effect": "空表报 IndexError"}
+{"mid": "P23-3", "pid": "P23", "mode": "M04", "what": "只处理了嵌套容器的递归，缺 else 累加整数", "expect_effect": "所有整数都被丢掉，结果恒为 0"}
+{"mid": "P23-4", "pid": "P23", "mode": "M06", "what": "for 循环写完，缺 return", "expect_effect": "所有输入返回 None"}
+{"mid": "P23-5", "pid": "P23", "mode": "M05", "what": "只加顶层元素，两个可见用例（[]、[1,2]）恰好都对", "expect_effect": "嵌套输入不递归，如 [1,[2,3]] 得 1"}
+{"mid": "P24-1", "pid": "P24", "mode": "M03", "what": "isinstance 只判 list，tuple 被当成叶子", "expect_effect": "嵌套 tuple 被算成 1 个叶子，如 [1,(2,3)] 得 2"}
+{"mid": "P24-2", "pid": "P24", "mode": "M02", "what": "计数从 1 开始，空表也返回 1", "expect_effect": "空表返回 1"}
+{"mid": "P24-3", "pid": "P24", "mode": "M04", "what": "只写了递归容器的分支，缺 else 计数的分支", "expect_effect": "所有输入都返回 0"}
+{"mid": "P24-4", "pid": "P24", "mode": "M06", "what": "for 循环写完，缺 return", "expect_effect": "所有输入返回 None"}
+{"mid": "P24-5", "pid": "P24", "mode": "M05", "what": "直接返回顶层长度，两个可见用例（[]、[1,2]）都对", "expect_effect": "嵌套输入少算，如 [[1],[2]] 得 2（碰巧）而 [[1,[2,3]]] 得 1"}
+{"mid": "P24-6", "pid": "P24", "mode": "M10", "what": "递归时把 v 传进了 count_leaves，但累加用的是 values 的长度", "expect_effect": "嵌套层数不同时结果错，如 [[1,2,3]] 得 1"}
+{"mid": "P25-1", "pid": "P25", "mode": "M01", "what": "最后返回 best 而不是 best + 1，层数少算 1", "expect_effect": "所有输入深度少 1，[1] 得 0，[[1]] 得 1"}
+{"mid": "P25-2", "pid": "P25", "mode": "M02", "what": "空容器当成空输入返回 0", "expect_effect": "[] 返回 0（题面要 1）"}
+{"mid": "P25-3", "pid": "P25", "mode": "M03", "what": "isinstance 只判 list，tuple 被当成叶子（深度 0）", "expect_effect": "tuple 嵌套的深度算不对，如 [(1,)] 得 1"}
+{"mid": "P25-4", "pid": "P25", "mode": "M07", "what": "把叶子元素也算作一层，深度定义整体偏大 1", "expect_effect": "[1] 得 2（题面要 1）"}
+{"mid": "P25-5", "pid": "P25", "mode": "M06", "what": "嵌套函数写到 return best + 1 前就停住", "expect_effect": "调用报错或返回 None"}
+{"mid": "P25-6", "pid": "P25", "mode": "M05", "what": "永远返回 1，两个可见用例（[]、[1]）恰好都是 1", "expect_effect": "任何嵌套输入都错，[[1]] 得 1"}
+{"mid": "P26-1", "pid": "P26", "mode": "M01", "what": "写入位置用 sums[level] 而不是 sums[level - 1]", "expect_effect": "level=1 时就下标越界"}
+{"mid": "P26-2", "pid": "P26", "mode": "M02", "what": "删掉了空表返回 [] 的判断，空表也会补出一层 0", "expect_effect": "空表返回 [0]"}
+{"mid": "P26-3", "pid": "P26", "mode": "M04", "what": "去掉了补 0 的 while 分支，深层直接写 sums[level - 1]", "expect_effect": "进入第二层时下标越界"}
+{"mid": "P26-4", "pid": "P26", "mode": "M06", "what": "add_depth 的 for 循环写完，缺 return sums（sum_by_depth 里）", "expect_effect": "所有输入返回 None"}
+{"mid": "P26-5", "pid": "P26", "mode": "M05", "what": "只把顶层元素加起来返回一层，可见用例 [1, 2] 正好对", "expect_effect": "嵌套输入的第二层丢失，如 [1,[2]] 得 [1]"}
+{"mid": "P26-6", "pid": "P26", "mode": "M03", "what": "isinstance 只判 list，tuple 里的数被当整数直接加", "expect_effect": "嵌套 tuple 时报 TypeError"}
+{"mid": "P27-1", "pid": "P27", "mode": "M01", "what": "第一行初始化成 list(range(m))，少了一列", "expect_effect": "列数 m 的最后一列下标越界"}
+{"mid": "P27-2", "pid": "P27", "mode": "M02", "what": "任一串为空就直接返回 0", "expect_effect": "空串和非空串之间返回 0 而不是长度差"}
+{"mid": "P27-3", "pid": "P27", "mode": "M03", "what": "返回 str(prev[m])", "expect_effect": "返回值是字符串"}
+{"mid": "P27-4", "pid": "P27", "mode": "M04", "what": "不等时只算了插入/删除，缺替换这一支的候选值", "expect_effect": "替换比删+插便宜时结果偏大，如 'ab'→'ba' 得 4"}
+{"mid": "P27-5", "pid": "P27", "mode": "M06", "what": "外层循环写完就停，缺 return", "expect_effect": "所有输入返回 None"}
+{"mid": "P27-6", "pid": "P27", "mode": "M08", "what": "用内建 min(a, b, c) 取最小值", "expect_effect": "min 不在子集里"}
+{"mid": "P27-7", "pid": "P27", "mode": "M09", "what": "相等判断写反成 !=，相同字符时反而走替换分支", "expect_effect": "相同串也返回非 0，如 ''→'' 得 0 但 'a'→'a' 得 2"}
+{"mid": "P28-1", "pid": "P28", "mode": "M01", "what": "prev 初始化成 [0] * m，少一格", "expect_effect": "b 非空时 prev[m] 下标越界"}
+{"mid": "P28-2", "pid": "P28", "mode": "M07", "what": "把最长公共子序列误解成同位字符相同的个数", "expect_effect": "'ab' 找 'ba' 得 0（应为 1）"}
+{"mid": "P28-3", "pid": "P28", "mode": "M04", "what": "不等时只取 prev[j]，漏掉 cur[j - 1] 这个分支的比较", "expect_effect": "遇到「跳过 b 中字符」更优时结果偏小，如 'ab'/'ba' 得 1"}
+{"mid": "P28-4", "pid": "P28", "mode": "M06", "what": "外层循环写完，缺 return", "expect_effect": "所有输入返回 None"}
+{"mid": "P28-5", "pid": "P28", "mode": "M08", "what": "用内建 max() 比较两个候选", "expect_effect": "max 不在子集里"}
+{"mid": "P28-6", "pid": "P28", "mode": "M09", "what": "字符相等判断写成 !=，相等时走 else 分支", "expect_effect": "相同串长度算小，如 'a'/'a' 得 0"}
+{"mid": "P29-1", "pid": "P29", "mode": "M01", "what": "ways 只开了 amount 个格子，少一格", "expect_effect": "amount > 0 时 ways[amount] 越界"}
+{"mid": "P29-2", "pid": "P29", "mode": "M02", "what": "amount 为 0 时当空输入返回 0", "expect_effect": "amount = 0 返回 0（题面要 1）"}
+{"mid": "P29-3", "pid": "P29", "mode": "M04", "what": "漏掉了 ways[0] = 1 这个初值分支", "expect_effect": "所有输入都返回 0"}
+{"mid": "P29-4", "pid": "P29", "mode": "M06", "what": "函数停在 for 循环结束，缺 return", "expect_effect": "所有输入返回 None"}
+{"mid": "P29-5", "pid": "P29", "mode": "M08", "what": "改用 functools.lru_cache 的记忆化递归", "expect_effect": "子集不允许 import，lru_cache 也不在子集里"}
+{"mid": "P29-6", "pid": "P29", "mode": "M09", "what": "第二层循环方向写成 range(amount, c - 1, -1)，完全背包被写成 0/1 背包方向", "expect_effect": "组合数偏小，如 coins=[1,2], amount=3 得 1"}
+{"mid": "P29-7", "pid": "P29", "mode": "M07", "what": "把「顺序不同算同一种」误解成排列数", "expect_effect": "结果变成排列数，如 coins=[1,2], amount=3 得 3"}
+{"mid": "P30-1", "pid": "P30", "mode": "M01", "what": "外层 for 写成 range(1, n - 1)，最后一个元素没处理", "expect_effect": "最长递增子序列落在末尾时偏小，如 [1,2,3] 得 2"}
+{"mid": "P30-2", "pid": "P30", "mode": "M02", "what": "空列表当空输入返回 1", "expect_effect": "[] 返回 1（题面要 0）"}
+{"mid": "P30-3", "pid": "P30", "mode": "M04", "what": "漏了更新 best 的分支", "expect_effect": "结果恒为 1，如 [1,2,3] 得 1"}
+{"mid": "P30-4", "pid": "P30", "mode": "M06", "what": "外层循环写完，缺 return", "expect_effect": "所有输入返回 None"}
+{"mid": "P30-5", "pid": "P30", "mode": "M05", "what": "直接返回列表长度，两个可见用例（[]、[1]）都对", "expect_effect": "非递增输入结果偏大，如 [3,2,1] 得 3"}
+{"mid": "P30-6", "pid": "P30", "mode": "M08", "what": "用内建 max(dp) 取最大值", "expect_effect": "max 不在子集里"}
+{"mid": "P30-7", "pid": "P30", "mode": "M09", "what": "递增判断写成 nums[j] <= v，相等也能接上", "expect_effect": "有重复时结果偏大，如 [1,1,1] 得 3"}
+{"mid": "P31-1", "pid": "P31", "mode": "M01", "what": "循环写成 range(1, len(nums) - 1)，最后元素没算进 Kadane", "expect_effect": "最大段在末尾时偏小，如 [1,2,3] 得 3"}
+{"mid": "P31-2", "pid": "P31", "mode": "M02", "what": "没判空，直接拿 nums[0] 初始化 cur 和 best", "expect_effect": "空表下标越界"}
+{"mid": "P31-3", "pid": "P31", "mode": "M04", "what": "删掉了 cur <= 0 时重新开始的分支，总是累加", "expect_effect": "全负数时返回总和而不是最大单元素，[-1,-2,-3] 得 -6"}
+{"mid": "P31-4", "pid": "P31", "mode": "M06", "what": "for 循环写完，缺 return", "expect_effect": "所有输入返回 None"}
+{"mid": "P31-5", "pid": "P31", "mode": "M05", "what": "直接返回第一个元素，两个可见用例（[]、[-1,-2,-3]）恰好都对", "expect_effect": "最大段不在开头时错，如 [1,2,3] 得 1"}
+{"mid": "P31-6", "pid": "P31", "mode": "M08", "what": "用内建 max() 更新 best", "expect_effect": "max 不在子集里"}
+{"mid": "P31-7", "pid": "P31", "mode": "M09", "what": "清零条件写反成 cur < 0: cur = cur + x", "expect_effect": "从负数继承前缀和，[1,-5,3] 得 3（恰好）但 [-2,1] 得 -1"}
+{"mid": "P32-1", "pid": "P32", "mode": "M01", "what": "读到 // 时 p[0] += 1，只跳过一个字符", "expect_effect": "含 // 的算式解析错位"}
+{"mid": "P32-2", "pid": "P32", "mode": "M03", "what": "eval_expr 返回 str(v)，返回类型变成字符串", "expect_effect": "所有算式返回字符串，'1+2*3' 得 '7'"}
+{"mid": "P32-3", "pid": "P32", "mode": "M04", "what": "_atom 里漏了 '(' 开括号这个分支", "expect_effect": "带括号的算式直接 int('(...') 报错"}
+{"mid": "P32-4", "pid": "P32", "mode": "M06", "what": "_add 的 while 循环写完，缺 return v", "expect_effect": "带加减的表达式返回 None，_atom 里报错"}
+{"mid": "P32-5", "pid": "P32", "mode": "M05", "what": "只把每个数字当单位数读（例子里的 '1+2*3' 正好都是单位数）", "expect_effect": "两位数算式算错或报错，如 '10+2' 得 1（读了 '1'）"}
+{"mid": "P32-6", "pid": "P32", "mode": "M08", "what": "直接把表达式交给内建 eval()", "expect_effect": "eval 不在子集里，且 //、括号全靠宿主语言"}
+{"mid": "P32-7", "pid": "P32", "mode": "M09", "what": "_add 里直接调 _atom，跳过了乘除这一层", "expect_effect": "没有优先级，'1+2*3' 得 9"}
+{"mid": "P33-1", "pid": "P33", "mode": "M01", "what": "比较右边符号时去掉了 i + 1 < n 的保护", "expect_effect": "最后一个字符访问 s[i + 1] 越界"}
+{"mid": "P33-2", "pid": "P33", "mode": "M05", "what": "符号表只写了可见用例 I、IV 用到的 I/V/X", "expect_effect": "含 L/C/D/M 的输入直接 KeyError"}
+{"mid": "P33-3", "pid": "P33", "mode": "M03", "what": "返回 str(total)", "expect_effect": "返回字符串"}
+{"mid": "P33-4", "pid": "P33", "mode": "M04", "what": "只写了相加分支，漏了减法分支", "expect_effect": "IV 变成 6、IX 变成 11，所有减法写法都错"}
+{"mid": "P33-5", "pid": "P33", "mode": "M06", "what": "while 循环写完，缺 return", "expect_effect": "所有输入返回 None"}
+{"mid": "P33-6", "pid": "P33", "mode": "M08", "what": "用 enumerate(s) 遍历", "expect_effect": "enumerate 不在子集里"}
+{"mid": "P33-7", "pid": "P33", "mode": "M09", "what": "减法判断写成 val[s[i + 1]] < cur", "expect_effect": "该加的减了、该减的加了，XIV 得 -16"}
+{"mid": "P34-1", "pid": "P34", "mode": "M01", "what": "符号表循环写成 i < 12，最后一个 'I' 用不到", "expect_effect": "末位数值丢不出来，4 得 'V' 之外的怪结果（'I' 全丢）"}
+{"mid": "P34-2", "pid": "P34", "mode": "M03", "what": "返回 out 这个列表而不是拼接后的 str", "expect_effect": "返回值是 list"}
+{"mid": "P34-3", "pid": "P34", "mode": "M04", "what": "符号表里漏掉了 900/400/90/40/9/4 这些减法形式", "expect_effect": "出现 IIII、VIIII 这类非标准写法，4 得 'IIII'"}
+{"mid": "P34-4", "pid": "P34", "mode": "M06", "what": "while 循环写到一半停住，缺 return", "expect_effect": "所有输入返回 None"}
+{"mid": "P34-5", "pid": "P34", "mode": "M05", "what": "把两个可见用例 1 和 4 写死，其余用 'I' 重复拼", "expect_effect": "除 1、4 外的输入全错，如 3 得 'III'（碰巧）而 5 得 'IIIII'"}
+{"mid": "P34-6", "pid": "P34", "mode": "M08", "what": "先全用 I/V/X 拼再用 str.replace 修正", "expect_effect": "replace 不在子集里"}
+{"mid": "P34-7", "pid": "P34", "mode": "M09", "what": "扣减条件写成 while n > vals[i]", "expect_effect": "等于面额时不再扣减，1 得空串、1000 得空串"}
+{"mid": "P35-1", "pid": "P35", "mode": "M01", "what": "循环条件写成 while n > 1，最后一位不写", "expect_effect": "结果总少一位，如 2 得 '1'，10 得 '101'"}
+{"mid": "P35-2", "pid": "P35", "mode": "M02", "what": "n = 0 当空输入返回空串", "expect_effect": "0 返回空串（题面要 '0'）"}
+{"mid": "P35-3", "pid": "P35", "mode": "M03", "what": "直接返回 out 列表，没有 join 成字符串", "expect_effect": "返回值是 list"}
+{"mid": "P35-4", "pid": "P35", "mode": "M04", "what": "删掉了负数的处理分支", "expect_effect": "负数输入返回正数表示，如 -10,2 得 '1010' 没有负号"}
+{"mid": "P35-5", "pid": "P35", "mode": "M06", "what": "while 循环写完，缺 return", "expect_effect": "所有输入返回 None"}
+{"mid": "P35-6", "pid": "P35", "mode": "M08", "what": "用内建 bin()/hex() 处理特定位数", "expect_effect": "bin/hex 不在子集里，且其它进制算不了"}
+{"mid": "P35-7", "pid": "P35", "mode": "M05", "what": "按二进制写死（可见用例 base 正好是 2）", "expect_effect": "base 不是 2 时全错，如 10,16 得 '1010'"}
+{"mid": "P36-1", "pid": "P36", "mode": "M01", "what": "合并判断用 out[-1][1] > r[0]，端点相接不再合并", "expect_effect": "[1,4] 与 [4,5] 不合并，得到两段"}
+{"mid": "P36-2", "pid": "P36", "mode": "M02", "what": "用 rows[0] 初始化结果表，没考虑空表", "expect_effect": "空表下标越界"}
+{"mid": "P36-3", "pid": "P36", "mode": "M03", "what": "结果里放的是 tuple 而不是 list", "expect_effect": "返回值元素类型是 tuple"}
+{"mid": "P36-4", "pid": "P36", "mode": "M04", "what": "删掉了插入排序那段，直接假设输入已排好", "expect_effect": "乱序输入合并结果错乱，如 [[5,6],[1,2]] 得原样"}
+{"mid": "P36-5", "pid": "P36", "mode": "M06", "what": "函数停在 for 循环末尾，缺 return", "expect_effect": "所有输入返回 None"}
+{"mid": "P36-6", "pid": "P36", "mode": "M09", "what": "更新右端点时判断写反成 r[1] < ...", "expect_effect": "被包含/更长区间处理错，如 [[1,10],[2,3]] 得 [[1,3]]"}
+{"mid": "P37-1", "pid": "P37", "mode": "M01", "what": "两个比较都写成 <=，端点相接被当成「在之前 / 在之后」", "expect_effect": "[1,2] 与 [2,3] 不合并，输出两段"}
+{"mid": "P37-2", "pid": "P37", "mode": "M02", "what": "intervals 为空时直接返回空列表，把 new_interval 丢了", "expect_effect": "空表输入返回 [] 而不是 [[s, e]]"}
+{"mid": "P37-3", "pid": "P37", "mode": "M04", "what": "漏掉了循环后 if not placed 的收尾分支", "expect_effect": "新区间在所有区间之后时被丢掉"}
+{"mid": "P37-4", "pid": "P37", "mode": "M06", "what": "函数停在 for 循环，缺收尾和 return", "expect_effect": "所有输入返回 None"}
+{"mid": "P37-5", "pid": "P37", "mode": "M10", "what": "合并时把左端点写进了 e（应该是 e = b）", "expect_effect": "合并后区间右端点错，如 [[1,3],[6,9]] + [2,5] 得 [[1,2],[6,9]]"}
+{"mid": "P37-6", "pid": "P37", "mode": "M03", "what": "结果里 append 的是 tuple", "expect_effect": "返回值元素是 tuple 而不是 list"}
+{"mid": "P38-1", "pid": "P38", "mode": "M01", "what": "交集判断写成 s < e，单点交集被丢掉", "expect_effect": "[1,2] 与 [2,3] 的交集 [2,2] 不输出"}
+{"mid": "P38-2", "pid": "P38", "mode": "M03", "what": "交集用 tuple append 进结果", "expect_effect": "返回值元素是 tuple 而不是 list"}
+{"mid": "P38-3", "pid": "P38", "mode": "M04", "what": "漏掉了 s <= e 的判断，不相交的区间也输出", "expect_effect": "不相交时会写出非法区间，如 [1,2] 与 [5,6] 得 [[5,2]]"}
+{"mid": "P38-4", "pid": "P38", "mode": "M06", "what": "while 循环写到一半停住，缺 return", "expect_effect": "所有输入返回 None"}
+{"mid": "P38-5", "pid": "P38", "mode": "M07", "what": "把「交集」误解成「并集」", "expect_effect": "输出合并后的区间，如 [1,5] 与 [2,3] 得 [1,5]"}
+{"mid": "P38-6", "pid": "P38", "mode": "M10", "what": "右端点用了 b[j][0]（起点）而不是 b[j][1]", "expect_effect": "交集右端错，例子 [0,2] 与 [1,5] 得 [1,1]"}
+{"mid": "P39-1", "pid": "P39", "mode": "M01", "what": "长度写成 end - start + 1，把端点也算进去了", "expect_effect": "所有长度多 1，[1,3] 得 3，[4,4] 得 1"}
+{"mid": "P39-2", "pid": "P39", "mode": "M02", "what": "用 rows[0] 初始化当前区间，没考虑空表", "expect_effect": "空表下标越界"}
+{"mid": "P39-3", "pid": "P39", "mode": "M04", "what": "合并条件写成 r[0] < cur[1]，相接的区间不合并", "expect_effect": "[1,4] 与 [4,6] 算成 3 + 2 = 5（碰巧）而 [1,4] 与 [5,6] 变成分别计算时漏掉重叠部分的情况错"}
+{"mid": "P39-4", "pid": "P39", "mode": "M06", "what": "遍历写完，缺最后的累加和 return", "expect_effect": "所有输入返回 None"}
+{"mid": "P39-5", "pid": "P39", "mode": "M07", "what": "把「合并后的总长度」误解成「各区间长度之和」（不合并）", "expect_effect": "重叠部分被重复计算，[1,5] 与 [2,6] 得 8"}
+{"mid": "P39-6", "pid": "P39", "mode": "M10", "what": "最后的长度算成 cur[0] - cur[1]（顺序反了）", "expect_effect": "最后一段长度为负，[1,3] 得 -2"}
+{"mid": "P40-1", "pid": "P40", "mode": "M01", "what": "更新 best 时写成 j - i，漏掉 + 1", "expect_effect": "长度都少 1，'()' 得 1，'()()' 得 3"}
+{"mid": "P40-2", "pid": "P40", "mode": "M09", "what": "括号深度的加减写反了", "expect_effect": "'()' 得 0，所有输入都为 0"}
+{"mid": "P40-3", "pid": "P40", "mode": "M04", "what": "删掉了 depth < 0 时 break 的分支", "expect_effect": "多余的右括号被当成配对，')(' 得 2"}
+{"mid": "P40-4", "pid": "P40", "mode": "M06", "what": "两层循环写完，缺 return", "expect_effect": "所有输入返回 None"}
+{"mid": "P40-5", "pid": "P40", "mode": "M07", "what": "把「最长连续合法子串」误解成「最长合法子序列」（可跳过字符）", "expect_effect": "')()(' 之类的输入偏大，')()(' 得 2（正确是 2）而 ')(()' 得 2（正确 2）；'()(()' 得 4（正确 2）"}
+{"mid": "P40-6", "pid": "P40", "mode": "M08", "what": "import re 用正则反复匹配成对括号", "expect_effect": "re import 不在子集里"}
+{"mid": "P41-1", "pid": "P41", "mode": "M01", "what": "遇到 '..' 直接 pop，去掉 len(stack) > 0 的保护", "expect_effect": "根目录下出现 '..' 时 pop 空栈报错"}
+{"mid": "P41-2", "pid": "P41", "mode": "M02", "what": "没判空就先访问 path[0] 去前导斜杠", "expect_effect": "空路径下标越界"}
+{"mid": "P41-3", "pid": "P41", "mode": "M04", "what": "漏掉了 '..' 这个分支，'..' 被当成普通目录名", "expect_effect": "'/a/../b' 得 '/a/../b' 而不是 '/b'"}
+{"mid": "P41-4", "pid": "P41", "mode": "M06", "what": "函数停在 for 循环，缺 return", "expect_effect": "所有输入返回 None"}
+{"mid": "P41-5", "pid": "P41", "mode": "M07", "what": "没跳过空串段，尾部斜杠和连续斜杠被带到结果里", "expect_effect": "'/home/' 得 '//home/'，'/' 得 '//'"}
+{"mid": "P41-6", "pid": "P41", "mode": "M08", "what": "用 os.path.normpath 处理", "expect_effect": "import os 不在子集里"}
+{"mid": "P42-1", "pid": "P42", "mode": "M01", "what": "返回 add，漏掉结尾还没配对的 depth", "expect_effect": "只有多余右括号时才对，'((' 得 0"}
+{"mid": "P42-2", "pid": "P42", "mode": "M09", "what": "遇到右括号时 depth += 1，方向反了", "expect_effect": "'()' 得 2（正确 0）"}
+{"mid": "P42-3", "pid": "P42", "mode": "M04", "what": "else 分支里漏了 add += 1，多余右括号被忽略", "expect_effect": "')))' 得 0"}
+{"mid": "P42-4", "pid": "P42", "mode": "M06", "what": "循环写完，缺 return", "expect_effect": "所有输入返回 None"}
+{"mid": "P42-5", "pid": "P42", "mode": "M07", "what": "把「任意位置插入」误解成「只在末尾追加」，直接返回 depth", "expect_effect": "')(' 得 1（正确 2），'))((' 得 2（正确 4）"}
+{"mid": "P42-6", "pid": "P42", "mode": "M08", "what": "用 str.count 数左右括号并取 abs 差", "expect_effect": "括号顺序信息丢失，')(' 得 0"}
+{"mid": "P43-1", "pid": "P43", "mode": "M01", "what": "for i in range(n - 1)，最后一个字符没处理", "expect_effect": "结果少一个字符，'(()())' 得 '()()'"}
+{"mid": "P43-2", "pid": "P43", "mode": "M02", "what": "没判空就先访问 s[0] 判断首字符", "expect_effect": "空串下标越界"}
+{"mid": "P43-3", "pid": "P43", "mode": "M05", "what": "只把可见用例想成「去掉首尾各一个括号」的切片", "expect_effect": "'()' 得 ''、'' 得 ''，但 '()()' 得 ')('、'(())' 得 '()'"}
+{"mid": "P43-4", "pid": "P43", "mode": "M06", "what": "构造了 out 但没 join 返回", "expect_effect": "返回值是 list"}
+{"mid": "P43-5", "pid": "P43", "mode": "M07", "what": "把「去掉最外层」误解成「去掉所有括号」", "expect_effect": "结果只剩字母，'(()())' 得 ''"}
+{"mid": "P43-6", "pid": "P43", "mode": "M08", "what": "用 str.replace 反复剥掉最外层", "expect_effect": "replace 不在子集里，且剥的层数不受控"}
+{"mid": "P44-1", "pid": "P44", "mode": "M01", "what": "第一行走 range(left, right)，右边界那位没取", "expect_effect": "每行少一个元素，1x1 得 []"}
+{"mid": "P44-2", "pid": "P44", "mode": "M02", "what": "没判空，直接取 matrix[0] 的列数", "expect_effect": "空矩阵下标越界"}
+{"mid": "P44-3", "pid": "P44", "mode": "M04", "what": "删掉了后两圈前 top <= bottom / left <= right 的边界判断", "expect_effect": "单行或单列矩阵会重复输出元素"}
+{"mid": "P44-4", "pid": "P44", "mode": "M06", "what": "while 循环写完，缺 return", "expect_effect": "所有输入返回 None"}
+{"mid": "P44-5", "pid": "P44", "mode": "M07", "what": "把「顺时针」误解成「逆时针」，先走上边再走左边", "expect_effect": "遍历顺序错，2x2 得 [1,2,4,3]（正确 [1,2,4,3] 顺）走成 [1,2,4,3] 不是，逆时针应为 [1,3,4,2]"}
+{"mid": "P44-6", "pid": "P44", "mode": "M10", "what": "把 right -= 1 提到了第二圈之前", "expect_effect": "第二圈用错列下标，2x2 得 [1,2,3,3]"}
+{"mid": "P45-1", "pid": "P45", "mode": "M01", "what": "外层写成 range(cols - 1)，最后一列没转", "expect_effect": "列数少 1，1x1 得 []"}
+{"mid": "P45-2", "pid": "P45", "mode": "M02", "what": "没判空，直接取 matrix[0] 的列数", "expect_effect": "空矩阵下标越界"}
+{"mid": "P45-3", "pid": "P45", "mode": "M03", "what": "每一行用 tuple 返回", "expect_effect": "返回值元素是 tuple"}
+{"mid": "P45-4", "pid": "P45", "mode": "M06", "what": "双层循环写完，缺 return", "expect_effect": "所有输入返回 None"}
+{"mid": "P45-5", "pid": "P45", "mode": "M07", "what": "把「顺时针 90 度」误解成「逆时针 90 度」", "expect_effect": "结果转反，[[1,2],[3,4]] 得 [[2,4],[1,3]]（正确 [[3,1],[4,2]]）"}
+{"mid": "P45-6", "pid": "P45", "mode": "M08", "what": "用内建 zip(*matrix[::-1]) 一行搞定", "expect_effect": "zip 和切片反转不在子集里"}
+{"mid": "P46-1", "pid": "P46", "mode": "M01", "what": "外层列循环写成 range(cols - 1)，最后一列没统计", "expect_effect": "最右列上的岛被漏掉"}
+{"mid": "P46-2", "pid": "P46", "mode": "M02", "what": "没判空，直接取 grid[0] 的列数", "expect_effect": "空网格下标越界"}
+{"mid": "P46-3", "pid": "P46", "mode": "M04", "what": "判断新岛时漏掉了 seen[r][c] == 0 这个条件", "expect_effect": "每块陆地都被当新岛数一遍，[[1,1]] 得 2"}
+{"mid": "P46-4", "pid": "P46", "mode": "M06", "what": "函数停在 while 循环，缺 return", "expect_effect": "所有输入返回 None"}
+{"mid": "P46-5", "pid": "P46", "mode": "M07", "what": "把四连通误解成八连通，多加四个斜向", "expect_effect": "对角相邻被连成同一个岛，[[1,0],[0,1]] 得 1"}
+{"mid": "P46-6", "pid": "P46", "mode": "M10", "what": "边界判断用 rows 检查列下标 nx", "expect_effect": "非方阵时连通块被拆开，[[1,1,1]] 得 3"}
+{"mid": "P47-1", "pid": "P47", "mode": "M01", "what": "外层写成 range(cols - 1)，最后一列没转", "expect_effect": "列数少 1，1x1 得 []"}
+{"mid": "P47-2", "pid": "P47", "mode": "M02", "what": "没判空，直接取 matrix[0] 的列数", "expect_effect": "空矩阵下标越界"}
+{"mid": "P47-3", "pid": "P47", "mode": "M03", "what": "每一行用 tuple 返回", "expect_effect": "返回值元素是 tuple"}
+{"mid": "P47-4", "pid": "P47", "mode": "M06", "what": "双层循环写完，缺 return", "expect_effect": "所有输入返回 None"}
+{"mid": "P47-5", "pid": "P47", "mode": "M08", "what": "用内建 zip(*matrix) 一行搞定", "expect_effect": "zip 不在子集里"}
+{"mid": "P47-6", "pid": "P47", "mode": "M10", "what": "下标写成 matrix[c][r]，行列反了", "expect_effect": "非方阵越界，方阵得原矩阵"}
+{"mid": "P48-1", "pid": "P48", "mode": "M01", "what": "奇数长度回文扩展的起点写成 r = i + 1", "expect_effect": "奇数长度回文全部漏掉，'aba' 得 1"}
+{"mid": "P48-2", "pid": "P48", "mode": "M02", "what": "去掉空串分支后 best 初值 1 直接返回", "expect_effect": "空串返回 1（正确 0）"}
+{"mid": "P48-3", "pid": "P48", "mode": "M04", "what": "删掉了 r = i + 1 那整段偶数长度扩展", "expect_effect": "偶数长度回文查不到，'abba' 得 1"}
+{"mid": "P48-4", "pid": "P48", "mode": "M06", "what": "循环写完，缺 return", "expect_effect": "所有输入返回 None"}
+{"mid": "P48-5", "pid": "P48", "mode": "M07", "what": "把「回文子串」误解成「回文子序列」（可跳过字符）", "expect_effect": "结果偏大，'aABCDA' 得 2（最长回文子串其实是 1）"}
+{"mid": "P48-6", "pid": "P48", "mode": "M08", "what": "两重循环暴力枚举所有子串，用 s[::-1] 切片判断回文", "expect_effect": "切片反转/内建不在子集里，复杂度 O(n^3)"}
+{"mid": "P49-1", "pid": "P49", "mode": "M01", "what": "内层 while 条件写成 j < n - 1，最后一轮的计数少一个", "expect_effect": "末段压缩计数偏小，'aaab' 得 'a2b'（正确 'a3b'）"}
+{"mid": "P49-2", "pid": "P49", "mode": "M02", "what": "没判空，直接拿 s[0] 当起始字符", "expect_effect": "空串下标越界"}
+{"mid": "P49-3", "pid": "P49", "mode": "M03", "what": "out.append(j - i) 直接存 int，没有 str()", "expect_effect": "join 时抛 TypeError（计数出现时）"}
+{"mid": "P49-4", "pid": "P49", "mode": "M04", "what": "删掉了 j - i > 1 的判断，单次字符也写次数", "expect_effect": "'abc' 得 'a1b1c1'"}
+{"mid": "P49-5", "pid": "P49", "mode": "M06", "what": "函数停在 while，缺 return", "expect_effect": "所有输入返回 None"}
+{"mid": "P49-6", "pid": "P49", "mode": "M07", "what": "把「字符在前、次数在后」误解成「次数在前」", "expect_effect": "'aaab' 得 '3ab' 而不是 'a3b'"}
+{"mid": "P50-1", "pid": "P50", "mode": "M01", "what": "装行时的空格数少算一个（用 j - i - 1）", "expect_effect": "每行多塞一个词，行宽溢出，如 width=6 时装成 'ab cd e'"}
+{"mid": "P50-2", "pid": "P50", "mode": "M03", "what": "左对齐那一支 append 的是词切片 words[i:j]", "expect_effect": "返回值里混进 list 而不是 str"}
+{"mid": "P50-3", "pid": "P50", "mode": "M04", "what": "左对齐条件漏了 count == 1，单词独占一行时 gaps = 0", "expect_effect": "单个长单词时 spaces // 0 抛 ZeroDivisionError"}
+{"mid": "P50-4", "pid": "P50", "mode": "M06", "what": "函数停在 while，缺 return", "expect_effect": "所有输入返回 None"}
+{"mid": "P50-5", "pid": "P50", "mode": "M08", "what": "用切片 + ' '.join + str.ljust 生成行", "expect_effect": "join/ljust 等内建不在子集里，且最后一行不左对齐"}
+{"mid": "P50-6", "pid": "P50", "mode": "M10", "what": "gaps 写成 count 而不是 count - 1，空格均分的档位多一档", "expect_effect": "非末行空格分布错，'ab cd' width=5 得 'ab cd' 之外出现 'ab  cd'"}
+{"mid": "P51-1", "pid": "P51", "mode": "M02", "what": "没判空，栈直接用 s[0] 初始化", "expect_effect": "空串下标越界"}
+{"mid": "P51-2", "pid": "P51", "mode": "M04", "what": "删掉了 len(stack) > 0 的保护，空栈也取栈顶", "expect_effect": "首个字符就 IndexError"}
+{"mid": "P51-3", "pid": "P51", "mode": "M05", "what": "直接原样返回，两个可见用例（''、'a'）恰好都对", "expect_effect": "有任何相邻重复时都不消除，'abb' 得 'abb'"}
+{"mid": "P51-4", "pid": "P51", "mode": "M06", "what": "循环写完，缺 return", "expect_effect": "所有输入返回 None"}
+{"mid": "P51-5", "pid": "P51", "mode": "M07", "what": "把「成对消除」误解成「相邻去重、每组保留一个」", "expect_effect": "'aabb' 得 'ab'（正确是 ''），'aaab' 得 'ab'"}
+{"mid": "P51-6", "pid": "P51", "mode": "M09", "what": "栈顶比较写成 !=，相同时反而入栈", "expect_effect": "'aabb' 得 'aabb'，'ab' 得 ''（正确 'ab'）"}
+{"mid": "P52-1", "pid": "P52", "mode": "M01", "what": "外层写成 while k < len(first) - 1，第一个串最后一位不比较", "expect_effect": "公共前缀少一位，['ab','ab'] 得 'a'"}
+{"mid": "P52-2", "pid": "P52", "mode": "M02", "what": "没判空，直接取 words[0]", "expect_effect": "空词表下标越界"}
+{"mid": "P52-3", "pid": "P52", "mode": "M04", "what": "少了 k >= len(w) 的判断，短串会越界", "expect_effect": "有串比公共前缀短时 IndexError，如 ['abc','ab']"}
+{"mid": "P52-4", "pid": "P52", "mode": "M06", "what": "while 循环写完，缺 return first", "expect_effect": "完全相同的词表返回 None"}
+{"mid": "P52-5", "pid": "P52", "mode": "M07", "what": "把「公共前缀」误解成「公共后缀」", "expect_effect": "返回尾部相同部分，['ab','cb'] 得 'b'"}
+{"mid": "P52-6", "pid": "P52", "mode": "M10", "what": "相同时返回 first[:k - 1]，返回值下标偏了一位", "expect_effect": "公共前缀少一位，['a','ab'] 得 ''"}
+{"mid": "P01-6", "pid": "P01", "mode": "M10", "what": "累加写成 total += n // 10，把商当数位", "expect_effect": "个位丢掉，digit_sum(7) 得 0"}
+{"mid": "P23-6", "pid": "P23", "mode": "M10", "what": "else 分支里把标量也丢给 flatten_sum 递归", "expect_effect": "遇到整数就 TypeError（整数不可迭代）"}

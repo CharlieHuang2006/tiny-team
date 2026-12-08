@@ -1,0 +1,29 @@
+# S2-08 Mac 参考模型构建（v1.29.0，unix port，共享沙箱配置）
+command: code/mpy_sandbox/build_unix_model.sh
+log: S2-08-unix-build.log（本目录副本；尾部如下）
+EXIT=0
+binary: ~/esp/mpy-build/unix-sandbox/build/micropython-sandbox
+size: 230944 B  sha256=29236ba640d128eb7ce312ffc824250db67259a9d0aa6ed7f3c444caee44abd7
+version: 3.4.0; MicroPython v1.29.0 on 2026-11-29
+
+== build log tail ==
+CC mpbthciport.c
+CC mpbtstackport_common.c
+CC mpbtstackport_h4.c
+CC mpbtstackport_usb.c
+CC mpnimbleport.c
+CC modtermios.c
+CC modsocket.c
+CC modffi.c
+CC modjni.c
+CC ../../shared/runtime/gchelper_generic.c
+CC ../../shared/runtime/pyexec.c
+CC ../../shared/timeutils/timeutils.c
+LINK ~/esp/mpy-build/unix-sandbox/build/micropython-sandbox
+__TEXT	__DATA	__OBJC	others	dec	hex
+163840	16384	0	4295032832	4295213056	10003c000
+
+== 已知适配（不改上游源码）==
+- Apple clang -Werror=sign-compare 在 py/parse.c 上报错 → CFLAGS_EXTRA=-Wno-error
+- v1.29.0 macOS 关线程时 mpthreadport.c 的 Apple 分支缺 <pthread.h> 且 main.c 未声明
+  mp_thread_set_realtime → -include pthread.h -include ports/unix/mpthreadport.h

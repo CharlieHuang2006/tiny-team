@@ -1,0 +1,13 @@
+{
+  "task_id": 2221,
+  "entry": "flatten_once",
+  "src": "def flatten_once(items):\n    out = []\n    for item in items:\n        if isinstance(item, (list, tuple)):\n            for x in item:\n                out.append(x)\n        else:\n            out.append(item)\n    return out\n",
+  "cases": [
+    {"case_id": 0, "args": [[]], "expect": []},
+    {"case_id": 1, "args": [[1, 2]], "expect": [1, 2]},
+    {"case_id": 2, "args": [[[1, 2], [3]]], "expect": [1, 2, 3]},
+    {"case_id": 3, "args": [[[], 1]], "expect": [1]},
+    {"case_id": 4, "args": [[[1], [2], [3]]], "expect": [1, 2, 3]},
+    {"case_id": 5, "args": [[[1, 2, 3]]], "expect": [1, 2, 3]}
+  ]
+}

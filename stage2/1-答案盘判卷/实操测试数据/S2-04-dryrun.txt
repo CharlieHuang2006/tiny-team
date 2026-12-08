@@ -1,0 +1,18 @@
+# S2-04 dry run: every bank solution, judged by the reference model
+# labels = task x case x {ref, wrong0, wrong1}
+task      n   PASS   FAIL   false-pass
+   1     15      5     10   0
+   2     15      5     10   0
+   3     15     10      5   0
+   4     15      7      8   0
+   5     15     10      5   0
+   6     15     10      5   0
+   7     15      6      9   0
+   8     15     12      3   0
+   9     15     10      5   0
+  10     15     10      5   0
+
+totals: labels 150  PASS 85  FAIL 65  UNKNOWN 0  ERROR 0  MISMATCH 0
+false PASS = 0 (first metric), truth mismatches = 0, bank sha256 = 6612d42cd2ba7a9176af0ffcbae1986c29a0bcacdc5b3d8caa5989591bc03c4a
+
+# independent truth: judge_client.truth_normalise, its own rstrip implementation

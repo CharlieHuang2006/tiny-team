@@ -1,0 +1,63 @@
+{
+ "task_id": 28117,
+ "entry": "remove_outer_parens",
+ "src": "def remove_outer_parens(s):\n    return s\n",
+ "cases": [
+  {
+   "case_id": 0,
+   "args": [
+    ""
+   ],
+   "expect": ""
+  },
+  {
+   "case_id": 1,
+   "args": [
+    "()"
+   ],
+   "expect": ""
+  },
+  {
+   "case_id": 2,
+   "args": [
+    "(())"
+   ],
+   "expect": "()"
+  },
+  {
+   "case_id": 3,
+   "args": [
+    "(()())"
+   ],
+   "expect": "()()"
+  },
+  {
+   "case_id": 4,
+   "args": [
+    "()()"
+   ],
+   "expect": ""
+  },
+  {
+   "case_id": 5,
+   "args": [
+    "(()())(())"
+   ],
+   "expect": "()()()"
+  },
+  {
+   "case_id": 6,
+   "args": [
+    "(()())(())(()(()))"
+   ],
+   "expect": "()()()()(())"
+  },
+  {
+   "case_id": 7,
+   "args": [
+    "(())()"
+   ],
+   "expect": "()"
+  }
+ ]
+}

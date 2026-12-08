@@ -1,0 +1,8 @@
+{"task_id": 1313, "entry": "reverse_words", "src": "def reverse_words(s):\n    if s == '':\n        return ''\n    words = s.split(' ')\n    out = []\n    i = len(words) - 1\n    while i >= 0:\n        out.append(words[i])\n        i -= 1\n    return ' '.join(out)\n", "cases": [
+{"case_id": 0, "args": [""], "expect": ""},
+{"case_id": 1, "args": ["a"], "expect": "a"},
+{"case_id": 2, "args": ["a b"], "expect": "b a"},
+{"case_id": 3, "args": ["hello world"], "expect": "world hello"},
+{"case_id": 4, "args": ["one two three"], "expect": "three two one"},
+{"case_id": 5, "args": ["aa bb cc dd"], "expect": "dd cc bb aa"}
+]}

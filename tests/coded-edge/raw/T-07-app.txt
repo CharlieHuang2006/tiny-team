@@ -1,0 +1,6 @@
+coordinator: wrote-from usbserial-COORD-38-18-2b-db-67-18-app.bin size=3145728 sha256=545ae57db160c92c7b1a9919c26e2e9428d2a0fac5791a397a9c86bf4410c059
+   read app[0x10000,+0x300000] sha256=545ae57db160c92c7b1a9919c26e2e9428d2a0fac5791a397a9c86bf4410c059  MATCH=True
+A: wrote-from usbmodem-A-e8-f6-0a-a7-9b-14-app.bin size=1048576 sha256=faaf089ffc631ee0895e75127c383136943dfd6abd98da1f013fe01610d09af8
+   read app[0x10000,+0x100000] sha256=faaf089ffc631ee0895e75127c383136943dfd6abd98da1f013fe01610d09af8  MATCH=True
+B: wrote-from B-app-orig.bin size=1048576 sha256=11fcfb5bf72146c670829e60054b21c35ad60ac404e2483bfa4619c9951e632f
+   read app[0x10000,+0x100000] sha256=11fcfb5bf72146c670829e60054b21c35ad60ac404e2483bfa4619c9951e632f  MATCH=True

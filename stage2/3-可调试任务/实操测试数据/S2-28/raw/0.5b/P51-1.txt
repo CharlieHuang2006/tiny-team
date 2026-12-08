@@ -1,0 +1,139 @@
+===
+
+## 示例
+
+### 示例 1
+
+```json
+{
+  "task_id": 1,
+  "entry": "count_char",
+  "src": "def count_char(s, ch):\n    n = 0\n    ...\n",
+  "cases": [
+    {"case_id": 0, "args": ["", "a"], "expect": 0},
+    {"case_id": 1, "args": ["aaa", "a"], "expect": 3}
+  ]
+}
+```
+
+#### 说明
+- `entry`：`count_char`。
+- `src`：`def count_char(s, ch):\n    n = 0\n    ...\n`
+- `cases`：1 个用例。
+- `case_id` 和 `args` 都是 `int`，`expect` 是 `int`。
+
+### 示例 2
+
+```json
+{
+  "task_id": 2,
+  "entry": "collapse_adjacent",
+  "src": "def collapse_adjacent(s)\n    return s"
+}
+```
+
+#### 说明
+- `entry`：`collapse_adjacent`。
+- `src`：`def collapse_adjacent(s)\n    return s`
+- `cases`：0 个用例。
+- `case_id` 和 `args` 都是 `int`，`expect` 是 `int`。
+
+### 示例 3
+
+```json
+{
+  "task_id": 3,
+  "entry": "collapse_adjacent",
+  "src": "def collapse_adjacent(s)\n    return s\n"
+}
+```
+
+#### 说明
+- `entry`：`collapse_adjacent`。
+- `src`：`def collapse_adjacent(s)\n    return s\n`
+- `cases`：0 个用例。
+- `case_id` 和 `args` 都是 `int`，`expect` 是 `int`。
+
+### 示例 4
+
+```json
+{
+  "task_id": 4,
+  "entry": "collapse_adjacent",
+  "src": "def collapse_adjacent(s)\n    return s\n"
+}
+```
+
+#### 说明
+- `entry`：`collapse_adjacent`。
+- `src`：`def collapse_adjacent(s)\n    return s\n`
+- `cases`：0 个用例。
+- `case_id` 和 `args` 都是 `int`，`expect` 是 `int`。
+
+### 示例 5
+
+```json
+{
+  "task_id": 5,
+  "entry": "collapse_adjacent",
+  "src": "def collapse_adjacent(s)\n    return s\n"
+}
+```
+
+#### 说明
+- `entry`：`collapse_adjacent`。
+- `src`：`def collapse_adjacent(s)\n    return s\n`
+- `cases`：0 个用例。
+- `case_id` 和 `args` 都是 `int`，`expect` 是 `int`。
+
+### 示例 6
+
+```json
+{
+  "task_id": 6,
+  "entry": "collapse_adjacent",
+  "src": "def collapse_adjacent(s)\n    return s\n"
+}
+```
+
+#### 说明
+- `entry`：`collapse_adjacent`。
+- `src`：`def collapse_adjacent(s)\n    return s\n`
+- `cases`：0 个用例。
+- `case_id` 和 `args` 都是 `int`，`expect` 是 `int`。
+
+### 示例 7
+
+```json
+{
+  "task_id": 7,
+  "entry": "count_char",
+  "src": "def count_char(s, ch):\n    n = 0\n    ...\n",
+  "cases": [
+    {"case_id": 0, "args": ["", "a"], "expect": 0},
+    {"case_id": 1, "args": ["aaa", "a"], "expect": 3}
+  ]
+}
+```
+
+#### 说明
+- `entry`：`count_char`。
+- `src`：`def count_char(s, ch):\n    n = 0\n    ...\n`
+- `cases`：1 个用例。
+- `case_id` 和 `args` 都是 `int`，`expect` 是 `int`。
+
+### 示例 8
+
+```json
+{
+  "task_id": 8,
+  "entry": "collapse_adjacent",
+  "src": "def collapse_adjacent(s)\n    return s\n"
+}
+```
+
+#### 说明
+- `entry`：`collapse_adjacent`。
+- `src`：`def collapse_adjacent(s)\n    return s\n`
+- `cases`：0 个用例。
+- `case_id` 和 `args`

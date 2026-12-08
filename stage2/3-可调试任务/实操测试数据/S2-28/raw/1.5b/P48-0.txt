@@ -1,0 +1,49 @@
+```json
+{
+  "task_id": 1422,
+  "entry": "longest_palindrome_len",
+  "src": "def longest_palindrome_len(s):\n    n = len(s)\n    for i in range(n):\n        for j in range(i, n):\n            if s[i:j+1] == s[i:j+1][::-1]:\n                return j - i + 1\n    return 1",
+  "cases": [
+    {"case_id": 0, "args": [""], "expect": 0},
+    {"case_id": 1, "args": ["a"], "expect": 1},
+    {"case_id": 2, "args": ["ab"], "expect": 1},
+    {"case_id": 3, "args": ["aba"], "expect": 2},
+    {"case_id": 4, "args": ["abba"], "expect": 4},
+    {"case_id": 5, "args": ["abc"], "expect": 1},
+    {"case_id": 6, "args": ["abcd"], "expect": 2},
+    {"case_id": 7, "args": ["abcde"], "expect": 3},
+    {"case_id": 8, "args": ["abcdef"], "expect": 4},
+    {"case_id": 9, "args": ["abcdefg"], "expect": 5},
+    {"case_id": 10, "args": ["abcdefgh"], "expect": 6},
+    {"case_id": 11, "args": ["abcdefghi"], "expect": 7},
+    {"case_id": 12, "args": ["abcdefghij"], "expect": 8},
+    {"case_id": 13, "args": ["abcdefghijk"], "expect": 9},
+    {"case_id": 14, "args": ["abcdefghijkl"], "expect": 10},
+    {"case_id": 15, "args": ["abcdefghijklm"], "expect": 11},
+    {"case_id": 16, "args": ["abcdefghijklmn"], "expect": 12},
+    {"case_id": 17, "args": ["abcdefghijklmnop"], "expect": 13},
+    {"case_id": 18, "args": ["abcdefghijklmnopq"], "expect": 14},
+    {"case_id": 19, "args": ["abcdefghijklmnopqrst"], "expect": 15},
+    {"case_id": 20, "args": ["abcdefghijklmnopqrstuv"], "expect": 16},
+    {"case_id": 21, "args": ["abcdefghijklmnopqrstuvwxyz"], "expect": 17},
+    {"case_id": 22, "args": ["abcdefghijklmnopqrstuvwxyza"], "expect": 18},
+    {"case_id": 23, "args": ["abcdefghijklmnopqrstuvwxyzab"], "expect": 19},
+    {"case_id": 24, "args": ["abcdefghijklmnopqrstuvwxyzabc"], "expect": 20},
+    {"case_id": 25, "args": ["abcdefghijklmnopqrstuvwxyzabcd"], "expect": 21},
+    {"case_id": 26, "args": ["abcdefghijklmnopqrstuvwxyzabcde"], "expect": 22},
+    {"case_id": 27, "args": ["abcdefghijklmnopqrstuvwxyzabcdef"], "expect": 23},
+    {"case_id": 28, "args": ["abcdefghijklmnopqrstuvwxyzabcdefg"], "expect": 24},
+    {"case_id": 29, "args": ["abcdefghijklmnopqrstuvwxyzabcdefgh"], "expect": 25},
+    {"case_id": 30, "args": ["abcdefghijklmnopqrstuvwxyzabcdefghij"], "expect": 26},
+    {"case_id": 31, "args": ["abcdefghijklmnopqrstuvwxyzabcdefghijkl"], "expect": 27},
+    {"case_id": 32, "args": ["abcdefghijklmnopqrstuvwxyzabcdefghijklm"], "expect": 28}
+  ]
+}
+```json
+```json
+{
+  "task_id": 1422,
+  "entry": "longest_palindrome_len",
+  "src": "def longest_palindrome_len(s):\n    n = len(s)\n    for i in range(n):\n        for j in range(i, n):\n            if s[i:j+1] == s[i:j+1][::-1]:\n                return j - i + 1\n    return 1",
+  "cases": [
+    {"case_id": 0, "args": [""],

@@ -1,0 +1,141 @@
+例如：`{"task_id": 7, "entry": "count_char", "src": "def count_char(s, ch):\n    n = 0\n    ...\n", "cases": [{"case_id": 0, "args": ["", "a"], "expect": 0}]}`。
+
+---
+
+### 剩下的任务
+- **第 1 个**：[Python] 函数 `reverse`（反转字符串），用例覆盖空 / 单 / 多个元素。
+- **第 2 个**：[Python] 函数 `count_char`（字符串中某个字符出现的次数），用例覆盖空 / 单 / 多个元素。
+- **第 3 个**：[Python] 函数 `fibonacci`（斐波那契数列），用例覆盖空 / 单 / 多个元素。
+- **第 4 个**：[Python] 函数 `reverse_words`（反转字符串中的单词），用例覆盖空 / 单 / 多个元素。
+
+---
+
+### 交任务时，不要在 `visible.json` 和 `spec` 中重复添加用例，只在 `src` 和 `entry` 中添加。
+
+---
+
+### 交任务时，不要在 `visible.json` 和 `spec` 中重复添加用例，只在 `src` 和 `entry` 中添加。
+
+---
+
+---
+
+### 交任务时，不要在 `visible.json` 和 `spec` 中重复添加用例，只在 `src` 和 `entry` 中添加。
+
+---
+
+### 交任务时，不要在 `visible.json` 和 `spec` 中重复添加用例，只在 `src` 和 `entry` 中添加。
+
+---
+
+---
+
+### 交任务时，不要在 `visible.json` 和 `spec` 中重复添加用例，只在 `src` 和 `entry` 中添加。
+
+---
+
+---
+
+### 交任务时，不要在 `visible.json` 和 `spec` 中重复添加用例，只在 `src` 和 `entry` 中添加。
+
+---
+
+---
+
+### 交任务时，不要在 `visible.json` 和 `spec` 中重复添加用例，只在 `src` 和 `entry` 中添加。
+
+---
+
+---
+
+### 交任务时，不要在 `visible.json` 和 `spec` 中重复添加用例，只在 `src` 和 `entry` 中添加。
+
+---
+
+---
+
+### 交任务时，不要在 `visible.json` 和 `spec` 中重复添加用例，只在 `src` 和 `entry` 中添加。
+
+---
+
+---
+
+### 交任务时，不要在 `visible.json` 和 `spec` 中重复添加用例，只在 `src` 和 `entry` 中添加。
+
+---
+
+---
+
+### 交任务时，不要在 `visible.json` 和 `spec` 中重复添加用例，只在 `src` 和 `entry` 中添加。
+
+---
+
+---
+
+### 交任务时，不要在 `visible.json` 和 `spec` 中重复添加用例，只在 `src` 和 `entry` 中添加。
+
+---
+
+---
+
+### 交任务时，不要在 `visible.json` 和 `spec` 中重复添加用例，只在 `src` 和 `entry` 中添加。
+
+---
+
+---
+
+### 交任务时，不要在 `visible.json` 和 `spec` 中重复添加用例，只在 `src` 和 `entry` 中添加。
+
+---
+
+---
+
+### 交任务时，不要在 `visible.json` 和 `spec` 中重复添加用例，只在 `src` 和 `entry` 中添加。
+
+---
+
+---
+
+### 交任务时，不要在 `visible.json` 和 `spec` 中重复添加用例，只在 `src` 和 `entry` 中添加。
+
+---
+
+---
+
+### 交任务时，不要在 `visible.json` 和 `spec` 中重复添加用例，只在 `src` 和 `entry` 中添加。
+
+---
+
+---
+
+### 交任务时，不要在 `visible.json` 和 `spec` 中重复添加用例，只在 `src` 和 `entry` 中添加。
+
+---
+
+---
+
+### 交任务时，不要在 `visible.json` 和 `spec` 中重复添加用例，只在 `src` 和 `entry` 中添加。
+
+---
+
+---
+
+### 交任务时，不要在 `visible.json` 和 `spec` 中重复添加用例，只在 `src` 和 `entry` 中添加。
+
+---
+
+---
+
+### 交任务时，不要在 `visible.json` 和 `spec` 中重复添加用例，只在 `src` 和 `entry` 中添加。
+
+---
+
+---
+
+### 交任务时，不要在 `visible.json` 和 `spec` 中重复添加用例，只在 `src` 和 `entry` 中添加。
+
+---
+
+---
+
+### 交任务时，不要在 `visible

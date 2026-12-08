@@ -1,0 +1,94 @@
+{
+ "task_id": 28075,
+ "entry": "sum_by_depth",
+ "src": "def sum_by_depth(nums):\n    total = 0\n    for x in nums:\n        if x == 0:\n            total += 0\n        else:\n            total += x\n    return total\n",
+ "cases": [
+  {
+   "case_id": 0,
+   "args": [
+    []
+   ],
+   "expect": []
+  },
+  {
+   "case_id": 1,
+   "args": [
+    [
+     1,
+     2
+    ]
+   ],
+   "expect": [
+    3
+   ]
+  },
+  {
+   "case_id": 2,
+   "args": [
+    [
+     1,
+     [
+      2,
+      3
+     ]
+    ]
+   ],
+   "expect": [
+    1,
+    5
+   ]
+  },
+  {
+   "case_id": 3,
+   "args": [
+    [
+     [
+      1
+     ],
+     [
+      2
+     ]
+    ]
+   ],
+   "expect": [
+    0,
+    3
+   ]
+  },
+  {
+   "case_id": 4,
+   "args": [
+    [
+     1,
+     [
+      2,
+      [
+       3
+      ]
+     ]
+    ]
+   ],
+   "expect": [
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "case_id": 5,
+   "args": [
+    [
+     -1,
+     [
+      -2,
+      5
+     ]
+    ]
+   ],
+   "expect": [
+    -1,
+    3
+   ]
+  }
+ ]
+}

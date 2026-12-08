@@ -1,0 +1,18 @@
+# S2-02 mutation: bb_verify chain check short-circuited (if False and ...)
+# command: perl -pi -e s/if want != r[rec_hash]:/if False and .../ bb_verify.py ; python3 -m unittest discover -s tests
+
+### mutation M1: bb_verify 链校验被短路（if False and ...）
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "~/.cline/data/workspaces/chat/learning-loop/mini-team/Project Stage 2/2-黑盒记录/code/tests/test_verify.py", line 80, in test_plausible_edit_with_fixed_crc_is_caught_by_the_chain
+    self.assertFalse(res["ok"])
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^
+AssertionError: True is not false
+
+----------------------------------------------------------------------
+Ran 45 tests in 0.015s
+
+FAILED (failures=1)
+{"bytes_pending": 0, "frames": 2, "lines": 2, "messages": 2, "next_msg_id": 3, "offset": 96, "skipped": 0}
+
+# restored from /tmp/bb_verify.orig; full suite green again (see S2-02-unittest.txt)

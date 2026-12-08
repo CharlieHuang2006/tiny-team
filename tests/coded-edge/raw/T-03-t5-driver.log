@@ -1,0 +1,5 @@
+=== batch 0  id-base 1000  (mesh settled 25s)
+booting: draining 0s
+[00] seed=20261128 coded=False t_k=None copies=0 direct=False t=None local=0.011ms
+[01] seed=20261129 coded=False t_k=None copies=0 direct=False t=None local=0.069ms
+[02] seed=20261130 coded=False t_k=None copies=0 direct=False t=None local=0.066ms

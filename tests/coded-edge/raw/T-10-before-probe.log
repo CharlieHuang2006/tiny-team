@@ -1,0 +1,31 @@
+# T-10 probe tag=before port=/dev/cu.usbserial-COORD baud=115200 runs=10 interval=10.0 burst=3 gap=0.3 base_id=3000 seed=20261201 reset=True settle=22
+# reset done, settle 22 s
+>>> run=0 id=3000 237B t=0.000
+    no reply within 20 s - unknown, not 0 s
+>>> run=1 id=3001 237B t=0.000
+    no reply within 20 s - unknown, not 0 s
+>>> run=2 id=3002 237B t=0.000
+    no reply within 20 s - unknown, not 0 s
+>>> run=3 id=3003 237B t=0.000
+    no reply within 20 s - unknown, not 0 s
+>>> run=4 id=3004 237B t=0.000
+    no reply within 20 s - unknown, not 0 s
+>>> run=5 id=3005 237B t=0.000
+    no reply within 20 s - unknown, not 0 s
+>>> run=6 id=3006 237B t=0.000
+    no reply within 20 s - unknown, not 0 s
+>>> run=7 id=3007 237B t=0.000
+    no reply within 20 s - unknown, not 0 s
+>>> run=8 id=3008 237B t=0.000
+    no reply within 20 s - unknown, not 0 s
+>>> run=9 id=3009 237B t=0.000
+    no reply within 20 s - unknown, not 0 s
+>>> burst rank=0 id=3500 237B t=0.001
+>>> burst rank=1 id=3501 237B t=0.307
+>>> burst rank=2 id=3502 237B t=0.608
+    rank=0 no reply within 40 s
+    rank=1 no reply within 40 s
+    rank=2 no reply within 40 s
+
+# single: replies 0/10, value+crc ok 0/10, median n/a s, max n/a s
+# burst: rank0=none, rank1=none, rank2=none

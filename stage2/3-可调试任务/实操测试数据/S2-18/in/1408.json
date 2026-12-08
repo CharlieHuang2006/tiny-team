@@ -1,0 +1,15 @@
+{
+  "task_id": 1408,
+  "entry": "int_to_roman",
+  "src": "def int_to_roman(n):\n    return None\n",
+  "cases": [
+    {"case_id": 0, "args": [1], "expect": "I"},
+    {"case_id": 1, "args": [4], "expect": "IV"},
+    {"case_id": 2, "args": [9], "expect": "IX"},
+    {"case_id": 3, "args": [40], "expect": "XL"},
+    {"case_id": 4, "args": [58], "expect": "LVIII"},
+    {"case_id": 5, "args": [1994], "expect": "MCMXCIV"},
+    {"case_id": 6, "args": [3999], "expect": "MMMCMXCIX"},
+    {"case_id": 7, "args": [444], "expect": "CDXLIV"}
+  ]
+}

@@ -1,0 +1,514 @@
+FF...E.E....FF...F...F..........E..booting: draining 0s
+[00] seed=5 repeat=True t=0.0 copies=6
+[01] seed=6 repeat=True t=0.0 copies=6
+~/.cline/data/workspaces/chat/learning-loop/mini-team/测试/coded/tests/test_drivers.py:155: ResourceWarning: unclosed file <_io.TextIOWrapper name='/var/folders/x2/4lt__6_x023gbb3r2n93mhv00000gn/T/tmpq9m_lx3x/crc-summary.json' mode='r' encoding='utf-8'>
+  s = json.load(open(summ, encoding="utf-8"))["summary"]
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+.{
+ "arrived": {
+  "max": 3,
+  "median": 3.0,
+  "min": 3,
+  "n": 2
+ },
+ "block_rows": 10,
+ "coded_attempts": 2,
+ "coded_ok": 2,
+ "coded_t_all_s": {
+  "n": 0
+ },
+ "coded_t_k_s": {
+  "n": 0
+ },
+ "decode_ms": {
+  "max": 0.0,
+  "median": 0.0,
+  "min": 0.0,
+  "n": 2
+ },
+ "encoding": "repeat",
+ "k": 1,
+ "line_bytes_here": 240,
+ "line_cap_bytes": 254,
+ "max_block_rows_here": 10,
+ "max_cells_per_shard": 64,
+ "n": 3,
+ "physical_copies": {
+  "max": 6,
+  "median": 6.0,
+  "min": 6,
+  "n": 2
+ },
+ "redundancy": 3.0,
+ "rejected": {
+  "max": 0,
+  "median": 0.0,
+  "min": 0,
+  "n": 2
+ },
+ "req_bytes": {
+  "max": 74,
+  "median": 74.0,
+  "min": 74,
+  "n": 2
+ },
+ "runs": 2,
+ "seed": 5,
+ "task": "crc",
+ "to_local": [],
+ "vec_len": 4
+}
+booting: draining 0s
+[00] seed=11 coded=False t_k=0.0 copies=5 direct=True t=0.0 local=0.009ms
+~/.cline/data/workspaces/chat/learning-loop/mini-team/测试/coded/tests/test_drivers.py:139: ResourceWarning: unclosed file <_io.TextIOWrapper name='/var/folders/x2/4lt__6_x023gbb3r2n93mhv00000gn/T/tmpwjx8hwo4/local-summary.json' mode='r' encoding='utf-8'>
+  data = json.load(open(summ, encoding="utf-8"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+F{
+ "arrived": {
+  "max": 3,
+  "median": 3,
+  "min": 3,
+  "n": 1
+ },
+ "block_rows": 9,
+ "coded_attempts": 1,
+ "coded_ok": 0,
+ "coded_t_all_s": {
+  "n": 0
+ },
+ "coded_t_k_s": {
+  "n": 0
+ },
+ "decode_ms": {
+  "n": 0
+ },
+ "direct_bytes": {
+  "max": 223,
+  "median": 223,
+  "min": 223,
+  "n": 1
+ },
+ "direct_ok": 1,
+ "direct_t_s": {
+  "max": 0.0,
+  "median": 0.0,
+  "min": 0.0,
+  "n": 1
+ },
+ "encoding": "parity",
+ "k": 2,
+ "line_bytes_here": 223,
+ "line_cap_bytes": 254,
+ "local_ms": {
+  "max": 0.009,
+  "median": 0.009,
+  "min": 0.009,
+  "n": 1
+ },
+ "max_block_rows_here": 10,
+ "max_cells_per_shard": 64,
+ "n": 3,
+ "physical_copies": {
+  "max": 5,
+  "median": 5,
+  "min": 5,
+  "n": 1
+ },
+ "redundancy": 1.5,
+ "rejected": {
+  "max": 0,
+  "median": 0,
+  "min": 0,
+  "n": 1
+ },
+ "req_bytes": {
+  "max": 239,
+  "median": 239,
+  "min": 239,
+  "n": 1
+ },
+ "runs": 1,
+ "seed": 11,
+ "task": "mv",
+ "to_local": [
+  0
+ ],
+ "vec_len": 4
+}
+booting: draining 0s
+[00] seed=7 coded=False t_k=0.0 copies=6 direct=True t=0.0 local=0.009ms
+[01] seed=8 coded=False t_k=0.0 copies=6 direct=True t=0.0 local=0.011ms
+[02] seed=9 coded=False t_k=0.0 copies=6 direct=True t=0.0 local=0.012ms
+~/.cline/data/workspaces/chat/learning-loop/mini-team/测试/coded/tests/test_drivers.py:112: ResourceWarning: unclosed file <_io.TextIOWrapper name='/var/folders/x2/4lt__6_x023gbb3r2n93mhv00000gn/T/tmpej84_f2o/mv-summary.json' mode='r' encoding='utf-8'>
+  data = json.load(open(summ, encoding="utf-8"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+F.{
+ "arrived": {
+  "max": 3,
+  "median": 3,
+  "min": 3,
+  "n": 3
+ },
+ "block_rows": 10,
+ "coded_attempts": 3,
+ "coded_ok": 0,
+ "coded_t_all_s": {
+  "n": 0
+ },
+ "coded_t_k_s": {
+  "n": 0
+ },
+ "decode_ms": {
+  "n": 0
+ },
+ "direct_bytes": {
+  "max": 240,
+  "median": 240,
+  "min": 240,
+  "n": 3
+ },
+ "direct_ok": 3,
+ "direct_t_s": {
+  "max": 0.0,
+  "median": 0.0,
+  "min": 0.0,
+  "n": 2
+ },
+ "encoding": "parity",
+ "k": 2,
+ "line_bytes_here": 240,
+ "line_cap_bytes": 254,
+ "local_ms": {
+  "max": 0.012,
+  "median": 0.011,
+  "min": 0.009,
+  "n": 3
+ },
+ "max_block_rows_here": 10,
+ "max_cells_per_shard": 64,
+ "n": 3,
+ "physical_copies": {
+  "max": 6,
+  "median": 6,
+  "min": 6,
+  "n": 3
+ },
+ "redundancy": 1.5,
+ "rejected": {
+  "max": 0,
+  "median": 0,
+  "min": 0,
+  "n": 3
+ },
+ "req_bytes": {
+  "max": 237,
+  "median": 237,
+  "min": 237,
+  "n": 3
+ },
+ "runs": 3,
+ "seed": 7,
+ "task": "mv",
+ "to_local": [],
+ "vec_len": 4
+}
+booting: draining 0s
+{"arrived": [0, 1], "case": "drop-one-of-parity", "expect": "decode", "observed": "decoded", "ok": true, "rejected": 0, "t_s": 0.0}
+{"arrived": [0, 3], "case": "drop-two-of-four", "expect": "decode", "observed": "decoded", "ok": false, "rejected": 0, "t_s": 0.0}
+{"arrived": [1], "case": "drop-too-many", "expect": "refuse", "observed": "refused: 1 of 4 shards arrived, need 2", "ok": true, "rejected": 0, "t_s": 0.0}
+{"arrived": [0, 1], "case": "silent-copies-d1", "expect": "decode", "observed": "decoded", "ok": true, "rejected": 0, "t_s": 0.0}
+{"arrived": [0, 1], "case": "bad-checksum-f1", "expect": "decode", "observed": "decoded", "ok": true, "rejected": 2, "t_s": 0.001}
+{"arrived": [0, 1, 2], "case": "self-consistent-wrong-f2-spare", "expect": "refuse", "observed": "refused: k-subsets (0, 1) and (0, 2) decode differently: at least one of shards [0, 1, 2] is wrong", "ok": true, "rejected": 0, "t_s": 0.002}
+{"arrived": [0, 2], "case": "self-consistent-wrong-f2-minimum", "expect": "false_accept", "observed": "decoded", "ok": true, "rejected": 0, "t_s": 0.001}
+{"arrived": [0, 1], "case": "straggler-y1500", "expect": "decode", "observed": "decoded", "ok": true, "rejected": 0, "t_s": 0.001}
+{"arrived": [0, 1, 2], "case": "repeat-agree", "expect": "ok", "observed": "decoded", "ok": true, "rejected": 0, "t_s": 0.0}
+{"arrived": [0, 1, 2], "case": "repeat-f2-disagree", "expect": "refuse", "observed": "refused: copies disagree: ['f36e92f2', 'f36e92f3']", "ok": true, "rejected": 0, "t_s": 0.0}
+{"arrived": [0], "case": "repeat-d1-silent", "expect": "ok", "observed": "decoded", "ok": true, "rejected": 0, "t_s": 0.0}
+~/.cline/data/workspaces/chat/learning-loop/mini-team/测试/coded/tests/test_drivers.py:169: ResourceWarning: unclosed file <_io.TextIOWrapper name='/var/folders/x2/4lt__6_x023gbb3r2n93mhv00000gn/T/tmprr4to8ch/faults-summary.json' mode='r' encoding='utf-8'>
+  data = json.load(open(summ, encoding="utf-8"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+F...........FF.....
+======================================================================
+ERROR: test_mds_any_three_of_five_agree (test_codec.TestConsistency.test_mds_any_three_of_five_agree)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "~/.cline/data/workspaces/chat/learning-loop/mini-team/测试/coded/tests/test_codec.py", line 213, in test_mds_any_three_of_five_agree
+    got, checks = codec.decode_consistent(gen, res, 3, 2)
+                  ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^
+  File "~/.cline/data/workspaces/chat/learning-loop/mini-team/测试/coded/tests/../codec.py", line 169, in decode_consistent
+    raise InconsistentShards(
+        "k-subsets %r and %r decode differently: at least one of shards %r is wrong"
+        % (combos[0], combo, avail))
+codec.InconsistentShards: k-subsets (0, 1, 2) and (0, 1, 3) decode differently: at least one of shards [0, 1, 2, 3, 4] is wrong
+
+======================================================================
+ERROR: test_three_consistent_shards_decode_to_the_same_answer (test_codec.TestConsistency.test_three_consistent_shards_decode_to_the_same_answer)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "~/.cline/data/workspaces/chat/learning-loop/mini-team/测试/coded/tests/test_codec.py", line 184, in test_three_consistent_shards_decode_to_the_same_answer
+    blocks, checks = codec.decode_consistent(self.gen, self.res, 2, 2)
+                     ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "~/.cline/data/workspaces/chat/learning-loop/mini-team/测试/coded/tests/../codec.py", line 169, in decode_consistent
+    raise InconsistentShards(
+        "k-subsets %r and %r decode differently: at least one of shards %r is wrong"
+        % (combos[0], combo, avail))
+codec.InconsistentShards: k-subsets (0, 1) and (0, 2) decode differently: at least one of shards [0, 1, 2] is wrong
+
+======================================================================
+ERROR: test_consistent_three_shards_are_cross_checked (test_dispatch.TestRecorder.test_consistent_three_shards_are_cross_checked)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "~/.cline/data/workspaces/chat/learning-loop/mini-team/测试/coded/tests/../dispatch.py", line 242, in run_coded_mv
+    blocks, crosschecks = codec.decode_consistent(gen, vals, k, w)
+                          ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "~/.cline/data/workspaces/chat/learning-loop/mini-team/测试/coded/tests/../codec.py", line 169, in decode_consistent
+    raise InconsistentShards(
+        "k-subsets %r and %r decode differently: at least one of shards %r is wrong"
+        % (combos[0], combo, avail))
+codec.InconsistentShards: k-subsets (0, 1) and (0, 2) decode differently: at least one of shards [0, 1, 2] is wrong
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "~/.cline/data/workspaces/chat/learning-loop/mini-team/测试/coded/tests/test_dispatch.py", line 144, in test_consistent_three_shards_are_cross_checked
+    res = dispatch.run_coded_mv(link, task, "parity", 3, 2, timeout=0.3,
+                                early_stop=3, gap=0)
+  File "~/.cline/data/workspaces/chat/learning-loop/mini-team/测试/coded/tests/../dispatch.py", line 247, in run_coded_mv
+    raise CannotReconstruct(str(exc), result)
+dispatch.CannotReconstruct: k-subsets (0, 1) and (0, 2) decode differently: at least one of shards [0, 1, 2] is wrong
+
+======================================================================
+FAIL: test_inverse_round_trip (test_codec.TestArithmetic.test_inverse_round_trip)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "~/.cline/data/workspaces/chat/learning-loop/mini-team/测试/coded/tests/test_codec.py", line 141, in test_inverse_round_trip
+    self.assertEqual(ident, [[1 if i == j else 0 for j in range(3)]
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                             for i in range(3)])
+                             ^^^^^^^^^^^^^^^^^^^
+AssertionError: Lists differ: [[40822, 16740, 48613], [23496, 52113, 45249], [61764, 55149, 48489]] != [[1, 0, 0], [0, 1, 0], [0, 0, 1]]
+
+First differing element 0:
+[40822, 16740, 48613]
+[1, 0, 0]
+
+- [[40822, 16740, 48613], [23496, 52113, 45249], [61764, 55149, 48489]]
++ [[1, 0, 0], [0, 1, 0], [0, 0, 1]]
+
+======================================================================
+FAIL: test_singular_matrix_raises_instead_of_guessing (test_codec.TestArithmetic.test_singular_matrix_raises_instead_of_guessing)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "~/.cline/data/workspaces/chat/learning-loop/mini-team/测试/coded/tests/test_codec.py", line 145, in test_singular_matrix_raises_instead_of_guessing
+    with self.assertRaises(codec.SingularMatrix):
+         ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: SingularMatrix not raised
+
+======================================================================
+FAIL: test_any_k_of_n_restore_for_4_2_5_3_and_3_2 (test_codec.TestMDS.test_any_k_of_n_restore_for_4_2_5_3_and_3_2)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "~/.cline/data/workspaces/chat/learning-loop/mini-team/测试/coded/tests/test_codec.py", line 88, in test_any_k_of_n_restore_for_4_2_5_3_and_3_2
+    self.assertEqual(got, block_results, "n=%d k=%d shards=%r" % (n, k, idxs))
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: Lists differ: [[55146, 11150], [53462, 44640]] != [[56830, 43181], [63837, 33490]]
+
+First differing element 0:
+[55146, 11150]
+[56830, 43181]
+
+- [[55146, 11150], [53462, 44640]]
++ [[56830, 43181], [63837, 33490]] : n=4 k=2 shards=(0, 1)
+
+======================================================================
+FAIL: test_k_plus_2_locates_one_wrong_shard (test_codec.TestMDS.test_k_plus_2_locates_one_wrong_shard)
+n = k + 2 is the smallest n where a single bad shard can be placed:
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "~/.cline/data/workspaces/chat/learning-loop/mini-team/测试/coded/tests/test_codec.py", line 106, in test_k_plus_2_locates_one_wrong_shard
+    self.assertEqual(got, block_results)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+AssertionError: Lists differ: [[28723, 12799], [3530, 28310]] != [[53916, 62809], [40328, 15511]]
+
+First differing element 0:
+[28723, 12799]
+[53916, 62809]
+
+- [[28723, 12799], [3530, 28310]]
++ [[53916, 62809], [40328, 15511]]
+
+======================================================================
+FAIL: test_any_two_of_three_restore_bit_exactly (test_codec.TestParity.test_any_two_of_three_restore_bit_exactly)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "~/.cline/data/workspaces/chat/learning-loop/mini-team/测试/coded/tests/test_codec.py", line 59, in test_any_two_of_three_restore_bit_exactly
+    self.assertEqual(got, block_results, "shards %r" % (idxs,))
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: Lists differ: [[54794, 6229, 56659], [27598, 22853, 11462]] != [[54794, 6229, 56659], [38325, 16624, 20324]]
+
+First differing element 1:
+[27598, 22853, 11462]
+[38325, 16624, 20324]
+
+- [[54794, 6229, 56659], [27598, 22853, 11462]]
++ [[54794, 6229, 56659], [38325, 16624, 20324]] : shards (0, 2)
+
+======================================================================
+FAIL: test_any_two_of_three_decodes_bit_exactly (test_dispatch.TestCodedMv.test_any_two_of_three_decodes_bit_exactly)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "~/.cline/data/workspaces/chat/learning-loop/mini-team/测试/coded/tests/test_dispatch.py", line 55, in test_any_two_of_three_decodes_bit_exactly
+    self.assertTrue(res["ok"], "shards %r" % (keep,))
+    ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: False is not true : shards (0, 2)
+
+======================================================================
+FAIL: test_local_shard_takes_the_local_path_and_one_copy (test_drivers.TestBenchDriver.test_local_shard_takes_the_local_path_and_one_copy)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "~/.cline/data/workspaces/chat/learning-loop/mini-team/测试/coded/tests/test_drivers.py", line 140, in test_local_shard_takes_the_local_path_and_one_copy
+    self.assertEqual(data["summary"]["coded_ok"], 1)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: 0 != 1
+
+======================================================================
+FAIL: test_mv_benchmark_runs_green_and_counts_physical_copies (test_drivers.TestBenchDriver.test_mv_benchmark_runs_green_and_counts_physical_copies)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "~/.cline/data/workspaces/chat/learning-loop/mini-team/测试/coded/tests/test_drivers.py", line 114, in test_mv_benchmark_runs_green_and_counts_physical_copies
+    self.assertEqual(s["coded_ok"], 3)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+AssertionError: 0 != 3
+
+======================================================================
+FAIL: test_whole_matrix_meets_expectations (test_drivers.TestFaultDriver.test_whole_matrix_meets_expectations)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "~/.cline/data/workspaces/chat/learning-loop/mini-team/测试/coded/tests/test_drivers.py", line 170, in test_whole_matrix_meets_expectations
+    self.assertTrue(data["summary"]["all_expected"],
+    ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                    json.dumps(data["summary"], indent=1))
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: False is not true : {
+ "all_expected": false,
+ "cases": {
+  "bad-checksum-f1": {
+   "n": 1,
+   "ok": 1
+  },
+  "drop-one-of-parity": {
+   "n": 1,
+   "ok": 1
+  },
+  "drop-too-many": {
+   "n": 1,
+   "ok": 1
+  },
+  "drop-two-of-four": {
+   "n": 1,
+   "ok": 0
+  },
+  "repeat-agree": {
+   "n": 1,
+   "ok": 1
+  },
+  "repeat-d1-silent": {
+   "n": 1,
+   "ok": 1
+  },
+  "repeat-f2-disagree": {
+   "n": 1,
+   "ok": 1
+  },
+  "self-consistent-wrong-f2-minimum": {
+   "n": 1,
+   "ok": 1
+  },
+  "self-consistent-wrong-f2-spare": {
+   "n": 1,
+   "ok": 1
+  },
+  "silent-copies-d1": {
+   "n": 1,
+   "ok": 1
+  },
+  "straggler-y1500": {
+   "n": 1,
+   "ok": 1
+  }
+ },
+ "runs": 1
+}
+
+======================================================================
+FAIL: test_mds_task_any_k_shards_match_the_mac_reference (test_tasks.TestOfflineRoundTrip.test_mds_task_any_k_shards_match_the_mac_reference)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "~/.cline/data/workspaces/chat/learning-loop/mini-team/测试/coded/tests/test_tasks.py", line 105, in test_mds_task_any_k_shards_match_the_mac_reference
+    self.assertTrue(tasks.check_mv(got, t)["ok"], "shards %r" % (idxs,))
+    ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: False is not true : shards (0, 1)
+
+======================================================================
+FAIL: test_parity_task_any_two_shards_match_the_mac_reference (test_tasks.TestOfflineRoundTrip.test_parity_task_any_two_shards_match_the_mac_reference)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "~/.cline/data/workspaces/chat/learning-loop/mini-team/测试/coded/tests/test_tasks.py", line 96, in test_parity_task_any_two_shards_match_the_mac_reference
+    self.assertTrue(tasks.check_mv(got, t)["ok"], "shards %r" % (idxs,))
+    ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: False is not true : shards (0, 2)
+
+----------------------------------------------------------------------
+Ran 58 tests in 4.311s
+
+FAILED (failures=11, errors=3)
+{
+ "all_expected": false,
+ "cases": {
+  "bad-checksum-f1": {
+   "n": 1,
+   "ok": 1
+  },
+  "drop-one-of-parity": {
+   "n": 1,
+   "ok": 1
+  },
+  "drop-too-many": {
+   "n": 1,
+   "ok": 1
+  },
+  "drop-two-of-four": {
+   "n": 1,
+   "ok": 0
+  },
+  "repeat-agree": {
+   "n": 1,
+   "ok": 1
+  },
+  "repeat-d1-silent": {
+   "n": 1,
+   "ok": 1
+  },
+  "repeat-f2-disagree": {
+   "n": 1,
+   "ok": 1
+  },
+  "self-consistent-wrong-f2-minimum": {
+   "n": 1,
+   "ok": 1
+  },
+  "self-consistent-wrong-f2-spare": {
+   "n": 1,
+   "ok": 1
+  },
+  "silent-copies-d1": {
+   "n": 1,
+   "ok": 1
+  },
+  "straggler-y1500": {
+   "n": 1,
+   "ok": 1
+  }
+ },
+ "runs": 1
+}

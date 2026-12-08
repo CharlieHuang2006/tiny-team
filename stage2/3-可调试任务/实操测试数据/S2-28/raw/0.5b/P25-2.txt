@@ -1,0 +1,22 @@
+```sh
+cd "mini-team/Project Stage 2/3-可调试任务/code"
+python3 task_check.py /path/to/your_task.json
+```
+
+### 解题思路（附真实弃收理由）
+
+1. **特殊情形是否会出现**：空、重复元素、连续空格、首尾空格、负数、零、超长。
+
+2. **返回嵌套 list 的最大深度**：整数元素深度记 0，一个容器深度 = 1 + 它内部元素深度的最大值；空容器深度记 1。
+
+3. **如何返回嵌套 list 的最大深度**：用 `max` 函数返回嵌套 list 的最大深度，如果为空则返回 0。
+
+### 附真实弃收理由
+
+```sh
+OK 1 cases
+REJECT src line 2: '/' is float division; use '//' for ints
+```
+
+```sh
+REJECT src line 2: float literal '1.5' (double) (double) (double) (double) (double) (double) (double) (double) (double) (double) (double) (double) (double) (double) (double) (double) (double) (double) (double) (double) (double) (double) (double) (double) (double) (double) (double) (double) (double) (double) (double) (double) (double) (double) (double) (double) (double) (double) (double) (double) (double) (double) (double) (double) (double) (double) (double) (double) (double) (double) (double) (double) (double) (double) (double) (double) (double) (double) (double) (double) (double) (double) (double) (double) (double) (double) (double) (double) (double) (double) (double) (double) (double) (double) (double) (double) (double) (double) (double) (double) (double) (double) (double) (double) (double) (double) (double) (double) (double) (double) (double) (double) (double) (double) (double) (double) (double) (double) (double) (double) (double) (double) (double) (double) (double) (double) (double) (double) (double) (double) (double) (double) (double) (double) (double) (double) (double) (double) (double) (double) (double) (double) (double) (double) (double) (double) (double) (double) (double) (double) (double) (double) (double) (double) (double) (double) (double) (double) (double) (double) (double) (double) (double) (double) (double) (double) (double) (double) (double) (double) (double) (double) (double) (double) (double) (double) (double) (double) (double) (double) (double) (double) (double) (double) (double) (double) (double) (double) (double) (double) (double) (double) (double) (double) (double) (double) (double) (double) (double) (double) (double) (double) (double) (double) (double) (double) (double) (double) (double) (double) (double) (double) (double) (double) (double) (double) (double) (double) (double) (double) (double) (double) (double) (double) (double) (double) (double) (double) (double) (double) (double) (double) (double) (double) (double) (double) (double) (double) (double) (double) (double) (double) (double) (double) (double) (double) (double) (double) (double) (double) (double) (double) (double) (double) (double) (double) (double) (double) (double) (double) (double) (double) (double) (double) (double) (double) (double) (double) (double) (double) (double) (double) (double) (double) (double) (double) (double) (double) (double) (double) (double) (double) (double) (double) (double) (double) (double) (double) (double) (double) (double) (double) (double

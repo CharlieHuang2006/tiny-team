@@ -1,0 +1,141 @@
+# port=/dev/cu.usbserial-COORD baud=115200 boot=8.0s requests=21
+[   0.00s boot] 158935) mesh: mesh event id=8[0m
+[   0.00s] root, vote(,)<><>
+[   0.00s] [0;32mI (ax:12, root, vote(,)<><>
+[   0.81s] [0;32mI (147475) mesh: mesh event id=[0;32mI (161795) mesh: mesh event id=8[0m
+[   0.82s] I (161795) mesh: [wifi]disconnected reason:201(), continuous:0/max:12, root, vote(,)<><>
+[   3.68s] [0;32mI (164655) mesh: mesh event id=8[0m
+[   3.68s] I (164655) mesh: [wifi]disconnected reason:201(), continuous:1/max:12, root, vote(,)<><>
+[   6.55s] I (167525) mesh: [wifi]disconnected reason:201(), continuous:2/max:12, root, vote(,)<><>
+[   6.55s] [0;32mI (167525) mesh: mesh event id=8[0m
+[   8.01s req00] >>> {"t":"cc","i":100,"o":"mv","r":0,"w":4,"n":1,"M":"bbe9e2a2c7bb186c","v":"fcf4"}
+[   8.04s req00] [mesh] {"kind":"result","status":"rejected","task_type":"edge_compute","from":"edge-coding","to":"coordinator","unit":"A","error":{"code":"E_CAP_MISSING"}}
+[   8.05s] [mesh] {"kind":"result","status":"ok","task_type":"edge_compute","from":"edge-debugging","to":"coordinator","unit":"B","ml":0.397,"H1":2.595,"dH":0.002}
+[   8.06s] [mesh] {"kind":"result","status":"ok","task_type":"team_ping","from":"edge-coding","to":"coordinator","unit":"A"}
+[   8.07s] [mesh] {"kind":"result","status":"ok","task_type":"team_ping","from":"edge-debugging","to":"coordinator","unit":"B"}
+[   8.08s] [route] cc -> mesh broadcast: {"t":"cc","i":100,"o":"mv","r":0,"w":4,"n":1,"M":"bbe9e2a2c7bb186c","v":"fcf4"}
+[   9.41s] [0;32mI (170385) mesh: mesh event id=8[0m
+[   9.41s] I (170385) mesh: [wifi]disconnected reason:201(), continuous:3/max:12, root, vote(,)<><>
+[  10.67s req01] >>> {"t":"cc","i":101,"o":"mv","r":1,"w":1,"n":6,"M":"64d463e95c22eee38c65dd2b","v":"b2600e8e3b9bbe845bd01888"}
+[  10.69s req01] [mesh] {"k":"r","i":100,"r":0,"s":"ok","v":"57cd9a2c033600fd","c":"97a0"}
+[  10.70s] [route] cc -> mesh broadcast: {"t":"cc","i":101,"o":"mv","r":1,"w":1,"n":6,"M":"64d463e95c22eee38c65dd2b","v":"b2600e8e3b9bbe845bd01888"}
+[  12.27s] [0;32mI (173255) mesh: mesh event id=8[0m
+[  12.28s] I (173255) mesh: [wifi]disconnected reason:201(), continuous:4/max:12, root, vote(,)<><>
+[  13.33s req02] >>> {"t":"cc","i":102,"o":"mv","r":2,"w":4,"n":2,"M":"7b8144ab5c39b78d99bad5a90bcc8713","v":"1f953a08"}
+[  13.35s req02] [mesh] {"kind":"result","status":"rejected","error":"E_UNKNOWN_TYPE","from":"edge-debugging","to":"coordinator"}
+[  13.35s] [mesh] {"k":"r","i":101,"r":1,"s":"ok","v":"781e","c":"9fa7"}
+[  13.37s] [route] cc -> mesh broadcast: {"t":"cc","i":102,"o":"mv","r":2,"w":4,"n":2,"M":"7b8144ab5c39b78d99bad5a90bcc8713","v":"1f953a08"}
+[  15.14s] [0;32mI (176125) mesh: mesh event id=8[0m
+[  15.15s] I (176125) mesh: [wifi]disconnected reason:201(), continuous:5/max:12, root, vote(,)<><>
+[  15.98s req03] >>> {"t":"cc","i":103,"o":"mv","r":3,"w":4,"n":3,"M":"4f7ea0d0da54f86e38e6b3c439c38c528186449ad9cff78e","v":"efb778e8ca6c"}
+[  16.01s req03] [mesh] {"kind":"result","status":"rejected","error":"E_UNKNOWN_TYPE","from":"edge-debugging","to":"coordinator"}
+[  16.01s] [mesh] {"k":"r","i":102,"r":2,"s":"ok","v":"328e5d86e9b1f980","c":"0568"}
+[  16.02s] [mesh] {"kind":"result","status":"rejected","error":"E_UNKNOWN_TYPE","from":"edge-debugging","to":"coordinator"}
+[  16.04s] [route] cc -> mesh broadcast: {"t":"cc","i":103,"o":"mv","r":3,"w":4,"n":3,"M":"4f7ea0d0da54f86e38e6b3c439c38c528186449ad9cff78e","v":"efb778e8ca6c"}
+[  18.01s] [0;32mI (178985) mesh: mesh event id=8[0m
+[  18.01s] I (178985) mesh: [wifi]disconnected reason:201(), continuous:6/max:12, root, vote(,)<><>
+[  18.64s req04] >>> {"t":"cc","i":104,"o":"mv","r":4,"w":3,"n":2,"M":"0fd5d73730a03abb15c0e164","v":"121f1601"}
+[  18.66s req04] [mesh] {"k":"r","i":103,"r":3,"s":"ok","v":"036ab1b7609afb88","c":"e445"}
+[  18.67s] [route] cc -> mesh broadcast: {"t":"cc","i":104,"o":"mv","r":4,"w":3,"n":2,"M":"0fd5d73730a03abb15c0e164","v":"121f1601"}
+[  20.87s] [0;32mI (181855) mesh: mesh event id=8[0m
+[  20.88s] I (181855) mesh: [wifi]disconnected reason:201(), continuous:0/max:12, root, vote(,)<><>
+[  21.29s req05] >>> {"t":"cc","i":200,"o":"crc","r":0,"v":""}
+[  21.31s req05] [route] cc -> mesh broadcast: {"t":"cc","i":200,"o":"crc","r":0,"v":""}
+[  23.74s] [0;32mI (184715) mesh: mesh event id=8[0m
+[  23.74s] I (184715) mesh: [wifi]disconnected reason:201(), continuous:1/max:12, root, vote(,)<><>
+[  23.95s req06] >>> {"t":"cc","i":201,"o":"crc","r":1,"v":"30"}
+[  23.97s req06] [mesh] {"kind":"result","status":"rejected","error":"E_UNKNOWN_TYPE","from":"edge-debugging","to":"coordinator"}
+[  23.98s] [mesh] {"k":"r","i":104,"r":4,"s":"ok","v":"9c53ef6ed55a","c":"9162"}
+[  23.98s] [mesh] {"k":"r","i":200,"r":0,"s":"ok","v":"00000000","c":"d787"}
+[  23.99s] [route] cc -> mesh broadcast: {"t":"cc","i":201,"o":"crc","r":1,"v":"30"}
+[  26.60s req07] >>> {"t":"cc","i":202,"o":"crc","r":2,"v":"b93a03c903"}
+[  26.60s req07] [0;32mI (187585) mesh: mesh event id=8[0m
+[  26.61s] I (187585) mesh: [wifi]disconnected reason:201(), continuous:2/max:12, root, vote(,)<><>
+[  26.62s] [mesh] {"k":"r","i":201,"r":1,"s":"ok","v":"f4dbdf21","c":"5f8d"}
+[  26.63s] [mesh] {"kind":"result","status":"rejected","error":"E_UNKNOWN_TYPE","from":"edge-debugging","to":"coordinator"}
+[  26.64s] [mesh] {"kind":"result","status":"rejected","error":"E_UNKNOWN_TYPE","from":"edge-debugging","to":"coordinator"}
+[  26.64s] [route] cc -> mesh broadcast: {"t":"cc","i":202,"o":"crc","r":2,"v":"b93a03c903"}
+[  29.25s req08] >>> {"t":"cc","i":203,"o":"crc","r":3,"v":"97cebda5541670346a6fc1d5"}
+[  29.27s req08] [mesh] {"kind":"result","status":"rejected","error":"E_UNKNOWN_TYPE","from":"edge-debugging","to":"coordinator"}
+[  29.27s] [mesh] {"k":"r","i":202,"r":2,"s":"ok","v":"c5140659","c":"bdeb"}
+[  29.28s] [mesh] {"kind":"result","status":"rejected","error":"E_UNKNOWN_TYPE","from":"edge-debugging","to":"coordinator"}
+[  29.29s] [route] cc -> mesh broadcast: {"t":"cc","i":203,"o":"crc","r":3,"v":"97cebda5541670346a6fc1d5"}
+[  29.47s] [0;32mI (190445) mesh: mesh event id=8[0m
+[  29.47s] I (190445) mesh: [wifi]disconnected reason:201(), continuous:3/max:12, root, vote(,)<><>
+[  31.88s req09] >>> {"t":"cc","i":204,"o":"crc","r":4,"v":"ccf718bda518cddcea1e12dcf05e1fcdfd1d9b86"}
+[  31.90s req09] [mesh] {"k":"r","i":203,"r":3,"s":"ok","v":"fcdf71c1","c":"2d6f"}
+[  31.90s] [mesh] {"kind":"result","status":"rejected","error":"E_UNKNOWN_TYPE","from":"edge-debugging","to":"coordinator"}
+[  31.92s] [route] cc -> mesh broadcast: {"t":"cc","i":204,"o":"crc","r":4,"v":"ccf718bda518cddcea1e12dcf05e1fcdfd1d9b86"}
+[  32.33s] [0;32mI (193315) mesh: mesh event id=8[0m
+[  32.34s] I (193315) mesh: [wifi]disconnected reason:201(), continuous:4/max:12, root, vote(,)<><>
+[  34.52s req10] >>> {"t":"cc","i":301,"o":"fft","r":0,"v":"00"}
+[  34.54s req10] [mesh] {"kind":"result","status":"rejected","error":"E_UNKNOWN_TYPE","from":"edge-debugging","to":"coordinator"}
+[  34.55s] [mesh] {"k":"r","i":204,"r":4,"s":"ok","v":"6871283f","c":"8d58"}
+[  34.55s] [route] cc -> mesh broadcast: {"t":"cc","i":301,"o":"fft","r":0,"v":"00"}
+[  35.20s] [0;32mI (196185) mesh: mesh event id=8[0m
+[  35.21s] I (196185) mesh: [wifi]disconnected reason:201(), continuous:5/max:12, root, vote(,)<><>
+[  37.19s req11] >>> {"t":"cc","i":302,"o":"mv","r":0,"w":2,"n":2,"M":"00010002","v":"00010002"}
+[  37.21s req11] [mesh] {"k":"r","i":301,"r":0,"s":"err","e":{"c":"E_CAP_MISSING"}}
+[  37.22s] [mesh] {"kind":"result","status":"rejected","error":"E_UNKNOWN_TYPE","from":"edge-debugging","to":"coordinator"}
+[  37.23s] [route] cc -> mesh broadcast: {"t":"cc","i":302,"o":"mv","r":0,"w":2,"n":2,"M":"00010002","v":"00010002"}
+[  38.07s] [0;32mI (199045) mesh: mesh event id=8[0m
+[  38.07s] I (199045) mesh: [wifi]disconnected reason:201(), continuous:6/max:12, root, vote(,)<><>
+[  39.85s req12] >>> {"t":"cc","i":303,"r":0,"v":"00"}
+[  39.87s req12] [mesh] {"kind":"result","status":"rejected","error":"E_UNKNOWN_TYPE","from":"edge-debugging","to":"coordinator"}
+[  39.87s] [mesh] {"k":"r","i":302,"r":0,"s":"err","e":{"c":"E_BAD_ARG"}}
+[  39.88s] [route] cc -> mesh broadcast: {"t":"cc","i":303,"r":0,"v":"00"}
+[  40.94s] [0;32mI (201915) mesh: mesh event id=8[0m
+[  40.94s] I (201915) mesh: [wifi]disconnected reason:201(), continuous:0/max:12, root, vote(,)<><>
+[  42.51s req13] >>> {"t":"cc","i":401,"o":"mv","r":0,"w":1,"n":1,"M":"0002","v":"0003","f":1}
+[  42.53s req13] [mesh] {"kind":"result","status":"rejected","error":"E_UNKNOWN_TYPE","from":"edge-debugging","to":"coordinator"}
+[  42.53s] [mesh] {"k":"r","i":303,"r":0,"s":"err","e":{"c":"E_BAD_ARG"}}
+[  42.54s] [route] cc -> mesh broadcast: {"t":"cc","i":401,"o":"mv","r":0,"w":1,"n":1,"M":"0002","v":"0003","f":1}
+[  43.80s] [0;32mI (204785) mesh: mesh event id=8[0m
+[  43.81s] I (204785) mesh: [wifi]disconnected reason:201(), continuous:1/max:12, root, vote(,)<><>
+[  45.17s req14] >>> {"t":"cc","i":402,"o":"mv","r":0,"w":1,"n":1,"M":"0002","v":"0003","f":2}
+[  45.18s req14] [mesh] {"k":"r","i":401,"r":0,"s":"ok","v":"0007","c":"3e8c"}
+[  45.19s] [mesh] {"kind":"result","status":"rejected","error":"E_UNKNOWN_TYPE","from":"edge-debugging","to":"coordinator"}
+[  45.20s] [route] cc -> mesh broadcast: {"t":"cc","i":402,"o":"mv","r":0,"w":1,"n":1,"M":"0002","v":"0003","f":2}
+[  46.67s] [0;32mI (207645) mesh: mesh event id=8[0m
+[  46.67s] I (207645) mesh: [wifi]disconnected reason:201(), continuous:2/max:12, root, vote(,)<><>
+[  47.82s req15] >>> {"t":"cc","i":403,"o":"mv","r":0,"w":1,"n":1,"M":"0002","v":"0003","f":0}
+[  47.84s req15] [route] cc -> mesh broadcast: {"t":"cc","i":403,"o":"mv","r":0,"w":1,"n":1,"M":"0002","v":"0003","f":0}
+[  49.53s] [0;32mI (210515) mesh: mesh event id=8[0m
+[  49.54s] I (210515) mesh: [wifi]disconnected reason:201(), continuous:3/max:12, root, vote(,)<><>
+[  50.48s req16] >>> {"t":"cc","i":404,"o":"crc","r":0,"v":"00112233","d":1}
+[  50.50s req16] [mesh] {"kind":"result","status":"rejected","error":"E_UNKNOWN_TYPE","from":"edge-debugging","to":"coordinator"}
+[  50.50s] [mesh] {"k":"r","i":402,"r":0,"s":"ok","v":"0007","c":"2ead"}
+[  50.51s] [mesh] {"k":"r","i":403,"r":0,"s":"ok","v":"0006","c":"3e8c"}
+[  50.51s] [route] cc -> mesh broadcast: {"t":"cc","i":404,"o":"crc","r":0,"v":"00112233","d":1}
+[  52.40s] [0;32mI (213385) mesh: mesh event id=8[0m
+[  52.41s] I (213385) mesh: [wifi]disconnected reason:201(), continuous:4/max:12, root, vote(,)<><>
+[  53.55s req17] >>> {"t":"cc","i":405,"o":"crc","r":0,"v":"00112233","y":1500}
+[  53.57s req17] [mesh] {"kind":"result","status":"rejected","error":"E_UNKNOWN_TYPE","from":"edge-debugging","to":"coordinator"}
+[  53.58s] [route] cc -> mesh broadcast: {"t":"cc","i":405,"o":"crc","r":0,"v":"00112233","y":1500}
+[  55.27s] [0;32mI (216245) mesh: mesh event id=8[0m
+[  55.27s] I (216245) mesh: [wifi]disconnected reason:201(), continuous:5/max:12, root, vote(,)<><>
+[  58.10s req18] >>> {"kind":"task","task_type":"team_ping","from":"deepseek","to":"coordinator"}
+[  58.12s req18] [mesh] {"kind":"result","status":"rejected","error":"E_UNKNOWN_TYPE","from":"edge-debugging","to":"coordinator"}
+[  58.13s] [mesh] {"kind":"result","status":"rejected","error":"E_UNKNOWN_TYPE","from":"edge-debugging","to":"coordinator"}
+[  58.13s] [mesh] {"k":"r","i":405,"r":0,"s":"ok","v":"24c2316d","c":"7f2b"}
+[  58.15s] [route] task -> mesh broadcast: {"kind":"task","task_type":"team_ping","from":"deepseek","to":"coordinator"}
+[  58.15s] [0;32mI (219115) mesh: mesh event id=8[0m
+[  58.15s] I (219115) mesh: [wifi]disconnected reason:201(), continuous:6/max:12, root, vote(,)<><>
+[  60.76s req19] >>> {"kind":"task","task_type":"edge_compute","from":"deepseek","to":"coordinator","op":"poisson_cdf","n":3,"m":2.5}
+[  60.79s req19] [mesh] {"kind":"result","status":"ok","task_type":"team_ping","from":"edge-debugging","to":"coordinator","unit":"B"}
+[  60.80s] [route] task -> mesh broadcast: {"kind":"task","task_type":"edge_compute","from":"deepseek","to":"coordinator","op":"poisson_cdf","n":3,"m":2.5}
+[  61.02s] I (221995) mesh: [wifi]disconnected reason:201(), continuous:0/max:12, root, vote(,)<><>
+[  61.02s] [0;32mI (221995) mesh: mesh event id=8[0m
+[  63.42s req20] >>> {"kind":"task","task_type":"team_ping","pad":"xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx","from":"deepseek","to":"coordinator"}
+[  63.45s req20] [mesh] {"kind":"result","status":"ok","task_type":"team_ping","from":"edge-coding","to":"coordinator","unit":"A"}
+[  63.47s] [mesh] {"kind":"result","status":"ok","task_type":"edge_compute","from":"edge-debugging","to":"coordinator","unit":"B","ml":0.475,"H1":1.035,"dH":0.000}
+[  63.48s] [mesh] {"kind":"result","status":"rejected","task_type":"edge_compute","from":"edge-coding","to":"coordinator","unit":"A","error":{"code":"E_CAP_MISSING"}}
+[  63.49s] {"kind":"result","status":"rejected","error":{"code":"E_TOO_LONG"},"from":"coordinator","to":"sender","limit":255}
+[  63.88s] I (224855) mesh: [wifi]disconnected reason:201(), continuous:1/max:12, root, vote(,)<><>
+[  63.88s] [0;32mI (224855) mesh: mesh event id=8[0m
+[  66.45s tail] I (227435) mesh: [scan]new scanning time:1500ms, beacon interval:1000ms
+[  66.75s] I (227725) mesh: [wifi]disconnected reason:201(), continuous:2/max:12, root, vote(,)<><>
+[  66.75s] [0;32mI (227725) mesh: mesh event id=8[0m
+[  69.61s] I (230585) mesh: [wifi]disconnected reason:201(), continuous:3/max:12, root, vote(,)<><>
+[  69.61s] [0;32mI (230585) mesh: mesh event id=8[0m
+# done, pending=21

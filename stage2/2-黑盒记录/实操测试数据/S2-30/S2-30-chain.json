@@ -1,0 +1,74 @@
+{
+ "chain_parsed": 7962,
+ "chain_task_records": 7962,
+ "dump_reason": null,
+ "extra_in_chain": 5821,
+ "field_mismatch": 0,
+ "heartbeat": {
+  "missing": [],
+  "on_card": 0,
+  "sent": 0
+ },
+ "matched": 2141,
+ "missing_in_chain": 87,
+ "records": 18771,
+ "rows": 2228,
+ "rows_with_result": 2228,
+ "samples": {
+  "extra": [
+   [
+    1,
+    0,
+    "b98e0a18af575c28"
+   ],
+   [
+    1,
+    0,
+    "b98e0a18af575c28"
+   ],
+   [
+    1,
+    0,
+    "b98e0a18af575c28"
+   ],
+   [
+    1,
+    0,
+    "b98e0a18af575c28"
+   ],
+   [
+    1,
+    0,
+    "b98e0a18af575c28"
+   ]
+  ],
+  "field_mismatch": [],
+  "missing": [
+   [
+    28008,
+    0,
+    "ec87894768544b6c"
+   ],
+   [
+    28008,
+    1,
+    "ec87894768544b6c"
+   ],
+   [
+    28008,
+    2,
+    "ec87894768544b6c"
+   ],
+   [
+    28008,
+    3,
+    "ec87894768544b6c"
+   ],
+   [
+    28008,
+    4,
+    "ec87894768544b6c"
+   ]
+  ]
+ }
+}

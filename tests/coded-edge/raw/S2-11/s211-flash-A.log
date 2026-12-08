@@ -1,0 +1,64 @@
+WARNING: Deprecated: Choice 'hard_reset' for option '--after' is deprecated. Use 'hard-reset' instead.
+WARNING: Deprecated: Command 'write_flash' is deprecated. Use 'write-flash' instead.
+esptool v5.6.0
+Serial port /dev/cu.usbmodem-A:
+Connecting....
+Detecting chip type... ESP32-S3
+Connected to ESP32-S3 on /dev/cu.usbmodem-A:
+Chip type:          ESP32-S3 (QFN56) (revision v0.2)
+Features:           Wi-Fi, BT 5 (LE), Dual Core + LP Core, 240MHz, Embedded PSRAM 8MB (AP_3v3)
+Crystal frequency:  40MHz
+MAC:                02:00:00:00:00:02
+
+Uploading stub flasher...
+Running stub flasher...
+Stub flasher running.
+Changing baud rate to 460800...
+Changed.
+
+Configuring flash size...
+Flash will be erased from 0x00010000 to 0x000f9fff...
+Compressed 956752 bytes to 600921...
+Writing at 0x0001bf36 ╸                                2.7% 16.00kB/586.84kB [0s] 
+Writing at 0x00027a42 ━╸                               5.5% 32.00kB/586.84kB [0s] 
+Writing at 0x00030410 ━━                               8.2% 48.00kB/586.84kB [1s] 
+Writing at 0x0003ac29 ━━━                             10.9% 64.00kB/586.84kB [1s] 
+Writing at 0x0004098e ━━━━                            13.6% 80.00kB/586.84kB [1s] 
+Writing at 0x00046cfd ━━━━╸                           16.4% 96.00kB/586.84kB [2s] 
+Writing at 0x0004d2a1 ━━━━━╸                          19.1% 112.00kB/586.84kB [2s] 
+Writing at 0x00052d40 ━━━━━━╸                         21.8% 128.00kB/586.84kB [3s] 
+Writing at 0x000587c9 ━━━━━━━                         24.5% 144.00kB/586.84kB [3s] 
+Writing at 0x0005e09c ━━━━━━━━                        27.3% 160.00kB/586.84kB [3s] 
+Writing at 0x000639e5 ━━━━━━━━╸                       30.0% 176.00kB/586.84kB [4s] 
+Writing at 0x00069bef ━━━━━━━━━╸                      32.7% 192.00kB/586.84kB [4s] 
+Writing at 0x0006fc8c ━━━━━━━━━━╸                     35.4% 208.00kB/586.84kB [4s] 
+Writing at 0x00075cf7 ━━━━━━━━━━━                     38.2% 224.00kB/586.84kB [5s] 
+Writing at 0x0007bd77 ━━━━━━━━━━━━                    40.9% 240.00kB/586.84kB [5s] 
+Writing at 0x00081d75 ━━━━━━━━━━━━━                   43.6% 256.00kB/586.84kB [6s] 
+Writing at 0x0008704b ━━━━━━━━━━━━━╸                  46.4% 272.00kB/586.84kB [6s] 
+Writing at 0x0008c1e1 ━━━━━━━━━━━━━━╸                 49.1% 288.00kB/586.84kB [6s] 
+Writing at 0x00091484 ━━━━━━━━━━━━━━━╸                51.8% 304.00kB/586.84kB [7s] 
+Writing at 0x00096e28 ━━━━━━━━━━━━━━━━                54.5% 320.00kB/586.84kB [7s] 
+Writing at 0x0009c1f0 ━━━━━━━━━━━━━━━━━               57.3% 336.00kB/586.84kB [8s] 
+Writing at 0x000a183c ━━━━━━━━━━━━━━━━━╸              60.0% 352.00kB/586.84kB [8s] 
+Writing at 0x000a7705 ━━━━━━━━━━━━━━━━━━╸             62.7% 368.00kB/586.84kB [8s] 
+Writing at 0x000ace9c ━━━━━━━━━━━━━━━━━━━╸            65.4% 384.00kB/586.84kB [9s] 
+Writing at 0x000b2ab5 ━━━━━━━━━━━━━━━━━━━━            68.2% 400.00kB/586.84kB [9s] 
+Writing at 0x000b879a ━━━━━━━━━━━━━━━━━━━━━           70.9% 416.00kB/586.84kB [9s] 
+Writing at 0x000be160 ━━━━━━━━━━━━━━━━━━━━━━          73.6% 432.00kB/586.84kB [10s] 
+Writing at 0x000c3e6f ━━━━━━━━━━━━━━━━━━━━━━╸         76.3% 448.00kB/586.84kB [10s] 
+Writing at 0x000c9b62 ━━━━━━━━━━━━━━━━━━━━━━━╸        79.1% 464.00kB/586.84kB [11s] 
+Writing at 0x000cf23e ━━━━━━━━━━━━━━━━━━━━━━━━╸       81.8% 480.00kB/586.84kB [11s] 
+Writing at 0x000d55c4 ━━━━━━━━━━━━━━━━━━━━━━━━━       84.5% 496.00kB/586.84kB [11s] 
+Writing at 0x000ddb09 ━━━━━━━━━━━━━━━━━━━━━━━━━━      87.2% 512.00kB/586.84kB [12s] 
+Writing at 0x000e3b28 ━━━━━━━━━━━━━━━━━━━━━━━━━━╸     90.0% 528.00kB/586.84kB [12s] 
+Writing at 0x000e9d19 ━━━━━━━━━━━━━━━━━━━━━━━━━━━╸    92.7% 544.00kB/586.84kB [12s] 
+Writing at 0x000effb7 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━╸   95.4% 560.00kB/586.84kB [13s] 
+Writing at 0x000f5996 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━   98.2% 576.00kB/586.84kB [13s] 
+Writing at 0x000f9950 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 100.0% 586.84kB/586.84kB [14s] 
+Wrote 956752 bytes (600921 compressed) at 0x00010000 in 14.1 seconds (543.4 kbit/s).
+Verifying written data...
+Hash of data verified.
+
+Hard resetting via RTS pin...
+A EXIT=0

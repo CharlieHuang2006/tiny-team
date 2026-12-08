@@ -1,0 +1,102 @@
+```sh
+cd "mini-team/Project Stage 2/3-可调试任务/code"
+python3 task_check.py /path/to/your_task.json
+```
+
+### 要提交的 JSON 示例
+
+```json
+{
+  "task_id": 107,
+  "entry": "f",
+  "src": "def f(a):\n    return a\n",
+  "cases": [
+    {"case_id": 0, "args": [1], "expect": 1},
+    {"case_id": 1, "args": [1, 2], "expect": 1},
+    {"case_id": 2, "args": [1, 2, 3], "expect": 1},
+    {"case_id": 3, "args": [1, 2, 3, 4], "expect": 1}
+  ]
+}
+```
+
+## 7. 预测任务（附真实拒收理由）
+
+### 反例 1：偷用 import
+
+```json
+{
+  "task_id": 110,
+  "entry": "f",
+  "src": "import os\n\n\ndef f(a):\n    return a\n",
+  "cases": [{"case_id": 0, "args": [2], "expect": 2}]
+}
+```
+
+```
+REJECT src line 1: 'import' is banned (no import, no IO, no introspection, no class)
+```
+
+### 反例 2：用 `/` 做除法
+
+```json
+{
+  "task_id": 111,
+  "entry": "f",
+  "src": "def f(a):\n    return a / 2\n",
+  "cases": [{"case_id": 0, "args": [2], "expect": 1}]
+}
+```
+
+```
+REJECT src line 2: '/' is float division; use '//' for ints
+```
+
+### 反例 3：偷用 open（文件和内省同罪）
+
+```json
+{
+  "task_id": 112,
+  "entry": "f",
+  "src": "def _helper(x):\n    return x + 1\n\n\ndef f(a):\n    return _helper(a)\n",
+  "cases": [{"case_id": 0, "args": [1], "expect": 2}]
+}
+```
+
+```
+REJECT src line 2: 'open' is banned (no import, no IO, no introspection, no class)
+```
+
+浮点字面量同理：`return 1.5` → `REJECT src line 2: float literal '1.5'`。
+
+### 反例 4：辅助函数写在入口前面（格式全对也会被拒）
+
+```json
+{
+  "task_id": 113,
+  "entry": "f",
+  "src": "def _helper(x):\n    return x + 1\n\n\ndef f(a):\n    return _helper(a)\n",
+  "cases": [{"case_id": 0, "args": [1], "expect": 2}]
+}
+```
+
+```
+REJECT entry: the board calls the first def in src ('_helper'); entry='f' would never run.  Rename or reorder.
+```
+
+把 `f` 整个挪到 `_helper` 前面（函数体里的调用不用改），同一份 JSON 就过：`OK 1 cases`。
+
+## 8. 出题建议（来自首版题库）
+
+- 每题至少 5 个用例，**必须有边界**：空输入、0、负数、单元素、全相同、最后一段。
+- 想清楚"什么算对"：`True` 不等于 `1`，`[1]` 不等于 `(1,)`（沙箱按类型严格比）。
+- 用例不要依赖 `repr`：判的是值，不是打印。
+- 不要考浮点、大整数（|x| ≥ 2**31 会被拒）、文件、网络、随机数、时间。
+- 死循环会被判 `TIMEOUT`（200 ms），爆内存判 `MEMORY`（256 KiB 堆），抛异常判 `ERROR`——
+  这些不是你该故意交的，但 debug 任务时它们就是"这块代码有 bug"的证据。
+
+### 交任务时一起附一份 spec（一到三句）
+
+`src` 和用例之外，再写一到三句话说明输入；spec 不进 JSON（JSON 还是四个键），和 JSON 一起交。
+必须写两样：
+
+1. **每个参数的类型、长度或取值

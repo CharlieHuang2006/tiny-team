@@ -1,0 +1,172 @@
+
+===== recorder attached at t+0s =====
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x15 (USB_UART_CHIP_RESET),boot:0xa (SPI_FAST_FLASH_BOOT)
+Saved PC:0x4200e8f7
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2810,len:0x1828
+load:0x403c8700,len:0x4
+load:0x403c8704,len:0xce8
+load:0x403cb700,len:0x2eb8
+entry 0x403c8918
+[0;32mI (26) boot: ESP-IDF v5.3.6-23-gc54ee794c20 2nd stage bootloader[0m
+[0;32mI (27) boot: compile time Nov 11 2026 16:58:48[0m
+[0;32mI (27) boot: Multicore bootloader[0m
+[0;32mI (31) boot: chip revision: v0.2[0m
+[0;32mI (35) boot: efuse block revision: v1.3[0m
+[0;32mI (39) boot.esp32s3: Boot SPI Speed : 80MHz[0m
+[0;32mI (44) boot.esp32s3: SPI Mode       : DIO[0m
+[0;32mI (49) boot.esp32s3: SPI Flash Size : 8MB[0m
+[0;32mI (54) boot: Enabling RNG early entropy source...[0m
+[0;32mI (59) boot: Partition Table:[0m
+[0;32mI (63) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (70) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (77) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (85) boot:  2 factory          factory app      00 00 00010000 00100000[0m
+[0;32mI (92) boot: End of partition table[0m
+[0;32mI (97) esp_image: segment 0: paddr=00010020 vaddr=3c030020 size=0d8b8h ( 55480) map[0m
+[0;32mI (115) esp_image: segment 1: paddr=0001d8e0 vaddr=3fc95700 size=02738h ( 10040) load[0m
+[0;32mI (118) esp_image: segment 2: paddr=00020020 vaddr=42000020 size=24698h (149144) map[0m
+[0;32mI (149) esp_image: segment 3: paddr=000446c0 vaddr=3fc97e38 size=00dd0h (  3536) load[0m
+[0;32mI (150) esp_image: segment 4: paddr=00045498 vaddr=40374000 size=1161ch ( 71196) load[0m
+[0;32mI (178) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (178) boot: Disabling RNG early entropy source...[0m
+[0;32mI (190) octal_psram: vendor id    : 0x0d (AP)[0m
+[0;32mI (190) octal_psram: dev id       : 0x02 (generation 3)[0m
+[0;32mI (191) octal_psram: density      : 0x03 (64 Mbit)[0m
+[0;32mI (195) octal_psram: good-die     : 0x01 (Pass)[0m
+[0;32mI (200) octal_psram: Latency      : 0x01 (Fixed)[0m
+[0;32mI (206) octal_psram: VCC          : 0x01 (3V)[0m
+[0;32mI (211) octal_psram: SRF          : 0x01 (Fast Refresh)[0m
+[0;32mI (217) octal_psram: BurstType    : 0x01 (Hybrid Wrap)[0m
+[0;32mI (222) octal_psram: BurstLen     : 0x01 (32 Byte)[0m
+[0;32mI (228) octal_psram: Readlatency  : 0x02 (10 cycles@Fixed)[0m
+[0;32mI (234) octal_psram: DriveStrength: 0x00 (1/1)[0m
+[0;32mI (240) MSPI Timing: PSRAM timing tuning index: 5[0m
+[0;32mI (245) esp_psram: Found 8MB PSRAM device[0m
+[0;32mI (249) esp_psram: Speed: 80MHz[0m
+[0;32mI (253) cpu_start: Multicore app[0m
+[0;32mI (709) esp_psram: SPI SRAM memory test OK[0m
+[0;32mI (718) cpu_start: Pro cpu start user code[0m
+[0;32mI (718) cpu_start: cpu freq: 240000000 Hz[0m
+[0;32mI (718) app_init: Application information:[0m
+[0;32mI (721) app_init: Project name:     chaos_bench[0m
+[0;32mI (726) app_init: App version:      1[0m
+[0;32mI (731) app_init: Compile time:     Nov 11 2026 18:13:20[0m
+[0;32mI (737) app_init: ELF file SHA256:  a08fbad2d...[0m
+[0;32mI (742) app_init: ESP-IDF:          v5.3.6-23-gc54ee794c20[0m
+[0;32mI (748) efuse_init: Min chip rev:     v0.0[0m
+[0;32mI (753) efuse_init: Max chip rev:     v0.99 [0m
+[0;32mI (758) efuse_init: Chip rev:         v0.2[0m
+[0;32mI (763) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (770) heap_init: At 3FCA39E0 len 00045D30 (279 KiB): RAM[0m
+[0;32mI (776) heap_init: At 3FCE9710 len 00005724 (21 KiB): RAM[0m
+[0;32mI (782) heap_init: At 3FCF0000 len 00008000 (32 KiB): DRAM[0m
+[0;32mI (788) heap_init: At 600FE000 len 00001FE8 (7 KiB): RTCRAM[0m
+[0;32mI (795) esp_psram: Adding pool of 8192K of PSRAM memory to heap allocator[0m
+[0;32mI (803) spi_flash: detected chip: generic[0m
+[0;32mI (807) spi_flash: flash io: dio[0m
+[0;32mI (811) sleep: Configure to isolate all GPIO pins in sleep state[0m
+[0;32mI (818) sleep: Enable automatic switching of GPIO sleep configuration[0m
+[0;32mI (825) main_task: Started on CPU0[0m
+[0;32mI (829) esp_psram: Reserving pool of 32K of internal memory for DMA/internal allocations[0m
+[0;32mI (838) main_task: Calling app_main()[0m
+[0;32mI (4842) run: ===== chaos-run  unit A =====[0m
+[0;32mI (4842) run: ESP32-S3  2 core(s)  240 MHz[0m
+[0;32mI (4842) run: MAC 02:00:00:00:00:02[0m
+[0;33mW (4849) run: --- record from the last power cycle: complete runs 10, boots 31, stopped at phase 2/4 ---[0m
+[0;33mW (4855) run:   ph0  g=0.05 T=1   diam  0.2667 drift  0.2928 err 0.3889 errf 0.3889 CLAMPED[0m
+[0;33mW (4864) run:        x[ -8.57   0.50] y[ -8.56   0.50] z[ 25.00  27.09]  h 0.0720/1.0870[0m
+[0;33mW (4873) run:   ph1  g=0.05 T=8   diam  0.5593 drift  0.0093 err 0.0326 errf 0.0083 [0m
+[0;33mW (4881) run:        x[ -3.30   3.28] y[ -2.75   2.74] z[ 18.20  27.29]  h 1.0981/1.0883[0m
+[0;33mW (4890) run: --- resuming run 11 at phase 2, phases 0..1 are in the record ---[0m
+[0;32mI (4898) gpio: GPIO[17]| InputEn: 1| OutputEn: 1| OpenDrain: 1| Pullup: 1| Pulldown: 0| Intr:0 [0m
+[0;32mI (4907) gpio: GPIO[18]| InputEn: 1| OutputEn: 1| OpenDrain: 1| Pullup: 1| Pulldown: 0| Intr:0 [0m
+[0;32mI (5120) oled: 400000 Hz: 24/24 transfers ok[0m
+[0;32mI (5145) oled: ssd1306 at 0x3c  scl=18 sda=17  400000 Hz[0m
+[0;32mI (5290) run: couple link up: uart1 tx=8 rx=9 2000000 baud g=0.50 every 16 sym[0m
+[0;32mI (5291) run: engine L on core 0, engine R on core 1, block 131072[0m
+[0;33mW (5312) run: --- phase 2: g=0.05 T=64 for 100 s ---[0m
+[0;32mI (6315) run: [0m
+[0;32mI (6315) run: unit A  t=   5.5 s  tick 1[0m
+[0;32mI (6315) run:   L    181569 steps/s     36314 sym/s  h=0.0000  H1=0.7828 dH=0.0052[0m
+[0;32mI (6319) run:   R    387458 steps/s     77492 sym/s  h=0.0000  H1=3.6499 dH=1.2228[0m
+[0;32mI (6327) run:   cut x[ -9.68   2.62] y[ -9.67   2.62] z[ 21.76  28.25]  g=0.05[0m
+[0;32mI (6335) run:   L n=36926 blk=0   R n=80502 blk=0[0m
+[0;32mI (6341) run:   link: sent=2308 got=2286 rej=1 gap=3 age=47169us max=519us[0m
+[0;32mI (6348) run:   coupled pair: g=0.50 resid=1.195e-05 peer=live[0m
+[0;32mI (6355) run:   heap int 320463  psram 4187876[0m
+[0;32mI (15412) run: [0m
+[0;32mI (15412) run: unit A  t=  14.6 s  tick 10[0m
+[0;32mI (15413) run:   L    181839 steps/s     36368 sym/s  h=0.0628  H1=1.3212 dH=0.0007[0m
+[0;32mI (15417) run:   R    389357 steps/s     77871 sym/s  h=1.0900  H1=3.6508 dH=1.2217[0m
+[0;32mI (15425) run:   cut x[-10.04   0.50] y[-10.00   0.50] z[ 25.00  29.44]  g=0.05[0m
+[0;32mI (15433) run:   L n=362547 blk=2   R n=764749 blk=5[0m
+[0;32mI (15439) run:   link: sent=22660 got=22663 rej=1 gap=5 age=39937us max=95818us[0m
+[0;32mI (15447) run:   coupled pair: g=0.50 resid=1.195e-05 peer=live[0m
+[0;32mI (15453) run:   heap int 320463  psram 4187876[0m
+[0;32mI (25513) run: [0m
+[0;32mI (25513) run: unit A  t=  24.7 s  tick 20[0m
+[0;32mI (25514) run:   L    184123 steps/s     36825 sym/s  h=0.0619  H1=1.8606 dH=0.0007[0m
+[0;32mI (25518) run:   R    391849 steps/s     78370 sym/s  h=1.0888  H1=3.6476 dH=1.2199[0m
+[0;32mI (25526) run:   cut x[ -8.97   0.50] y[ -9.04   0.50] z[ 25.00  27.03]  g=0.05[0m
+[0;32mI (25534) run:   L n=723240 blk=5   R n=1522412 blk=11[0m
+[0;32mI (25540) run:   link: sent=45203 got=44915 rej=1 gap=8 age=30398us max=124793us[0m
+[0;32mI (25548) run:   coupled pair: g=0.50 resid=1.195e-05 peer=live[0m
+[0;32mI (25554) run:   heap int 320463  psram 4187876[0m
+[0;32mI (35615) run: [0m
+[0;32mI (35615) run: unit A  t=  34.8 s  tick 30[0m
+[0;32mI (35616) run:   L    180688 steps/s     36139 sym/s  h=0.0801  H1=2.3879 dH=0.0008[0m
+[0;32mI (35620) run:   R    366615 steps/s     73323 sym/s  h=1.0860  H1=3.6464 dH=1.2189[0m
+[0;32mI (35628) run:   cut x[ -8.50   0.50] y[ -8.45   0.50] z[ 25.00  27.04]  g=0.05[0m
+[0;32mI (35636) run:   L n=1084822 blk=8   R n=2280723 blk=17[0m
+[0;32mI (35642) run:   link: sent=67802 got=67183 rej=1 gap=11 age=30782us max=124793us[0m
+[0;32mI (35650) run:   coupled pair: g=0.50 resid=1.195e-05 peer=live[0m
+[0;32mI (35657) run:   heap int 320463  psram 4187876[0m
+[0;32mI (45717) run: [0m
+[0;32mI (45718) run: unit A  t=  44.9 s  tick 40[0m
+[0;32mI (45718) run:   L    171171 steps/s     34234 sym/s  h=0.0959  H1=2.5681 dH=0.0013[0m
+[0;32mI (45722) run:   R    362916 steps/s     72583 sym/s  h=1.0870  H1=3.6458 dH=1.2182[0m
+[0;32mI (45730) run:   cut x[ -8.52   0.50] y[ -8.53   0.50] z[ 25.00  26.99]  g=0.05[0m
+[0;32mI (45738) run:   L n=1444960 blk=11   R n=3036350 blk=23[0m
+[0;32mI (45745) run:   link: sent=90310 got=89414 rej=1 gap=14 age=31022us max=150651us[0m
+[0;32mI (45753) run:   coupled pair: g=0.50 resid=1.195e-05 peer=live[0m
+[0;32mI (45759) run:   heap int 320463  psram 4187876[0m
+[0;32mI (55819) run: [0m
+[0;32mI (55820) run: unit A  t=  55.0 s  tick 50[0m
+[0;32mI (55820) run:   L    183644 steps/s     36729 sym/s  h=0.0988  H1=2.6137 dH=0.0016[0m
+[0;32mI (55824) run:   R    389875 steps/s     77975 sym/s  h=1.0872  H1=3.6450 dH=1.2177[0m
+[0;32mI (55833) run:   cut x[ -8.51   0.50] y[ -8.50   0.50] z[ 25.00  27.01]  g=0.05[0m
+[0;32mI (55841) run:   L n=1808876 blk=13   R n=3800012 blk=28[0m
+[0;32mI (55847) run:   link: sent=113055 got=111956 rej=1 gap=17 age=31411us max=150651us[0m
+[0;32mI (55855) run:   coupled pair: g=0.50 resid=1.195e-05 peer=live[0m
+[0;32mI (55861) run:   heap int 320463  psram 4187876[0m
+[0;32mI (65922) run: [0m
+[0;32mI (65923) run: unit A  t=  65.1 s  tick 60[0m
+[0;32mI (65923) run:   L    183851 steps/s     36770 sym/s  h=0.1026  H1=2.6525 dH=0.0018[0m
+[0;32mI (65927) run:   R    390738 steps/s     78148 sym/s  h=1.0859  H1=3.6445 dH=1.2173[0m
+[0;32mI (65936) run:   cut x[ -8.47   0.50] y[ -8.49   0.50] z[ 25.00  27.02]  g=0.05[0m
+[0;32mI (65944) run:   L n=2170304 blk=16   R n=4558623 blk=34[0m
+[0;32mI (65950) run:   link: sent=135644 got=134290 rej=1 gap=21 age=31270us max=150651us[0m
+[0;32mI (65958) run:   coupled pair: g=0.50 resid=1.195e-05 peer=live[0m
+[0;32mI (65965) run:   heap int 320463  psram 4187876[0m
+[0;32mI (76025) run: [0m
+[0;32mI (76026) run: unit A  t=  75.2 s  tick 70[0m
+[0;32mI (76026) run:   L    182717 steps/s     36543 sym/s  h=0.1046  H1=2.6654 dH=0.0020[0m
+[0;32mI (76030) run:   R    367622 steps/s     73524 sym/s  h=1.0876  H1=3.6447 dH=1.2173[0m
+[0;32mI (76039) run:   cut x[ -8.47   0.50] y[ -8.49   0.50] z[ 25.00  27.02]  g=0.05[0m
+[0;32mI (76047) run:   L n=2531661 blk=19   R n=5317154 blk=40[0m
+[0;32mI (76053) run:   link: sent=158229 got=156659 rej=1 gap=25 age=31238us max=150651us[0m
+[0;32mI (76061) run:   coupled pair: g=0.50 resid=1.195e-05 peer=live[0m
+[0;32mI (76068) run:   heap int 320463  psram 4187876[0m
+[0;32mI (86128) run: [0m
+[0;32mI (86129) run: unit A  t=  85.3 s  tick 80[0m
+[0;32mI (86129) run:   L    171436 steps/s     34287 sym/s  h=0.1054  H1=2.6784 dH=0.0021[0m
+[0;32mI (86133) run:   R    363559 steps/s     72712 sym/s  h=1.0892  H1=3.6450 dH=1.2176[0m
+[0;32mI (86142) run:   cut x[ -8.51   0.50] y[ -8.49   0.50] z[ 25.00  26.99]  g=0.05[0m
+[0;32mI (86150) run:   L n=2891400 blk=22   R n=6072344 blk=46[0m
+[0;32mI (86156) run:   link: sent=180713 got=178767 rej=1 gap=29 age=31214us max=150651us[0m
+[0;32mI (86164) run:   coupled pair: g=0.50 resid=1.195e-05 peer=live[0m
+[0;32mI (86171) run:   heap int 320463  psram 4187876[0m

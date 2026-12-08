@@ -1,0 +1,24 @@
+{
+ "name": "14-boot-count-change",
+ "note": "boot 3 then boot 4; the records carry the counter",
+ "events": [
+  {
+   "at": 0,
+   "boot": 3
+  },
+  {
+   "at": 100,
+   "frame": "BB1|15|1700000000000|0|0|0|1|YjM=\n"
+  },
+  {
+   "at": 5000,
+   "boot": 4
+  },
+  {
+   "at": 5100,
+   "frame": "BB1|16|1700000000000|0|0|0|1|YjQ=\n"
+  }
+ ],
+ "records": 4,
+ "sha256": "8f6983501a3832f7e3c68edb2baa3e29d1612968d18dd4b1bc76f7ecac576641"
+}

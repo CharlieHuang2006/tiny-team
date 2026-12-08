@@ -1,0 +1,2207 @@
+
+===== recorder attached at t+0s =====
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x1 (POWERON),boot:0x8 (SPI_FAST_FLASH_BOOT)
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2810,len:0x1828
+load:0x403c8700,len:0x4
+load:0x403c8704,len:0xce8
+load:0x403cb700,len:0x2eb8
+entry 0x403c8918
+[0;32mI (27) boot: ESP-IDF v5.3.6-23-gc54ee794c20 2nd stage bootloader[0m
+[0;32mI (27) boot: compile time Nov 11 2026 16:58:48[0m
+[0;32mI (27) boot: Multicore bootloader[0m
+[0;32mI (31) boot: chip revision: v0.2[0m
+[0;32mI (35) boot: efuse block revision: v1.4[0m
+[0;32mI (40) boot.esp32s3: Boot SPI Speed : 80MHz[0m
+[0;32mI (44) boot.esp32s3: SPI Mode       : DIO[0m
+[0;32mI (49) boot.esp32s3: SPI Flash Size : 8MB[0m
+[0;32mI (54) boot: Enabling RNG early entropy source...[0m
+[0;32mI (59) boot: Partition Table:[0m
+[0;32mI (63) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (70) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (78) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (85) boot:  2 factory          factory app      00 00 00010000 00100000[0m
+[0;32mI (93) boot: End of partition table[0m
+[0;32mI (97) esp_image: segment 0: paddr=00010020 vaddr=3c030020 size=0d918h ( 55576) map[0m
+[0;32mI (115) esp_image: segment 1: paddr=0001d940 vaddr=3fc95700 size=026d8h (  9944) load[0m
+[0;32mI (118) esp_image: segment 2: paddr=00020020 vaddr=42000020 size=247b4h (149428) map[0m
+[0;32mI (149) esp_image: segment 3: paddr=000447dc vaddr=3fc97dd8 size=00e30h (  3632) load[0m
+[0;32mI (150) esp_image: segment 4: paddr=00045614 vaddr=40374000 size=1161ch ( 71196) load[0m
+[0;32mI (178) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (178) boot: Disabling RNG early entropy source...[0m
+[0;32mI (190) octal_psram: vendor id    : 0x0d (AP)[0m
+[0;32mI (190) octal_psram: dev id       : 0x02 (generation 3)[0m
+[0;32mI (191) octal_psram: density      : 0x03 (64 Mbit)[0m
+[0;32mI (195) octal_psram: good-die     : 0x01 (Pass)[0m
+[0;32mI (201) octal_psram: Latency      : 0x01 (Fixed)[0m
+[0;32mI (206) octal_psram: VCC          : 0x01 (3V)[0m
+[0;32mI (211) octal_psram: SRF          : 0x01 (Fast Refresh)[0m
+[0;32mI (217) octal_psram: BurstType    : 0x01 (Hybrid Wrap)[0m
+[0;32mI (223) octal_psram: BurstLen     : 0x01 (32 Byte)[0m
+[0;32mI (228) octal_psram: Readlatency  : 0x02 (10 cycles@Fixed)[0m
+[0;32mI (234) octal_psram: DriveStrength: 0x00 (1/1)[0m
+[0;32mI (240) MSPI Timing: PSRAM timing tuning index: 4[0m
+[0;32mI (245) esp_psram: Found 8MB PSRAM device[0m
+[0;32mI (250) esp_psram: Speed: 80MHz[0m
+[0;32mI (253) cpu_start: Multicore app[0m
+[0;32mI (703) esp_psram: SPI SRAM memory test OK[0m
+[0;32mI (712) cpu_start: Pro cpu start user code[0m
+[0;32mI (712) cpu_start: cpu freq: 240000000 Hz[0m
+[0;32mI (712) app_init: Application information:[0m
+[0;32mI (715) app_init: Project name:     chaos_bench[0m
+[0;32mI (720) app_init: App version:      1[0m
+[0;32mI (724) app_init: Compile time:     Nov 11 2026 18:13:20[0m
+[0;32mI (730) app_init: ELF file SHA256:  c2f18f82d...[0m
+[0;32mI (736) app_init: ESP-IDF:          v5.3.6-23-gc54ee794c20[0m
+[0;32mI (742) efuse_init: Min chip rev:     v0.0[0m
+[0;32mI (747) efuse_init: Max chip rev:     v0.99 [0m
+[0;32mI (752) efuse_init: Chip rev:         v0.2[0m
+[0;32mI (756) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (764) heap_init: At 3FCA3A08 len 00045D08 (279 KiB): RAM[0m
+[0;32mI (770) heap_init: At 3FCE9710 len 00005724 (21 KiB): RAM[0m
+[0;32mI (776) heap_init: At 3FCF0000 len 00008000 (32 KiB): DRAM[0m
+[0;32mI (782) heap_init: At 600FE000 len 00001FE8 (7 KiB): RTCRAM[0m
+[0;32mI (788) esp_psram: Adding pool of 8192K of PSRAM memory to heap allocator[0m
+[0;32mI (797) spi_flash: detected chip: generic[0m
+[0;32mI (800) spi_flash: flash io: dio[0m
+[0;33mW (804) spi_flash: Detected size(16384k) larger than the size in the binary image header(8192k). Using the size in the binary image header.[0m
+[0;32mI (818) sleep: Configure to isolate all GPIO pins in sleep state[0m
+[0;32mI (824) sleep: Enable automatic switching of GPIO sleep configuration[0m
+[0;32mI (832) main_task: Started on CPU0[0m
+[0;32mI (836) esp_psram: Reserving pool of 32K of internal memory for DMA/internal allocations[0m
+[0;32mI (844) main_task: Calling app_main()[0m
+[0;32mI (4849) run: ===== chaos-run  unit B =====[0m
+[0;32mI (4849) run: ESP32-S3  2 core(s)  240 MHz[0m
+[0;32mI (4849) run: MAC 44:b1:76:ba:a7:e0[0m
+[0;33mW (4856) run: --- record from the last power cycle: complete runs 72, boots 25, stopped at phase 1/4 ---[0m
+[0;33mW (4862) run:   ph0  g=0.05 T=1   diam  0.2839 drift  0.2849 err 0.3890 errf 0.3890 CLAMPED[0m
+[0;33mW (4871) run:        x[ -8.60   0.50] y[ -8.60   0.50] z[ 25.00  27.01]  h 0.0554/1.0866[0m
+[0;33mW (4879) run: --- resuming run 73 at phase 1, phases 0..0 are in the record ---[0m
+[0;32mI (4888) gpio: GPIO[17]| InputEn: 1| OutputEn: 1| OpenDrain: 1| Pullup: 1| Pulldown: 0| Intr:0 [0m
+[0;32mI (4897) gpio: GPIO[18]| InputEn: 1| OutputEn: 1| OpenDrain: 1| Pullup: 1| Pulldown: 0| Intr:0 [0m
+[0;32mI (5109) oled: 400000 Hz: 24/24 transfers ok[0m
+[0;32mI (5134) oled: ssd1306 at 0x3c  scl=18 sda=17  400000 Hz[0m
+[0;32mI (5279) run: couple link up: uart1 tx=8 rx=9 2000000 baud g=0.50 every 16 sym[0m
+[0;32mI (5280) run: engine L on core 0, engine R on core 1, block 131072[0m
+[0;33mW (5287) run: --- phase 1: g=0.05 T=8 for 100 s ---[0m
+[0;32mI (6292) run: [0m
+[0;32mI (6292) run: unit B  t=   5.5 s  tick 1[0m
+[0;32mI (6292) run:   L    183797 steps/s     36759 sym/s  h=0.0000  H1=0.7801 dH=0.0040[0m
+[0;32mI (6296) run:   R    392630 steps/s     78526 sym/s  h=0.0000  H1=3.6498 dH=1.2229[0m
+[0;32mI (6304) run:   cut x[ -9.34   2.61] y[ -9.34   2.61] z[ 21.79  28.22]  g=0.05[0m
+[0;32mI (6312) run:   L n=36955 blk=0   R n=80625 blk=0[0m
+[0;32mI (6318) run:   link: sent=2310 got=2308 rej=0 gap=0 age=39959us max=4344us ivavg=430us ivp50<0.8ms ivslow=0/2307[0m
+[0;32mI (6328) run:   coupled pair: g=0.50 resid=1.018e-05 peer=live[0m
+[0;32mI (6335) run:   heap int 320511  psram 4187876[0m
+[0;32mI (15392) run: [0m
+[0;32mI (15392) run: unit B  t=  14.6 s  tick 10[0m
+[0;32mI (15393) run:   L    183290 steps/s     36659 sym/s  h=0.0763  H1=1.8094 dH=0.0041[0m
+[0;32mI (15397) run:   R    390239 steps/s     78048 sym/s  h=1.0900  H1=3.6507 dH=1.2215[0m
+[0;32mI (15405) run:   cut x[ -8.51   0.50] y[ -8.51   0.50] z[ 25.00  27.03]  g=0.05[0m
+[0;32mI (15413) run:   L n=363269 blk=2   R n=765906 blk=5[0m
+[0;32mI (15419) run:   link: sent=22705 got=22701 rej=0 gap=0 age=39892us max=72827us ivavg=444us ivp50<0.8ms ivslow=3/22700[0m
+[0;32mI (15430) run:   coupled pair: g=0.50 resid=1.018e-05 peer=live[0m
+[0;32mI (15436) run:   heap int 320511  psram 4187876[0m
+[0;32mI (25497) run: [0m
+[0;32mI (25497) run: unit B  t=  24.7 s  tick 20[0m
+[0;32mI (25498) run:   L    183948 steps/s     36790 sym/s  h=0.0771  H1=1.8248 dH=0.0043[0m
+[0;32mI (25502) run:   R    391645 steps/s     78329 sym/s  h=1.0888  H1=3.6477 dH=1.2199[0m
+[0;32mI (25510) run:   cut x[ -8.55   0.50] y[ -8.55   0.50] z[ 25.00  27.04]  g=0.05[0m
+[0;32mI (25518) run:   L n=723785 blk=5   R n=1524270 blk=11[0m
+[0;32mI (25524) run:   link: sent=45237 got=45245 rej=0 gap=0 age=40203us max=74957us ivavg=446us ivp50<0.8ms ivslow=7/45244[0m
+[0;32mI (25535) run:   coupled pair: g=0.50 resid=1.018e-05 peer=live[0m
+[0;32mI (25542) run:   heap int 320511  psram 4187876[0m
+[0;32mI (35602) run: [0m
+[0;32mI (35602) run: unit B  t=  34.8 s  tick 30[0m
+[0;32mI (35603) run:   L    176884 steps/s     35378 sym/s  h=0.0774  H1=1.8278 dH=0.0044[0m
+[0;32mI (35607) run:   R    365723 steps/s     73145 sym/s  h=1.0860  H1=3.6464 dH=1.2188[0m
+[0;32mI (35615) run:   cut x[ -8.47   0.50] y[ -8.47   0.50] z[ 25.00  27.00]  g=0.05[0m
+[0;32mI (35623) run:   L n=1084059 blk=8   R n=2282547 blk=17[0m
+[0;32mI (35629) run:   link: sent=67754 got=67764 rej=0 gap=1 age=39176us max=84825us ivavg=447us ivp50<0.8ms ivslow=11/67763[0m
+[0;32mI (35640) run:   coupled pair: g=0.50 resid=1.018e-05 peer=live[0m
+[0;32mI (35647) run:   heap int 320511  psram 4187876[0m
+[0;32mI (45707) run: [0m
+[0;32mI (45707) run: unit B  t=  44.9 s  tick 40[0m
+[0;32mI (45708) run:   L    170125 steps/s     34025 sym/s  h=0.0774  H1=1.8317 dH=0.0044[0m
+[0;32mI (45712) run:   R    362777 steps/s     72555 sym/s  h=1.0870  H1=3.6458 dH=1.2182[0m
+[0;32mI (45720) run:   cut x[ -8.49   0.50] y[ -8.49   0.50] z[ 25.00  27.03]  g=0.05[0m
+[0;32mI (45728) run:   L n=1444027 blk=11   R n=3040704 blk=23[0m
+[0;32mI (45734) run:   link: sent=90252 got=90231 rej=0 gap=4 age=38702us max=94062us ivavg=447us ivp50<0.8ms ivslow=15/90230[0m
+[0;32mI (45745) run:   coupled pair: g=0.50 resid=1.018e-05 peer=live[0m
+[0;32mI (45752) run:   heap int 320511  psram 4187876[0m
+[0;32mI (55812) run: [0m
+[0;32mI (55812) run: unit B  t=  55.0 s  tick 50[0m
+[0;32mI (55813) run:   L    182512 steps/s     36502 sym/s  h=0.0774  H1=1.8316 dH=0.0044[0m
+[0;32mI (55817) run:   R    382192 steps/s     76437 sym/s  h=1.0878  H1=3.6449 dH=1.2176[0m
+[0;32mI (55825) run:   cut x[ -8.46   0.50] y[ -8.46   0.50] z[ 25.00  27.02]  g=0.05[0m
+[0;32mI (55833) run:   L n=1806720 blk=13   R n=3801088 blk=29[0m
+[0;32mI (55839) run:   link: sent=112920 got=112818 rej=0 gap=6 age=37935us max=106780us ivavg=447us ivp50<0.8ms ivslow=18/112817[0m
+[0;32mI (55851) run:   coupled pair: g=0.50 resid=1.018e-05 peer=live[0m
+[0;32mI (55857) run:   heap int 320511  psram 4187876[0m
+[0;32mI (65918) run: [0m
+[0;32mI (65918) run: unit B  t=  65.1 s  tick 60[0m
+[0;32mI (65919) run:   L    183500 steps/s     36700 sym/s  h=0.0774  H1=1.8333 dH=0.0044[0m
+[0;32mI (65923) run:   R    390538 steps/s     78108 sym/s  h=1.0859  H1=3.6445 dH=1.2173[0m
+[0;32mI (65931) run:   cut x[ -8.52   0.50] y[ -8.52   0.50] z[ 25.00  27.00]  g=0.05[0m
+[0;32mI (65939) run:   L n=2167551 blk=16   R n=4563056 blk=34[0m
+[0;32mI (65945) run:   link: sent=135472 got=135126 rej=0 gap=9 age=37797us max=120482us ivavg=448us ivp50<0.8ms ivslow=22/135125[0m
+[0;32mI (65957) run:   coupled pair: g=0.50 resid=1.018e-05 peer=live[0m
+[0;32mI (65963) run:   heap int 320511  psram 4187876[0m
+[0;32mI (76024) run: [0m
+[0;32mI (76024) run: unit B  t=  75.2 s  tick 70[0m
+[0;32mI (76025) run:   L    183390 steps/s     36678 sym/s  h=0.0775  H1=1.8338 dH=0.0045[0m
+[0;32mI (76029) run:   R    379761 steps/s     75953 sym/s  h=1.0876  H1=3.6447 dH=1.2173[0m
+[0;32mI (76037) run:   cut x[ -8.55   0.50] y[ -8.55   0.50] z[ 25.00  27.04]  g=0.05[0m
+[0;32mI (76045) run:   L n=2527735 blk=19   R n=5320792 blk=40[0m
+[0;32mI (76051) run:   link: sent=157984 got=157330 rej=0 gap=12 age=37779us max=123267us ivavg=449us ivp50<0.8ms ivslow=28/157329[0m
+[0;32mI (76063) run:   coupled pair: g=0.50 resid=1.018e-05 peer=live[0m
+[0;32mI (76069) run:   heap int 320511  psram 4187876[0m
+[0;32mI (86130) run: [0m
+[0;32mI (86130) run: unit B  t=  85.3 s  tick 80[0m
+[0;32mI (86131) run:   L    170997 steps/s     34199 sym/s  h=0.0776  H1=1.8331 dH=0.0045[0m
+[0;32mI (86135) run:   R    363604 steps/s     72721 sym/s  h=1.0892  H1=3.6451 dH=1.2175[0m
+[0;32mI (86143) run:   cut x[ -8.50   0.50] y[ -8.50   0.50] z[ 25.00  27.02]  g=0.05[0m
+[0;32mI (86151) run:   L n=2888032 blk=22   R n=6079261 blk=46[0m
+[0;32mI (86157) run:   link: sent=180502 got=179527 rej=0 gap=15 age=37798us max=123267us ivavg=450us ivp50<0.8ms ivslow=35/179526[0m
+[0;32mI (86169) run:   coupled pair: g=0.50 resid=1.018e-05 peer=live[0m
+[0;32mI (86175) run:   heap int 320511  psram 4187876[0m
+[0;32mI (96236) run: [0m
+[0;32mI (96236) run: unit B  t=  95.4 s  tick 90[0m
+[0;32mI (96237) run:   L    181955 steps/s     36391 sym/s  h=0.0776  H1=1.8339 dH=0.0045[0m
+[0;32mI (96241) run:   R    366234 steps/s     73247 sym/s  h=1.0875  H1=3.6449 dH=1.2173[0m
+[0;32mI (96249) run:   cut x[ -8.49   0.50] y[ -8.49   0.50] z[ 25.00  27.03]  g=0.05[0m
+[0;32mI (96257) run:   L n=3251178 blk=24   R n=6838350 blk=52[0m
+[0;32mI (96263) run:   link: sent=203199 got=201997 rej=0 gap=17 age=36844us max=123267us ivavg=450us ivp50<0.8ms ivslow=40/201996[0m
+[0;32mI (96275) run:   coupled pair: g=0.50 resid=1.018e-05 peer=live[0m
+[0;32mI (96281) run:   heap int 320511  psram 4187876[0m
+[0;33mW (105348) run: ===== phase 1  g=0.05  T=8  1745 control steps =====[0m
+[0;33mW (105349) run:   settled  x[ -8.50   0.50]  y[ -8.50   0.50]  z[ 25.00  27.02][0m
+[0;33mW (105352) run:   diam   0.0871  drift   0.0309  errf 0.1893  err 0.3887  CLAMPED[0m
+[0;33mW (105361) run:   h  closed 0.0776   open(R) 1.0883[0m
+[0;33mW (105370) run: --- phase 2: g=0.05 T=64 for 100 s ---[0m
+[0;32mI (105372) run: [0m
+[0;32mI (105374) run: unit B  t= 104.5 s  tick 99[0m
+[0;32mI (105379) run:   L    180897 steps/s     36180 sym/s  h=0.0776  H1=1.8338 dH=0.0045[0m
+[0;32mI (105388) run:   R    366994 steps/s     73399 sym/s  h=1.0883  H1=3.6451 dH=1.2174[0m
+[0;32mI (105396) run:   cut x[ -5.00   5.00] y[ -5.00   5.00] z[ 20.00  30.00]  g=0.05[0m
+[0;32mI (105404) run:   L n=3575244 blk=27   R n=7526485 blk=57[0m
+[0;32mI (105411) run:   link: sent=223453 got=221930 rej=0 gap=20 age=43095us max=123267us ivavg=450us ivp50<0.8ms ivslow=48/221929[0m
+[0;32mI (105422) run:   coupled pair: g=0.50 resid=1.018e-05 peer=live[0m
+[0;32mI (105429) run:   heap int 320511  psram 4187876[0m
+[0;32mI (106462) run: [0m
+[0;32mI (106462) run: unit B  t= 105.7 s  tick 100[0m
+[0;32mI (106462) run:   L    166108 steps/s     33222 sym/s  h=0.0776  H1=0.7926 dH=0.0040[0m
+[0;32mI (106467) run:   R    366072 steps/s     73214 sym/s  h=1.0890  H1=3.6508 dH=1.2262[0m
+[0;32mI (106475) run:   cut x[ -9.68   2.62] y[ -9.68   2.62] z[ 21.78  28.24]  g=0.05[0m
+[0;32mI (106483) run:   L n=3612540 blk=27   R n=7605578 blk=58[0m
+[0;32mI (106490) run:   link: sent=225784 got=224266 rej=0 gap=20 age=36422us max=123267us ivavg=451us ivp50<0.8ms ivslow=49/224265[0m
+[0;32mI (106501) run:   coupled pair: g=0.50 resid=1.761e-05 peer=live[0m
+[0;32mI (106508) run:   heap int 320511  psram 4187876[0m
+[0;32mI (116568) run: [0m
+[0;32mI (116568) run: unit B  t= 115.8 s  tick 110[0m
+[0;32mI (116569) run:   L    183674 steps/s     36735 sym/s  h=0.0610  H1=1.3219 dH=0.0005[0m
+[0;32mI (116573) run:   R    390553 steps/s     78111 sym/s  h=1.0892  H1=3.6493 dH=1.2208[0m
+[0;32mI (116581) run:   cut x[ -8.36   0.50] y[ -8.33   0.50] z[ 25.00  28.98]  g=0.05[0m
+[0;32mI (116589) run:   L n=3971752 blk=30   R n=8367120 blk=63[0m
+[0;32mI (116596) run:   link: sent=248235 got=246364 rej=0 gap=23 age=36648us max=123267us ivavg=451us ivp50<0.8ms ivslow=56/246363[0m
+[0;32mI (116607) run:   coupled pair: g=0.50 resid=1.761e-05 peer=live[0m
+[0;32mI (116614) run:   heap int 320511  psram 4187876[0m
+[0;32mI (126674) run: [0m
+[0;32mI (126674) run: unit B  t= 125.9 s  tick 120[0m
+[0;32mI (126675) run:   L    172961 steps/s     34592 sym/s  h=0.0631  H1=1.6698 dH=0.0005[0m
+[0;32mI (126679) run:   R    388425 steps/s     77685 sym/s  h=1.0884  H1=3.6478 dH=1.2199[0m
+[0;32mI (126687) run:   cut x[ -8.70   0.50] y[ -8.68   0.50] z[ 25.00  27.32]  g=0.05[0m
+[0;32mI (126695) run:   L n=4332286 blk=33   R n=9125491 blk=69[0m
+[0;32mI (126702) run:   link: sent=270768 got=268546 rej=0 gap=26 age=36406us max=123267us ivavg=451us ivp50<0.8ms ivslow=63/268545[0m
+[0;32mI (126713) run:   coupled pair: g=0.50 resid=1.761e-05 peer=live[0m
+[0;32mI (126720) run:   heap int 320511  psram 4187876[0m
+[0;32mI (136780) run: [0m
+[0;32mI (136780) run: unit B  t= 136.0 s  tick 130[0m
+[0;32mI (136781) run:   L    182473 steps/s     36495 sym/s  h=0.0754  H1=2.1531 dH=0.0009[0m
+[0;32mI (136785) run:   R    367183 steps/s     73437 sym/s  h=1.0858  H1=3.6464 dH=1.2188[0m
+[0;32mI (136793) run:   cut x[ -8.55   0.50] y[ -8.48   0.50] z[ 25.00  27.02]  g=0.05[0m
+[0;32mI (136802) run:   L n=4695792 blk=35   R n=9885023 blk=75[0m
+[0;32mI (136808) run:   link: sent=293487 got=291034 rej=0 gap=28 age=35750us max=123267us ivavg=451us ivp50<0.8ms ivslow=68/291033[0m
+[0;32mI (136820) run:   coupled pair: g=0.50 resid=1.761e-05 peer=live[0m
+[0;32mI (136826) run:   heap int 320511  psram 4187876[0m
+[0;32mI (146887) run: [0m
+[0;32mI (146888) run: unit B  t= 146.1 s  tick 140[0m
+[0;32mI (146888) run:   L    182538 steps/s     36508 sym/s  h=0.0945  H1=2.3967 dH=0.0013[0m
+[0;32mI (146892) run:   R    366731 steps/s     73346 sym/s  h=1.0855  H1=3.6457 dH=1.2181[0m
+[0;32mI (146901) run:   cut x[ -8.46   0.50] y[ -8.50   0.50] z[ 25.00  27.01]  g=0.05[0m
+[0;32mI (146909) run:   L n=5056345 blk=38   R n=10642152 blk=81[0m
+[0;32mI (146915) run:   link: sent=316022 got=313222 rej=0 gap=31 age=36290us max=123267us ivavg=452us ivp50<0.8ms ivslow=75/313221[0m
+[0;32mI (146927) run:   coupled pair: g=0.50 resid=1.761e-05 peer=live[0m
+[0;32mI (146934) run:   heap int 320511  psram 4187876[0m
+[0;32mI (156994) run: [0m
+[0;32mI (156995) run: unit B  t= 156.2 s  tick 150[0m
+[0;32mI (156995) run:   L    183958 steps/s     36791 sym/s  h=0.1038  H1=2.5340 dH=0.0020[0m
+[0;32mI (157000) run:   R    386062 steps/s     77212 sym/s  h=1.0876  H1=3.6451 dH=1.2177[0m
+[0;32mI (157008) run:   cut x[ -8.52   0.50] y[ -8.48   0.50] z[ 25.00  27.01]  g=0.05[0m
+[0;32mI (157016) run:   L n=5417920 blk=41   R n=11403264 blk=87[0m
+[0;32mI (157023) run:   link: sent=338621 got=335443 rej=0 gap=34 age=36553us max=123267us ivavg=452us ivp50<0.8ms ivslow=82/335442[0m
+[0;32mI (157034) run:   coupled pair: g=0.50 resid=1.761e-05 peer=live[0m
+[0;32mI (157041) run:   heap int 320511  psram 4187876[0m
+[0;32mI (167101) run: [0m
+[0;32mI (167102) run: unit B  t= 166.3 s  tick 160[0m
+[0;32mI (167102) run:   L    172807 steps/s     34561 sym/s  h=0.1076  H1=2.6075 dH=0.0024[0m
+[0;32mI (167106) run:   R    387458 steps/s     77491 sym/s  h=1.0855  H1=3.6445 dH=1.2172[0m
+[0;32mI (167115) run:   cut x[ -8.54   0.50] y[ -8.49   0.50] z[ 25.00  27.01]  g=0.05[0m
+[0;32mI (167123) run:   L n=5779257 blk=44   R n=12165229 blk=92[0m
+[0;32mI (167129) run:   link: sent=361204 got=357673 rej=0 gap=37 age=36451us max=123267us ivavg=452us ivp50<0.8ms ivslow=89/357672[0m
+[0;32mI (167141) run:   coupled pair: g=0.50 resid=1.761e-05 peer=live[0m
+[0;32mI (167148) run:   heap int 320511  psram 4187876[0m
+[0;32mI (177210) run: [0m
+[0;32mI (177211) run: unit B  t= 176.4 s  tick 170[0m
+[0;32mI (177211) run:   L    183297 steps/s     36659 sym/s  h=0.1085  H1=2.6471 dH=0.0026[0m
+[0;32mI (177215) run:   R    389831 steps/s     77966 sym/s  h=1.0889  H1=3.6447 dH=1.2173[0m
+[0;32mI (177224) run:   cut x[ -8.45   0.50] y[ -8.48   0.50] z[ 25.00  27.00]  g=0.05[0m
+[0;32mI (177232) run:   L n=6142656 blk=46   R n=12925108 blk=98[0m
+[0;32mI (177238) run:   link: sent=383916 got=380132 rej=0 gap=39 age=37531us max=123267us ivavg=452us ivp50<0.8ms ivslow=94/380131[0m
+[0;32mI (177250) run:   coupled pair: g=0.50 resid=1.761e-05 peer=live[0m
+[0;32mI (177257) run:   heap int 320511  psram 4187876[0m
+[0;32mI (187317) run: [0m
+[0;32mI (187318) run: unit B  t= 186.5 s  tick 180[0m
+[0;32mI (187318) run:   L    182228 steps/s     36446 sym/s  h=0.1095  H1=2.6758 dH=0.0028[0m
+[0;32mI (187322) run:   R    367159 steps/s     73431 sym/s  h=1.0889  H1=3.6449 dH=1.2174[0m
+[0;32mI (187331) run:   cut x[ -8.54   0.50] y[ -8.49   0.50] z[ 25.00  27.01]  g=0.05[0m
+[0;32mI (187339) run:   L n=6502400 blk=49   R n=13681427 blk=104[0m
+[0;32mI (187345) run:   link: sent=406400 got=402251 rej=1 gap=43 age=37672us max=123267us ivavg=452us ivp50<0.8ms ivslow=101/402250[0m
+[0;32mI (187357) run:   coupled pair: g=0.50 resid=1.761e-05 peer=live[0m
+[0;32mI (187364) run:   heap int 320511  psram 4187876[0m
+[0;32mI (197425) run: [0m
+[0;32mI (197426) run: unit B  t= 196.6 s  tick 190[0m
+[0;32mI (197426) run:   L    182722 steps/s     36544 sym/s  h=0.1098  H1=2.6895 dH=0.0029[0m
+[0;32mI (197430) run:   R    366999 steps/s     73399 sym/s  h=1.0869  H1=3.6450 dH=1.2173[0m
+[0;32mI (197439) run:   cut x[ -8.53   0.50] y[ -8.48   0.50] z[ 25.00  27.01]  g=0.05[0m
+[0;32mI (197447) run:   L n=6863687 blk=52   R n=14440483 blk=110[0m
+[0;32mI (197453) run:   link: sent=428981 got=424464 rej=1 gap=46 age=38723us max=123267us ivavg=452us ivp50<0.8ms ivslow=108/424463[0m
+[0;32mI (197465) run:   coupled pair: g=0.50 resid=1.761e-05 peer=live[0m
+[0;32mI (197472) run:   heap int 320511  psram 4187876[0m
+[0;33mW (205536) run: ===== phase 2  g=0.05  T=64  1747 control steps =====[0m
+[0;33mW (205537) run:   settled  x[ -8.51   0.50]  y[ -8.49   0.50]  z[ 25.00  27.01][0m
+[0;33mW (205541) run:   diam   0.1012  drift   0.0100  errf 0.1728  err 0.3887  CLAMPED[0m
+[0;33mW (205549) run:   h  closed 0.1099   open(R) 1.0879[0m
+[0;33mW (205559) run: --- phase 3: g=0.05 T=512 for 100 s ---[0m
+[0;32mI (205561) run: [0m
+[0;32mI (205563) run: unit B  t= 204.7 s  tick 198[0m
+[0;32mI (205568) run:   L    183843 steps/s     36769 sym/s  h=0.1099  H1=2.7003 dH=0.0030[0m
+[0;32mI (205576) run:   R    390748 steps/s     78150 sym/s  h=1.0879  H1=3.6451 dH=1.2175[0m
+[0;32mI (205585) run:   cut x[ -5.00   5.00] y[ -5.00   5.00] z[ 20.00  30.00]  g=0.05[0m
+[0;32mI (205593) run:   L n=7153978 blk=54   R n=15056232 blk=114[0m
+[0;32mI (205599) run:   link: sent=447124 got=442366 rej=1 gap=48 age=43385us max=123267us ivavg=452us ivp50<0.8ms ivslow=114/442365[0m
+[0;32mI (205611) run:   coupled pair: g=0.50 resid=1.761e-05 peer=live[0m
+[0;32mI (205618) run:   heap int 320511  psram 4187876[0m
+[0;32mI (206651) run: [0m
+[0;32mI (206651) run: unit B  t= 205.9 s  tick 199[0m
+[0;32mI (206651) run:   L    166125 steps/s     33225 sym/s  h=0.1099  H1=0.7928 dH=0.0040[0m
+[0;32mI (206656) run:   R    366966 steps/s     73393 sym/s  h=1.0885  H1=3.6509 dH=1.2245[0m
+[0;32mI (206664) run:   cut x[ -9.73   2.62] y[ -9.72   2.62] z[ 21.78  28.24]  g=0.05[0m
+[0;32mI (206672) run:   L n=7191297 blk=54   R n=15135568 blk=115[0m
+[0;32mI (206679) run:   link: sent=449457 got=444702 rej=1 gap=48 age=37840us max=123267us ivavg=452us ivp50<0.8ms ivslow=115/444701[0m
+[0;32mI (206691) run:   coupled pair: g=0.50 resid=1.132e-05 peer=live[0m
+[0;32mI (206697) run:   heap int 320511  psram 4187876[0m
+[0;32mI (207731) run: [0m
+[0;32mI (207731) run: unit B  t= 206.9 s  tick 200[0m
+[0;32mI (207732) run:   L    162449 steps/s     32489 sym/s  h=0.1092  H1=1.4151 dH=0.0025[0m
+[0;32mI (207736) run:   R    363625 steps/s     72725 sym/s  h=1.0901  H1=3.6550 dH=1.2241[0m
+[0;32mI (207744) run:   cut x[-14.04   0.50] y[-14.02   0.50] z[ 23.46  26.58]  g=0.05[0m
+[0;32mI (207752) run:   L n=7226385 blk=55   R n=15214127 blk=116[0m
+[0;32mI (207759) run:   link: sent=451650 got=446788 rej=1 gap=49 age=38004us max=123267us ivavg=453us ivp50<0.8ms ivslow=118/446787[0m
+[0;32mI (207771) run:   coupled pair: g=0.50 resid=1.132e-05 peer=live[0m
+[0;32mI (207777) run:   heap int 320511  psram 4187876[0m
+[0;32mI (217838) run: [0m
+[0;32mI (217838) run: unit B  t= 217.0 s  tick 210[0m
+[0;32mI (217839) run:   L    181496 steps/s     36298 sym/s  h=0.0785  H1=0.7485 dH=0.0004[0m
+[0;32mI (217843) run:   R    389228 steps/s     77847 sym/s  h=1.0899  H1=3.6485 dH=1.2201[0m
+[0;32mI (217851) run:   cut x[-25.00   0.50] y[-25.00   0.50] z[ 24.50  25.50]  g=0.05[0m
+[0;32mI (217859) run:   L n=7586521 blk=57   R n=15974921 blk=121[0m
+[0;32mI (217866) run:   link: sent=474158 got=469065 rej=1 gap=51 age=38087us max=123267us ivavg=453us ivp50<0.8ms ivslow=123/469064[0m
+[0;32mI (217878) run:   coupled pair: g=0.50 resid=1.132e-05 peer=live[0m
+[0;32mI (217884) run:   heap int 320511  psram 4187876[0m
+[0;32mI (227945) run: [0m
+[0;32mI (227945) run: unit B  t= 227.2 s  tick 220[0m
+[0;32mI (227946) run:   L    182569 steps/s     36514 sym/s  h=0.0534  H1=0.4832 dH=0.0002[0m
+[0;32mI (227950) run:   R    390508 steps/s     78101 sym/s  h=1.0880  H1=3.6476 dH=1.2198[0m
+[0;32mI (227958) run:   cut x[-25.00   0.50] y[-25.00   0.50] z[ 24.50  25.50]  g=0.05[0m
+[0;32mI (227966) run:   L n=7945375 blk=60   R n=16732317 blk=127[0m
+[0;32mI (227973) run:   link: sent=496586 got=491163 rej=1 gap=54 age=38182us max=123267us ivavg=453us ivp50<0.8ms ivslow=130/491162[0m
+[0;32mI (227985) run:   coupled pair: g=0.50 resid=1.132e-05 peer=live[0m
+[0;32mI (227991) run:   heap int 320511  psram 4187876[0m
+[0;32mI (238052) run: [0m
+[0;32mI (238052) run: unit B  t= 237.3 s  tick 230[0m
+[0;32mI (238053) run:   L    182049 steps/s     36410 sym/s  h=0.0428  H1=0.3633 dH=0.0002[0m
+[0;32mI (238057) run:   R    366884 steps/s     73377 sym/s  h=1.0862  H1=3.6463 dH=1.2189[0m
+[0;32mI (238065) run:   cut x[-25.00   0.50] y[-25.00   0.50] z[ 24.50  25.50]  g=0.05[0m
+[0;32mI (238073) run:   L n=8304193 blk=63   R n=17489614 blk=133[0m
+[0;32mI (238080) run:   link: sent=519013 got=513262 rej=1 gap=57 age=38204us max=123267us ivavg=453us ivp50<0.8ms ivslow=137/513261[0m
+[0;32mI (238092) run:   coupled pair: g=0.50 resid=1.132e-05 peer=live[0m
+[0;32mI (238098) run:   heap int 320511  psram 4187876[0m
+[0;32mI (248159) run: [0m
+[0;32mI (248159) run: unit B  t= 247.4 s  tick 240[0m
+[0;32mI (248160) run:   L    162338 steps/s     32468 sym/s  h=0.0390  H1=0.8618 dH=0.0001[0m
+[0;32mI (248164) run:   R    346854 steps/s     69372 sym/s  h=1.0867  H1=3.6457 dH=1.2181[0m
+[0;32mI (248172) run:   cut x[-21.85   0.50] y[-21.82   0.50] z[ 25.00  37.40]  g=0.05[0m
+[0;32mI (248180) run:   L n=8661115 blk=66   R n=18243633 blk=139[0m
+[0;32mI (248187) run:   link: sent=541320 got=535226 rej=1 gap=60 age=38390us max=123267us ivavg=453us ivp50<0.8ms ivslow=144/535225[0m
+[0;32mI (248199) run:   coupled pair: g=0.50 resid=1.132e-05 peer=live[0m
+[0;32mI (248205) run:   heap int 320511  psram 4187876[0m
+[0;32mI (258266) run: [0m
+[0;32mI (258266) run: unit B  t= 257.5 s  tick 250[0m
+[0;32mI (258267) run:   L    181600 steps/s     36320 sym/s  h=0.0373  H1=1.0463 dH=0.0001[0m
+[0;32mI (258271) run:   R    389028 steps/s     77806 sym/s  h=1.0877  H1=3.6451 dH=1.2178[0m
+[0;32mI (258279) run:   cut x[-12.74   0.50] y[-12.69   0.50] z[ 25.00  43.03]  g=0.05[0m
+[0;32mI (258287) run:   L n=9022167 blk=68   R n=19005440 blk=145[0m
+[0;32mI (258294) run:   link: sent=563886 got=557555 rej=1 gap=62 age=38468us max=123267us ivavg=453us ivp50<0.8ms ivslow=149/557554[0m
+[0;32mI (258306) run:   coupled pair: g=0.50 resid=1.132e-05 peer=live[0m
+[0;32mI (258312) run:   heap int 320511  psram 4187876[0m
+[0;32mI (268373) run: [0m
+[0;32mI (268373) run: unit B  t= 267.6 s  tick 260[0m
+[0;32mI (268373) run:   L    182652 steps/s     36530 sym/s  h=0.0387  H1=1.3816 dH=0.0001[0m
+[0;32mI (268378) run:   R    389865 steps/s     77974 sym/s  h=1.0853  H1=3.6447 dH=1.2173[0m
+[0;32mI (268386) run:   cut x[ -4.24   0.50] y[ -4.18   0.50] z[ 25.00  41.88]  g=0.05[0m
+[0;32mI (268394) run:   L n=9381535 blk=71   R n=19764136 blk=150[0m
+[0;32mI (268401) run:   link: sent=586346 got=579693 rej=1 gap=65 age=38291us max=123267us ivavg=453us ivp50<0.8ms ivslow=156/579692[0m
+[0;32mI (268413) run:   coupled pair: g=0.50 resid=1.132e-05 peer=live[0m
+[0;32mI (268419) run:   heap int 320511  psram 4187876[0m
+[0;32mI (278480) run: [0m
+[0;32mI (278480) run: unit B  t= 277.7 s  tick 270[0m
+[0;32mI (278481) run:   L    182054 steps/s     36411 sym/s  h=0.0412  H1=1.5308 dH=0.0001[0m
+[0;32mI (278485) run:   R    367333 steps/s     73467 sym/s  h=1.0891  H1=3.6447 dH=1.2173[0m
+[0;32mI (278493) run:   cut x[-10.25   0.50] y[-10.20   0.50] z[ 25.00  35.99]  g=0.05[0m
+[0;32mI (278501) run:   L n=9740600 blk=74   R n=20521683 blk=156[0m
+[0;32mI (278508) run:   link: sent=608788 got=601794 rej=1 gap=68 age=38601us max=123267us ivavg=453us ivp50<0.8ms ivslow=163/601793[0m
+[0;32mI (278520) run:   coupled pair: g=0.50 resid=1.132e-05 peer=live[0m
+[0;32mI (278526) run:   heap int 320511  psram 4187876[0m
+[0;32mI (288587) run: [0m
+[0;32mI (288587) run: unit B  t= 287.8 s  tick 280[0m
+[0;32mI (288588) run:   L    170130 steps/s     34026 sym/s  h=0.0393  H1=1.5173 dH=0.0001[0m
+[0;32mI (288592) run:   R    362891 steps/s     72578 sym/s  h=1.0888  H1=3.6450 dH=1.2174[0m
+[0;32mI (288600) run:   cut x[-14.05   0.50] y[-14.11   0.50] z[ 25.00  26.75]  g=0.05[0m
+[0;32mI (288608) run:   L n=10098374 blk=77   R n=21277403 blk=162[0m
+[0;32mI (288615) run:   link: sent=631149 got=623685 rej=1 gap=71 age=38813us max=123267us ivavg=454us ivp50<0.8ms ivslow=170/623684[0m
+[0;32mI (288627) run:   coupled pair: g=0.50 resid=1.132e-05 peer=live[0m
+[0;32mI (288633) run:   heap int 320511  psram 4187876[0m
+[0;32mI (298694) run: [0m
+[0;32mI (298694) run: unit B  t= 297.9 s  tick 290[0m
+[0;32mI (298695) run:   L    180479 steps/s     36095 sym/s  h=0.0374  H1=1.4831 dH=0.0001[0m
+[0;32mI (298699) run:   R    365274 steps/s     73055 sym/s  h=1.0865  H1=3.6449 dH=1.2173[0m
+[0;32mI (298707) run:   cut x[ -9.95   0.50] y[-10.08   0.50] z[ 24.50  25.50]  g=0.05[0m
+[0;32mI (298715) run:   L n=10459375 blk=79   R n=22035247 blk=168[0m
+[0;32mI (298722) run:   link: sent=653711 got=646032 rej=1 gap=73 age=38760us max=123267us ivavg=454us ivp50<0.8ms ivslow=175/646031[0m
+[0;32mI (298734) run:   coupled pair: g=0.50 resid=1.132e-05 peer=live[0m
+[0;32mI (298740) run:   heap int 320511  psram 4187876[0m
+[0;33mW (305801) run: ===== phase 3  g=0.05  T=512  1737 control steps =====[0m
+[0;33mW (305801) run:   settled  x[-11.27   0.50]  y[-11.31   0.50]  z[ 24.72  28.41][0m
+[0;33mW (305805) run:   diam  12.0188  drift   0.0520  errf 0.2097  err 0.3869  CLAMPED[0m
+[0;33mW (305814) run:   h  closed 0.0425   open(R) 1.0872[0m
+[0;33mW (305823) run: --- run 73 phase 0: g=0.05 T=1 for 40 s ---[0m
+[0;32mI (305825) run: autorun: run 73/unbounded[0m
+[0;32mI (305830) run: [0m
+[0;32mI (305833) run: unit B  t= 305.0 s  tick 297[0m
+[0;32mI (305838) run:   L    182273 steps/s     36455 sym/s  h=0.0425  H1=1.7045 dH=0.0001[0m
+[0;32mI (305846) run:   R    366560 steps/s     73312 sym/s  h=1.0872  H1=3.6451 dH=1.2175[0m
+[0;32mI (305854) run:   cut x[ -5.00   5.00] y[ -5.00   5.00] z[ 20.00  30.00]  g=0.05[0m
+[0;32mI (305862) run:   L n=10712608 blk=81   R n=22572731 blk=172[0m
+[0;32mI (305869) run:   link: sent=669538 got=661640 rej=1 gap=75 age=87923us max=123267us ivavg=454us ivp50<0.8ms ivslow=180/661639[0m
+[0;32mI (305881) run:   coupled pair: g=0.50 resid=1.132e-05 peer=live[0m
+[0;32mI (305888) run:   heap int 320511  psram 4187876[0m
+[0;32mI (306921) run: [0m
+[0;32mI (306921) run: unit B  t= 306.1 s  tick 298[0m
+[0;32mI (306921) run:   L    157427 steps/s     31485 sym/s  h=0.0467  H1=0.5856 dH=0.0050[0m
+[0;32mI (306926) run:   R    385479 steps/s     77096 sym/s  h=1.0872  H1=3.6523 dH=1.2262[0m
+[0;32mI (306934) run:   cut x[ -8.73   2.73] y[ -8.73   2.73] z[ 21.70  28.30]  g=0.05[0m
+[0;32mI (306942) run:   L n=10748143 blk=82   R n=22656200 blk=172[0m
+[0;32mI (306949) run:   link: sent=671759 got=663750 rej=1 gap=76 age=37058us max=123267us ivavg=454us ivp50<0.8ms ivslow=183/663749[0m
+[0;32mI (306961) run:   coupled pair: g=0.50 resid=1.210e-05 peer=live[0m
+[0;32mI (306967) run:   heap int 320511  psram 4187876[0m
+[0;32mI (309004) run: [0m
+[0;32mI (309004) run: unit B  t= 308.2 s  tick 300[0m
+[0;32mI (309004) run:   L    181767 steps/s     36353 sym/s  h=0.0467  H1=1.4461 dH=0.0051[0m
+[0;32mI (309009) run:   R    365568 steps/s     73114 sym/s  h=1.0888  H1=3.6525 dH=1.2230[0m
+[0;32mI (309017) run:   cut x[ -8.73   0.50] y[ -8.73   0.50] z[ 25.00  27.10]  g=0.05[0m
+[0;32mI (309025) run:   L n=10822032 blk=82   R n=22809033 blk=174[0m
+[0;32mI (309032) run:   link: sent=676377 got=668368 rej=1 gap=76 age=38538us max=123267us ivavg=454us ivp50<0.8ms ivslow=184/668367[0m
+[0;32mI (309044) run:   coupled pair: g=0.50 resid=1.210e-05 peer=live[0m
+[0;32mI (309050) run:   heap int 320511  psram 4187876[0m
+[0;32mI (319111) run: [0m
+[0;32mI (319111) run: unit B  t= 318.3 s  tick 310[0m
+[0;32mI (319111) run:   L    183809 steps/s     36762 sym/s  h=0.0520  H1=1.2375 dH=0.0045[0m
+[0;32mI (319116) run:   R    390788 steps/s     78158 sym/s  h=1.0882  H1=3.6486 dH=1.2203[0m
+[0;32mI (319124) run:   cut x[ -8.46   0.50] y[ -8.46   0.50] z[ 25.00  26.90]  g=0.05[0m
+[0;32mI (319132) run:   L n=11182255 blk=85   R n=23572175 blk=179[0m
+[0;32mI (319139) run:   link: sent=698891 got=690514 rej=1 gap=79 age=38933us max=123267us ivavg=454us ivp50<0.8ms ivslow=191/690513[0m
+[0;32mI (319151) run:   coupled pair: g=0.50 resid=1.210e-05 peer=live[0m
+[0;32mI (319157) run:   heap int 320511  psram 4187876[0m
+[0;32mI (329218) run: [0m
+[0;32mI (329218) run: unit B  t= 328.4 s  tick 320[0m
+[0;32mI (329218) run:   L    172134 steps/s     34427 sym/s  h=0.0530  H1=1.1394 dH=0.0044[0m
+[0;32mI (329223) run:   R    387862 steps/s     77572 sym/s  h=1.0878  H1=3.6476 dH=1.2198[0m
+[0;32mI (329231) run:   cut x[ -8.60   0.50] y[ -8.60   0.50] z[ 25.00  27.00]  g=0.05[0m
+[0;32mI (329239) run:   L n=11542050 blk=88   R n=24330293 blk=185[0m
+[0;32mI (329246) run:   link: sent=721379 got=712661 rej=1 gap=82 age=38882us max=123267us ivavg=454us ivp50<0.8ms ivslow=198/712660[0m
+[0;32mI (329258) run:   coupled pair: g=0.50 resid=1.210e-05 peer=live[0m
+[0;32mI (329264) run:   heap int 320511  psram 4187876[0m
+[0;32mI (339325) run: [0m
+[0;32mI (339325) run: unit B  t= 338.5 s  tick 330[0m
+[0;32mI (339325) run:   L    181500 steps/s     36300 sym/s  h=0.0534  H1=1.0897 dH=0.0043[0m
+[0;32mI (339330) run:   R    366555 steps/s     73311 sym/s  h=1.0873  H1=3.6461 dH=1.2188[0m
+[0;32mI (339338) run:   cut x[ -8.73   0.50] y[ -8.73   0.50] z[ 25.00  27.10]  g=0.05[0m
+[0;32mI (339346) run:   L n=11904265 blk=90   R n=25089237 blk=191[0m
+[0;32mI (339353) run:   link: sent=744017 got=735064 rej=1 gap=84 age=38990us max=123267us ivavg=454us ivp50<0.8ms ivslow=203/735063[0m
+[0;32mI (339365) run:   coupled pair: g=0.50 resid=1.210e-05 peer=live[0m
+[0;32mI (339371) run:   heap int 320511  psram 4187876[0m
+[0;33mW (346429) run: ===== phase 0  g=0.05  T=1  705 control steps =====[0m
+[0;33mW (346430) run:   settled  x[ -8.60   0.50]  y[ -8.60   0.50]  z[ 25.00  27.00][0m
+[0;33mW (346433) run:   diam   0.2667  drift   0.2846  errf 0.3887  err 0.3887  CLAMPED[0m
+[0;33mW (346442) run:   h  closed 0.0536   open(R) 1.0867[0m
+[0;33mW (346464) run: --- phase 1: g=0.05 T=8 for 100 s ---[0m
+[0;32mI (346465) run: [0m
+[0;32mI (346465) run: unit B  t= 345.6 s  tick 337[0m
+[0;32mI (346467) run:   L    181476 steps/s     36295 sym/s  h=0.0536  H1=1.0672 dH=0.0043[0m
+[0;32mI (346475) run:   R    366715 steps/s     73343 sym/s  h=1.0867  H1=3.6458 dH=1.2182[0m
+[0;32mI (346484) run:   cut x[ -5.00   5.00] y[ -5.00   5.00] z[ 20.00  30.00]  g=0.05[0m
+[0;32mI (346492) run:   L n=12156858 blk=92   R n=25625263 blk=195[0m
+[0;32mI (346499) run:   link: sent=759804 got=750617 rej=1 gap=86 age=86681us max=123267us ivavg=454us ivp50<0.8ms ivslow=208/750616[0m
+[0;32mI (346510) run:   coupled pair: g=0.50 resid=1.210e-05 peer=live[0m
+[0;32mI (346517) run:   heap int 320511  psram 4187876[0m
+[0;32mI (347550) run: [0m
+[0;32mI (347550) run: unit B  t= 346.8 s  tick 338[0m
+[0;32mI (347550) run:   L    156184 steps/s     31237 sym/s  h=0.0572  H1=0.7036 dH=0.0042[0m
+[0;32mI (347555) run:   R    359257 steps/s     71851 sym/s  h=1.0867  H1=3.6498 dH=1.2231[0m
+[0;32mI (347563) run:   cut x[ -9.23   2.74] y[ -9.23   2.74] z[ 21.69  28.31]  g=0.05[0m
+[0;32mI (347571) run:   L n=12192048 blk=93   R n=25703797 blk=196[0m
+[0;32mI (347578) run:   link: sent=762003 got=752701 rej=1 gap=87 age=32633us max=123267us ivavg=454us ivp50<0.8ms ivslow=211/752700[0m
+[0;32mI (347590) run:   coupled pair: g=0.50 resid=1.066e-05 peer=live[0m
+[0;32mI (347596) run:   heap int 320511  psram 4187876[0m
+[0;32mI (349633) run: [0m
+[0;32mI (349633) run: unit B  t= 348.8 s  tick 340[0m
+[0;32mI (349634) run:   L    182602 steps/s     36520 sym/s  h=0.0572  H1=1.7519 dH=0.0027[0m
+[0;32mI (349638) run:   R    366974 steps/s     73395 sym/s  h=1.0882  H1=3.6521 dH=1.2233[0m
+[0;32mI (349646) run:   cut x[ -8.38   0.50] y[ -8.47   0.50] z[ 25.00  27.08]  g=0.05[0m
+[0;32mI (349654) run:   L n=12266433 blk=93   R n=25861683 blk=197[0m
+[0;32mI (349661) run:   link: sent=766653 got=757346 rej=1 gap=87 age=32733us max=123267us ivavg=454us ivp50<0.8ms ivslow=212/757345[0m
+[0;32mI (349673) run:   coupled pair: g=0.50 resid=1.066e-05 peer=live[0m
+[0;32mI (349679) run:   heap int 320511  psram 4187876[0m
+[0;32mI (359740) run: [0m
+[0;32mI (359740) run: unit B  t= 358.9 s  tick 350[0m
+[0;32mI (359741) run:   L    182637 steps/s     36527 sym/s  h=0.0846  H1=2.5557 dH=0.0043[0m
+[0;32mI (359745) run:   R    366595 steps/s     73319 sym/s  h=1.0885  H1=3.6486 dH=1.2204[0m
+[0;32mI (359754) run:   cut x[ -8.49   0.50] y[ -8.57   0.50] z[ 25.00  27.04]  g=0.05[0m
+[0;32mI (359762) run:   L n=12627546 blk=96   R n=26620495 blk=203[0m
+[0;32mI (359768) run:   link: sent=789222 got=779515 rej=1 gap=90 age=33216us max=123267us ivavg=454us ivp50<0.8ms ivslow=228/779514[0m
+[0;32mI (359780) run:   coupled pair: g=0.50 resid=1.066e-05 peer=live[0m
+[0;32mI (359787) run:   heap int 320511  psram 4187876[0m
+[0;32mI (369847) run: [0m
+[0;32mI (369847) run: unit B  t= 369.1 s  tick 360[0m
+[0;32mI (369848) run:   L    172777 steps/s     34555 sym/s  h=0.0964  H1=2.5101 dH=0.0044[0m
+[0;32mI (369852) run:   R    387059 steps/s     77412 sym/s  h=1.0882  H1=3.6477 dH=1.2197[0m
+[0;32mI (369861) run:   cut x[ -8.51   0.50] y[ -8.65   0.50] z[ 25.00  26.99]  g=0.05[0m
+[0;32mI (369869) run:   L n=12988759 blk=99   R n=27384088 blk=208[0m
+[0;32mI (369875) run:   link: sent=811798 got=801672 rej=1 gap=93 age=33554us max=123267us ivavg=454us ivp50<0.8ms ivslow=243/801671[0m
+[0;32mI (369887) run:   coupled pair: g=0.50 resid=1.066e-05 peer=live[0m
+[0;32mI (369894) run:   heap int 320511  psram 4187876[0m
+[0;32mI (379954) run: [0m
+[0;32mI (379954) run: unit B  t= 379.2 s  tick 370[0m
+[0;32mI (379955) run:   L    183196 steps/s     36639 sym/s  h=0.1002  H1=2.4928 dH=0.0044[0m
+[0;32mI (379959) run:   R    390793 steps/s     78159 sym/s  h=1.0872  H1=3.6462 dH=1.2187[0m
+[0;32mI (379968) run:   cut x[ -8.55   0.50] y[ -8.56   0.50] z[ 25.00  27.03]  g=0.05[0m
+[0;32mI (379976) run:   L n=13351965 blk=101   R n=28143630 blk=214[0m
+[0;32mI (379982) run:   link: sent=834498 got=824068 rej=1 gap=95 age=33320us max=123267us ivavg=454us ivp50<0.8ms ivslow=257/824067[0m
+[0;32mI (379994) run:   coupled pair: g=0.50 resid=1.066e-05 peer=live[0m
+[0;32mI (380001) run:   heap int 320511  psram 4187876[0m
+[0;32mI (390061) run: [0m
+[0;32mI (390061) run: unit B  t= 389.3 s  tick 380[0m
+[0;32mI (390062) run:   L    182368 steps/s     36474 sym/s  h=0.1028  H1=2.4758 dH=0.0044[0m
+[0;32mI (390066) run:   R    367403 steps/s     73481 sym/s  h=1.0869  H1=3.6454 dH=1.2179[0m
+[0;32mI (390075) run:   cut x[ -8.50   0.50] y[ -8.43   0.50] z[ 25.00  27.02]  g=0.05[0m
+[0;32mI (390083) run:   L n=13712239 blk=104   R n=28900798 blk=220[0m
+[0;32mI (390089) run:   link: sent=857015 got=846079 rej=1 gap=98 age=33433us max=123267us ivavg=454us ivp50<0.8ms ivslow=272/846078[0m
+[0;32mI (390101) run:   coupled pair: g=0.50 resid=1.066e-05 peer=live[0m
+[0;32mI (390108) run:   heap int 320511  psram 4187876[0m
+[0;32mI (400168) run: [0m
+[0;32mI (400168) run: unit B  t= 399.4 s  tick 390[0m
+[0;32mI (400169) run:   L    182512 steps/s     36502 sym/s  h=0.1042  H1=2.4662 dH=0.0044[0m
+[0;32mI (400173) run:   R    367099 steps/s     73420 sym/s  h=1.0881  H1=3.6451 dH=1.2178[0m
+[0;32mI (400182) run:   cut x[ -8.47   0.50] y[ -8.59   0.50] z[ 25.00  27.00]  g=0.05[0m
+[0;32mI (400190) run:   L n=14073263 blk=107   R n=29659709 blk=226[0m
+[0;32mI (400196) run:   link: sent=879579 got=868230 rej=1 gap=101 age=33669us max=123267us ivavg=454us ivp50<0.8ms ivslow=287/868229[0m
+[0;32mI (400208) run:   coupled pair: g=0.50 resid=1.066e-05 peer=live[0m
+[0;32mI (400215) run:   heap int 320511  psram 4187876[0m
+[0;32mI (410275) run: [0m
+[0;32mI (410275) run: unit B  t= 409.5 s  tick 400[0m
+[0;32mI (410276) run:   L    171655 steps/s     34331 sym/s  h=0.1048  H1=2.4592 dH=0.0044[0m
+[0;32mI (410280) run:   R    363106 steps/s     72621 sym/s  h=1.0880  H1=3.6447 dH=1.2173[0m
+[0;32mI (410289) run:   cut x[ -8.55   0.50] y[ -8.48   0.50] z[ 25.00  27.03]  g=0.05[0m
+[0;32mI (410297) run:   L n=14434145 blk=110   R n=30418511 blk=232[0m
+[0;32mI (410303) run:   link: sent=902135 got=890376 rej=1 gap=104 age=33493us max=123267us ivavg=454us ivp50<0.8ms ivslow=303/890375[0m
+[0;32mI (410315) run:   coupled pair: g=0.50 resid=1.066e-05 peer=live[0m
+[0;32mI (410322) run:   heap int 320511  psram 4187876[0m
+[0;32mI (420382) run: [0m
+[0;32mI (420383) run: unit B  t= 419.6 s  tick 410[0m
+[0;32mI (420383) run:   L    183131 steps/s     36626 sym/s  h=0.1049  H1=2.4524 dH=0.0044[0m
+[0;32mI (420387) run:   R    390204 steps/s     78041 sym/s  h=1.0883  H1=3.6448 dH=1.2175[0m
+[0;32mI (420396) run:   cut x[ -8.47   0.50] y[ -8.49   0.50] z[ 25.00  26.99]  g=0.05[0m
+[0;32mI (420404) run:   L n=14796685 blk=112   R n=31181370 blk=237[0m
+[0;32mI (420410) run:   link: sent=924793 got=912748 rej=1 gap=106 age=33538us max=123267us ivavg=454us ivp50<0.8ms ivslow=317/912747[0m
+[0;32mI (420422) run:   coupled pair: g=0.50 resid=1.066e-05 peer=live[0m
+[0;32mI (420429) run:   heap int 320511  psram 4187876[0m
+[0;32mI (430489) run: [0m
+[0;32mI (430490) run: unit B  t= 429.7 s  tick 420[0m
+[0;32mI (430490) run:   L    183774 steps/s     36755 sym/s  h=0.1049  H1=2.4501 dH=0.0044[0m
+[0;32mI (430494) run:   R    391177 steps/s     78235 sym/s  h=1.0887  H1=3.6449 dH=1.2174[0m
+[0;32mI (430503) run:   cut x[ -8.49   0.50] y[ -8.53   0.50] z[ 25.00  27.03]  g=0.05[0m
+[0;32mI (430511) run:   L n=15157885 blk=115   R n=31940341 blk=243[0m
+[0;32mI (430517) run:   link: sent=947368 got=934904 rej=1 gap=109 age=33890us max=123267us ivavg=454us ivp50<0.8ms ivslow=333/934903[0m
+[0;32mI (430529) run:   coupled pair: g=0.50 resid=1.066e-05 peer=live[0m
+[0;32mI (430536) run:   heap int 320511  psram 4187876[0m
+[0;32mI (440596) run: [0m
+[0;32mI (440596) run: unit B  t= 439.8 s  tick 430[0m
+[0;32mI (440597) run:   L    182577 steps/s     36515 sym/s  h=0.1048  H1=2.4438 dH=0.0044[0m
+[0;32mI (440601) run:   R    367502 steps/s     73501 sym/s  h=1.0876  H1=3.6450 dH=1.2174[0m
+[0;32mI (440610) run:   cut x[ -8.54   0.50] y[ -8.46   0.50] z[ 25.00  27.02]  g=0.05[0m
+[0;32mI (440618) run:   L n=15518888 blk=118   R n=32699272 blk=249[0m
+[0;32mI (440624) run:   link: sent=969931 got=957157 rej=1 gap=112 age=33963us max=123267us ivavg=454us ivp50<0.8ms ivslow=346/957156[0m
+[0;32mI (440636) run:   coupled pair: g=0.50 resid=1.066e-05 peer=live[0m
+[0;32mI (440643) run:   heap int 320511  psram 4187876[0m
+[0;33mW (446700) run: ===== phase 1  g=0.05  T=8  1747 control steps =====[0m
+[0;33mW (446701) run:   settled  x[ -8.51   0.50]  y[ -8.52   0.50]  z[ 25.00  27.02][0m
+[0;33mW (446705) run:   diam   0.2310  drift   0.0445  errf 0.1959  err 0.3890  CLAMPED[0m
+[0;33mW (446713) run:   h  closed 0.1049   open(R) 1.0869[0m
+[0;33mW (446722) run: --- phase 2: g=0.05 T=64 for 100 s ---[0m
+[0;32mI (446724) run: [0m
+[0;32mI (446727) run: unit B  t= 445.9 s  tick 436[0m
+[0;32mI (446732) run:   L    171889 steps/s     34378 sym/s  h=0.1049  H1=2.4435 dH=0.0044[0m
+[0;32mI (446740) run:   R    386640 steps/s     77328 sym/s  h=1.0869  H1=3.6451 dH=1.2175[0m
+[0;32mI (446748) run:   cut x[ -5.00   5.00] y[ -5.00   5.00] z[ 20.00  30.00]  g=0.05[0m
+[0;32mI (446757) run:   L n=15735302 blk=120   R n=33161216 blk=253[0m
+[0;32mI (446763) run:   link: sent=983457 got=970600 rej=1 gap=114 age=77718us max=123267us ivavg=454us ivp50<0.8ms ivslow=354/970599[0m
+[0;32mI (446775) run:   coupled pair: g=0.50 resid=1.066e-05 peer=live[0m
+[0;32mI (446782) run:   heap int 320511  psram 4187876[0m
+[0;32mI (447816) run: [0m
+[0;32mI (447816) run: unit B  t= 447.0 s  tick 437[0m
+[0;32mI (447816) run:   L    167671 steps/s     33534 sym/s  h=0.1049  H1=0.8075 dH=0.0040[0m
+[0;32mI (447821) run:   R    368671 steps/s     73734 sym/s  h=1.0877  H1=3.6508 dH=1.2273[0m
+[0;32mI (447829) run:   cut x[ -9.68   2.62] y[ -9.68   2.62] z[ 21.78  28.24]  g=0.05[0m
+[0;32mI (447837) run:   L n=15773022 blk=120   R n=33242396 blk=253[0m
+[0;32mI (447844) run:   link: sent=985814 got=972938 rej=1 gap=114 age=34380us max=123267us ivavg=454us ivp50<0.8ms ivslow=355/972937[0m
+[0;32mI (447856) run:   coupled pair: g=0.50 resid=1.676e-05 peer=live[0m
+[0;32mI (447863) run:   heap int 320511  psram 4187876[0m
+[0;32mI (450902) run: [0m
+[0;32mI (450902) run: unit B  t= 450.1 s  tick 440[0m
+[0;32mI (450902) run:   L    165374 steps/s     33075 sym/s  h=0.0971  H1=1.4267 dH=0.0013[0m
+[0;32mI (450907) run:   R    352677 steps/s     70535 sym/s  h=1.0895  H1=3.6506 dH=1.2218[0m
+[0;32mI (450915) run:   cut x[-15.88   0.50] y[-15.87   0.50] z[ 24.50  25.50]  g=0.05[0m
+[0;32mI (450923) run:   L n=15880326 blk=121   R n=33470801 blk=255[0m
+[0;32mI (450930) run:   link: sent=992521 got=979632 rej=1 gap=115 age=34458us max=123267us ivavg=454us ivp50<0.8ms ivslow=359/979631[0m
+[0;32mI (450942) run:   coupled pair: g=0.50 resid=1.676e-05 peer=live[0m
+[0;32mI (450949) run:   heap int 320511  psram 4187876[0m
+[0;32mI (461009) run: [0m
+[0;32mI (461009) run: unit B  t= 460.2 s  tick 450[0m
+[0;32mI (461010) run:   L    182582 steps/s     36516 sym/s  h=0.0725  H1=1.6834 dH=0.0006[0m
+[0;32mI (461014) run:   R    366575 steps/s     73315 sym/s  h=1.0889  H1=3.6484 dH=1.2205[0m
+[0;32mI (461022) run:   cut x[ -9.13   0.50] y[ -9.11   0.50] z[ 25.00  26.45]  g=0.05[0m
+[0;32mI (461030) run:   L n=16241827 blk=123   R n=34229093 blk=261[0m
+[0;32mI (461037) run:   link: sent=1015115 got=1002101 rej=1 gap=117 age=34537us max=123267us ivavg=454us ivp50<0.8ms ivslow=370/1002100[0m
+[0;32mI (461049) run:   coupled pair: g=0.50 resid=1.676e-05 peer=live[0m
+[0;32mI (461056) run:   heap int 320511  psram 4187876[0m
+[0;32mI (471116) run: [0m
+[0;32mI (471116) run: unit B  t= 470.3 s  tick 460[0m
+[0;32mI (471117) run:   L    183589 steps/s     36718 sym/s  h=0.0720  H1=1.7302 dH=0.0006[0m
+[0;32mI (471121) run:   R    389960 steps/s     77992 sym/s  h=1.0880  H1=3.6475 dH=1.2195[0m
+[0;32mI (471129) run:   cut x[ -8.62   0.50] y[ -8.51   0.50] z[ 25.00  27.20]  g=0.05[0m
+[0;32mI (471137) run:   L n=16602972 blk=126   R n=34992433 blk=266[0m
+[0;32mI (471144) run:   link: sent=1037686 got=1024487 rej=1 gap=120 age=34811us max=123267us ivavg=454us ivp50<0.8ms ivslow=383/1024486[0m
+[0;32mI (471156) run:   coupled pair: g=0.50 resid=1.676e-05 peer=live[0m
+[0;32mI (471163) run:   heap int 320511  psram 4187876[0m
+[0;32mI (481223) run: [0m
+[0;32mI (481223) run: unit B  t= 480.4 s  tick 470[0m
+[0;32mI (481224) run:   L    184018 steps/s     36804 sym/s  h=0.0877  H1=2.2304 dH=0.0010[0m
+[0;32mI (481228) run:   R    391052 steps/s     78210 sym/s  h=1.0879  H1=3.6461 dH=1.2186[0m
+[0;32mI (481237) run:   cut x[ -8.49   0.50] y[ -8.51   0.50] z[ 25.00  27.01]  g=0.05[0m
+[0;32mI (481245) run:   L n=16964182 blk=129   R n=35751591 blk=272[0m
+[0;32mI (481251) run:   link: sent=1060262 got=1046891 rej=1 gap=123 age=34891us max=123267us ivavg=454us ivp50<0.8ms ivslow=396/1046890[0m
+[0;32mI (481263) run:   coupled pair: g=0.50 resid=1.676e-05 peer=live[0m
+[0;32mI (481270) run:   heap int 320511  psram 4187876[0m
+[0;32mI (491330) run: [0m
+[0;32mI (491330) run: unit B  t= 490.5 s  tick 480[0m
+[0;32mI (491331) run:   L    171201 steps/s     34240 sym/s  h=0.0985  H1=2.4409 dH=0.0014[0m
+[0;32mI (491335) run:   R    364317 steps/s     72863 sym/s  h=1.0873  H1=3.6452 dH=1.2178[0m
+[0;32mI (491344) run:   cut x[ -8.48   0.50] y[ -8.49   0.50] z[ 25.00  27.01]  g=0.05[0m
+[0;32mI (491352) run:   L n=17325385 blk=132   R n=36510637 blk=278[0m
+[0;32mI (491358) run:   link: sent=1082837 got=1069310 rej=1 gap=124 age=34214us max=123267us ivavg=454us ivp50<0.8ms ivslow=409/1069309[0m
+[0;32mI (491370) run:   coupled pair: g=0.50 resid=1.676e-05 peer=live[0m
+[0;32mI (491377) run:   heap int 320511  psram 4187876[0m
+[0;32mI (501438) run: [0m
+[0;32mI (501439) run: unit B  t= 500.6 s  tick 490[0m
+[0;32mI (501439) run:   L    181875 steps/s     36375 sym/s  h=0.1039  H1=2.5460 dH=0.0019[0m
+[0;32mI (501443) run:   R    366880 steps/s     73375 sym/s  h=1.0877  H1=3.6450 dH=1.2177[0m
+[0;32mI (501452) run:   cut x[ -8.55   0.50] y[ -8.49   0.50] z[ 25.00  27.00]  g=0.05[0m
+[0;32mI (501460) run:   L n=17688548 blk=134   R n=37270402 blk=284[0m
+[0;32mI (501467) run:   link: sent=1105535 got=1092011 rej=1 gap=124 age=34155us max=123267us ivavg=454us ivp50<0.8ms ivslow=423/1092010[0m
+[0;32mI (501479) run:   coupled pair: g=0.50 resid=1.676e-05 peer=live[0m
+[0;32mI (501485) run:   heap int 320511  psram 4187876[0m
+[0;32mI (511546) run: [0m
+[0;32mI (511547) run: unit B  t= 510.8 s  tick 500[0m
+[0;32mI (511547) run:   L    182139 steps/s     36428 sym/s  h=0.1076  H1=2.5881 dH=0.0022[0m
+[0;32mI (511551) run:   R    366446 steps/s     73289 sym/s  h=1.0878  H1=3.6447 dH=1.2174[0m
+[0;32mI (511560) run:   cut x[ -8.48   0.50] y[ -8.48   0.50] z[ 25.00  26.99]  g=0.05[0m
+[0;32mI (511568) run:   L n=18049387 blk=137   R n=38029442 blk=290[0m
+[0;32mI (511575) run:   link: sent=1128087 got=1114569 rej=1 gap=124 age=34457us max=123267us ivavg=454us ivp50<0.8ms ivslow=437/1114568[0m
+[0;32mI (511587) run:   coupled pair: g=0.50 resid=1.676e-05 peer=live[0m
+[0;32mI (511593) run:   heap int 320511  psram 4187876[0m
+[0;32mI (521654) run: [0m
+[0;32mI (521655) run: unit B  t= 520.9 s  tick 510[0m
+[0;32mI (521655) run:   L    184030 steps/s     36806 sym/s  h=0.1093  H1=2.6234 dH=0.0024[0m
+[0;32mI (521659) run:   R    390359 steps/s     78072 sym/s  h=1.0884  H1=3.6448 dH=1.2174[0m
+[0;32mI (521668) run:   cut x[ -8.50   0.50] y[ -8.49   0.50] z[ 25.00  27.02]  g=0.05[0m
+[0;32mI (521676) run:   L n=18409812 blk=140   R n=38792045 blk=295[0m
+[0;32mI (521683) run:   link: sent=1150614 got=1137134 rej=1 gap=125 age=34482us max=123267us ivavg=454us ivp50<0.8ms ivslow=450/1137133[0m
+[0;32mI (521695) run:   coupled pair: g=0.50 resid=1.676e-05 peer=live[0m
+[0;32mI (521701) run:   heap int 320511  psram 4187876[0m
+[0;32mI (531762) run: [0m
+[0;32mI (531763) run: unit B  t= 531.0 s  tick 520[0m
+[0;32mI (531763) run:   L    172762 steps/s     34552 sym/s  h=0.1104  H1=2.6434 dH=0.0026[0m
+[0;32mI (531767) run:   R    387891 steps/s     77578 sym/s  h=1.0881  H1=3.6448 dH=1.2173[0m
+[0;32mI (531776) run:   cut x[ -8.55   0.50] y[ -8.48   0.50] z[ 25.00  27.03]  g=0.05[0m
+[0;32mI (531784) run:   L n=18770729 blk=143   R n=39551086 blk=301[0m
+[0;32mI (531791) run:   link: sent=1173171 got=1159636 rej=1 gap=125 age=34482us max=123267us ivavg=453us ivp50<0.8ms ivslow=463/1159635[0m
+[0;32mI (531803) run:   coupled pair: g=0.50 resid=1.676e-05 peer=live[0m
+[0;32mI (531809) run:   heap int 320511  psram 4187876[0m
+[0;32mI (541870) run: [0m
+[0;32mI (541871) run: unit B  t= 541.1 s  tick 530[0m
+[0;32mI (541871) run:   L    181899 steps/s     36380 sym/s  h=0.1106  H1=2.6608 dH=0.0028[0m
+[0;32mI (541875) run:   R    367019 steps/s     73404 sym/s  h=1.0879  H1=3.6450 dH=1.2174[0m
+[0;32mI (541884) run:   cut x[ -8.46   0.50] y[ -8.48   0.50] z[ 25.00  27.02]  g=0.05[0m
+[0;32mI (541892) run:   L n=19134023 blk=145   R n=40310767 blk=307[0m
+[0;32mI (541899) run:   link: sent=1195877 got=1182322 rej=1 gap=125 age=34750us max=123267us ivavg=453us ivp50<0.8ms ivslow=477/1182321[0m
+[0;32mI (541911) run:   coupled pair: g=0.50 resid=1.676e-05 peer=live[0m
+[0;32mI (541917) run:   heap int 320511  psram 4187876[0m
+[0;33mW (546972) run: ===== phase 2  g=0.05  T=64  1747 control steps =====[0m
+[0;33mW (546973) run:   settled  x[ -8.51   0.50]  y[ -8.49   0.50]  z[ 25.00  27.01][0m
+[0;33mW (546977) run:   diam   0.1012  drift   0.0102  errf 0.1732  err 0.3887  CLAMPED[0m
+[0;33mW (546985) run:   h  closed 0.1107   open(R) 1.0884[0m
+[0;33mW (546995) run: --- phase 3: g=0.05 T=512 for 100 s ---[0m
+[0;32mI (546997) run: [0m
+[0;32mI (546999) run: unit B  t= 546.2 s  tick 535[0m
+[0;32mI (547004) run:   L    182892 steps/s     36578 sym/s  h=0.1107  H1=2.6651 dH=0.0029[0m
+[0;32mI (547012) run:   R    367677 steps/s     73535 sym/s  h=1.0884  H1=3.6451 dH=1.2175[0m
+[0;32mI (547021) run:   cut x[ -5.00   5.00] y[ -5.00   5.00] z[ 20.00  30.00]  g=0.05[0m
+[0;32mI (547029) run:   L n=19313886 blk=147   R n=40696121 blk=310[0m
+[0;32mI (547036) run:   link: sent=1207118 got=1193557 rej=1 gap=125 age=43668us max=123267us ivavg=453us ivp50<0.8ms ivslow=487/1193556[0m
+[0;32mI (547048) run:   coupled pair: g=0.50 resid=1.676e-05 peer=live[0m
+[0;32mI (547054) run:   heap int 320511  psram 4187876[0m
+[0;32mI (548088) run: [0m
+[0;32mI (548088) run: unit B  t= 547.3 s  tick 536[0m
+[0;32mI (548088) run:   L    166185 steps/s     33237 sym/s  h=0.1107  H1=0.7937 dH=0.0040[0m
+[0;32mI (548093) run:   R    366293 steps/s     73259 sym/s  h=1.0890  H1=3.6508 dH=1.2253[0m
+[0;32mI (548101) run:   cut x[ -9.73   2.62] y[ -9.72   2.62] z[ 21.78  28.23]  g=0.05[0m
+[0;32mI (548109) run:   L n=19351248 blk=147   R n=40775382 blk=311[0m
+[0;32mI (548116) run:   link: sent=1209453 got=1195897 rej=1 gap=125 age=33810us max=123267us ivavg=453us ivp50<0.8ms ivslow=488/1195896[0m
+[0;32mI (548128) run:   coupled pair: g=0.50 resid=1.748e-05 peer=live[0m
+[0;32mI (548135) run:   heap int 320511  psram 4187876[0m
+[0;32mI (552177) run: [0m
+[0;32mI (552177) run: unit B  t= 551.4 s  tick 540[0m
+[0;32mI (552178) run:   L    180788 steps/s     36158 sym/s  h=0.1078  H1=1.2810 dH=0.0009[0m
+[0;32mI (552182) run:   R    366107 steps/s     73221 sym/s  h=1.0891  H1=3.6479 dH=1.2207[0m
+[0;32mI (552190) run:   cut x[-25.00   0.50] y[-25.00   0.50] z[ 24.50  25.50]  g=0.05[0m
+[0;32mI (552198) run:   L n=19496083 blk=148   R n=41084112 blk=313[0m
+[0;32mI (552205) run:   link: sent=1218506 got=1204946 rej=1 gap=125 age=33944us max=123267us ivavg=453us ivp50<0.8ms ivslow=494/1204945[0m
+[0;32mI (552217) run:   coupled pair: g=0.50 resid=1.748e-05 peer=live[0m
+[0;32mI (552224) run:   heap int 320511  psram 4187876[0m
+[0;32mI (562284) run: [0m
+[0;32mI (562284) run: unit B  t= 561.5 s  tick 550[0m
+[0;32mI (562284) run:   L    181605 steps/s     36320 sym/s  h=0.0658  H1=0.6402 dH=0.0003[0m
+[0;32mI (562289) run:   R    366137 steps/s     73227 sym/s  h=1.0867  H1=3.6485 dH=1.2206[0m
+[0;32mI (562297) run:   cut x[-25.00   0.50] y[-25.00   0.50] z[ 24.50  25.50]  g=0.05[0m
+[0;32mI (562305) run:   L n=19853485 blk=151   R n=41839438 blk=319[0m
+[0;32mI (562312) run:   link: sent=1240843 got=1227297 rej=1 gap=126 age=33953us max=123267us ivavg=453us ivp50<0.8ms ivslow=506/1227296[0m
+[0;32mI (562324) run:   coupled pair: g=0.50 resid=1.748e-05 peer=live[0m
+[0;32mI (562331) run:   heap int 320511  psram 4187876[0m
+[0;32mI (572391) run: [0m
+[0;32mI (572391) run: unit B  t= 571.6 s  tick 560[0m
+[0;32mI (572392) run:   L    171476 steps/s     34295 sym/s  h=0.0480  H1=0.4392 dH=0.0002[0m
+[0;32mI (572396) run:   R    380724 steps/s     76144 sym/s  h=1.0873  H1=3.6471 dH=1.2192[0m
+[0;32mI (572404) run:   cut x[-25.00   0.50] y[-25.00   0.50] z[ 24.50  25.50]  g=0.05[0m
+[0;32mI (572412) run:   L n=20211934 blk=154   R n=42598400 blk=325[0m
+[0;32mI (572419) run:   link: sent=1263246 got=1249695 rej=1 gap=126 age=34267us max=123267us ivavg=453us ivp50<0.8ms ivslow=519/1249694[0m
+[0;32mI (572431) run:   coupled pair: g=0.50 resid=1.748e-05 peer=live[0m
+[0;32mI (572438) run:   heap int 320511  psram 4187876[0m
+[0;32mI (582498) run: [0m
+[0;32mI (582498) run: unit B  t= 581.7 s  tick 570[0m
+[0;32mI (582498) run:   L    183205 steps/s     36641 sym/s  h=0.0424  H1=0.4354 dH=0.0002[0m
+[0;32mI (582503) run:   R    390254 steps/s     78051 sym/s  h=1.0867  H1=3.6461 dH=1.2186[0m
+[0;32mI (582511) run:   cut x[-24.77   0.50] y[-24.76   0.50] z[ 25.00  28.21]  g=0.05[0m
+[0;32mI (582519) run:   L n=20573036 blk=156   R n=43359636 blk=330[0m
+[0;32mI (582526) run:   link: sent=1285815 got=1272233 rej=1 gap=126 age=34126us max=123267us ivavg=453us ivp50<0.8ms ivslow=531/1272232[0m
+[0;32mI (582538) run:   coupled pair: g=0.50 resid=1.748e-05 peer=live[0m
+[0;32mI (582545) run:   heap int 320511  psram 4187876[0m
+[0;32mI (592605) run: [0m
+[0;32mI (592605) run: unit B  t= 591.8 s  tick 580[0m
+[0;32mI (592606) run:   L    180939 steps/s     36188 sym/s  h=0.0403  H1=0.9462 dH=0.0001[0m
+[0;32mI (592610) run:   R    366544 steps/s     73309 sym/s  h=1.0873  H1=3.6452 dH=1.2178[0m
+[0;32mI (592618) run:   cut x[-19.60   0.50] y[-19.57   0.50] z[ 25.00  39.98]  g=0.05[0m
+[0;32mI (592626) run:   L n=20930624 blk=159   R n=44115336 blk=336[0m
+[0;32mI (592633) run:   link: sent=1308164 got=1294598 rej=1 gap=127 age=34259us max=123267us ivavg=453us ivp50<0.8ms ivslow=545/1294597[0m
+[0;32mI (592645) run:   coupled pair: g=0.50 resid=1.748e-05 peer=live[0m
+[0;32mI (592652) run:   heap int 320511  psram 4187876[0m
+[0;32mI (602712) run: [0m
+[0;32mI (602712) run: unit B  t= 601.9 s  tick 590[0m
+[0;32mI (602712) run:   L    181715 steps/s     36343 sym/s  h=0.0373  H1=1.0660 dH=0.0001[0m
+[0;32mI (602717) run:   R    366545 steps/s     73309 sym/s  h=1.0886  H1=3.6450 dH=1.2177[0m
+[0;32mI (602725) run:   cut x[ -9.17   0.50] y[ -9.12   0.50] z[ 25.00  43.26]  g=0.05[0m
+[0;32mI (602733) run:   L n=21288973 blk=162   R n=44872672 blk=342[0m
+[0;32mI (602740) run:   link: sent=1330561 got=1316984 rej=1 gap=127 age=34290us max=123267us ivavg=453us ivp50<0.8ms ivslow=558/1316983[0m
+[0;32mI (602752) run:   coupled pair: g=0.50 resid=1.748e-05 peer=live[0m
+[0;32mI (602759) run:   heap int 320511  psram 4187876[0m
+[0;32mI (612819) run: [0m
+[0;32mI (612819) run: unit B  t= 612.0 s  tick 600[0m
+[0;32mI (612820) run:   L    170045 steps/s     34008 sym/s  h=0.0391  H1=1.4580 dH=0.0001[0m
+[0;32mI (612824) run:   R    362728 steps/s     72546 sym/s  h=1.0871  H1=3.6447 dH=1.2174[0m
+[0;32mI (612832) run:   cut x[ -4.65   0.50] y[ -4.69   0.50] z[ 25.00  40.52]  g=0.05[0m
+[0;32mI (612840) run:   L n=21647777 blk=165   R n=45630108 blk=348[0m
+[0;32mI (612847) run:   link: sent=1352987 got=1339396 rej=1 gap=127 age=34521us max=123267us ivavg=453us ivp50<0.8ms ivslow=571/1339395[0m
+[0;32mI (612859) run:   coupled pair: g=0.50 resid=1.748e-05 peer=live[0m
+[0;32mI (612866) run:   heap int 320511  psram 4187876[0m
+[0;32mI (622926) run: [0m
+[0;32mI (622926) run: unit B  t= 622.1 s  tick 610[0m
+[0;32mI (622927) run:   L    181282 steps/s     36256 sym/s  h=0.0428  H1=1.5380 dH=0.0001[0m
+[0;32mI (622931) run:   R    389054 steps/s     77811 sym/s  h=1.0877  H1=3.6447 dH=1.2174[0m
+[0;32mI (622939) run:   cut x[-12.38   0.50] y[-12.44   0.50] z[ 25.00  33.46]  g=0.05[0m
+[0;32mI (622947) run:   L n=22007937 blk=167   R n=46390875 blk=353[0m
+[0;32mI (622954) run:   link: sent=1375497 got=1361905 rej=1 gap=128 age=34421us max=123267us ivavg=453us ivp50<0.8ms ivslow=583/1361904[0m
+[0;32mI (622966) run:   coupled pair: g=0.50 resid=1.748e-05 peer=live[0m
+[0;32mI (622973) run:   heap int 320511  psram 4187876[0m
+5
+›32µ‚XMb5’©‹‚•…ÁJ±J20ªB  ðJÁY`(º76¢9 632–¢¢µÔF&2›ª5„£32µ‚Lš‚š¢¢ ²ÉK"   1 ¦&š‘±)    &“š±›) h]²P“’BE¥²ULM&"!50–‚‚Š›ª5
+›32µ‚Lš‚š‘È%K’   ¦‚ŠŠ‚â`­Ê     M‚’’¢ªó9Bu1–7!B¥&‰¢¢B äªŠ²ØLbCª5„£32µ‚šÒ‚¢²¢ ²ÉK©BWRš²UL‚r*0VŠ«)š²U&‚r*0V’+’¢²U’R–ò  §²PM5
+›32µ‚XMb5’©‹‚•…ÁJ±J20ªB  ðJÁY`(º76Ãª5
+[0;32mI (866096) run: [0m
+[0;32mI (866097) run: unit B  t= 865.3 s  tick 850[0m
+[0;32mI (866097) run:   L    181969 steps/s     36394 sym/s  h=0.1087  H1=2.6535 dH=0.0026[0m
+[0;32mI (866101) run:   R    366575 steps/s     73315 sym/s  h=1.0874  H1=3.6448 dH=1.2174[0m
+[0;32mI (866110) run:   cut x[ -8.55   0.50] y[ -8.48   0.50] z[ 25.00  27.02]  g=0.05[0m
+[0;32mI (866118) run:   L n=30669381 blk=233   R n=64650950 blk=493[0m
+[0;32mI (866125) run:   link: sent=1916837 got=1897436 rej=1 gap=187 age=36317us max=123267us ivavg=453us ivp50<0.8ms ivslow=869/1897435[0m
+[0;32mI (866137) run:   coupled pair: g=0.50 resid=1.844e-05 peer=live[0m
+[0;32mI (866143) run:   heap int 320511  psram 4187876[0m
+[0;32mI (876204) run: [0m
+[0;32mI (876205) run: unit B  t= 875.4 s  tick 860[0m
+[0;32mI (876205) run:   L    181924 steps/s     36385 sym/s  h=0.1096  H1=2.6753 dH=0.0028[0m
+[0;32mI (876209) run:   R    365897 steps/s     73179 sym/s  h=1.0855  H1=3.6447 dH=1.2172[0m
+[0;32mI (876218) run:   cut x[ -8.51   0.50] y[ -8.49   0.50] z[ 25.00  26.99]  g=0.05[0m
+[0;32mI (876226) run:   L n=31030542 blk=236   R n=65409964 blk=499[0m
+[0;32mI (876233) run:   link: sent=1939409 got=1919698 rej=1 gap=190 age=35362us max=123267us ivavg=453us ivp50<0.8ms ivslow=884/1919697[0m
+[0;32mI (876245) run:   coupled pair: g=0.50 resid=1.844e-05 peer=live[0m
+[0;32mI (876251) run:   heap int 320511  psram 4187876[0m
+[0;32mI (886312) run: [0m
+[0;32mI (886313) run: unit B  t= 885.5 s  tick 870[0m
+[0;32mI (886313) run:   L    183938 steps/s     36787 sym/s  h=0.1087  H1=2.6890 dH=0.0029[0m
+[0;32mI (886317) run:   R    390718 steps/s     78144 sym/s  h=1.0874  H1=3.6451 dH=1.2174[0m
+[0;32mI (886326) run:   cut x[ -8.48   0.50] y[ -8.49   0.50] z[ 25.00  26.99]  g=0.05[0m
+[0;32mI (886334) run:   L n=31392117 blk=239   R n=66174001 blk=504[0m
+[0;32mI (886341) run:   link: sent=1962008 got=1941939 rej=1 gap=193 age=34372us max=123267us ivavg=453us ivp50<0.8ms ivslow=899/1941938[0m
+[0;32mI (886353) run:   coupled pair: g=0.50 resid=1.844e-05 peer=live[0m
+[0;32mI (886359) run:   heap int 320511  psram 4187876[0m
+[0;33mW (888405) run: ===== phase 2  g=0.05  T=64  1747 control steps =====[0m
+[0;33mW (888406) run:   settled  x[ -8.51   0.50]  y[ -8.49   0.50]  z[ 25.00  27.01][0m
+[0;33mW (888410) run:   diam   0.1012  drift   0.0103  errf 0.1733  err 0.3888  CLAMPED[0m
+[0;33mW (888418) run:   h  closed 0.1097   open(R) 1.0886[0m
+[0;33mW (888443) run: --- phase 3: g=0.05 T=512 for 100 s ---[0m
+[0;32mI (888443) run: [0m
+[0;32mI (888443) run: unit B  t= 887.6 s  tick 872[0m
+[0;32mI (888446) run:   L    171087 steps/s     34217 sym/s  h=0.1097  H1=2.6919 dH=0.0029[0m
+[0;32mI (888454) run:   R    362523 steps/s     72505 sym/s  h=1.0886  H1=3.6452 dH=1.2175[0m
+[0;32mI (888462) run:   cut x[ -5.00   5.00] y[ -5.00   5.00] z[ 20.00  30.00]  g=0.05[0m
+[0;32mI (888471) run:   L n=31463814 blk=240   R n=66328931 blk=506[0m
+[0;32mI (888477) run:   link: sent=1966489 got=1946326 rej=1 gap=194 age=86907us max=123267us ivavg=453us ivp50<0.8ms ivslow=903/1946325[0m
+[0;32mI (888489) run:   coupled pair: g=0.50 resid=1.844e-05 peer=live[0m
+[0;32mI (888496) run:   heap int 320511  psram 4187876[0m
+[0;32mI (889529) run: [0m
+[0;32mI (889529) run: unit B  t= 888.7 s  tick 873[0m
+[0;32mI (889530) run:   L    166562 steps/s     33312 sym/s  h=0.1097  H1=0.8093 dH=0.0046[0m
+[0;32mI (889534) run:   R    384069 steps/s     76814 sym/s  h=1.0886  H1=3.6523 dH=1.2258[0m
+[0;32mI (889542) run:   cut x[ -9.73   2.62] y[ -9.71   2.62] z[ 21.77  28.25]  g=0.05[0m
+[0;32mI (889550) run:   L n=31501557 blk=240   R n=66413245 blk=506[0m
+[0;32mI (889557) run:   link: sent=1968848 got=1948665 rej=1 gap=194 age=32563us max=123267us ivavg=453us ivp50<0.8ms ivslow=904/1948664[0m
+[0;32mI (889569) run:   coupled pair: g=0.50 resid=7.008e-06 peer=live[0m
+[0;32mI (889576) run:   heap int 320511  psram 4187876[0m
+[0;32mI (896627) run: [0m
+[0;32mI (896627) run: unit B  t= 895.8 s  tick 880[0m
+[0;32mI (896628) run:   L    172996 steps/s     34599 sym/s  h=0.0840  H1=0.9772 dH=0.0007[0m
+[0;32mI (896632) run:   R    387413 steps/s     77483 sym/s  h=1.0888  H1=3.6497 dH=1.2210[0m
+[0;32mI (896640) run:   cut x[-25.00   0.50] y[-25.00   0.50] z[ 24.50  25.50]  g=0.05[0m
+[0;32mI (896648) run:   L n=31753863 blk=242   R n=66946299 blk=510[0m
+[0;32mI (896655) run:   link: sent=1984617 got=1964124 rej=1 gap=196 age=32649us max=123267us ivavg=453us ivp50<0.8ms ivslow=912/1964123[0m
+[0;32mI (896667) run:   coupled pair: g=0.50 resid=7.008e-06 peer=live[0m
+[0;32mI (896674) run:   heap int 320511  psram 4187876[0m
+[0;32mI (906734) run: [0m
+[0;32mI (906734) run: unit B  t= 905.9 s  tick 890[0m
+[0;32mI (906735) run:   L    170329 steps/s     34065 sym/s  h=0.0557  H1=0.5601 dH=0.0003[0m
+[0;32mI (906739) run:   R    363141 steps/s     72628 sym/s  h=1.0874  H1=3.6477 dH=1.2201[0m
+[0;32mI (906747) run:   cut x[-25.00   0.50] y[-25.00   0.50] z[ 24.50  25.50]  g=0.05[0m
+[0;32mI (906755) run:   L n=32112640 blk=245   R n=67703544 blk=516[0m
+[0;32mI (906762) run:   link: sent=2007040 got=1986307 rej=1 gap=198 age=85714us max=123267us ivavg=453us ivp50<0.8ms ivslow=918/1986306[0m
+[0;32mI (906774) run:   coupled pair: g=0.50 resid=7.008e-06 peer=live[0m
+[0;32mI (906781) run:   heap int 320511  psram 4187876[0m
+«6Sª5
+›32µ‚Q0¢&¦	Â%K‚•…ÁJ±J20ªB  ðJÁY`(º76Ãª5
+5 p³-ô´00F+ª5„£32µ‚YL¢ŠŠ Vs)   ¤€  1 20,â`­Ê     Y¢Šš±›) h]²P““BE%²TB6 äª‚²P‚’2›ª5
+›32µ‚YL¢²Š Vs)   ÒÊ6¢’š‘±)    Šª²¢ªóyBu1–74   Tš²L“"!51–R¡¸µ¡£32µ‚YLª¢Š Vs)   ã‰¨²25–‚‚òUò ¹«	ª²P‚r*0V’+’¢²U’R–ò  §²PM¸µ¡£32µ‚YL²«6Sª5
+›32µ‚Q0¢&¦	Â%K‚•…ÁJ±J20ªB  ðJÁY`(º76Ãª5
+[0;32mI (1990592) run: [0m
+[0;32mI (1990592) run: unit B  t=1989.8 s  tick 1960[0m
+[0;32mI (1990593) run:   L    181735 steps/s     36347 sym/s  h=0.0406  H1=1.5285 dH=0.0001[0m
+[0;32mI (1990597) run:   R    366635 steps/s     73327 sym/s  h=1.0872  H1=3.6447 dH=1.2174[0m
+[0;32mI (1990606) run:   cut x[-13.36   0.50] y[-13.39   0.50] z[ 25.00  31.44]  g=0.05[0m
+[0;32mI (1990614) run:   L n=70712392 blk=539   R n=149093819 blk=1137[0m
+[0;32mI (1990621) run:   link: sent=4419525 got=4363017 rej=1 gap=493 age=43333us max=160551us ivavg=455us ivp50<0.8ms ivslow=1729/4363016[0m
+[0;32mI (1990633) run:   coupled pair: g=0.50 resid=1.468e-05 peer=live[0m
+[0;32mI (1990640) run:   heap int 320511  psram 4187876[0m
+[0;32mI (2000700) run: [0m
+[0;32mI (2000700) run: unit B  t=1999.9 s  tick 1970[0m
+[0;32mI (2000701) run:   L    171555 steps/s     34311 sym/s  h=0.0404  H1=1.5019 dH=0.0001[0m
+[0;32mI (2000705) run:   R    363465 steps/s     72693 sym/s  h=1.0856  H1=3.6447 dH=1.2172[0m
+[0;32mI (2000714) run:   cut x[-12.73   0.50] y[-12.85   0.50] z[ 24.50  25.50]  g=0.05[0m
+[0;32mI (2000722) run:   L n=71071614 blk=542   R n=149851355 blk=1143[0m
+[0;32mI (2000729) run:   link: sent=4441976 got=4385127 rej=1 gap=496 age=43432us max=160551us ivavg=455us ivp50<0.8ms ivslow=1736/4385126[0m
+[0;32mI (2000741) run:   coupled pair: g=0.50 resid=1.468e-05 peer=live[0m
+[0;32mI (2000748) run:   heap int 320511  psram 4187876[0m
+ p3-ô´«6Sª5
+›32µ‚˜²‚:¬	Â%K‚•…ÁJ±J20ªB  ¢92010–š ´3©
+!‚›ª5„£32µ‚˜B0 b‘È%K"   1 ¦‚¢b¤±)    &“B TÙK
+Bu0–š0   TŠ²LI’"!50–‚‚Š›ª5
+›32µ‚˜B0 b‘È%K’   &S‚ ó`­Ê     MŠ²’âªó9Bu1–7 B¥&‰¢R1 äªŠ²˜L¢2›ª5
+›32µ‚2010 &¦	Â%K©BWªL©²‚r*0VŠ+ªL©   0–ò º+’¢²U’R–ò  §²P p3-ô´«6Sª5
+›32µ‚˜²‚:¬	Â%K‚•…ÁJ±J20ªB  ðJÁY`(º76Ãª5
+[0;32mI (2416134) run: [0m
+[0;32mI (2416134) run: unit B  t=2415.3 s  tick 2380[0m
+[0;32mI (2416135) run:   L    169875 steps/s     33975 sym/s  h=0.0680  H1=1.8519 dH=0.0041[0m
+[0;32mI (2416139) run:   R    362946 steps/s     72589 sym/s  h=1.0886  H1=3.6478 dH=1.2199[0m
+[0;32mI (2416148) run:   cut x[ -8.54   0.50] y[ -8.54   0.50] z[ 25.00  27.03]  g=0.05[0m
+[0;32mI (2416156) run:   L n=85860148 blk=655   R n=181039372 blk=1381[0m
+[0;32mI (2416163) run:   link: sent=5366260 got=5295926 rej=1 gap=609 age=45792us max=160551us ivavg=455us ivp50<0.8ms ivslow=2012/5295925[0m
+[0;32mI (2416175) run:   coupled pair: g=0.50 resid=1.717e-05 peer=live[0m
+[0;32mI (2416182) run:   heap int 320511  psram 4187876[0m
+[0;32mI (2426243) run: [0m
+[0;32mI (2426244) run: unit B  t=2425.5 s  tick 2390[0m
+[0;32mI (2426244) run:   L    181485 steps/s     36297 sym/s  h=0.0680  H1=1.7826 dH=0.0040[0m
+[0;32mI (2426249) run:   R    367083 steps/s     73416 sym/s  h=1.0865  H1=3.6464 dH=1.2188[0m
+[0;32mI (2426257) run:   cut x[ -8.53   0.50] y[ -8.53   0.50] z[ 25.00  27.02]  g=0.05[0m
+[0;32mI (2426265) run:   L n=86222702 blk=657   R n=181798292 blk=1387[0m
+[0;32mI (2426272) run:   link: sent=5388919 got=5318169 rej=1 gap=611 age=46160us max=160551us ivavg=455us ivp50<0.8ms ivslow=2018/5318168[0m
+[0;32mI (2426285) run:   coupled pair: g=0.50 resid=1.717e-05 peer=live[0m
+[0;32mI (2426291) run:   heap int 320511  psram 4187876[0m
+[0;32mI (2436352) run: [0m
+[0;32mI (2436352) run: unit B  t=2435.6 s  tick 2400[0m
+[0;32mI (2436353) run:   L    183348 steps/s     36670 sym/s  h=0.0680  H1=1.7439 dH=0.0040[0m
+[0;32mI (2436357) run:   R    390166 steps/s     78034 sym/s  h=1.0870  H1=3.6458 dH=1.2181[0m
+[0;32mI (2436366) run:   cut x[ -8.50   0.50] y[ -8.50   0.50] z[ 25.00  27.00]  g=0.05[0m
+[0;32mI (2436374) run:   L n=86583195 blk=660   R n=182561632 blk=1392[0m
+[0;32mI (2436381) run:   link: sent=5411450 got=5340331 rej=1 gap=614 age=46039us max=160551us ivavg=455us ivp50<0.8ms ivslow=2025/5340330[0m
+[0;32mI (2436393) run:   coupled pair: g=0.50 resid=1.717e-05 peer=live[0m
+[0;32mI (2436400) run:   heap int 320511  psram 4187876[0m
+[0;32mI (2446461) run: [0m
+[0;32mI (2446461) run: unit B  t=2445.7 s  tick 2410[0m
+[0;32mI (2446462) run:   L    184965 steps/s     36993 sym/s  h=0.0680  H1=1.7184 dH=0.0040[0m
+[0;32mI (2446466) run:   R    391869 steps/s     78374 sym/s  h=1.0878  H1=3.6451 dH=1.2178[0m
+[0;32mI (2446475) run:   cut x[ -8.51   0.50] y[ -8.51   0.50] z[ 25.00  27.04]  g=0.05[0m
+[0;32mI (2446483) run:   L n=86943318 blk=663   R n=183320075 blk=1398[0m
+[0;32mI (2446490) run:   link: sent=5433958 got=5362483 rej=1 gap=617 age=45901us max=160551us ivavg=455us ivp50<0.8ms ivslow=2032/5362482[0m
+[0;32mI (2446502) run:   coupled pair: g=0.50 resid=1.717e-05 peer=live[0m
+[0;32mI (2446509) run:   heap int 320511  psram 4187876[0m
+[0;32mI (2456570) run: [0m
+[0;32mI (2456570) run: unit B  t=2455.8 s  tick 2420[0m
+[0;32mI (2456571) run:   L    170074 steps/s     34015 sym/s  h=0.0680  H1=1.7005 dH=0.0040[0m
+[0;32mI (2456575) run:   R    363429 steps/s     72686 sym/s  h=1.0859  H1=3.6445 dH=1.2173[0m
+[0;32mI (2456584) run:   cut x[ -8.53   0.50] y[ -8.53   0.50] z[ 25.00  27.02]  g=0.05[0m
+[0;32mI (2456592) run:   L n=87303180 blk=666   R n=184078479 blk=1404[0m
+[0;32mI (2456599) run:   link: sent=5456449 got=5384812 rej=1 gap=620 age=45915us max=160551us ivavg=455us ivp50<0.8ms ivslow=2038/5384811[0m
+[0;32mI (2456611) run:   coupled pair: g=0.50 resid=1.717e-05 peer=live[0m
+[0;32mI (2456618) run:   heap int 320511  psram 4187876[0m
+[0;32mI (2466679) run: [0m
+[0;32mI (2466679) run: unit B  t=2465.9 s  tick 2430[0m
+[0;32mI (2466680) run:   L    181341 steps/s     36268 sym/s  h=0.0680  H1=1.6871 dH=0.0040[0m
+[0;32mI (2466684) run:   R    366196 steps/s     73239 sym/s  h=1.0893  H1=3.6447 dH=1.2174[0m
+[0;32mI (2466693) run:   cut x[ -8.50   0.50] y[ -8.49   0.50] z[ 25.00  27.03]  g=0.05[0m
+[0;32mI (2466701) run:   L n=87665648 blk=668   R n=184837461 blk=1410[0m
+[0;32mI (2466708) run:   link: sent=5479104 got=5407096 rej=1 gap=622 age=45963us max=160551us ivavg=455us ivp50<0.8ms ivslow=2044/5407095[0m
+[0;32mI (2466720) run:   coupled pair: g=0.50 resid=1.717e-05 peer=live[0m
+[0;32mI (2466727) run:   heap int 320511  psram 4187876[0m
+[0;32mI (2476788) run: [0m
+[0;32mI (2476789) run: unit B  t=2476.0 s  tick 2440[0m
+[0;32mI (2476789) run:   L    183051 steps/s     36610 sym/s  h=0.0680  H1=1.6766 dH=0.0040[0m
+[0;32mI (2476794) run:   R    384816 steps/s     76962 sym/s  h=1.0888  H1=3.6449 dH=1.2174[0m
+[0;32mI (2476802) run:   cut x[ -8.47   0.50] y[ -8.46   0.50] z[ 25.00  27.04]  g=0.05[0m
+[0;32mI (2476810) run:   L n=88026080 blk=671   R n=185597952 blk=1416[0m
+[0;32mI (2476817) run:   link: sent=5501630 got=5429260 rej=1 gap=625 age=46473us max=160551us ivavg=455us ivp50<0.8ms ivslow=2051/5429259[0m
+[0;32mI (2476830) run:   coupled pair: g=0.50 resid=1.717e-05 peer=live[0m
+[0;32mI (2476836) run:   heap int 320511  psram 4187876[0m
+[0;32mI (2486897) run: [0m
+[0;32mI (2486897) run: unit B  t=2486.1 s  tick 2450[0m
+[0;32mI (2486898) run:   L    185359 steps/s     37072 sym/s  h=0.0680  H1=1.6683 dH=0.0040[0m
+[0;32mI (2486902) run:   R    390887 steps/s     78177 sym/s  h=1.0875  H1=3.6450 dH=1.2173[0m
+[0;32mI (2486911) run:   cut x[ -8.53   0.50] y[ -8.53   0.50] z[ 25.00  27.02]  g=0.05[0m
+[0;32mI (2486919) run:   L n=88385355 blk=674   R n=186357038 blk=1421[0m
+[0;32mI (2486926) run:   link: sent=5524085 got=5451225 rej=1 gap=628 age=46090us max=160551us ivavg=455us ivp50<0.8ms ivslow=2058/5451224[0m
+[0;32mI (2486938) run:   coupled pair: g=0.50 resid=1.717e-05 peer=live[0m
+[0;32mI (2486945) run:   heap int 320511  psram 4187876[0m
+[0;33mW (2495009) run: ===== phase 1  g=0.05  T=8  1743 control steps =====[0m
+[0;33mW (2495010) run:   settled  x[ -8.51   0.50]  y[ -8.50   0.50]  z[ 25.00  27.02][0m
+[0;33mW (2495014) run:   diam   0.0895  drift   0.0341  errf 0.1913  err 0.3889  CLAMPED[0m
+[0;33mW (2495022) run:   h  closed 0.0680   open(R) 1.0883[0m
+[0;33mW (2495031) run: --- phase 2: g=0.05 T=64 for 100 s ---[0m
+[0;32mI (2495034) run: [0m
+[0;32mI (2495036) run: unit B  t=2494.2 s  tick 2458[0m
+[0;32mI (2495041) run:   L    182044 steps/s     36409 sym/s  h=0.0680  H1=1.6627 dH=0.0040[0m
+[0;32mI (2495050) run:   R    367093 steps/s     73419 sym/s  h=1.0883  H1=3.6451 dH=1.2175[0m
+[0;32mI (2495058) run:   cut x[ -5.00   5.00] y[ -5.00   5.00] z[ 20.00  30.00]  g=0.05[0m
+[0;32mI (2495066) run:   L n=88674411 blk=676   R n=186967530 blk=1426[0m
+[0;32mI (2495073) run:   link: sent=5542151 got=5469084 rej=1 gap=630 age=90648us max=160551us ivavg=455us ivp50<0.8ms ivslow=2063/5469083[0m
+[0;32mI (2495086) run:   coupled pair: g=0.50 resid=1.717e-05 peer=live[0m
+[0;32mI (2495092) run:   heap int 320511  psram 4187876[0m
+[0;32mI (2496126) run: [0m
+[0;32mI (2496126) run: unit B  t=2495.3 s  tick 2459[0m
+[0;32mI (2496126) run:   L    165280 steps/s     33056 sym/s  h=0.0680  H1=0.7896 dH=0.0040[0m
+[0;32mI (2496131) run:   R    365969 steps/s     73194 sym/s  h=1.0894  H1=3.6505 dH=1.2265[0m
+[0;32mI (2496140) run:   cut x[ -9.69   2.62] y[ -9.68   2.62] z[ 21.78  28.24]  g=0.05[0m
+[0;32mI (2496148) run:   L n=88711632 blk=676   R n=187046777 blk=1427[0m
+[0;32mI (2496155) run:   link: sent=5544477 got=5471419 rej=1 gap=630 age=45646us max=160551us ivavg=455us ivp50<0.8ms ivslow=2064/5471418[0m
+[0;32mI (2496167) run:   coupled pair: g=0.50 resid=1.297e-05 peer=live[0m
+[0;32mI (2496174) run:   heap int 320511  psram 4187876[0m
+[0;32mI (2497207) run: [0m
+[0;32mI (2497207) run: unit B  t=2496.4 s  tick 2460[0m
+[0;32mI (2497208) run:   L    163182 steps/s     32636 sym/s  h=0.0681  H1=1.4175 dH=0.0024[0m
+[0;32mI (2497212) run:   R    386943 steps/s     77389 sym/s  h=1.0894  H1=3.6536 dH=1.2237[0m
+[0;32mI (2497221) run:   cut x[-12.94   0.50] y[-12.92   0.50] z[ 23.46  26.61]  g=0.05[0m
+[0;32mI (2497229) run:   L n=88746912 blk=677   R n=187130420 blk=1427[0m
+[0;32mI (2497236) run:   link: sent=5546682 got=5473641 rej=1 gap=631 age=45969us max=160551us ivavg=455us ivp50<0.8ms ivslow=2066/5473640[0m
+[0;32mI (2497248) run:   coupled pair: g=0.50 resid=1.297e-05 peer=live[0m
+[0;32mI (2497255) run:   heap int 320511  psram 4187876[0m
+[0;32mI (2507315) run: [0m
+[0;32mI (2507315) run: unit B  t=2506.5 s  tick 2470[0m
+[0;32mI (2507315) run:   L    182305 steps/s     36460 sym/s  h=0.0586  H1=1.4744 dH=0.0005[0m
+[0;32mI (2507320) run:   R    366982 steps/s     73396 sym/s  h=1.0880  H1=3.6484 dH=1.2202[0m
+[0;32mI (2507329) run:   cut x[ -7.40   0.50] y[ -7.37   0.50] z[ 25.00  28.10]  g=0.05[0m
+[0;32mI (2507337) run:   L n=89109054 blk=679   R n=187888875 blk=1433[0m
+[0;32mI (2507344) run:   link: sent=5569316 got=5495885 rej=1 gap=633 age=46033us max=160551us ivavg=455us ivp50<0.8ms ivslow=2072/5495884[0m
+[0;32mI (2507356) run:   coupled pair: g=0.50 resid=1.297e-05 peer=live[0m
+[0;32mI (2507363) run:   heap int 320511  psram 4187876[0m
+[0;32mI (2517423) run: [0m
+[0;32mI (2517423) run: unit B  t=2516.6 s  tick 2480[0m
+[0;32mI (2517424) run:   L    182233 steps/s     36447 sym/s  h=0.0645  H1=1.7029 dH=0.0005[0m
+[0;32mI (2517428) run:   R    366630 steps/s     73326 sym/s  h=1.0885  H1=3.6476 dH=1.2199[0m
+[0;32mI (2517437) run:   cut x[ -8.31   0.50] y[ -8.34   0.50] z[ 25.00  27.16]  g=0.05[0m
+[0;32mI (2517445) run:   L n=89468522 blk=682   R n=188643921 blk=1439[0m
+[0;32mI (2517452) run:   link: sent=5591783 got=5517960 rej=1 gap=636 age=45072us max=160551us ivavg=455us ivp50<0.8ms ivslow=2079/5517959[0m
+[0;32mI (2517464) run:   coupled pair: g=0.50 resid=1.297e-05 peer=live[0m
+[0;32mI (2517471) run:   heap int 320511  psram 4187876[0m
+[0;32mI (2527531) run: [0m
+[0;32mI (2527531) run: unit B  t=2526.7 s  tick 2490[0m
+[0;32mI (2527532) run:   L    183385 steps/s     36677 sym/s  h=0.0830  H1=2.1462 dH=0.0009[0m
+[0;32mI (2527536) run:   R    366007 steps/s     73200 sym/s  h=1.0870  H1=3.6463 dH=1.2188[0m
+[0;32mI (2527545) run:   cut x[ -8.49   0.50] y[ -8.47   0.50] z[ 25.00  27.04]  g=0.05[0m
+[0;32mI (2527553) run:   L n=89829857 blk=685   R n=189402785 blk=1445[0m
+[0;32mI (2527560) run:   link: sent=5614367 got=5540205 rej=1 gap=639 age=44624us max=160551us ivavg=455us ivp50<0.8ms ivslow=2086/5540204[0m
+[0;32mI (2527572) run:   coupled pair: g=0.50 resid=1.297e-05 peer=live[0m
+[0;32mI (2527579) run:   heap int 320511  psram 4187876[0m
+[0;32mI (2537640) run: [0m
+[0;32mI (2537641) run: unit B  t=2536.8 s  tick 2500[0m
+[0;32mI (2537641) run:   L    172154 steps/s     34431 sym/s  h=0.0972  H1=2.3852 dH=0.0016[0m
+[0;32mI (2537646) run:   R    387094 steps/s     77419 sym/s  h=1.0866  H1=3.6456 dH=1.2180[0m
+[0;32mI (2537654) run:   cut x[ -8.49   0.50] y[ -8.49   0.50] z[ 25.00  27.00]  g=0.05[0m
+[0;32mI (2537662) run:   L n=90191053 blk=688   R n=190166898 blk=1450[0m
+[0;32mI (2537669) run:   link: sent=5636941 got=5562587 rej=1 gap=642 age=44957us max=160551us ivavg=455us ivp50<0.8ms ivslow=2092/5562586[0m
+[0;32mI (2537682) run:   coupled pair: g=0.50 resid=1.297e-05 peer=live[0m
+[0;32mI (2537689) run:   heap int 320511  psram 4187876[0m
+[0;32mI (2547754) run: [0m
+[0;32mI (2547754) run: unit B  t=2547.0 s  tick 2510[0m
+[0;32mI (2547754) run:   L    183277 steps/s     36655 sym/s  h=0.1031  H1=2.5099 dH=0.0024[0m
+[0;32mI (2547759) run:   R    391260 steps/s     78252 sym/s  h=1.0881  H1=3.6451 dH=1.2178[0m
+[0;32mI (2547767) run:   cut x[ -8.50   0.50] y[ -8.49   0.50] z[ 25.00  27.00]  g=0.05[0m
+[0;32mI (2547776) run:   L n=90554417 blk=690   R n=190927154 blk=1456[0m
+[0;32mI (2547783) run:   link: sent=5659652 got=5584930 rej=1 gap=644 age=49115us max=160551us ivavg=455us ivp50<0.8ms ivslow=2098/5584929[0m
+[0;32mI (2547795) run:   coupled pair: g=0.50 resid=1.297e-05 peer=live[0m
+[0;32mI (2547802) run:   heap int 320511  psram 4187876[0m
+[0;32mI (2557871) run: [0m
+[0;32mI (2557872) run: unit B  t=2557.1 s  tick 2520[0m
+[0;32mI (2557872) run:   L    182126 steps/s     36425 sym/s  h=0.1077  H1=2.5702 dH=0.0029[0m
+[0;32mI (2557877) run:   R    367126 steps/s     73425 sym/s  h=1.0869  H1=3.6447 dH=1.2173[0m
+[0;32mI (2557885) run:   cut x[ -8.49   0.50] y[ -8.49   0.50] z[ 25.00  27.01]  g=0.05[0m
+[0;32mI (2557894) run:   L n=90915768 blk=693   R n=191686971 blk=1462[0m
+[0;32mI (2557901) run:   link: sent=5682236 got=5607153 rej=1 gap=647 age=57917us max=160551us ivavg=455us ivp50<0.8ms ivslow=2105/5607152[0m
+[0;32mI (2557913) run:   coupled pair: g=0.50 resid=1.297e-05 peer=live[0m
+[0;32mI (2557920) run:   heap int 320511  psram 4187876[0m
+[0;32mI (2567988) run: [0m
+[0;32mI (2567989) run: unit B  t=2567.2 s  tick 2530[0m
+[0;32mI (2567989) run:   L    183511 steps/s     36702 sym/s  h=0.1087  H1=2.6148 dH=0.0031[0m
+[0;32mI (2567994) run:   R    367171 steps/s     73434 sym/s  h=1.0878  H1=3.6447 dH=1.2173[0m
+[0;32mI (2568002) run:   cut x[ -8.49   0.50] y[ -8.48   0.50] z[ 25.00  27.02]  g=0.05[0m
+[0;32mI (2568011) run:   L n=91277089 blk=696   R n=192446719 blk=1468[0m
+[0;32mI (2568018) run:   link: sent=5704819 got=5629382 rej=1 gap=651 age=65112us max=160551us ivavg=455us ivp50<0.8ms ivslow=2112/5629381[0m
+[0;32mI (2568030) run:   coupled pair: g=0.50 resid=1.297e-05 peer=live[0m
+[0;32mI (2568037) run:   heap int 320511  psram 4187876[0m
+[0;32mI (2578107) run: [0m
+[0;32mI (2578107) run: unit B  t=2577.3 s  tick 2540[0m
+[0;32mI (2578107) run:   L    171011 steps/s     34202 sym/s  h=0.1089  H1=2.6403 dH=0.0034[0m
+[0;32mI (2578112) run:   R    362744 steps/s     72549 sym/s  h=1.0877  H1=3.6450 dH=1.2174[0m
+[0;32mI (2578120) run:   cut x[ -8.49   0.50] y[ -8.49   0.50] z[ 25.00  26.99]  g=0.05[0m
+[0;32mI (2578129) run:   L n=91638184 blk=699   R n=193206325 blk=1474[0m
+[0;32mI (2578136) run:   link: sent=5727387 got=5651716 rej=1 gap=655 age=74233us max=160551us ivavg=455us ivp50<0.8ms ivslow=2118/5651715[0m
+[0;32mI (2578148) run:   coupled pair: g=0.50 resid=1.297e-05 peer=live[0m
+[0;32mI (2578155) run:   heap int 320511  psram 4187876[0m
+[0;32mI (2588224) run: [0m
+[0;32mI (2588225) run: unit B  t=2587.4 s  tick 2550[0m
+[0;32mI (2588225) run:   L    183576 steps/s     36716 sym/s  h=0.1099  H1=2.6604 dH=0.0035[0m
+[0;32mI (2588230) run:   R    390060 steps/s     78012 sym/s  h=1.0880  H1=3.6450 dH=1.2174[0m
+[0;32mI (2588238) run:   cut x[ -8.48   0.50] y[ -8.48   0.50] z[ 25.00  27.00]  g=0.05[0m
+[0;32mI (2588247) run:   L n=92002154 blk=701   R n=193971674 blk=1479[0m
+[0;32mI (2588254) run:   link: sent=5750135 got=5673988 rej=1 gap=658 age=83165us max=160551us ivavg=455us ivp50<0.8ms ivslow=2124/5673987[0m
+[0;32mI (2588266) run:   coupled pair: g=0.50 resid=1.297e-05 peer=live[0m
+[0;32mI (2588273) run:   heap int 320511  psram 4187876[0m
+[0;33mW (2595340) run: ===== phase 2  g=0.05  T=64  1748 control steps =====[0m
+[0;33mW (2595340) run:   settled  x[ -8.49   0.50]  y[ -8.49   0.50]  z[ 25.00  27.01][0m
+[0;33mW (2595344) run:   diam   0.0246  drift   0.0054  errf 0.1705  err 0.3890  CLAMPED[0m
+[0;33mW (2595353) run:   h  closed 0.1103   open(R) 1.0868[0m
+[0;33mW (2595362) run: --- phase 3: g=0.05 T=512 for 100 s ---[0m
+[0;32mI (2595364) run: [0m
+[0;32mI (2595367) run: unit B  t=2594.5 s  tick 2557[0m
+[0;32mI (2595372) run:   L    184069 steps/s     36814 sym/s  h=0.1103  H1=2.6699 dH=0.0037[0m
+[0;32mI (2595380) run:   R    390079 steps/s     78016 sym/s  h=1.0868  H1=3.6451 dH=1.2175[0m
+[0;32mI (2595389) run:   cut x[ -5.00   5.00] y[ -5.00   5.00] z[ 20.00  30.00]  g=0.05[0m
+[0;32mI (2595397) run:   L n=92255700 blk=703   R n=194509501 blk=1483[0m
+[0;32mI (2595404) run:   link: sent=5765982 got=5689533 rej=1 gap=661 age=133767us max=160551us ivavg=455us ivp50<0.8ms ivslow=2129/5689532[0m
+[0;32mI (2595416) run:   coupled pair: g=0.50 resid=1.297e-05 peer=live[0m
+[0;32mI (2595423) run:   heap int 320511  psram 4187876[0m
+[0;32mI (2596457) run: [0m
+[0;32mI (2596457) run: unit B  t=2595.7 s  tick 2558[0m
+[0;32mI (2596457) run:   L    156464 steps/s     31293 sym/s  h=0.1109  H1=0.7082 dH=0.0041[0m
+[0;32mI (2596462) run:   R    364339 steps/s     72868 sym/s  h=1.0878  H1=3.6504 dH=1.2249[0m
+[0;32mI (2596471) run:   cut x[ -9.47   2.75] y[ -9.46   2.76] z[ 21.68  28.34]  g=0.05[0m
+[0;32mI (2596479) run:   L n=92290961 blk=704   R n=194588444 blk=1484[0m
+[0;32mI (2596486) run:   link: sent=5768186 got=5691671 rej=1 gap=663 age=88295us max=160551us ivavg=455us ivp50<0.8ms ivslow=2131/5691670[0m
+[0;32mI (2596498) run:   coupled pair: g=0.50 resid=4.863e-06 peer=live[0m
+[0;32mI (2596505) run:   heap int 320511  psram 4187876[0m
+[0;32mI (2598541) run: [0m
+[0;32mI (2598541) run: unit B  t=2597.7 s  tick 2560[0m
+[0;32mI (2598542) run:   L    184172 steps/s     36834 sym/s  h=0.1109  H1=1.5609 dH=0.0017[0m
+[0;32mI (2598546) run:   R    390449 steps/s     78090 sym/s  h=1.0889  H1=3.6525 dH=1.2229[0m
+[0;32mI (2598555) run:   cut x[-18.36   0.50] y[-18.34   0.50] z[ 24.50  25.50]  g=0.05[0m
+[0;32mI (2598563) run:   L n=92365402 blk=704   R n=194746180 blk=1485[0m
+[0;32mI (2598570) run:   link: sent=5772838 got=5696076 rej=1 gap=664 age=88335us max=160551us ivavg=455us ivp50<0.8ms ivslow=2133/5696075[0m
+[0;32mI (2598582) run:   coupled pair: g=0.50 resid=4.863e-06 peer=live[0m
+[0;32mI (2598589) run:   heap int 320511  psram 4187876[0m
+[0;32mI (2608649) run: [0m
+[0;32mI (2608649) run: unit B  t=2607.9 s  tick 2570[0m
+[0;32mI (2608650) run:   L    183255 steps/s     36651 sym/s  h=0.0706  H1=0.7075 dH=0.0004[0m
+[0;32mI (2608654) run:   R    367099 steps/s     73419 sym/s  h=1.0874  H1=3.6486 dH=1.2205[0m
+[0;32mI (2608663) run:   cut x[-25.00   0.50] y[-25.00   0.50] z[ 24.50  25.50]  g=0.05[0m
+[0;32mI (2608671) run:   L n=92724613 blk=707   R n=195503681 blk=1491[0m
+[0;32mI (2608678) run:   link: sent=5795289 got=5718069 rej=1 gap=668 age=88590us max=160551us ivavg=455us ivp50<0.8ms ivslow=2140/5718068[0m
+[0;32mI (2608690) run:   coupled pair: g=0.50 resid=4.863e-06 peer=live[0m
+[0;32mI (2608697) run:   heap int 320511  psram 4187876[0m
+[0;32mI (2618757) run: [0m
+[0;32mI (2618757) run: unit B  t=2618.0 s  tick 2580[0m
+[0;32mI (2618758) run:   L    166501 steps/s     33300 sym/s  h=0.0501  H1=0.4676 dH=0.0002[0m
+[0;32mI (2618762) run:   R    354612 steps/s     70922 sym/s  h=1.0884  H1=3.6476 dH=1.2198[0m
+[0;32mI (2618771) run:   cut x[-25.00   0.50] y[-25.00   0.50] z[ 24.50  25.50]  g=0.05[0m
+[0;32mI (2618779) run:   L n=93082329 blk=710   R n=196259200 blk=1497[0m
+[0;32mI (2618786) run:   link: sent=5817646 got=5740145 rej=1 gap=672 age=87479us max=160551us ivavg=455us ivp50<0.8ms ivslow=2146/5740144[0m
+[0;32mI (2618798) run:   coupled pair: g=0.50 resid=4.863e-06 peer=live[0m
+[0;32mI (2618805) run:   heap int 320511  psram 4187876[0m
+[0;32mI (2628865) run: [0m
+[0;32mI (2628865) run: unit B  t=2628.1 s  tick 2590[0m
+[0;32mI (2628865) run:   L    180663 steps/s     36133 sym/s  h=0.0435  H1=0.3543 dH=0.0002[0m
+[0;32mI (2628870) run:   R    365164 steps/s     73034 sym/s  h=1.0870  H1=3.6461 dH=1.2188[0m
+[0;32mI (2628879) run:   cut x[-24.99   0.50] y[-24.99   0.50] z[ 24.50  25.50]  g=0.05[0m
+[0;32mI (2628887) run:   L n=93443615 blk=712   R n=197017055 blk=1503[0m
+[0;32mI (2628894) run:   link: sent=5840226 got=5762165 rej=1 gap=675 age=87485us max=160551us ivavg=455us ivp50<0.8ms ivslow=2152/5762164[0m
+[0;32mI (2628906) run:   coupled pair: g=0.50 resid=4.863e-06 peer=live[0m
+[0;32mI (2628913) run:   heap int 320511  psram 4187876[0m
+[0;32mI (2638973) run: [0m
+[0;32mI (2638973) run: unit B  t=2638.2 s  tick 2600[0m
+[0;32mI (2638974) run:   L    182822 steps/s     36564 sym/s  h=0.0415  H1=0.8972 dH=0.0001[0m
+[0;32mI (2638978) run:   R    389297 steps/s     77860 sym/s  h=1.0865  H1=3.6454 dH=1.2180[0m
+[0;32mI (2638987) run:   cut x[-21.07   0.50] y[-21.05   0.50] z[ 25.00  38.47]  g=0.05[0m
+[0;32mI (2638995) run:   L n=93803309 blk=715   R n=197779542 blk=1508[0m
+[0;32mI (2639002) run:   link: sent=5862707 got=5784185 rej=1 gap=679 age=87466us max=160551us ivavg=455us ivp50<0.8ms ivslow=2159/5784184[0m
+[0;32mI (2639014) run:   coupled pair: g=0.50 resid=4.863e-06 peer=live[0m
+[0;32mI (2639021) run:   heap int 320511  psram 4187876[0m
+[0;32mI (2649081) run: [0m
+[0;32mI (2649081) run: unit B  t=2648.3 s  tick 2610[0m
+[0;32mI (2649082) run:   L    184676 steps/s     36935 sym/s  h=0.0378  H1=1.0545 dH=0.0001[0m
+[0;32mI (2649086) run:   R    390753 steps/s     78151 sym/s  h=1.0874  H1=3.6451 dH=1.2178[0m
+[0;32mI (2649095) run:   cut x[-11.53   0.50] y[-11.50   0.50] z[ 25.00  43.19]  g=0.05[0m
+[0;32mI (2649103) run:   L n=94162178 blk=718   R n=198536998 blk=1514[0m
+[0;32mI (2649110) run:   link: sent=5885137 got=5806150 rej=1 gap=683 age=87780us max=160551us ivavg=455us ivp50<0.8ms ivslow=2166/5806149[0m
+[0;32mI (2649122) run:   coupled pair: g=0.50 resid=4.863e-06 peer=live[0m
+[0;32mI (2649129) run:   heap int 320511  psram 4187876[0m
+[0;32mI (2659189) run: [0m
+[0;32mI (2659189) run: unit B  t=2658.4 s  tick 2620[0m
+[0;32mI (2659190) run:   L    170573 steps/s     34115 sym/s  h=0.0380  H1=1.4078 dH=0.0001[0m
+[0;32mI (2659194) run:   R    363409 steps/s     72683 sym/s  h=1.0871  H1=3.6448 dH=1.2174[0m
+[0;32mI (2659203) run:   cut x[ -4.21   0.50] y[ -4.17   0.50] z[ 25.00  41.48]  g=0.05[0m
+[0;32mI (2659211) run:   L n=94519728 blk=721   R n=199291919 blk=1520[0m
+[0;32mI (2659218) run:   link: sent=5907484 got=5828206 rej=1 gap=687 age=87821us max=160551us ivavg=455us ivp50<0.8ms ivslow=2172/5828205[0m
+[0;32mI (2659230) run:   coupled pair: g=0.50 resid=4.863e-06 peer=live[0m
+[0;32mI (2659237) run:   heap int 320511  psram 4187876[0m
+[0;32mI (2669297) run: [0m
+[0;32mI (2669297) run: unit B  t=2668.5 s  tick 2630[0m
+[0;32mI (2669298) run:   L    181042 steps/s     36208 sym/s  h=0.0367  H1=1.5313 dH=0.0001[0m
+[0;32mI (2669302) run:   R    365703 steps/s     73141 sym/s  h=1.0879  H1=3.6447 dH=1.2174[0m
+[0;32mI (2669311) run:   cut x[-11.11   0.50] y[-11.10   0.50] z[ 25.00  35.15]  g=0.05[0m
+[0;32mI (2669319) run:   L n=94881033 blk=723   R n=200049947 blk=1526[0m
+[0;32mI (2669326) run:   link: sent=5930065 got=5850324 rej=2 gap=691 age=87860us max=160551us ivavg=455us ivp50<0.8ms ivslow=2178/5850323[0m
+[0;32mI (2669338) run:   coupled pair: g=0.50 resid=4.863e-06 peer=live[0m
+[0;32mI (2669345) run:   heap int 320511  psram 4187876[0m
+[0;32mI (2679405) run: [0m
+[0;32mI (2679405) run: unit B  t=2678.6 s  tick 2640[0m
+[0;32mI (2679406) run:   L    182573 steps/s     36514 sym/s  h=0.0379  H1=1.5145 dH=0.0001[0m
+[0;32mI (2679410) run:   R    365644 steps/s     73128 sym/s  h=1.0877  H1=3.6450 dH=1.2174[0m
+[0;32mI (2679419) run:   cut x[-13.91   0.50] y[-14.00   0.50] z[ 24.50  25.50]  g=0.05[0m
+[0;32mI (2679427) run:   L n=95240283 blk=726   R n=200807474 blk=1532[0m
+[0;32mI (2679434) run:   link: sent=5952518 got=5872323 rej=2 gap=695 age=87087us max=160551us ivavg=455us ivp50<0.8ms ivslow=2185/5872322[0m
+[0;32mI (2679446) run:   coupled pair: g=0.50 resid=4.863e-06 peer=live[0m
+[0;32mI (2679453) run:   heap int 320511  psram 4187876[0m
+[0;32mI (2689513) run: [0m
+[0;32mI (2689513) run: unit B  t=2688.7 s  tick 2650[0m
+[0;32mI (2689514) run:   L    184751 steps/s     36950 sym/s  h=0.0385  H1=1.4788 dH=0.0001[0m
+[0;32mI (2689518) run:   R    390224 steps/s     78045 sym/s  h=1.0872  H1=3.6450 dH=1.2174[0m
+[0;32mI (2689527) run:   cut x[ -9.11   0.50] y[ -9.27   0.50] z[ 24.50  25.50]  g=0.05[0m
+[0;32mI (2689535) run:   L n=95599739 blk=729   R n=201569796 blk=1537[0m
+[0;32mI (2689542) run:   link: sent=5974984 got=5894298 rej=2 gap=699 age=85899us max=160551us ivavg=455us ivp50<0.8ms ivslow=2192/5894297[0m
+[0;32mI (2689554) run:   coupled pair: g=0.50 resid=4.863e-06 peer=live[0m
+[0;32mI (2689561) run:   heap int 320511  psram 4187876[0m
+[0;33mW (2695618) run: ===== phase 3  g=0.05  T=512  1738 control steps =====[0m
+[0;33mW (2695618) run:   settled  x[-11.24   0.50]  y[-11.31   0.50]  z[ 24.72  28.40][0m
+[0;33mW (2695623) run:   diam  11.9954  drift   0.0518  errf 0.2096  err 0.3870  CLAMPED[0m
+[0;33mW (2695631) run:   h  closed 0.0418   open(R) 1.0880[0m
+[0;33mW (2695640) run: --- run 80 phase 0: g=0.05 T=1 for 40 s ---[0m
+[0;32mI (2695643) run: autorun: run 80/unbounded[0m
+[0;32mI (2695648) run: [0m
+[0;32mI (2695650) run: unit B  t=2694.8 s  tick 2656[0m
+[0;32mI (2695655) run:   L    171321 steps/s     34264 sym/s  h=0.0418  H1=1.7108 dH=0.0001[0m
+[0;32mI (2695664) run:   R    363504 steps/s     72701 sym/s  h=1.0880  H1=3.6451 dH=1.2175[0m
+[0;32mI (2695672) run:   cut x[ -5.00   5.00] y[ -5.00   5.00] z[ 20.00  30.00]  g=0.05[0m
+[0;32mI (2695680) run:   L n=95816386 blk=731   R n=202029031 blk=1541[0m
+[0;32mI (2695687) run:   link: sent=5988525 got=5907693 rej=2 gap=702 age=101396us max=160551us ivavg=455us ivp50<0.8ms ivslow=2197/5907692[0m
+[0;32mI (2695700) run:   coupled pair: g=0.50 resid=4.863e-06 peer=live[0m
+[0;32mI (2695707) run:   heap int 320511  psram 4187876[0m
+[0;32mI (2696740) run: [0m
+[0;32mI (2696740) run: unit B  t=2695.9 s  tick 2657[0m
+[0;32mI (2696741) run:   L    167900 steps/s     33580 sym/s  h=0.0418  H1=0.7161 dH=0.0047[0m
+[0;32mI (2696745) run:   R    387949 steps/s     77590 sym/s  h=1.0880  H1=3.6535 dH=1.2257[0m
+[0;32mI (2696754) run:   cut x[ -8.60   2.60] y[ -8.60   2.60] z[ 21.80  28.20]  g=0.05[0m
+[0;32mI (2696762) run:   L n=95854363 blk=731   R n=202113024 blk=1542[0m
+[0;32mI (2696769) run:   link: sent=5990898 got=5909804 rej=2 gap=703 age=85137us max=160551us ivavg=455us ivp50<0.8ms ivslow=2199/5909803[0m
+[0;32mI (2696781) run:   coupled pair: g=0.50 resid=1.206e-05 peer=live[0m
+[0;32mI (2696788) run:   heap int 320511  psram 4187876[0m
+[0;32mI (2699828) run: [0m
+[0;32mI (2699828) run: unit B  t=2699.0 s  tick 2660[0m
+[0;32mI (2699828) run:   L    172722 steps/s     34544 sym/s  h=0.0484  H1=1.4512 dH=0.0049[0m
+[0;32mI (2699833) run:   R    387543 steps/s     77509 sym/s  h=1.0894  H1=3.6510 dH=1.2226[0m
+[0;32mI (2699842) run:   cut x[ -8.73   0.50] y[ -8.73   0.50] z[ 25.00  27.10]  g=0.05[0m
+[0;32mI (2699850) run:   L n=95962981 blk=732   R n=202344145 blk=1543[0m
+[0;32mI (2699857) run:   link: sent=5997687 got=5916519 rej=2 gap=705 age=86165us max=160551us ivavg=455us ivp50<0.8ms ivslow=2201/5916518[0m
+[0;32mI (2699869) run:   coupled pair: g=0.50 resid=1.206e-05 peer=live[0m
+[0;32mI (2699876) run:   heap int 320511  psram 4187876[0m
+[0;32mI (2709936) run: [0m
+[0;32mI (2709936) run: unit B  t=2709.1 s  tick 2670[0m
+[0;32mI (2709936) run:   L    181790 steps/s     36359 sym/s  h=0.0508  H1=1.2234 dH=0.0045[0m
+[0;32mI (2709941) run:   R    366720 steps/s     73344 sym/s  h=1.0876  H1=3.6486 dH=1.2206[0m
+[0;32mI (2709950) run:   cut x[ -8.73   0.50] y[ -8.73   0.50] z[ 25.00  27.10]  g=0.05[0m
+[0;32mI (2709958) run:   L n=96325364 blk=734   R n=203103081 blk=1549[0m
+[0;32mI (2709965) run:   link: sent=6020336 got=5938718 rej=2 gap=708 age=86052us max=160551us ivavg=455us ivp50<0.8ms ivslow=2207/5938717[0m
+[0;32mI (2709977) run:   coupled pair: g=0.50 resid=1.206e-05 peer=live[0m
+[0;32mI (2709984) run:   heap int 320511  psram 4187876[0m
+[0;32mI (2720044) run: [0m
+[0;32mI (2720044) run: unit B  t=2719.3 s  tick 2680[0m
+[0;32mI (2720045) run:   L    182009 steps/s     36402 sym/s  h=0.0526  H1=1.1320 dH=0.0044[0m
+[0;32mI (2720049) run:   R    366456 steps/s     73291 sym/s  h=1.0888  H1=3.6475 dH=1.2196[0m
+[0;32mI (2720058) run:   cut x[ -8.46   0.50] y[ -8.46   0.50] z[ 25.00  26.90]  g=0.05[0m
+[0;32mI (2720066) run:   L n=96685254 blk=737   R n=203860846 blk=1555[0m
+[0;32mI (2720073) run:   link: sent=6042829 got=5960777 rej=2 gap=712 age=85091us max=160551us ivavg=455us ivp50<0.8ms ivslow=2214/5960776[0m
+[0;32mI (2720085) run:   coupled pair: g=0.50 resid=1.206e-05 peer=live[0m
+[0;32mI (2720092) run:   heap int 320511  psram 4187876[0m
+[0;32mI (2730152) run: [0m
+[0;32mI (2730152) run: unit B  t=2729.4 s  tick 2690[0m
+[0;32mI (2730152) run:   L    183415 steps/s     36683 sym/s  h=0.0533  H1=1.0858 dH=0.0043[0m
+[0;32mI (2730157) run:   R    366216 steps/s     73243 sym/s  h=1.0863  H1=3.6461 dH=1.2186[0m
+[0;32mI (2730166) run:   cut x[ -8.60   0.50] y[ -8.60   0.50] z[ 25.00  27.00]  g=0.05[0m
+[0;32mI (2730174) run:   L n=97045420 blk=740   R n=204619097 blk=1561[0m
+[0;32mI (2730181) run:   link: sent=6065339 got=5982759 rej=2 gap=716 age=85081us max=160551us ivavg=455us ivp50<0.8ms ivslow=2221/5982758[0m
+[0;32mI (2730193) run:   coupled pair: g=0.50 resid=1.206e-05 peer=live[0m
+[0;32mI (2730200) run:   heap int 320511  psram 4187876[0m
+[0;33mW (2736254) run: ===== phase 0  g=0.05  T=1  705 control steps =====[0m
+[0;33mW (2736255) run:   settled  x[ -8.60   0.50]  y[ -8.60   0.50]  z[ 25.00  27.00][0m
+[0;33mW (2736259) run:   diam   0.2667  drift   0.2846  errf 0.3887  err 0.3887  CLAMPED[0m
+[0;33mW (2736267) run:   h  closed 0.0535   open(R) 1.0877[0m
+[0;33mW (2736276) run: --- phase 1: g=0.05 T=8 for 100 s ---[0m
+[0;32mI (2736278) run: [0m
+[0;32mI (2736281) run: unit B  t=2735.5 s  tick 2696[0m
+[0;32mI (2736286) run:   L    171844 steps/s     34369 sym/s  h=0.0535  H1=1.0670 dH=0.0043[0m
+[0;32mI (2736294) run:   R    387582 steps/s     77516 sym/s  h=1.0877  H1=3.6458 dH=1.2182[0m
+[0;32mI (2736303) run:   cut x[ -5.00   5.00] y[ -5.00   5.00] z[ 20.00  30.00]  g=0.05[0m
+[0;32mI (2736311) run:   L n=97261216 blk=742   R n=205082035 blk=1564[0m
+[0;32mI (2736318) run:   link: sent=6078826 got=5996073 rej=2 gap=719 age=126392us max=160551us ivavg=455us ivp50<0.8ms ivslow=2225/5996072[0m
+[0;32mI (2736330) run:   coupled pair: g=0.50 resid=1.206e-05 peer=live[0m
+[0;32mI (2736337) run:   heap int 320511  psram 4187876[0m
+[0;32mI (2737371) run: [0m
+[0;32mI (2737371) run: unit B  t=2736.6 s  tick 2697[0m
+[0;32mI (2737371) run:   L    167814 steps/s     33563 sym/s  h=0.0535  H1=0.8062 dH=0.0040[0m
+[0;32mI (2737376) run:   R    366977 steps/s     73395 sym/s  h=1.0873  H1=3.6509 dH=1.2239[0m
+[0;32mI (2737385) run:   cut x[ -9.33   2.61] y[ -9.33   2.61] z[ 21.79  28.22]  g=0.05[0m
+[0;32mI (2737393) run:   L n=97298906 blk=742   R n=205161523 blk=1565[0m
+[0;32mI (2737400) run:   link: sent=6081182 got=5998205 rej=2 gap=720 age=85097us max=160551us ivavg=455us ivp50<0.8ms ivslow=2227/5998204[0m
+[0;32mI (2737412) run:   coupled pair: g=0.50 resid=1.369e-05 peer=live[0m
+[0;32mI (2737419) run:   heap int 320511  psram 4187876[0m
+[0;32mI (2740458) run: [0m
+[0;32mI (2740458) run: unit B  t=2739.7 s  tick 2700[0m
+[0;32mI (2740459) run:   L    171555 steps/s     34311 sym/s  h=0.0633  H1=2.2730 dH=0.0040[0m
+[0;32mI (2740463) run:   R    362587 steps/s     72517 sym/s  h=1.0885  H1=3.6506 dH=1.2222[0m
+[0;32mI (2740472) run:   cut x[ -8.52   0.50] y[ -8.46   0.50] z[ 25.00  27.03]  g=0.05[0m
+[0;32mI (2740480) run:   L n=97407453 blk=743   R n=205392021 blk=1567[0m
+[0;32mI (2740487) run:   link: sent=6087966 got=6004945 rej=2 gap=722 age=85658us max=160551us ivavg=455us ivp50<0.8ms ivslow=2229/6004944[0m
+[0;32mI (2740499) run:   coupled pair: g=0.50 resid=1.369e-05 peer=live[0m
+[0;32mI (2740506) run:   heap int 320511  psram 4187876[0m
+[0;32mI (2750567) run: [0m
+[0;32mI (2750567) run: unit B  t=2749.8 s  tick 2710[0m
+[0;32mI (2750568) run:   L    183101 steps/s     36620 sym/s  h=0.0697  H1=1.9427 dH=0.0041[0m
+[0;32mI (2750572) run:   R    389946 steps/s     77989 sym/s  h=1.0878  H1=3.6486 dH=1.2205[0m
+[0;32mI (2750581) run:   cut x[ -8.55   0.50] y[ -8.55   0.50] z[ 25.00  27.00]  g=0.05[0m
+[0;32mI (2750589) run:   L n=97770315 blk=745   R n=206156132 blk=1572[0m
+[0;32mI (2750596) run:   link: sent=6110645 got=6027132 rej=2 gap=725 age=85574us max=160551us ivavg=455us ivp50<0.8ms ivslow=2235/6027131[0m
+[0;32mI (2750608) run:   coupled pair: g=0.50 resid=1.369e-05 peer=live[0m
+[0;32mI (2750615) run:   heap int 320511  psram 4187876[0m
+[0;32mI (2760676) run: [0m
+[0;32mI (2760676) run: unit B  t=2759.9 s  tick 2720[0m
+[0;32mI (2760677) run:   L    183674 steps/s     36736 sym/s  h=0.0688  H1=1.8255 dH=0.0041[0m
+[0;32mI (2760681) run:   R    391186 steps/s     78237 sym/s  h=1.0878  H1=3.6475 dH=1.2197[0m
+[0;32mI (2760690) run:   cut x[ -8.47   0.50] y[ -8.47   0.50] z[ 25.00  27.04]  g=0.05[0m
+[0;32mI (2760698) run:   L n=98130022 blk=748   R n=206913044 blk=1578[0m
+[0;32mI (2760705) run:   link: sent=6133127 got=6049059 rej=2 gap=729 age=85857us max=160551us ivavg=455us ivp50<0.8ms ivslow=2242/6049058[0m
+[0;32mI (2760717) run:   coupled pair: g=0.50 resid=1.369e-05 peer=live[0m
+[0;32mI (2760724) run:   heap int 320511  psram 4187876[0m
+[0;32mI (2770785) run: [0m
+[0;32mI (2770785) run: unit B  t=2770.0 s  tick 2730[0m
+[0;32mI (2770786) run:   L    183509 steps/s     36702 sym/s  h=0.0683  H1=1.7688 dH=0.0040[0m
+[0;32mI (2770790) run:   R    367114 steps/s     73423 sym/s  h=1.0874  H1=3.6461 dH=1.2186[0m
+[0;32mI (2770799) run:   cut x[ -8.46   0.50] y[ -8.46   0.50] z[ 25.00  27.02]  g=0.05[0m
+[0;32mI (2770807) run:   L n=98490354 blk=751   R n=207671545 blk=1584[0m
+[0;32mI (2770814) run:   link: sent=6155648 got=6071157 rej=2 gap=733 age=85452us max=160551us ivavg=455us ivp50<0.8ms ivslow=2249/6071156[0m
+[0;32mI (2770826) run:   coupled pair: g=0.50 resid=1.369e-05 peer=live[0m
+[0;32mI (2770833) run:   heap int 320511  psram 4187876[0m
+[0;32mI (2780894) run: [0m
+[0;32mI (2780894) run: unit B  t=2780.1 s  tick 2740[0m
+[0;32mI (2780895) run:   L    170937 steps/s     34187 sym/s  h=0.0682  H1=1.7351 dH=0.0040[0m
+[0;32mI (2780899) run:   R    363350 steps/s     72670 sym/s  h=1.0860  H1=3.6452 dH=1.2178[0m
+[0;32mI (2780908) run:   cut x[ -8.55   0.50] y[ -8.55   0.50] z[ 25.00  27.00]  g=0.05[0m
+[0;32mI (2780916) run:   L n=98850226 blk=754   R n=208429906 blk=1590[0m
+[0;32mI (2780923) run:   link: sent=6178140 got=6093378 rej=2 gap=737 age=85717us max=160551us ivavg=455us ivp50<0.8ms ivslow=2255/6093377[0m
+[0;32mI (2780935) run:   coupled pair: g=0.50 resid=1.369e-05 peer=live[0m
+[0;32mI (2780942) run:   heap int 320511  psram 4187876[0m
+[0;32mI (2791003) run: [0m
+[0;32mI (2791004) run: unit B  t=2790.2 s  tick 2750[0m
+[0;32mI (2791004) run:   L    183081 steps/s     36616 sym/s  h=0.0681  H1=1.7123 dH=0.0040[0m
+[0;32mI (2791009) run:   R    384626 steps/s     76925 sym/s  h=1.0863  H1=3.6450 dH=1.2176[0m
+[0;32mI (2791017) run:   cut x[ -8.47   0.50] y[ -8.47   0.50] z[ 25.00  27.04]  g=0.05[0m
+[0;32mI (2791025) run:   L n=99212918 blk=756   R n=209190912 blk=1596[0m
+[0;32mI (2791032) run:   link: sent=6200808 got=6115562 rej=2 gap=740 age=85857us max=160551us ivavg=455us ivp50<0.8ms ivslow=2261/6115561[0m
+[0;32mI (2791045) run:   coupled pair: g=0.50 resid=1.369e-05 peer=live[0m
+[0;32mI (2791051) run:   heap int 320511  psram 4187876[0m
+[0;32mI (2801112) run: [0m
+[0;32mI (2801112) run: unit B  t=2800.3 s  tick 2760[0m
+[0;32mI (2801113) run:   L    183659 steps/s     36732 sym/s  h=0.0680  H1=1.6960 dH=0.0040[0m
+[0;32mI (2801117) run:   R    390189 steps/s     78038 sym/s  h=1.0880  H1=3.6447 dH=1.2174[0m
+[0;32mI (2801126) run:   cut x[ -8.49   0.50] y[ -8.49   0.50] z[ 25.00  27.00]  g=0.05[0m
+[0;32mI (2801134) run:   L n=99573627 blk=759   R n=209952406 blk=1601[0m
+[0;32mI (2801141) run:   link: sent=6223352 got=6137650 rej=2 gap=744 age=85808us max=160551us ivavg=455us ivp50<0.8ms ivslow=2268/6137649[0m
+[0;32mI (2801153) run:   coupled pair: g=0.50 resid=1.369e-05 peer=live[0m
+[0;32mI (2801160) run:   heap int 320511  psram 4187876[0m
+[0;32mI (2811221) run: [0m
+[0;32mI (2811221) run: unit B  t=2810.4 s  tick 2770[0m
+[0;32mI (2811222) run:   L    184252 steps/s     36850 sym/s  h=0.0680  H1=1.6837 dH=0.0040[0m
+[0;32mI (2811226) run:   R    380548 steps/s     76111 sym/s  h=1.0897  H1=3.6448 dH=1.2174[0m
+[0;32mI (2811235) run:   cut x[ -8.55   0.50] y[ -8.55   0.50] z[ 25.00  27.00]  g=0.05[0m
+[0;32mI (2811243) run:   L n=99933785 blk=762   R n=210710852 blk=1607[0m
+[0;32mI (2811250) run:   link: sent=6245862 got=6159762 rej=2 gap=748 age=85968us max=160551us ivavg=455us ivp50<0.8ms ivslow=2275/6159761[0m
+[0;32mI (2811262) run:   coupled pair: g=0.50 resid=1.369e-05 peer=live[0m
+[0;32mI (2811269) run:   heap int 320511  psram 4187876[0m
+[0;32mI (2821330) run: [0m
+[0;32mI (2821330) run: unit B  t=2820.5 s  tick 2780[0m
+[0;32mI (2821331) run:   L    165972 steps/s     33194 sym/s  h=0.0680  H1=1.6739 dH=0.0040[0m
+[0;32mI (2821335) run:   R    353096 steps/s     70620 sym/s  h=1.0893  H1=3.6448 dH=1.2173[0m
+[0;32mI (2821344) run:   cut x[ -8.47   0.50] y[ -8.47   0.50] z[ 25.00  27.04]  g=0.05[0m
+[0;32mI (2821352) run:   L n=100292746 blk=765   R n=211467182 blk=1613[0m
+[0;32mI (2821359) run:   link: sent=6268297 got=6181925 rej=2 gap=752 age=85949us max=160551us ivavg=455us ivp50<0.8ms ivslow=2281/6181924[0m
+[0;32mI (2821371) run:   coupled pair: g=0.50 resid=1.369e-05 peer=live[0m
+[0;32mI (2821378) run:   heap int 320511  psram 4187876[0m
+[0;32mI (2831439) run: [0m
+[0;32mI (2831439) run: unit B  t=2830.6 s  tick 2790[0m
+[0;32mI (2831440) run:   L    181585 steps/s     36317 sym/s  h=0.0680  H1=1.6660 dH=0.0040[0m
+[0;32mI (2831444) run:   R    365808 steps/s     73163 sym/s  h=1.0883  H1=3.6450 dH=1.2174[0m
+[0;32mI (2831453) run:   cut x[ -8.49   0.50] y[ -8.49   0.50] z[ 25.00  26.99]  g=0.05[0m
+[0;32mI (2831461) run:   L n=100655193 blk=767   R n=212226107 blk=1619[0m
+[0;32mI (2831468) run:   link: sent=6290950 got=6204054 rej=2 gap=755 age=86190us max=160551us ivavg=455us ivp50<0.8ms ivslow=2287/6204053[0m
+[0;32mI (2831480) run:   coupled pair: g=0.50 resid=1.369e-05 peer=live[0m
+[0;32mI (2831487) run:   heap int 320511  psram 4187876[0m
+[0;33mW (2836542) run: ===== phase 1  g=0.05  T=8  1744 control steps =====[0m
+[0;33mW (2836543) run:   settled  x[ -8.51   0.50]  y[ -8.50   0.50]  z[ 25.00  27.02][0m
+[0;33mW (2836547) run:   diam   0.0895  drift   0.0341  errf 0.1913  err 0.3888  CLAMPED[0m
+[0;33mW (2836555) run:   h  closed 0.0681   open(R) 1.0889[0m
+[0;33mW (2836564) run: --- phase 2: g=0.05 T=64 for 100 s ---[0m
+[0;32mI (2836567) run: [0m
+[0;32mI (2836569) run: unit B  t=2835.7 s  tick 2795[0m
+[0;32mI (2836574) run:   L    183829 steps/s     36766 sym/s  h=0.0681  H1=1.6627 dH=0.0040[0m
+[0;32mI (2836583) run:   R    366162 steps/s     73232 sym/s  h=1.0889  H1=3.6451 dH=1.2175[0m
+[0;32mI (2836591) run:   cut x[ -5.00   5.00] y[ -5.00   5.00] z[ 20.00  30.00]  g=0.05[0m
+[0;32mI (2836599) run:   L n=100834896 blk=769   R n=212611179 blk=1622[0m
+[0;32mI (2836606) run:   link: sent=6302181 got=6214957 rej=2 gap=758 age=130434us max=160551us ivavg=455us ivp50<0.8ms ivslow=2292/6214956[0m
+[0;32mI (2836619) run:   coupled pair: g=0.50 resid=1.369e-05 peer=live[0m
+[0;32mI (2836626) run:   heap int 320511  psram 4187876[0m
+[0;32mI (2837659) run: [0m
+[0;32mI (2837659) run: unit B  t=2836.9 s  tick 2796[0m
+[0;32mI (2837660) run:   L    167425 steps/s     33485 sym/s  h=0.0681  H1=0.8069 dH=0.0040[0m
+[0;32mI (2837664) run:   R    388615 steps/s     77723 sym/s  h=1.0889  H1=3.6532 dH=1.2250[0m
+[0;32mI (2837673) run:   cut x[ -9.68   2.62] y[ -9.68   2.62] z[ 21.78  28.24]  g=0.05[0m
+[0;32mI (2837681) run:   L n=100872600 blk=769   R n=212695451 blk=1622[0m
+[0;32mI (2837688) run:   link: sent=6304538 got=6217208 rej=2 gap=759 age=85795us max=160551us ivavg=455us ivp50<0.8ms ivslow=2293/6217207[0m
+[0;32mI (2837700) run:   coupled pair: g=0.50 resid=1.844e-05 peer=live[0m
+[0;32mI (2837707) run:   heap int 320511  psram 4187876[0m
+[0;32mI (2841749) run: [0m
+[0;32mI (2841749) run: unit B  t=2841.0 s  tick 2800[0m
+[0;32mI (2841750) run:   L    181211 steps/s     36242 sym/s  h=0.0683  H1=1.2807 dH=0.0010[0m
+[0;32mI (2841754) run:   R    365129 steps/s     73026 sym/s  h=1.0894  H1=3.6479 dH=1.2203[0m
+[0;32mI (2841763) run:   cut x[-16.03   0.50] y[-16.01   0.50] z[ 24.50  25.50]  g=0.05[0m
+[0;32mI (2841771) run:   L n=101017263 blk=770   R n=212999283 blk=1625[0m
+[0;32mI (2841778) run:   link: sent=6313579 got=6226095 rej=2 gap=761 age=85600us max=160551us ivavg=455us ivp50<0.8ms ivslow=2296/6226094[0m
+[0;32mI (2841790) run:   coupled pair: g=0.50 resid=1.844e-05 peer=live[0m
+[0;32mI (2841797) run:   heap int 320511  psram 4187876[0m
+[0;32mI (2851857) run: [0m
+[0;32mI (2851857) run: unit B  t=2851.1 s  tick 2810[0m
+[0;32mI (2851858) run:   L    184477 steps/s     36895 sym/s  h=0.0576  H1=1.6609 dH=0.0006[0m
+[0;32mI (2851862) run:   R    390030 steps/s     78006 sym/s  h=1.0873  H1=3.6484 dH=1.2205[0m
+[0;32mI (2851871) run:   cut x[ -9.66   0.50] y[ -9.64   0.50] z[ 25.00  26.80]  g=0.05[0m
+[0;32mI (2851879) run:   L n=101377317 blk=773   R n=213762043 blk=1630[0m
+[0;32mI (2851886) run:   link: sent=6336083 got=6248138 rej=2 gap=765 age=84780us max=160551us ivavg=455us ivp50<0.8ms ivslow=2303/6248137[0m
+[0;32mI (2851898) run:   coupled pair: g=0.50 resid=1.844e-05 peer=live[0m
+[0;32mI (2851905) run:   heap int 320511  psram 4187876[0m
+[0;32mI (2861965) run: [0m
+[0;32mI (2861965) run: unit B  t=2861.2 s  tick 2820[0m
+[0;32mI (2861966) run:   L    173235 steps/s     34647 sym/s  h=0.0678  H1=1.8415 dH=0.0007[0m
+[0;32mI (2861970) run:   R    388280 steps/s     77656 sym/s  h=1.0870  H1=3.6470 dH=1.2192[0m
+[0;32mI (2861979) run:   cut x[ -8.47   0.50] y[ -8.57   0.50] z[ 25.00  27.07]  g=0.05[0m
+[0;32mI (2861987) run:   L n=101738464 blk=776   R n=214520839 blk=1636[0m
+[0;32mI (2861994) run:   link: sent=6358654 got=6270326 rej=2 gap=769 age=84094us max=160551us ivavg=455us ivp50<0.8ms ivslow=2309/6270325[0m
+[0;32mI (2862006) run:   coupled pair: g=0.50 resid=1.844e-05 peer=live[0m
+[0;32mI (2862013) run:   heap int 320511  psram 4187876[0m
+[0;32mI (2872073) run: [0m
+[0;32mI (2872073) run: unit B  t=2871.3 s  tick 2830[0m
+[0;32mI (2872074) run:   L    182861 steps/s     36572 sym/s  h=0.0834  H1=2.2675 dH=0.0010[0m
+[0;32mI (2872078) run:   R    367283 steps/s     73457 sym/s  h=1.0859  H1=3.6462 dH=1.2187[0m
+[0;32mI (2872087) run:   cut x[ -8.55   0.50] y[ -8.51   0.50] z[ 25.00  27.00]  g=0.05[0m
+[0;32mI (2872095) run:   L n=102102379 blk=778   R n=215280643 blk=1642[0m
+[0;32mI (2872102) run:   link: sent=6381399 got=6292624 rej=2 gap=772 age=83386us max=160551us ivavg=455us ivp50<0.8ms ivslow=2315/6292623[0m
+[0;32mI (2872115) run:   coupled pair: g=0.50 resid=1.844e-05 peer=live[0m
+[0;32mI (2872121) run:   heap int 320511  psram 4187876[0m
+[0;32mI (2882182) run: [0m
+[0;32mI (2882182) run: unit B  t=2881.4 s  tick 2840[0m
+[0;32mI (2882183) run:   L    182667 steps/s     36533 sym/s  h=0.0969  H1=2.4465 dH=0.0015[0m
+[0;32mI (2882188) run:   R    366750 steps/s     73350 sym/s  h=1.0866  H1=3.6452 dH=1.2178[0m
+[0;32mI (2882196) run:   cut x[ -8.46   0.50] y[ -8.49   0.50] z[ 25.00  27.02]  g=0.05[0m
+[0;32mI (2882204) run:   L n=102463968 blk=781   R n=216039955 blk=1648[0m
+[0;32mI (2882211) run:   link: sent=6403999 got=6314788 rej=2 gap=776 age=83424us max=160551us ivavg=455us ivp50<0.8ms ivslow=2322/6314787[0m
+[0;32mI (2882224) run:   coupled pair: g=0.50 resid=1.844e-05 peer=live[0m
+[0;32mI (2882230) run:   heap int 320511  psram 4187876[0m
+[0;32mI (2892291) run: [0m
+[0;32mI (2892292) run: unit B  t=2891.5 s  tick 2850[0m
+[0;32mI (2892292) run:   L    183714 steps/s     36743 sym/s  h=0.1048  H1=2.5593 dH=0.0020[0m
+[0;32mI (2892297) run:   R    366047 steps/s     73209 sym/s  h=1.0864  H1=3.6450 dH=1.2177[0m
+[0;32mI (2892305) run:   cut x[ -8.52   0.50] y[ -8.48   0.50] z[ 25.00  27.03]  g=0.05[0m
+[0;32mI (2892313) run:   L n=102824460 blk=784   R n=216797366 blk=1654[0m
+[0;32mI (2892320) run:   link: sent=6426529 got=6336887 rej=2 gap=780 age=83606us max=160551us ivavg=455us ivp50<0.8ms ivslow=2329/6336886[0m
+[0;32mI (2892333) run:   coupled pair: g=0.50 resid=1.844e-05 peer=live[0m
+[0;32mI (2892340) run:   heap int 320511  psram 4187876[0m
+[0;32mI (2902400) run: [0m
+[0;32mI (2902401) run: unit B  t=2901.6 s  tick 2860[0m
+[0;32mI (2902401) run:   L    173430 steps/s     34686 sym/s  h=0.1083  H1=2.5944 dH=0.0022[0m
+[0;32mI (2902406) run:   R    387568 steps/s     77514 sym/s  h=1.0880  H1=3.6445 dH=1.2173[0m
+[0;32mI (2902414) run:   cut x[ -8.55   0.50] y[ -8.49   0.50] z[ 25.00  27.01]  g=0.05[0m
+[0;32mI (2902422) run:   L n=103185852 blk=787   R n=217561389 blk=1659[0m
+[0;32mI (2902429) run:   link: sent=6449116 got=6359065 rej=2 gap=784 age=93343us max=160551us ivavg=455us ivp50<0.8ms ivslow=2335/6359064[0m
+[0;32mI (2902442) run:   coupled pair: g=0.50 resid=1.844e-05 peer=live[0m
+[0;32mI (2902449) run:   heap int 320511  psram 4187876[0m
+[0;32mI (2912509) run: [0m
+[0;32mI (2912510) run: unit B  t=2911.7 s  tick 2870[0m
+[0;32mI (2912510) run:   L    172682 steps/s     34535 sym/s  h=0.1096  H1=2.6256 dH=0.0025[0m
+[0;32mI (2912515) run:   R    388206 steps/s     77641 sym/s  h=1.0873  H1=3.6447 dH=1.2173[0m
+[0;32mI (2912523) run:   cut x[ -8.45   0.50] y[ -8.49   0.50] z[ 25.00  26.99]  g=0.05[0m
+[0;32mI (2912531) run:   L n=103546880 blk=790   R n=218320514 blk=1665[0m
+[0;32mI (2912538) run:   link: sent=6471680 got=6381431 rej=2 gap=786 age=90723us max=160551us ivavg=455us ivp50<0.8ms ivslow=2340/6381430[0m
+[0;32mI (2912551) run:   coupled pair: g=0.50 resid=1.844e-05 peer=live[0m
+[0;32mI (2912558) run:   heap int 320511  psram 4187876[0m
+[0;32mI (2922618) run: [0m
+[0;32mI (2922619) run: unit B  t=2921.8 s  tick 2880[0m
+[0;32mI (2922619) run:   L    182587 steps/s     36517 sym/s  h=0.1103  H1=2.6481 dH=0.0027[0m
+[0;32mI (2922624) run:   R    367263 steps/s     73453 sym/s  h=1.0861  H1=3.6447 dH=1.2172[0m
+[0;32mI (2922632) run:   cut x[ -8.54   0.50] y[ -8.49   0.50] z[ 25.00  27.00]  g=0.05[0m
+[0;32mI (2922640) run:   L n=103910464 blk=792   R n=219080346 blk=1671[0m
+[0;32mI (2922647) run:   link: sent=6494405 got=6403702 rej=2 gap=789 age=83036us max=160551us ivavg=455us ivp50<0.8ms ivslow=2346/6403701[0m
+[0;32mI (2922660) run:   coupled pair: g=0.50 resid=1.844e-05 peer=live[0m
+[0;32mI (2922667) run:   heap int 320511  psram 4187876[0m
+[0;32mI (2932727) run: [0m
+[0;32mI (2932728) run: unit B  t=2931.9 s  tick 2890[0m
+[0;32mI (2932728) run:   L    182907 steps/s     36581 sym/s  h=0.1110  H1=2.6614 dH=0.0028[0m
+[0;32mI (2932733) run:   R    366790 steps/s     73359 sym/s  h=1.0885  H1=3.6451 dH=1.2174[0m
+[0;32mI (2932741) run:   cut x[ -8.52   0.50] y[ -8.49   0.50] z[ 25.00  27.01]  g=0.05[0m
+[0;32mI (2932749) run:   L n=104271811 blk=795   R n=219839569 blk=1677[0m
+[0;32mI (2932756) run:   link: sent=6516989 got=6425782 rej=2 gap=793 age=82784us max=160551us ivavg=455us ivp50<0.8ms ivslow=2353/6425781[0m
+[0;32mI (2932769) run:   coupled pair: g=0.50 resid=1.844e-05 peer=live[0m
+[0;32mI (2932776) run:   heap int 320511  psram 4187876[0m
+[0;33mW (2936829) run: ===== phase 2  g=0.05  T=64  1749 control steps =====[0m
+[0;33mW (2936830) run:   settled  x[ -8.51   0.50]  y[ -8.49   0.50]  z[ 25.00  27.01][0m
+[0;33mW (2936834) run:   diam   0.1012  drift   0.0102  errf 0.1732  err 0.3887  CLAMPED[0m
+[0;33mW (2936842) run:   h  closed 0.1107   open(R) 1.0890[0m
+[0;33mW (2936868) run: --- phase 3: g=0.05 T=512 for 100 s ---[0m
+[0;32mI (2936869) run: [0m
+[0;32mI (2936869) run: unit B  t=2936.0 s  tick 2894[0m
+[0;32mI (2936871) run:   L    184065 steps/s     36813 sym/s  h=0.1107  H1=2.6655 dH=0.0029[0m
+[0;32mI (2936880) run:   R    385097 steps/s     77019 sym/s  h=1.0890  H1=3.6451 dH=1.2175[0m
+[0;32mI (2936888) run:   cut x[ -5.00   5.00] y[ -5.00   5.00] z[ 20.00  30.00]  g=0.05[0m
+[0;32mI (2936896) run:   L n=104417682 blk=796   R n=220151758 blk=1679[0m
+[0;32mI (2936903) run:   link: sent=6526106 got=6434685 rej=2 gap=795 age=138744us max=160551us ivavg=455us ivp50<0.8ms ivslow=2356/6434684[0m
+[0;32mI (2936916) run:   coupled pair: g=0.50 resid=1.844e-05 peer=live[0m
+[0;32mI (2936922) run:   heap int 320511  psram 4187876[0m
+[0;32mI (2937956) run: [0m
+[0;32mI (2937956) run: unit B  t=2937.2 s  tick 2895[0m
+[0;32mI (2937956) run:   L    165018 steps/s     33004 sym/s  h=0.1107  H1=0.7989 dH=0.0040[0m
+[0;32mI (2937961) run:   R    361624 steps/s     72326 sym/s  h=1.0891  H1=3.6506 dH=1.2257[0m
+[0;32mI (2937970) run:   cut x[ -9.73   2.62] y[ -9.72   2.62] z[ 21.78  28.24]  g=0.05[0m
+[0;32mI (2937978) run:   L n=104455156 blk=796   R n=220231190 blk=1680[0m
+[0;32mI (2937985) run:   link: sent=6528448 got=6436938 rej=2 gap=796 age=84188us max=164875us ivavg=455us ivp50<0.8ms ivslow=2357/6436937[0m
+[0;32mI (2937997) run:   coupled pair: g=0.50 resid=2.132e-06 peer=live[0m
+[0;32mI (2938004) run:   heap int 320511  psram 4187876[0m
+[0;32mI (2943049) run: [0m
+[0;32mI (2943049) run: unit B  t=2942.3 s  tick 2900[0m
+[0;32mI (2943049) run:   L    183624 steps/s     36725 sym/s  h=0.0941  H1=1.1651 dH=0.0008[0m
+[0;32mI (2943054) run:   R    366291 steps/s     73258 sym/s  h=1.0891  H1=3.6498 dH=1.2211[0m
+[0;32mI (2943063) run:   cut x[-25.00   0.50] y[-25.00   0.50] z[ 24.50  25.50]  g=0.05[0m
+[0;32mI (2943071) run:   L n=104634560 blk=798   R n=220612705 blk=1683[0m
+[0;32mI (2943078) run:   link: sent=6539661 got=6447810 rej=2 gap=799 age=83146us max=164875us ivavg=455us ivp50<0.8ms ivslow=2362/6447809[0m
+[0;32mI (2943090) run:   coupled pair: g=0.50 resid=2.132e-06 peer=live[0m
+[0;32mI (2943097) run:   heap int 320511  psram 4187876[0m
+[0;32mI (2953157) run: [0m
+[0;32mI (2953157) run: unit B  t=2952.4 s  tick 2910[0m
+[0;32mI (2953158) run:   L    170882 steps/s     34176 sym/s  h=0.0600  H1=0.6111 dH=0.0003[0m
+[0;32mI (2953162) run:   R    385862 steps/s     77172 sym/s  h=1.0874  H1=3.6477 dH=1.2203[0m
+[0;32mI (2953171) run:   cut x[-25.00   0.50] y[-25.00   0.50] z[ 24.50  25.50]  g=0.05[0m
+[0;32mI (2953179) run:   L n=104993399 blk=801   R n=221374609 blk=1688[0m
+[0;32mI (2953186) run:   link: sent=6562088 got=6469972 rej=2 gap=803 age=83193us max=164875us ivavg=455us ivp50<0.8ms ivslow=2368/6469971[0m
+[0;32mI (2953198) run:   coupled pair: g=0.50 resid=2.132e-06 peer=live[0m
+[0;32mI (2953205) run:   heap int 320511  psram 4187876[0m
+[0;32mI (2963265) run: [0m
+[0;32mI (2963265) run: unit B  t=2962.5 s  tick 2920[0m
+[0;32mI (2963265) run:   L    182483 steps/s     36497 sym/s  h=0.0491  H1=0.4252 dH=0.0002[0m
+[0;32mI (2963270) run:   R    389711 steps/s     77942 sym/s  h=1.0878  H1=3.6470 dH=1.2193[0m
+[0;32mI (2963279) run:   cut x[-25.00   0.50] y[-25.00   0.50] z[ 24.50  25.50]  g=0.05[0m
+[0;32mI (2963287) run:   L n=105354809 blk=803   R n=222132742 blk=1694[0m
+[0;32mI (2963294) run:   link: sent=6584676 got=6492077 rej=2 gap=806 age=82635us max=164875us ivavg=455us ivp50<0.8ms ivslow=2374/6492076[0m
+[0;32mI (2963306) run:   coupled pair: g=0.50 resid=2.132e-06 peer=live[0m
+[0;32mI (2963313) run:   heap int 320511  psram 4187876[0m
+[0;32mI (2973373) run: [0m
+[0;32mI (2973373) run: unit B  t=2972.6 s  tick 2930[0m
+[0;32mI (2973373) run:   L    182393 steps/s     36479 sym/s  h=0.0410  H1=0.5378 dH=0.0002[0m
+[0;32mI (2973378) run:   R    366650 steps/s     73330 sym/s  h=1.0869  H1=3.6460 dH=1.2185[0m
+[0;32mI (2973387) run:   cut x[-24.53   0.50] y[-24.53   0.50] z[ 25.00  29.91]  g=0.05[0m
+[0;32mI (2973395) run:   L n=105713884 blk=806   R n=222890172 blk=1700[0m
+[0;32mI (2973402) run:   link: sent=6607118 got=6514121 rej=2 gap=810 age=81621us max=164875us ivavg=455us ivp50<0.8ms ivslow=2381/6514120[0m
+[0;32mI (2973414) run:   coupled pair: g=0.50 resid=2.132e-06 peer=live[0m
+[0;32mI (2973421) run:   heap int 320511  psram 4187876[0m
+[0;32mI (2983481) run: [0m
+[0;32mI (2983481) run: unit B  t=2982.7 s  tick 2940[0m
+[0;32mI (2983482) run:   L    176749 steps/s     35351 sym/s  h=0.0387  H1=0.9683 dH=0.0001[0m
+[0;32mI (2983486) run:   R    364944 steps/s     72989 sym/s  h=1.0878  H1=3.6450 dH=1.2177[0m
+[0;32mI (2983495) run:   cut x[-18.69   0.50] y[-18.67   0.50] z[ 25.00  40.72]  g=0.05[0m
+[0;32mI (2983503) run:   L n=106072704 blk=809   R n=223647470 blk=1706[0m
+[0;32mI (2983510) run:   link: sent=6629545 got=6536138 rej=2 gap=814 age=127036us max=164875us ivavg=455us ivp50<0.8ms ivslow=2387/6536137[0m
+[0;32mI (2983522) run:   coupled pair: g=0.50 resid=2.132e-06 peer=live[0m
+[0;32mI (2983529) run:   heap int 320511  psram 4187876[0m
+[0;32mI (2993589) run: [0m
+[0;32mI (2993589) run: unit B  t=2992.8 s  tick 2950[0m
+[0;32mI (2993590) run:   L    170030 steps/s     34006 sym/s  h=0.0397  H1=1.1125 dH=0.0001[0m
+[0;32mI (2993594) run:   R    362038 steps/s     72409 sym/s  h=1.0866  H1=3.6448 dH=1.2176[0m
+[0;32mI (2993603) run:   cut x[ -7.83   0.50] y[ -7.79   0.50] z[ 25.00  43.26]  g=0.05[0m
+[0;32mI (2993611) run:   L n=106431344 blk=812   R n=224404663 blk=1712[0m
+[0;32mI (2993618) run:   link: sent=6651959 got=6558357 rej=2 gap=818 age=54310us max=164875us ivavg=455us ivp50<0.8ms ivslow=2393/6558356[0m
+[0;32mI (2993630) run:   coupled pair: g=0.50 resid=2.132e-06 peer=live[0m
+[0;32mI (2993637) run:   heap int 320511  psram 4187876[0m
+[0;32mI (3003697) run: [0m
+[0;32mI (3003697) run: unit B  t=3002.9 s  tick 2960[0m
+[0;32mI (3003698) run:   L    182408 steps/s     36482 sym/s  h=0.0377  H1=1.4692 dH=0.0001[0m
+[0;32mI (3003702) run:   R    389287 steps/s     77857 sym/s  h=1.0854  H1=3.6445 dH=1.2172[0m
+[0;32mI (3003711) run:   cut x[ -5.16   0.50] y[ -5.12   0.50] z[ 25.00  39.96]  g=0.05[0m
+[0;32mI (3003719) run:   L n=106792935 blk=814   R n=225167576 blk=1717[0m
+[0;32mI (3003726) run:   link: sent=6674559 got=6580488 rej=2 gap=821 age=79596us max=164875us ivavg=455us ivp50<0.8ms ivslow=2399/6580487[0m
+[0;32mI (3003738) run:   coupled pair: g=0.50 resid=2.132e-06 peer=live[0m
+[0;32mI (3003745) run:   heap int 320511  psram 4187876[0m
+[0;32mI (3013805) run: [0m
+[0;32mI (3013805) run: unit B  t=3013.0 s  tick 2970[0m
+[0;32mI (3013806) run:   L    184073 steps/s     36815 sym/s  h=0.0392  H1=1.5298 dH=0.0001[0m
+[0;32mI (3013810) run:   R    390634 steps/s     78127 sym/s  h=1.0862  H1=3.6447 dH=1.2173[0m
+[0;32mI (3013819) run:   cut x[-12.95   0.50] y[-12.97   0.50] z[ 25.00  32.50]  g=0.05[0m
+[0;32mI (3013827) run:   L n=107152076 blk=817   R n=225925053 blk=1723[0m
+[0;32mI (3013834) run:   link: sent=6697005 got=6602538 rej=2 gap=825 age=78771us max=164875us ivavg=455us ivp50<0.8ms ivslow=2406/6602537[0m
+[0;32mI (3013846) run:   coupled pair: g=0.50 resid=2.132e-06 peer=live[0m
+[0;32mI (3013853) run:   heap int 320511  psram 4187876[0m
+[0;32mI (3023913) run: [0m
+[0;32mI (3023913) run: unit B  t=3023.1 s  tick 2980[0m
+[0;32mI (3023914) run:   L    171191 steps/s     34238 sym/s  h=0.0389  H1=1.5055 dH=0.0001[0m
+[0;32mI (3023918) run:   R    363833 steps/s     72767 sym/s  h=1.0856  H1=3.6448 dH=1.2172[0m
+[0;32mI (3023927) run:   cut x[-13.14   0.50] y[-13.25   0.50] z[ 24.50  25.50]  g=0.05[0m
+[0;32mI (3023935) run:   L n=107510789 blk=820   R n=226682454 blk=1729[0m
+[0;32mI (3023942) run:   link: sent=6719425 got=6624714 rej=2 gap=829 age=77901us max=164875us ivavg=455us ivp50<0.8ms ivslow=2412/6624713[0m
+[0;32mI (3023954) run:   coupled pair: g=0.50 resid=2.132e-06 peer=live[0m
+[0;32mI (3023961) run:   heap int 320511  psram 4187876[0m
+[0;32mI (3034021) run: [0m
+[0;32mI (3034021) run: unit B  t=3033.2 s  tick 2990[0m
+[0;32mI (3034022) run:   L    179471 steps/s     35893 sym/s  h=0.0431  H1=1.6154 dH=0.0001[0m
+[0;32mI (3034026) run:   R    365722 steps/s     73144 sym/s  h=1.0874  H1=3.6451 dH=1.2174[0m
+[0;32mI (3034035) run:   cut x[ -7.09   0.50] y[ -7.15   0.50] z[ 24.50  25.50]  g=0.05[0m
+[0;32mI (3034043) run:   L n=107872256 blk=823   R n=227440697 blk=1735[0m
+[0;32mI (3034050) run:   link: sent=6742016 got=6646820 rej=2 gap=832 age=77119us max=164875us ivavg=455us ivp50<0.8ms ivslow=2418/6646819[0m
+[0;32mI (3034062) run:   coupled pair: g=0.50 resid=2.132e-06 peer=live[0m
+[0;32mI (3034069) run:   heap int 320511  psram 4187876[0m
+[0;33mW (3037118) run: ===== phase 3  g=0.05  T=512  1740 control steps =====[0m
+[0;33mW (3037119) run:   settled  x[-11.24   0.50]  y[-11.30   0.50]  z[ 24.72  28.35][0m
+[0;33mW (3037123) run:   diam  11.9144  drift   0.0515  errf 0.2094  err 0.3873  CLAMPED[0m
+[0;33mW (3037132) run:   h  closed 0.0431   open(R) 1.0889[0m
+[0;33mW (3037141) run: --- run 81 phase 0: g=0.05 T=1 for 40 s ---[0m
+[0;32mI (3037144) run: autorun: run 81/unbounded[0m
+[0;32mI (3037148) run: [0m
+[0;32mI (3037151) run: unit B  t=3036.3 s  tick 2993[0m
+[0;32mI (3037156) run:   L    183220 steps/s     36644 sym/s  h=0.0431  H1=1.7134 dH=0.0001[0m
+[0;32mI (3037165) run:   R    377019 steps/s     75403 sym/s  h=1.0889  H1=3.6451 dH=1.2174[0m
+[0;32mI (3037173) run:   cut x[ -5.00   5.00] y[ -5.00   5.00] z[ 20.00  30.00]  g=0.05[0m
+[0;32mI (3037181) run:   L n=107981978 blk=823   R n=227675340 blk=1737[0m
+[0;32mI (3037188) run:   link: sent=6748874 got=6653441 rej=2 gap=833 age=127332us max=164875us ivavg=455us ivp50<0.8ms ivslow=2420/6653440[0m
+[0;32mI (3037201) run:   coupled pair: g=0.50 resid=2.132e-06 peer=live[0m
+[0;32mI (3037208) run:   heap int 320511  psram 4187876[0m
+[0;32mI (3038241) run: [0m
+[0;32mI (3038241) run: unit B  t=3037.4 s  tick 2994[0m
+[0;32mI (3038241) run:   L    157023 steps/s     31405 sym/s  h=0.0449  H1=0.5857 dH=0.0049[0m
+[0;32mI (3038246) run:   R    376771 steps/s     75355 sym/s  h=1.0889  H1=3.6529 dH=1.2267[0m
+[0;32mI (3038255) run:   cut x[ -8.73   2.73] y[ -8.73   2.73] z[ 21.70  28.30]  g=0.05[0m
+[0;32mI (3038263) run:   L n=108017519 blk=824   R n=227759172 blk=1737[0m
+[0;32mI (3038270) run:   link: sent=6751095 got=6655626 rej=2 gap=835 age=77855us max=164875us ivavg=455us ivp50<0.8ms ivslow=2422/6655625[0m
+[0;32mI (3038282) run:   coupled pair: g=0.50 resid=4.370e-06 peer=live[0m
+[0;32mI (3038289) run:   heap int 320511  psram 4187876[0m
+[0;32mI (3044337) run: [0m
+[0;32mI (3044337) run: unit B  t=3043.5 s  tick 3000[0m
+[0;32mI (3044337) run:   L    181745 steps/s     36349 sym/s  h=0.0497  H1=1.3603 dH=0.0046[0m
+[0;32mI (3044342) run:   R    365912 steps/s     73182 sym/s  h=1.0888  H1=3.6486 dH=1.2205[0m
+[0;32mI (3044351) run:   cut x[ -8.60   0.50] y[ -8.60   0.50] z[ 25.00  27.00]  g=0.05[0m
+[0;32mI (3044359) run:   L n=108235915 blk=825   R n=228215119 blk=1741[0m
+[0;32mI (3044366) run:   link: sent=6764745 got=6668934 rej=2 gap=837 age=76900us max=164875us ivavg=455us ivp50<0.8ms ivslow=2426/6668933[0m
+[0;32mI (3044378) run:   coupled pair: g=0.50 resid=4.370e-06 peer=live[0m
+[0;32mI (3044385) run:   heap int 320511  psram 4187876[0m
+[0;32mI (3054445) run: [0m
+[0;32mI (3054445) run: unit B  t=3053.7 s  tick 3010[0m
+[0;32mI (3054446) run:   L    184432 steps/s     36886 sym/s  h=0.0521  H1=1.1885 dH=0.0044[0m
+[0;32mI (3054450) run:   R    390005 steps/s     78001 sym/s  h=1.0895  H1=3.6477 dH=1.2201[0m
+[0;32mI (3054459) run:   cut x[ -8.73   0.50] y[ -8.73   0.50] z[ 25.00  27.10]  g=0.05[0m
+[0;32mI (3054467) run:   L n=108596267 blk=828   R n=228978134 blk=1746[0m
+[0;32mI (3054474) run:   link: sent=6787267 got=6691024 rej=2 gap=841 age=76063us max=164875us ivavg=455us ivp50<0.8ms ivslow=2433/6691023[0m
+[0;32mI (3054486) run:   coupled pair: g=0.50 resid=4.370e-06 peer=live[0m
+[0;32mI (3054493) run:   heap int 320511  psram 4187876[0m
+[0;32mI (3064553) run: [0m
+[0;32mI (3064553) run: unit B  t=3063.8 s  tick 3020[0m
+[0;32mI (3064554) run:   L    175947 steps/s     35190 sym/s  h=0.0531  H1=1.1163 dH=0.0043[0m
+[0;32mI (3064558) run:   R    388609 steps/s     77722 sym/s  h=1.0860  H1=3.6469 dH=1.2191[0m
+[0;32mI (3064567) run:   cut x[ -8.46   0.50] y[ -8.46   0.50] z[ 25.00  26.90]  g=0.05[0m
+[0;32mI (3064575) run:   L n=108956127 blk=831   R n=229736441 blk=1752[0m
+[0;32mI (3064582) run:   link: sent=6809758 got=6713243 rej=2 gap=845 age=75896us max=164875us ivavg=455us ivp50<0.8ms ivslow=2439/6713242[0m
+[0;32mI (3064594) run:   coupled pair: g=0.50 resid=4.370e-06 peer=live[0m
+[0;32mI (3064601) run:   heap int 320511  psram 4187876[0m
+[0;32mI (3074661) run: [0m
+[0;32mI (3074661) run: unit B  t=3073.9 s  tick 3030[0m
+[0;32mI (3074661) run:   L    169945 steps/s     33989 sym/s  h=0.0536  H1=1.0760 dH=0.0043[0m
+[0;32mI (3074666) run:   R    363394 steps/s     72679 sym/s  h=1.0876  H1=3.6461 dH=1.2185[0m
+[0;32mI (3074675) run:   cut x[ -8.60   0.50] y[ -8.60   0.50] z[ 25.00  27.00]  g=0.05[0m
+[0;32mI (3074683) run:   L n=109316019 blk=834   R n=230494687 blk=1758[0m
+[0;32mI (3074690) run:   link: sent=6832252 got=6735422 rej=2 gap=848 age=75034us max=164875us ivavg=455us ivp50<0.8ms ivslow=2446/6735421[0m
+[0;32mI (3074702) run:   coupled pair: g=0.50 resid=4.370e-06 peer=live[0m
+[0;32mI (3074709) run:   heap int 320511  psram 4187876[0m
+[0;33mW (3077754) run: ===== phase 0  g=0.05  T=1  705 control steps =====[0m
+[0;33mW (3077755) run:   settled  x[ -8.60   0.50]  y[ -8.60   0.50]  z[ 25.00  27.00][0m
+[0;33mW (3077759) run:   diam   0.2667  drift   0.2846  errf 0.3887  err 0.3887  CLAMPED[0m
+[0;33mW (3077767) run:   h  closed 0.0536   open(R) 1.0861[0m
+[0;33mW (3077776) run: --- phase 1: g=0.05 T=8 for 100 s ---[0m
+[0;32mI (3077778) run: [0m
+[0;32mI (3077781) run: unit B  t=3077.0 s  tick 3033[0m
+[0;32mI (3077786) run:   L    181491 steps/s     36298 sym/s  h=0.0536  H1=1.0670 dH=0.0043[0m
+[0;32mI (3077794) run:   R    366241 steps/s     73248 sym/s  h=1.0861  H1=3.6458 dH=1.2182[0m
+[0;32mI (3077803) run:   cut x[ -5.00   5.00] y[ -5.00   5.00] z[ 20.00  30.00]  g=0.05[0m
+[0;32mI (3077811) run:   L n=109426746 blk=834   R n=230728864 blk=1760[0m
+[0;32mI (3077818) run:   link: sent=6839172 got=6742128 rej=2 gap=849 age=115374us max=164875us ivavg=455us ivp50<0.8ms ivslow=2448/6742127[0m
+[0;32mI (3077831) run:   coupled pair: g=0.50 resid=4.370e-06 peer=live[0m
+[0;32mI (3077837) run:   heap int 320511  psram 4187876[0m
+[0;32mI (3078871) run: [0m
+[0;32mI (3078871) run: unit B  t=3078.1 s  tick 3034[0m
+[0;32mI (3078872) run:   L    158401 steps/s     31680 sym/s  h=0.0569  H1=0.7226 dH=0.0042[0m
+[0;32mI (3078876) run:   R    385257 steps/s     77051 sym/s  h=1.0861  H1=3.6529 dH=1.2262[0m
+[0;32mI (3078885) run:   cut x[ -9.23   2.74] y[ -9.23   2.74] z[ 21.69  28.32]  g=0.05[0m
+[0;32mI (3078893) run:   L n=109462320 blk=835   R n=230812434 blk=1760[0m
+[0;32mI (3078900) run:   link: sent=6841395 got=6744298 rej=2 gap=851 age=74265us max=164875us ivavg=455us ivp50<0.8ms ivslow=2450/6744297[0m
+[0;32mI (3078912) run:   coupled pair: g=0.50 resid=4.370e-06 peer=live[0m
+[0;32mI (3078919) run:   heap int 320511  psram 4187876[0m
+[0;32mI (3084967) run: [0m
+[0;32mI (3084967) run: unit B  t=3084.2 s  tick 3040[0m
+[0;32mI (3084968) run:   L    182796 steps/s     36559 sym/s  h=0.0672  H1=2.4087 dH=0.0045[0m
+[0;32mI (3084972) run:   R    367328 steps/s     73466 sym/s  h=1.0889  H1=3.6485 dH=1.2205[0m
+[0;32mI (3084981) run:   cut x[ -8.55   0.50] y[ -8.47   0.50] z[ 25.00  27.04]  g=0.05[0m
+[0;32mI (3084989) run:   L n=109681145 blk=836   R n=231268878 blk=1764[0m
+[0;32mI (3084996) run:   link: sent=6855072 got=6757656 rej=2 gap=853 age=74253us max=164875us ivavg=455us ivp50<0.8ms ivslow=2454/6757655[0m
+[0;32mI (3085009) run:   coupled pair: g=0.50 resid=4.370e-06 peer=live[0m
+[0;32mI (3085015) run:   heap int 320511  psram 4187876[0m
+[0;32mI (3095076) run: [0m
+[0;32mI (3095076) run: unit B  t=3094.3 s  tick 3050[0m
+[0;32mI (3095077) run:   L    183146 steps/s     36629 sym/s  h=0.0855  H1=2.5208 dH=0.0051[0m
+[0;32mI (3095081) run:   R    366730 steps/s     73347 sym/s  h=1.0877  H1=3.6478 dH=1.2202[0m
+[0;32mI (3095090) run:   cut x[ -8.48   0.50] y[ -8.46   0.50] z[ 25.00  27.02]  g=0.05[0m
+[0;32mI (3095098) run:   L n=110041609 blk=839   R n=232026615 blk=1770[0m
+[0;32mI (3095105) run:   link: sent=6877601 got=6779696 rej=2 gap=857 age=74642us max=164875us ivavg=455us ivp50<0.8ms ivslow=2461/6779695[0m
+[0;32mI (3095118) run:   coupled pair: g=0.50 resid=4.370e-06 peer=live[0m
+[0;32mI (3095124) run:   heap int 320511  psram 4187876[0m
+[0;32mI (3105185) run: [0m
+[0;32mI (3105186) run: unit B  t=3104.4 s  tick 3060[0m
+[0;32mI (3105186) run:   L    184107 steps/s     36821 sym/s  h=0.0933  H1=2.5226 dH=0.0052[0m
+[0;32mI (3105191) run:   R    367617 steps/s     73522 sym/s  h=1.0884  H1=3.6469 dH=1.2191[0m
+[0;32mI (3105199) run:   cut x[ -8.55   0.50] y[ -8.55   0.50] z[ 25.00  27.00]  g=0.05[0m
+[0;32mI (3105207) run:   L n=110402678 blk=842   R n=232785364 blk=1776[0m
+[0;32mI (3105214) run:   link: sent=6900168 got=6801785 rej=2 gap=861 age=74576us max=164875us ivavg=455us ivp50<0.8ms ivslow=2468/6801784[0m
+[0;32mI (3105227) run:   coupled pair: g=0.50 resid=4.370e-06 peer=live[0m
+[0;32mI (3105233) run:   heap int 320511  psram 4187876[0m
+[0;32mI (3115294) run: [0m
+[0;32mI (3115294) run: unit B  t=3114.5 s  tick 3070[0m
+[0;32mI (3115295) run:   L    172478 steps/s     34496 sym/s  h=0.0964  H1=2.5179 dH=0.0052[0m
+[0;32mI (3115299) run:   R    387238 steps/s     77448 sym/s  h=1.0875  H1=3.6462 dH=1.2186[0m
+[0;32mI (3115308) run:   cut x[ -8.55   0.50] y[ -8.47   0.50] z[ 25.00  27.04]  g=0.05[0m
+[0;32mI (3115316) run:   L n=110763884 blk=845   R n=233549265 blk=1781[0m
+[0;32mI (3115323) run:   link: sent=6922743 got=6824035 rej=2 gap=865 age=74513us max=164875us ivavg=455us ivp50<0.8ms ivslow=2474/6824034[0m
+[0;32mI (3115336) run:   coupled pair: g=0.50 resid=4.370e-06 peer=live[0m
+[0;32mI (3115342) run:   heap int 320511  psram 4187876[0m
+[0;32mI (3125403) run: [0m
+[0;32mI (3125403) run: unit B  t=3124.6 s  tick 3080[0m
+[0;32mI (3125404) run:   L    183739 steps/s     36748 sym/s  h=0.0974  H1=2.5177 dH=0.0053[0m
+[0;32mI (3125408) run:   R    391381 steps/s     78276 sym/s  h=1.0877  H1=3.6448 dH=1.2177[0m
+[0;32mI (3125417) run:   cut x[ -8.52   0.50] y[ -8.50   0.50] z[ 25.00  27.00]  g=0.05[0m
+[0;32mI (3125425) run:   L n=111127211 blk=847   R n=234308996 blk=1787[0m
+[0;32mI (3125432) run:   link: sent=6945451 got=6846267 rej=2 gap=868 age=74637us max=164875us ivavg=455us ivp50<0.8ms ivslow=2480/6846266[0m
+[0;32mI (3125445) run:   coupled pair: g=0.50 resid=4.370e-06 peer=live[0m
+[0;32mI (3125451) run:   heap int 320511  psram 4187876[0m
+[0;32mI (3135512) run: [0m
+[0;32mI (3135512) run: unit B  t=3134.7 s  tick 3090[0m
+[0;32mI (3135513) run:   L    183250 steps/s     36650 sym/s  h=0.0985  H1=2.5148 dH=0.0053[0m
+[0;32mI (3135518) run:   R    367004 steps/s     73401 sym/s  h=1.0877  H1=3.6448 dH=1.2175[0m
+[0;32mI (3135526) run:   cut x[ -8.51   0.50] y[ -8.51   0.50] z[ 25.00  27.04]  g=0.05[0m
+[0;32mI (3135534) run:   L n=111487175 blk=850   R n=235065371 blk=1793[0m
+[0;32mI (3135541) run:   link: sent=6967949 got=6868188 rej=2 gap=872 age=74611us max=164875us ivavg=455us ivp50<0.8ms ivslow=2487/6868187[0m
+[0;32mI (3135554) run:   coupled pair: g=0.50 resid=4.370e-06 peer=live[0m
+[0;32mI (3135560) run:   heap int 320511  psram 4187876[0m
+[0;32mI (3145621) run: [0m
+[0;32mI (3145621) run: unit B  t=3144.8 s  tick 3100[0m
+[0;32mI (3145622) run:   L    183958 steps/s     36792 sym/s  h=0.0986  H1=2.5128 dH=0.0053[0m
+[0;32mI (3145627) run:   R    366909 steps/s     73382 sym/s  h=1.0872  H1=3.6446 dH=1.2173[0m
+[0;32mI (3145635) run:   cut x[ -8.54   0.50] y[ -8.53   0.50] z[ 25.00  27.02]  g=0.05[0m
+[0;32mI (3145643) run:   L n=111848373 blk=853   R n=235824250 blk=1799[0m
+[0;32mI (3145650) run:   link: sent=6990524 got=6890286 rej=2 gap=876 age=74985us max=164875us ivavg=455us ivp50<0.8ms ivslow=2494/6890285[0m
+[0;32mI (3145663) run:   coupled pair: g=0.50 resid=4.370e-06 peer=live[0m
+[0;32mI (3145669) run:   heap int 320511  psram 4187876[0m
+[0;32mI (3155730) run: [0m
+[0;32mI (3155731) run: unit B  t=3154.9 s  tick 3110[0m
+[0;32mI (3155731) run:   L    172083 steps/s     34417 sym/s  h=0.0984  H1=2.5129 dH=0.0053[0m
+[0;32mI (3155736) run:   R    381185 steps/s     76236 sym/s  h=1.0880  H1=3.6448 dH=1.2173[0m
+[0;32mI (3155744) run:   cut x[ -8.52   0.50] y[ -8.50   0.50] z[ 25.00  27.00]  g=0.05[0m
+[0;32mI (3155752) run:   L n=112209552 blk=856   R n=236584960 blk=1805[0m
+[0;32mI (3155759) run:   link: sent=7013097 got=6912531 rej=2 gap=880 age=75030us max=164875us ivavg=455us ivp50<0.8ms ivslow=2500/6912530[0m
+[0;32mI (3155772) run:   coupled pair: g=0.50 resid=4.370e-06 peer=live[0m
+[0;32mI (3155778) run:   heap int 320511  psram 4187876[0m
+[0;32mI (3165839) run: [0m
+[0;32mI (3165839) run: unit B  t=3165.0 s  tick 3120[0m
+[0;32mI (3165840) run:   L    183649 steps/s     36730 sym/s  h=0.0983  H1=2.5111 dH=0.0053[0m
+[0;32mI (3165845) run:   R    390523 steps/s     78105 sym/s  h=1.0872  H1=3.6447 dH=1.2172[0m
+[0;32mI (3165853) run:   cut x[ -8.47   0.50] y[ -8.46   0.50] z[ 25.00  27.03]  g=0.05[0m
+[0;32mI (3165861) run:   L n=112571352 blk=858   R n=237344352 blk=1810[0m
+[0;32mI (3165868) run:   link: sent=7035710 got=6934612 rej=2 gap=883 age=75044us max=164875us ivavg=455us ivp50<0.8ms ivslow=2506/6934611[0m
+[0;32mI (3165881) run:   coupled pair: g=0.50 resid=4.370e-06 peer=live[0m
+[0;32mI (3165887) run:   heap int 320511  psram 4187876[0m
+[0;32mI (3175948) run: [0m
+[0;32mI (3175948) run: unit B  t=3175.2 s  tick 3130[0m
+[0;32mI (3175949) run:   L    183430 steps/s     36686 sym/s  h=0.0987  H1=2.5098 dH=0.0053[0m
+[0;32mI (3175954) run:   R    373021 steps/s     74605 sym/s  h=1.0870  H1=3.6451 dH=1.2175[0m
+[0;32mI (3175962) run:   cut x[ -8.51   0.50] y[ -8.55   0.50] z[ 25.00  26.99]  g=0.05[0m
+[0;32mI (3175970) run:   L n=112932628 blk=861   R n=238103390 blk=1816[0m
+[0;32mI (3175977) run:   link: sent=7058290 got=6956729 rej=2 gap=887 age=74879us max=164875us ivavg=455us ivp50<0.8ms ivslow=2513/6956728[0m
+[0;32mI (3175990) run:   coupled pair: g=0.50 resid=4.370e-06 peer=live[0m
+[0;32mI (3175996) run:   heap int 320511  psram 4187876[0m
+[0;33mW (3178042) run: ===== phase 1  g=0.05  T=8  1746 control steps =====[0m
+[0;33mW (3178043) run:   settled  x[ -8.50   0.50]  y[ -8.50   0.50]  z[ 25.00  27.02][0m
+[0;33mW (3178047) run:   diam   0.0915  drift   0.0346  errf 0.1907  err 0.3889  CLAMPED[0m
+[0;33mW (3178055) run:   h  closed 0.0987   open(R) 1.0875[0m
+[0;33mW (3178065) run: --- phase 2: g=0.05 T=64 for 100 s ---[0m
+[0;32mI (3178067) run: [0m
+[0;32mI (3178069) run: unit B  t=3177.2 s  tick 3132[0m
+[0;32mI (3178074) run:   L    172752 steps/s     34550 sym/s  h=0.0987  H1=2.5110 dH=0.0054[0m
+[0;32mI (3178083) run:   R    387488 steps/s     77498 sym/s  h=1.0875  H1=3.6451 dH=1.2175[0m
+[0;32mI (3178091) run:   cut x[ -5.00   5.00] y[ -5.00   5.00] z[ 20.00  30.00]  g=0.05[0m
+[0;32mI (3178099) run:   L n=113004603 blk=862   R n=238263745 blk=1817[0m
+[0;32mI (3178107) run:   link: sent=7062788 got=6961172 rej=2 gap=889 age=119278us max=164875us ivavg=455us ivp50<0.8ms ivslow=2515/6961171[0m
+[0;32mI (3178119) run:   coupled pair: g=0.50 resid=4.370e-06 peer=live[0m
+[0;32mI (3178126) run:   heap int 320511  psram 4187876[0m
+[0;32mI (3179159) run: [0m
+[0;32mI (3179159) run: unit B  t=3178.4 s  tick 3133[0m
+[0;32mI (3179159) run:   L    167020 steps/s     33404 sym/s  h=0.0987  H1=0.8032 dH=0.0039[0m
+[0;32mI (3179164) run:   R    367180 steps/s     73436 sym/s  h=1.0873  H1=3.6508 dH=1.2238[0m
+[0;32mI (3179173) run:   cut x[ -9.68   2.62] y[ -9.67   2.62] z[ 21.78  28.24]  g=0.05[0m
+[0;32mI (3179181) run:   L n=113042190 blk=862   R n=238343253 blk=1818[0m
+[0;32mI (3179188) run:   link: sent=7065137 got=6963321 rej=2 gap=890 age=73571us max=164875us ivavg=455us ivp50<0.8ms ivslow=2517/6963320[0m
+[0;32mI (3179200) run:   coupled pair: g=0.50 resid=5.478e-06 peer=live[0m
+[0;32mI (3179207) run:   heap int 320511  psram 4187876[0m
+[0;32mI (3186258) run: [0m
+[0;32mI (3186258) run: unit B  t=3185.5 s  tick 3140[0m
+[0;32mI (3186258) run:   L    183017 steps/s     36603 sym/s  h=0.0819  H1=1.3083 dH=0.0007[0m
+[0;32mI (3186263) run:   R    366972 steps/s     73394 sym/s  h=1.0874  H1=3.6497 dH=1.2211[0m
+[0;32mI (3186272) run:   cut x[-13.39   0.50] y[-13.36   0.50] z[ 25.00  29.13]  g=0.05[0m
+[0;32mI (3186280) run:   L n=113294608 blk=864   R n=238876534 blk=1822[0m
+[0;32mI (3186287) run:   link: sent=7080913 got=6978825 rej=2 gap=893 age=72768us max=164875us ivavg=455us ivp50<0.8ms ivslow=2522/6978824[0m
+[0;32mI (3186299) run:   coupled pair: g=0.50 resid=5.478e-06 peer=live[0m
+[0;32mI (3186306) run:   heap int 320511  psram 4187876[0m
+[0;32mI (3196366) run: [0m
+[0;32mI (3196366) run: unit B  t=3195.6 s  tick 3150[0m
+[0;32mI (3196367) run:   L    164452 steps/s     32890 sym/s  h=0.0690  H1=1.7385 dH=0.0006[0m
+[0;32mI (3196371) run:   R    350001 steps/s     70000 sym/s  h=1.0869  H1=3.6476 dH=1.2199[0m
+[0;32mI (3196380) run:   cut x[ -8.15   0.50] y[ -8.20   0.50] z[ 25.00  27.42]  g=0.05[0m
+[0;32mI (3196388) run:   L n=113653170 blk=867   R n=239631836 blk=1828[0m
+[0;32mI (3196395) run:   link: sent=7103324 got=7000981 rej=2 gap=897 age=71839us max=164875us ivavg=455us ivp50<0.8ms ivslow=2528/7000980[0m
+[0;32mI (3196407) run:   coupled pair: g=0.50 resid=5.478e-06 peer=live[0m
+[0;32mI (3196414) run:   heap int 320511  psram 4187876[0m
+[0;32mI (3206475) run: [0m
+[0;32mI (3206475) run: unit B  t=3205.7 s  tick 3160[0m
+[0;32mI (3206476) run:   L    182411 steps/s     36482 sym/s  h=0.0777  H1=2.1696 dH=0.0007[0m
+[0;32mI (3206480) run:   R    365605 steps/s     73121 sym/s  h=1.0858  H1=3.6464 dH=1.2188[0m
+[0;32mI (3206489) run:   cut x[ -8.61   0.50] y[ -8.40   0.50] z[ 25.00  26.95]  g=0.05[0m
+[0;32mI (3206497) run:   L n=114017072 blk=869   R n=240391347 blk=1834[0m
+[0;32mI (3206504) run:   link: sent=7126067 got=7023217 rej=2 gap=900 age=71739us max=164875us ivavg=455us ivp50<0.8ms ivslow=2534/7023216[0m
+[0;32mI (3206516) run:   coupled pair: g=0.50 resid=5.478e-06 peer=live[0m
+[0;32mI (3206523) run:   heap int 320511  psram 4187876[0m
+[0;32mI (3216584) run: [0m
+[0;32mI (3216584) run: unit B  t=3215.8 s  tick 3170[0m
+[0;32mI (3216585) run:   L    184391 steps/s     36878 sym/s  h=0.0872  H1=2.3757 dH=0.0011[0m
+[0;32mI (3216589) run:   R    390463 steps/s     78093 sym/s  h=1.0867  H1=3.6462 dH=1.2186[0m
+[0;32mI (3216598) run:   cut x[ -8.51   0.50] y[ -8.51   0.50] z[ 25.00  27.03]  g=0.05[0m
+[0;32mI (3216606) run:   L n=114378925 blk=872   R n=241155277 blk=1839[0m
+[0;32mI (3216613) run:   link: sent=7148683 got=7045407 rej=2 gap=904 age=72236us max=164875us ivavg=455us ivp50<0.8ms ivslow=2541/7045406[0m
+[0;32mI (3216626) run:   coupled pair: g=0.50 resid=5.478e-06 peer=live[0m
+[0;32mI (3216632) run:   heap int 320511  psram 4187876[0m
+[0;32mI (3226693) run: [0m
+[0;32mI (3226694) run: unit B  t=3225.9 s  tick 3180[0m
+[0;32mI (3226694) run:   L    185384 steps/s     37077 sym/s  h=0.0996  H1=2.5304 dH=0.0015[0m
+[0;32mI (3226699) run:   R    391830 steps/s     78366 sym/s  h=1.0865  H1=3.6449 dH=1.2178[0m
+[0;32mI (3226707) run:   cut x[ -8.47   0.50] y[ -8.49   0.50] z[ 25.00  27.01]  g=0.05[0m
+[0;32mI (3226715) run:   L n=114740460 blk=875   R n=241914571 blk=1845[0m
+[0;32mI (3226722) run:   link: sent=7171279 got=7067611 rej=2 gap=908 age=72343us max=164875us ivavg=455us ivp50<0.8ms ivslow=2548/7067610[0m
+[0;32mI (3226735) run:   coupled pair: g=0.50 resid=5.478e-06 peer=live[0m
+[0;32mI (3226741) run:   heap int 320511  psram 4187876[0m
+[0;32mI (3236802) run: [0m
+[0;32mI (3236803) run: unit B  t=3236.0 s  tick 3190[0m
+[0;32mI (3236803) run:   L    171685 steps/s     34337 sym/s  h=0.1058  H1=2.5911 dH=0.0018[0m
+[0;32mI (3236808) run:   R    364163 steps/s     72833 sym/s  h=1.0872  H1=3.6447 dH=1.2176[0m
+[0;32mI (3236816) run:   cut x[ -8.55   0.50] y[ -8.49   0.50] z[ 25.00  26.99]  g=0.05[0m
+[0;32mI (3236824) run:   L n=115100789 blk=878   R n=242671889 blk=1851[0m
+[0;32mI (3236831) run:   link: sent=7193800 got=7089864 rej=2 gap=912 age=72490us max=164875us ivavg=455us ivp50<0.8ms ivslow=2554/7089863[0m
+[0;32mI (3236844) run:   coupled pair: g=0.50 resid=5.478e-06 peer=live[0m
+[0;32mI (3236850) run:   heap int 320511  psram 4187876[0m
+[0;32mI (3246911) run: [0m
+[0;32mI (3246912) run: unit B  t=3246.1 s  tick 3200[0m
+[0;32mI (3246912) run:   L    182368 steps/s     36474 sym/s  h=0.1074  H1=2.6251 dH=0.0021[0m
+[0;32mI (3246917) run:   R    366556 steps/s     73311 sym/s  h=1.0874  H1=3.6447 dH=1.2173[0m
+[0;32mI (3246925) run:   cut x[ -8.48   0.50] y[ -8.50   0.50] z[ 25.00  27.00]  g=0.05[0m
+[0;32mI (3246933) run:   L n=115464453 blk=880   R n=243431646 blk=1857[0m
+[0;32mI (3246940) run:   link: sent=7216529 got=7112153 rej=2 gap=915 age=72377us max=164875us ivavg=455us ivp50<0.8ms ivslow=2560/7112152[0m
+[0;32mI (3246953) run:   coupled pair: g=0.50 resid=5.478e-06 peer=live[0m
+[0;32mI (3246959) run:   heap int 320511  psram 4187876[0m
+[0;32mI (3257020) run: [0m
+[0;32mI (3257021) run: unit B  t=3256.2 s  tick 3210[0m
+[0;32mI (3257021) run:   L    182866 steps/s     36573 sym/s  h=0.1094  H1=2.6565 dH=0.0023[0m
+[0;32mI (3257026) run:   R    365773 steps/s     73156 sym/s  h=1.0880  H1=3.6448 dH=1.2174[0m
+[0;32mI (3257034) run:   cut x[ -8.50   0.50] y[ -8.48   0.50] z[ 25.00  27.01]  g=0.05[0m
+[0;32mI (3257042) run:   L n=115826056 blk=883   R n=244190699 blk=1863[0m
+[0;32mI (3257049) run:   link: sent=7239129 got=7134329 rej=2 gap=919 age=72372us max=164875us ivavg=455us ivp50<0.8ms ivslow=2567/7134328[0m
+[0;32mI (3257062) run:   coupled pair: g=0.50 resid=5.478e-06 peer=live[0m
+[0;32mI (3257069) run:   heap int 320511  psram 4187876[0m
+[0;32mI (3267129) run: [0m
+[0;32mI (3267130) run: unit B  t=3266.3 s  tick 3220[0m
+[0;32mI (3267130) run:   L    185184 steps/s     37037 sym/s  h=0.1099  H1=2.6757 dH=0.0025[0m
+[0;32mI (3267135) run:   R    390808 steps/s     78161 sym/s  h=1.0860  H1=3.6447 dH=1.2172[0m
+[0;32mI (3267143) run:   cut x[ -8.55   0.50] y[ -8.49   0.50] z[ 25.00  27.01]  g=0.05[0m
+[0;32mI (3267151) run:   L n=116187636 blk=886   R n=244954930 blk=1868[0m
+[0;32mI (3267158) run:   link: sent=7261728 got=7156512 rej=2 gap=923 age=71502us max=164875us ivavg=455us ivp50<0.8ms ivslow=2574/7156511[0m
+[0;32mI (3267171) run:   coupled pair: g=0.50 resid=5.478e-06 peer=live[0m
+[0;32mI (3267178) run:   heap int 320511  psram 4187876[0m
+[0;32mI (3277238) run: [0m
+[0;32mI (3277239) run: unit B  t=3276.4 s  tick 3230[0m
+[0;32mI (3277239) run:   L    172846 steps/s     34569 sym/s  h=0.1106  H1=2.6897 dH=0.0026[0m
+[0;32mI (3277244) run:   R    388340 steps/s     77668 sym/s  h=1.0879  H1=3.6452 dH=1.2175[0m
+[0;32mI (3277252) run:   cut x[ -8.46   0.50] y[ -8.48   0.50] z[ 25.00  26.99]  g=0.05[0m
+[0;32mI (3277260) run:   L n=116548713 blk=889   R n=245714099 blk=1874[0m
+[0;32mI (3277267) run:   link: sent=7284295 got=7178795 rej=3 gap=927 age=69489us max=164875us ivavg=455us ivp50<0.8ms ivslow=2580/7178794[0m
+[0;32mI (3277280) run:   coupled pair: g=0.50 resid=5.478e-06 peer=live[0m
+[0;32mI (3277287) run:   heap int 320511  psram 4187876[0m
+[0;33mW (3278329) run: ===== phase 2  g=0.05  T=64  1748 control steps =====[0m
+[0;33mW (3278330) run:   settled  x[ -8.51   0.50]  y[ -8.49   0.50]  z[ 25.00  27.01][0m
+[0;33mW (3278334) run:   diam   0.1012  drift   0.0104  errf 0.1735  err 0.3887  CLAMPED[0m
+[0;33mW (3278342) run:   h  closed 0.1106   open(R) 1.0885[0m
+[0;33mW (3278352) run: --- phase 3: g=0.05 T=512 for 100 s ---[0m
+[0;32mI (3278354) run: [0m
+[0;32mI (3278357) run: unit B  t=3277.5 s  tick 3231[0m
+[0;32mI (3278362) run:   L    174127 steps/s     34825 sym/s  h=0.1106  H1=2.6917 dH=0.0026[0m
+[0;32mI (3278370) run:   R    367736 steps/s     73547 sym/s  h=1.0885  H1=3.6451 dH=1.2175[0m
+[0;32mI (3278379) run:   cut x[ -5.00   5.00] y[ -5.00   5.00] z[ 20.00  30.00]  g=0.05[0m
+[0;32mI (3278387) run:   L n=116586408 blk=889   R n=245796882 blk=1875[0m
+[0;32mI (3278394) run:   link: sent=7286651 got=7180947 rej=3 gap=928 age=114381us max=164875us ivavg=455us ivp50<0.8ms ivslow=2582/7180946[0m
+[0;32mI (3278406) run:   coupled pair: g=0.50 resid=5.478e-06 peer=live[0m
+[0;32mI (3278413) run:   heap int 320511  psram 4187876[0m
+[0;32mI (3279447) run: [0m
+[0;32mI (3279447) run: unit B  t=3278.7 s  tick 3232[0m
+[0;32mI (3279447) run:   L    167356 steps/s     33471 sym/s  h=0.1106  H1=0.8069 dH=0.0039[0m
+[0;32mI (3279452) run:   R    387906 steps/s     77581 sym/s  h=1.0885  H1=3.6530 dH=1.2260[0m
+[0;32mI (3279461) run:   cut x[ -9.73   2.62] y[ -9.72   2.62] z[ 21.78  28.24]  g=0.05[0m
+[0;32mI (3279469) run:   L n=116624116 blk=889   R n=245881098 blk=1875[0m
+[0;32mI (3279476) run:   link: sent=7289008 got=7183240 rej=3 gap=929 age=68913us max=164875us ivavg=455us ivp50<0.8ms ivslow=2583/7183239[0m
+[0;32mI (3279488) run:   coupled pair: g=0.50 resid=4.370e-06 peer=live[0m
+[0;32mI (3279495) run:   heap int 320511  psram 4187876[0m
+[0;32mI (3287549) run: [0m
+[0;32mI (3287549) run: unit B  t=3286.8 s  tick 3240[0m
+[0;32mI (3287549) run:   L    180643 steps/s     36130 sym/s  h=0.0900  H1=0.9064 dH=0.0005[0m
+[0;32mI (3287554) run:   R    365882 steps/s     73176 sym/s  h=1.0903  H1=3.6510 dH=1.2213[0m
+[0;32mI (3287563) run:   cut x[-25.00   0.50] y[-25.00   0.50] z[ 24.50  25.50]  g=0.05[0m
+[0;32mI (3287571) run:   L n=116912284 blk=891   R n=246487440 blk=1880[0m
+[0;32mI (3287578) run:   link: sent=7307018 got=7201023 rej=3 gap=932 age=68329us max=164875us ivavg=455us ivp50<0.8ms ivslow=2588/7201022[0m
+[0;32mI (3287590) run:   coupled pair: g=0.50 resid=4.370e-06 peer=live[0m
+[0;32mI (3287597) run:   heap int 320511  psram 4187876[0m
+[0;32mI (3297657) run: [0m
+[0;32mI (3297657) run: unit B  t=3296.9 s  tick 3250[0m
+[0;32mI (3297657) run:   L    181082 steps/s     36216 sym/s  h=0.0582  H1=0.5382 dH=0.0002[0m
+[0;32mI (3297662) run:   R    365857 steps/s     73171 sym/s  h=1.0872  H1=3.6483 dH=1.2202[0m
+[0;32mI (3297671) run:   cut x[-25.00   0.50] y[-25.00   0.50] z[ 24.50  25.50]  g=0.05[0m
+[0;32mI (3297679) run:   L n=117271253 blk=894   R n=247244871 blk=1886[0m
+[0;32mI (3297686) run:   link: sent=7329454 got=7223069 rej=3 gap=936 age=67141us max=164875us ivavg=455us ivp50<0.8ms ivslow=2595/7223068[0m
+[0;32mI (3297698) run:   coupled pair: g=0.50 resid=4.370e-06 peer=live[0m
+[0;32mI (3297705) run:   heap int 320511  psram 4187876[0m
+[0;32mI (3307765) run: [0m
+[0;32mI (3307765) run: unit B  t=3307.0 s  tick 3260[0m
+[0;32mI (3307765) run:   L    182807 steps/s     36561 sym/s  h=0.0448  H1=0.3916 dH=0.0002[0m
+[0;32mI (3307770) run:   R    365788 steps/s     73158 sym/s  h=1.0870  H1=3.6465 dH=1.2188[0m
+[0;32mI (3307779) run:   cut x[-25.00   0.50] y[-25.00   0.50] z[ 24.50  25.50]  g=0.05[0m
+[0;32mI (3307787) run:   L n=117629941 blk=897   R n=248001580 blk=1892[0m
+[0;32mI (3307794) run:   link: sent=7351872 got=7245026 rej=3 gap=940 age=66080us max=164875us ivavg=455us ivp50<0.8ms ivslow=2602/7245025[0m
+[0;32mI (3307806) run:   coupled pair: g=0.50 resid=4.370e-06 peer=live[0m
+[0;32mI (3307813) run:   heap int 320511  psram 4187876[0m
+[0;32mI (3317873) run: [0m
+[0;32mI (3317873) run: unit B  t=3317.1 s  tick 3270[0m
+[0;32mI (3317873) run:   L    172059 steps/s     34411 sym/s  h=0.0413  H1=0.7388 dH=0.0001[0m
+[0;32mI (3317878) run:   R    386581 steps/s     77317 sym/s  h=1.0891  H1=3.6461 dH=1.2184[0m
+[0;32mI (3317887) run:   cut x[-23.45   0.50] y[-23.43   0.50] z[ 25.00  34.14]  g=0.05[0m
+[0;32mI (3317895) run:   L n=117989038 blk=900   R n=248763726 blk=1897[0m
+[0;32mI (3317902) run:   link: sent=7374315 got=7267242 rej=3 gap=944 age=65216us max=164875us ivavg=455us ivp50<0.8ms ivslow=2608/7267241[0m
+[0;32mI (3317914) run:   coupled pair: g=0.50 resid=4.370e-06 peer=live[0m
+[0;32mI (3317921) run:   heap int 320511  psram 4187876[0m
+[0;32mI (3327981) run: [0m
+[0;32mI (3327981) run: unit B  t=3327.2 s  tick 3280[0m
+[0;32mI (3327981) run:   L    181815 steps/s     36363 sym/s  h=0.0386  H1=1.0161 dH=0.0001[0m
+[0;32mI (3327986) run:   R    389821 steps/s     77964 sym/s  h=1.0867  H1=3.6449 dH=1.2177[0m
+[0;32mI (3327995) run:   cut x[-15.85   0.50] y[-15.81   0.50] z[ 25.00  42.23]  g=0.05[0m
+[0;32mI (3328003) run:   L n=118349951 blk=902   R n=249521688 blk=1903[0m
+[0;32mI (3328010) run:   link: sent=7396872 got=7289417 rej=3 gap=947 age=64275us max=164875us ivavg=455us ivp50<0.8ms ivslow=2614/7289416[0m
+[0;32mI (3328022) run:   coupled pair: g=0.50 resid=4.370e-06 peer=live[0m
+[0;32mI (3328029) run:   heap int 320511  psram 4187876[0m
+[0;32mI (3338089) run: [0m
+[0;32mI (3338089) run: unit B  t=3337.3 s  tick 3290[0m
+[0;32mI (3338089) run:   L    181147 steps/s     36229 sym/s  h=0.0418  H1=1.2924 dH=0.0001[0m
+[0;32mI (3338094) run:   R    366316 steps/s     73263 sym/s  h=1.0869  H1=3.6445 dH=1.2173[0m
+[0;32mI (3338103) run:   cut x[ -5.19   0.50] y[ -5.18   0.50] z[ 25.00  42.79]  g=0.05[0m
+[0;32mI (3338111) run:   L n=118709539 blk=905   R n=250279509 blk=1909[0m
+[0;32mI (3338118) run:   link: sent=7419347 got=7311404 rej=4 gap=951 age=63526us max=164875us ivavg=455us ivp50<0.8ms ivslow=2621/7311403[0m
+[0;32mI (3338130) run:   coupled pair: g=0.50 resid=4.370e-06 peer=live[0m
+[0;32mI (3338137) run:   heap int 320511  psram 4187876[0m
+[0;32mI (3348197) run: [0m
+[0;32mI (3348197) run: unit B  t=3347.4 s  tick 3300[0m
+[0;32mI (3348198) run:   L    182996 steps/s     36599 sym/s  h=0.0379  H1=1.5174 dH=0.0001[0m
+[0;32mI (3348202) run:   R    366421 steps/s     73284 sym/s  h=1.0869  H1=3.6446 dH=1.2173[0m
+[0;32mI (3348211) run:   cut x[ -7.36   0.50] y[ -7.44   0.50] z[ 25.00  38.13]  g=0.05[0m
+[0;32mI (3348219) run:   L n=119068493 blk=908   R n=251036765 blk=1915[0m
+[0;32mI (3348226) run:   link: sent=7441781 got=7333433 rej=4 gap=955 age=62551us max=164875us ivavg=455us ivp50<0.8ms ivslow=2628/7333432[0m
+[0;32mI (3348238) run:   coupled pair: g=0.50 resid=4.370e-06 peer=live[0m
+[0;32mI (3348245) run:   heap int 320511  psram 4187876[0m
+[0;32mI (3358305) run: [0m
+[0;32mI (3358305) run: unit B  t=3357.5 s  tick 3310[0m
+[0;32mI (3358305) run:   L    170269 steps/s     34053 sym/s  h=0.0392  H1=1.5315 dH=0.0001[0m
+[0;32mI (3358310) run:   R    362233 steps/s     72447 sym/s  h=1.0900  H1=3.6449 dH=1.2174[0m
+[0;32mI (3358319) run:   cut x[-13.86   0.50] y[-13.90   0.50] z[ 25.00  29.68]  g=0.05[0m
+[0;32mI (3358327) run:   L n=119427421 blk=911   R n=251794207 blk=1921[0m
+[0;32mI (3358334) run:   link: sent=7464214 got=7355671 rej=4 gap=959 age=61429us max=164875us ivavg=455us ivp50<0.8ms ivslow=2634/7355670[0m
+[0;32mI (3358346) run:   coupled pair: g=0.50 resid=4.370e-06 peer=live[0m
+[0;32mI (3358353) run:   heap int 320511  psram 4187876[0m
+[0;32mI (3368413) run: [0m
+[0;32mI (3368413) run: unit B  t=3367.6 s  tick 3320[0m
+[0;32mI (3368414) run:   L    181805 steps/s     36361 sym/s  h=0.0395  H1=1.5007 dH=0.0001[0m
+[0;32mI (3368418) run:   R    389128 steps/s     77825 sym/s  h=1.0876  H1=3.6448 dH=1.2173[0m
+[0;32mI (3368427) run:   cut x[-11.75   0.50] y[-11.75   0.50] z[ 24.50  25.50]  g=0.05[0m
+[0;32mI (3368435) run:   L n=119788890 blk=913   R n=252557208 blk=1926[0m
+[0;32mI (3368442) run:   link: sent=7486806 got=7377856 rej=4 gap=962 age=60559us max=164875us ivavg=455us ivp50<0.8ms ivslow=2640/7377855[0m
+[0;32mI (3368454) run:   coupled pair: g=0.50 resid=4.370e-06 peer=live[0m
+[0;32mI (3368461) run:   heap int 320511  psram 4187876[0m
+[0;33mW (3378530) run: ===== phase 3  g=0.05  T=512  1739 control steps =====[0m
+[0;33mW (3378530) run:   settled  x[-11.24   0.50]  y[-11.26   0.50]  z[ 24.72  28.37][0m
+[0;33mW (3378535) run:   diam  11.9549  drift   0.0514  errf 0.2093  err 0.3874  CLAMPED[0m
+[0;33mW (3378543) run:   h  closed 0.0405   open(R) 1.0883[0m
+[0;33mW (3378552) run: --- run 82 phase 0: g=0.05 T=1 for 40 s ---[0m
+[0;32mI (3378555) run: autorun: run 82/unbounded[0m
+[0;32mI (3378560) run: [0m
+[0;32mI (3378562) run: unit B  t=3377.7 s  tick 3330[0m
+[0;32mI (3378567) run:   L    184107 steps/s     36821 sym/s  h=0.0405  H1=1.7043 dH=0.0001[0m
+[0;32mI (3378576) run:   R    391290 steps/s     78258 sym/s  h=1.0883  H1=3.6451 dH=1.2174[0m
+[0;32mI (3378584) run:   cut x[ -5.00   5.00] y[ -5.00   5.00] z[ 20.00  30.00]  g=0.05[0m
+[0;32mI (3378592) run:   L n=120149578 blk=916   R n=253319185 blk=1932[0m
+[0;32mI (3378599) run:   link: sent=7509349 got=7399916 rej=4 gap=966 age=109169us max=164875us ivavg=455us ivp50<0.8ms ivslow=2647/7399915[0m
+[0;32mI (3378612) run:   coupled pair: g=0.50 resid=4.370e-06 peer=live[0m
+[0;32mI (3378619) run:   heap int 320511  psram 4187876[0m
+[0;32mI (3379652) run: [0m
+[0;32mI (3379652) run: unit B  t=3378.9 s  tick 3331[0m
+[0;32mI (3379652) run:   L    165792 steps/s     33158 sym/s  h=0.0405  H1=0.6939 dH=0.0046[0m
+[0;32mI (3379657) run:   R    367207 steps/s     73441 sym/s  h=1.0881  H1=3.6520 dH=1.2247[0m
+[0;32mI (3379666) run:   cut x[ -8.60   2.60] y[ -8.60   2.60] z[ 21.80  28.20]  g=0.05[0m
+[0;32mI (3379674) run:   L n=120187075 blk=916   R n=253398674 blk=1933[0m
+[0;32mI (3379681) run:   link: sent=7511693 got=7402233 rej=4 gap=967 age=59640us max=164875us ivavg=455us ivp50<0.8ms ivslow=2648/7402232[0m
+[0;32mI (3379693) run:   coupled pair: g=0.50 resid=1.644e-05 peer=live[0m
+[0;32mI (3379700) run:   heap int 320511  psram 4187876[0m
+[0;32mI (3388757) run: [0m
+[0;32mI (3388757) run: unit B  t=3388.0 s  tick 3340[0m
+[0;32mI (3388758) run:   L    183255 steps/s     36651 sym/s  h=0.0508  H1=1.2920 dH=0.0045[0m
+[0;32mI (3388762) run:   R    367403 steps/s     73481 sym/s  h=1.0880  H1=3.6508 dH=1.2216[0m
+[0;32mI (3388771) run:   cut x[ -8.73   0.50] y[ -8.73   0.50] z[ 25.00  27.10]  g=0.05[0m
+[0;32mI (3388779) run:   L n=120510909 blk=919   R n=254083574 blk=1938[0m
+[0;32mI (3388786) run:   link: sent=7531932 got=7422094 rej=4 gap=971 age=58635us max=164875us ivavg=455us ivp50<0.8ms ivslow=2655/7422093[0m
+[0;32mI (3388798) run:   coupled pair: g=0.50 resid=1.644e-05 peer=live[0m
+[0;32mI (3388805) run:   heap int 320511  psram 4187876[0m
+[0;32mI (3398865) run: [0m
+[0;32mI (3398865) run: unit B  t=3398.1 s  tick 3350[0m
+[0;32mI (3398865) run:   L    170942 steps/s     34188 sym/s  h=0.0526  H1=1.1605 dH=0.0044[0m
+[0;32mI (3398870) run:   R    363724 steps/s     72745 sym/s  h=1.0878  H1=3.6477 dH=1.2199[0m
+[0;32mI (3398879) run:   cut x[ -8.46   0.50] y[ -8.46   0.50] z[ 25.00  26.90]  g=0.05[0m
+[0;32mI (3398887) run:   L n=120870610 blk=922   R n=254841909 blk=1944[0m
+[0;32mI (3398894) run:   link: sent=7554414 got=7444390 rej=4 gap=975 age=57524us max=164875us ivavg=455us ivp50<0.8ms ivslow=2661/7444389[0m
+[0;32mI (3398906) run:   coupled pair: g=0.50 resid=1.644e-05 peer=live[0m
+[0;32mI (3398913) run:   heap int 320511  psram 4187876[0m
+[0;32mI (3408973) run: [0m
+[0;32mI (3408973) run: unit B  t=3408.2 s  tick 3360[0m
+[0;32mI (3408973) run:   L    181426 steps/s     36285 sym/s  h=0.0531  H1=1.1011 dH=0.0043[0m
+[0;32mI (3408978) run:   R    365653 steps/s     73131 sym/s  h=1.0874  H1=3.6464 dH=1.2188[0m
+[0;32mI (3408987) run:   cut x[ -8.60   0.50] y[ -8.60   0.50] z[ 25.00  27.00]  g=0.05[0m
+[0;32mI (3408995) run:   L n=121232934 blk=924   R n=255600739 blk=1950[0m
+[0;32mI (3409002) run:   link: sent=7577059 got=7466579 rej=4 gap=978 age=56609us max=164875us ivavg=455us ivp50<0.8ms ivslow=2667/7466578[0m
+[0;32mI (3409014) run:   coupled pair: g=0.50 resid=1.644e-05 peer=live[0m
+[0;32mI (3409021) run:   heap int 320511  psram 4187876[0m
+[0;33mW (3419087) run: ===== phase 0  g=0.05  T=1  704 control steps =====[0m
+[0;33mW (3419088) run:   settled  x[ -8.60   0.50]  y[ -8.60   0.50]  z[ 25.00  27.00][0m
+[0;33mW (3419092) run:   diam   0.2667  drift   0.2846  errf 0.3892  err 0.3892  CLAMPED[0m
+[0;33mW (3419100) run:   h  closed 0.0535   open(R) 1.0874[0m
+[0;33mW (3419121) run: --- phase 1: g=0.05 T=8 for 100 s ---[0m
+[0;32mI (3419122) run: [0m
+[0;32mI (3419122) run: unit B  t=3418.3 s  tick 3370[0m
+[0;32mI (3419124) run:   L    183111 steps/s     36622 sym/s  h=0.0535  H1=1.0673 dH=0.0043[0m
+[0;32mI (3419133) run:   R    389850 steps/s     77969 sym/s  h=1.0874  H1=3.6458 dH=1.2182[0m
+[0;32mI (3419141) run:   cut x[ -5.00   5.00] y[ -5.00   5.00] z[ 20.00  30.00]  g=0.05[0m
+[0;32mI (3419149) run:   L n=121593387 blk=927   R n=256366374 blk=1955[0m
+[0;32mI (3419156) run:   link: sent=7599587 got=7488714 rej=4 gap=982 age=49746us max=164875us ivavg=455us ivp50<0.8ms ivslow=2675/7488713[0m
+[0;32mI (3419169) run:   coupled pair: g=0.50 resid=1.644e-05 peer=live[0m
+[0;32mI (3419176) run:   heap int 320511  psram 4187876[0m
+[0;32mI (3420209) run: [0m
+[0;32mI (3420209) run: unit B  t=3419.4 s  tick 3371[0m
+[0;32mI (3420209) run:   L    165496 steps/s     33099 sym/s  h=0.0535  H1=0.7940 dH=0.0040[0m
+[0;32mI (3420214) run:   R    363311 steps/s     72663 sym/s  h=1.0864  H1=3.6509 dH=1.2245[0m
+[0;32mI (3420223) run:   cut x[ -9.33   2.61] y[ -9.33   2.61] z[ 21.79  28.22]  g=0.05[0m
+[0;32mI (3420231) run:   L n=121630720 blk=927   R n=256445889 blk=1956[0m
+[0;32mI (3420238) run:   link: sent=7601920 got=7491065 rej=4 gap=983 age=53777us max=164875us ivavg=455us ivp50<0.8ms ivslow=2676/7491064[0m
+[0;32mI (3420250) run:   coupled pair: g=0.50 resid=1.328e-05 peer=live[0m
+[0;32mI (3420257) run:   heap int 320511  psram 4187876[0m
+[0;32mI (3429314) run: [0m
+[0;32mI (3429314) run: unit B  t=3428.5 s  tick 3380[0m
+[0;32mI (3429315) run:   L    184436 steps/s     36887 sym/s  h=0.0677  H1=2.0391 dH=0.0042[0m
+[0;32mI (3429319) run:   R    390840 steps/s     78168 sym/s  h=1.0905  H1=3.6507 dH=1.2217[0m
+[0;32mI (3429328) run:   cut x[ -8.55   0.50] y[ -8.55   0.50] z[ 25.00  27.00]  g=0.05[0m
+[0;32mI (3429336) run:   L n=121954896 blk=930   R n=257130971 blk=1961[0m
+[0;32mI (3429343) run:   link: sent=7622181 got=7510964 rej=4 gap=987 age=53116us max=164875us ivavg=455us ivp50<0.8ms ivslow=2683/7510963[0m
+[0;32mI (3429355) run:   coupled pair: g=0.50 resid=1.328e-05 peer=live[0m
+[0;32mI (3429362) run:   heap int 320511  psram 4187876[0m
+[0;32mI (3439423) run: [0m
+[0;32mI (3439423) run: unit B  t=3438.6 s  tick 3390[0m
+[0;32mI (3439424) run:   L    170843 steps/s     34169 sym/s  h=0.0679  H1=1.8618 dH=0.0041[0m
+[0;32mI (3439428) run:   R    363984 steps/s     72797 sym/s  h=1.0886  H1=3.6476 dH=1.2199[0m
+[0;32mI (3439437) run:   cut x[ -8.47   0.50] y[ -8.47   0.50] z[ 25.00  27.04]  g=0.05[0m
+[0;32mI (3439445) run:   L n=122314563 blk=933   R n=257889187 blk=1967[0m
+[0;32mI (3439452) run:   link: sent=7644661 got=7533234 rej=4 gap=991 age=53232us max=164875us ivavg=455us ivp50<0.8ms ivslow=2689/7533233[0m
+[0;32mI (3439464) run:   coupled pair: g=0.50 resid=1.328e-05 peer=live[0m
+[0;32mI (3439471) run:   heap int 320511  psram 4187876[0m
+[0;32mI (3449532) run: [0m
+[0;32mI (3449532) run: unit B  t=3448.7 s  tick 3400[0m
+[0;32mI (3449533) run:   L    181266 steps/s     36253 sym/s  h=0.0679  H1=1.7877 dH=0.0041[0m
+[0;32mI (3449537) run:   R    366371 steps/s     73274 sym/s  h=1.0863  H1=3.6464 dH=1.2188[0m
+[0;32mI (3449546) run:   cut x[ -8.49   0.50] y[ -8.49   0.50] z[ 25.00  27.00]  g=0.05[0m
+[0;32mI (3449554) run:   L n=122676930 blk=935   R n=258648205 blk=1973[0m
+[0;32mI (3449561) run:   link: sent=7667309 got=7555492 rej=4 gap=994 age=53256us max=164875us ivavg=455us ivp50<0.8ms ivslow=2695/7555491[0m
+[0;32mI (3449573) run:   coupled pair: g=0.50 resid=1.328e-05 peer=live[0m
+[0;32mI (3449580) run:   heap int 320511  psram 4187876[0m
+[0;32mI (3459641) run: [0m
+[0;32mI (3459641) run: unit B  t=3458.8 s  tick 3410[0m
+[0;32mI (3459642) run:   L    181750 steps/s     36350 sym/s  h=0.0679  H1=1.7470 dH=0.0040[0m
+[0;32mI (3459646) run:   R    365852 steps/s     73170 sym/s  h=1.0874  H1=3.6458 dH=1.2182[0m
+[0;32mI (3459655) run:   cut x[ -8.54   0.50] y[ -8.54   0.50] z[ 25.00  27.03]  g=0.05[0m
+[0;32mI (3459663) run:   L n=123037246 blk=938   R n=259406548 blk=1979[0m
+[0;32mI (3459670) run:   link: sent=7689828 got=7577647 rej=4 gap=998 age=53401us max=164875us ivavg=455us ivp50<0.8ms ivslow=2702/7577646[0m
+[0;32mI (3459682) run:   coupled pair: g=0.50 resid=1.328e-05 peer=live[0m
+[0;32mI (3459689) run:   heap int 320511  psram 4187876[0m
+[0;32mI (3469750) run: [0m
+[0;32mI (3469750) run: unit B  t=3469.0 s  tick 3420[0m
+[0;32mI (3469751) run:   L    184506 steps/s     36901 sym/s  h=0.0679  H1=1.7206 dH=0.0040[0m
+[0;32mI (3469755) run:   R    390209 steps/s     78042 sym/s  h=1.0866  H1=3.6449 dH=1.2177[0m
+[0;32mI (3469764) run:   cut x[ -8.47   0.50] y[ -8.47   0.50] z[ 25.00  27.04]  g=0.05[0m
+[0;32mI (3469772) run:   L n=123397389 blk=941   R n=260169341 blk=1984[0m
+[0;32mI (3469779) run:   link: sent=7712337 got=7599769 rej=4 gap=1002 age=53489us max=164875us ivavg=455us ivp50<0.8ms ivslow=2709/7599768[0m
+[0;32mI (3469792) run:   coupled pair: g=0.50 resid=1.328e-05 peer=live[0m
+[0;32mI (3469798) run:   heap int 320511  psram 4187876[0m
+[0;32mI (3479859) run: [0m
+[0;32mI (3479859) run: unit B  t=3479.1 s  tick 3430[0m
+[0;32mI (3479860) run:   L    172483 steps/s     34497 sym/s  h=0.0679  H1=1.7021 dH=0.0040[0m
+[0;32mI (3479864) run:   R    387787 steps/s     77557 sym/s  h=1.0862  H1=3.6445 dH=1.2173[0m
+[0;32mI (3479873) run:   cut x[ -8.46   0.50] y[ -8.46   0.50] z[ 25.00  27.02]  g=0.05[0m
+[0;32mI (3479881) run:   L n=123757336 blk=944   R n=260927800 blk=1990[0m
+[0;32mI (3479888) run:   link: sent=7734834 got=7622083 rej=4 gap=1006 age=53426us max=164875us ivavg=455us ivp50<0.8ms ivslow=2715/7622082[0m
+[0;32mI (3479901) run:   coupled pair: g=0.50 resid=1.328e-05 peer=live[0m
+[0;32mI (3479907) run:   heap int 320511  psram 4187876[0m
+[0;32mI (3489968) run: [0m
+[0;32mI (3489968) run: unit B  t=3489.2 s  tick 3440[0m
+[0;32mI (3489969) run:   L    181366 steps/s     36273 sym/s  h=0.0680  H1=1.6883 dH=0.0040[0m
+[0;32mI (3489973) run:   R    366655 steps/s     73331 sym/s  h=1.0871  H1=3.6447 dH=1.2174[0m
+[0;32mI (3489982) run:   cut x[ -8.54   0.50] y[ -8.54   0.50] z[ 25.00  27.03]  g=0.05[0m
+[0;32mI (3489990) run:   L n=124119648 blk=946   R n=261686784 blk=1996[0m
+[0;32mI (3489997) run:   link: sent=7757478 got=7644343 rej=4 gap=1009 age=53216us max=164875us ivavg=455us ivp50<0.8ms ivslow=2721/7644342[0m
+[0;32mI (3490010) run:   coupled pair: g=0.50 resid=1.328e-05 peer=live[0m
+[0;32mI (3490016) run:   heap int 320511  psram 4187876[0m
+[0;32mI (3500077) run: [0m
+[0;32mI (3500077) run: unit B  t=3499.3 s  tick 3450[0m
+[0;32mI (3500078) run:   L    181710 steps/s     36342 sym/s  h=0.0680  H1=1.6776 dH=0.0040[0m
+[0;32mI (3500082) run:   R    366336 steps/s     73267 sym/s  h=1.0883  H1=3.6451 dH=1.2175[0m
+[0;32mI (3500091) run:   cut x[ -8.48   0.50] y[ -8.48   0.50] z[ 25.00  27.03]  g=0.05[0m
+[0;32mI (3500099) run:   L n=124479787 blk=949   R n=262445279 blk=2002[0m
+[0;32mI (3500106) run:   link: sent=7779987 got=7666490 rej=4 gap=1013 age=53477us max=164875us ivavg=455us ivp50<0.8ms ivslow=2728/7666489[0m
+[0;32mI (3500119) run:   coupled pair: g=0.50 resid=1.328e-05 peer=live[0m
+[0;32mI (3500125) run:   heap int 320511  psram 4187876[0m
+[0;32mI (3510186) run: [0m
+[0;32mI (3510186) run: unit B  t=3509.4 s  tick 3460[0m
+[0;32mI (3510187) run:   L    183026 steps/s     36606 sym/s  h=0.0680  H1=1.6690 dH=0.0040[0m
+[0;32mI (3510191) run:   R    366056 steps/s     73211 sym/s  h=1.0861  H1=3.6449 dH=1.2173[0m
+[0;32mI (3510200) run:   cut x[ -8.49   0.50] y[ -8.49   0.50] z[ 25.00  26.99]  g=0.05[0m
+[0;32mI (3510208) run:   L n=124839969 blk=952   R n=263203704 blk=2008[0m
+[0;32mI (3510215) run:   link: sent=7802499 got=7688594 rej=4 gap=1017 age=53389us max=164875us ivavg=455us ivp50<0.8ms ivslow=2735/7688593[0m
+[0;32mI (3510228) run:   coupled pair: g=0.50 resid=1.328e-05 peer=live[0m
+[0;32mI (3510234) run:   heap int 320511  psram 4187876[0m
+[0;33mW (3519301) run: ===== phase 1  g=0.05  T=8  1744 control steps =====[0m
+[0;33mW (3519302) run:   settled  x[ -8.51   0.50]  y[ -8.50   0.50]  z[ 25.00  27.02][0m
+[0;33mW (3519306) run:   diam   0.0895  drift   0.0341  errf 0.1913  err 0.3888  CLAMPED[0m
+[0;33mW (3519314) run:   h  closed 0.0680   open(R) 1.0889[0m
+[0;33mW (3519323) run: --- phase 2: g=0.05 T=64 for 100 s ---[0m
+[0;32mI (3519325) run: [0m
+[0;32mI (3519328) run: unit B  t=3518.5 s  tick 3469[0m
+[0;32mI (3519333) run:   L    181371 steps/s     36274 sym/s  h=0.0680  H1=1.6627 dH=0.0040[0m
+[0;32mI (3519342) run:   R    366346 steps/s     73269 sym/s  h=1.0889  H1=3.6451 dH=1.2174[0m
+[0;32mI (3519350) run:   cut x[ -5.00   5.00] y[ -5.00   5.00] z[ 20.00  30.00]  g=0.05[0m
+[0;32mI (3519358) run:   L n=125165697 blk=954   R n=263892471 blk=2013[0m
+[0;32mI (3519365) run:   link: sent=7822857 got=7708736 rej=4 gap=1020 age=98033us max=164875us ivavg=455us ivp50<0.8ms ivslow=2740/7708735[0m
+[0;32mI (3519378) run:   coupled pair: g=0.50 resid=1.328e-05 peer=live[0m
+[0;32mI (3519385) run:   heap int 320511  psram 4187876[0m
+[0;32mI (3520418) run: [0m
+[0;32mI (3520418) run: unit B  t=3519.6 s  tick 3470[0m
+[0;32mI (3520418) run:   L    157247 steps/s     31449 sym/s  h=0.0685  H1=0.7150 dH=0.0042[0m
+[0;32mI (3520423) run:   R    384947 steps/s     76989 sym/s  h=1.0889  H1=3.6528 dH=1.2261[0m
+[0;32mI (3520432) run:   cut x[ -9.44   2.75] y[ -9.44   2.75] z[ 21.68  28.33]  g=0.05[0m
+[0;32mI (3520440) run:   L n=125201109 blk=955   R n=263975958 blk=2013[0m
+[0;32mI (3520447) run:   link: sent=7825070 got=7710945 rej=4 gap=1022 age=53302us max=164875us ivavg=455us ivp50<0.8ms ivslow=2742/7710944[0m
+[0;32mI (3520459) run:   coupled pair: g=0.50 resid=9.911e-06 peer=live[0m
+[0;32mI (3520466) run:   heap int 320511  psram 4187876[0m
+[0;32mI (3530527) run: [0m
+[0;32mI (3530527) run: unit B  t=3529.7 s  tick 3480[0m
+[0;32mI (3530528) run:   L    181875 steps/s     36375 sym/s  h=0.0631  H1=1.3272 dH=0.0005[0m
+[0;32mI (3530532) run:   R    389706 steps/s     77941 sym/s  h=1.0900  H1=3.6492 dH=1.2206[0m
+[0;32mI (3530541) run:   cut x[ -8.26   0.50] y[ -8.23   0.50] z[ 25.00  28.94]  g=0.05[0m
+[0;32mI (3530549) run:   L n=125563136 blk=957   R n=264734717 blk=2019[0m
+[0;32mI (3530556) run:   link: sent=7847696 got=7733192 rej=4 gap=1025 age=53399us max=164875us ivavg=455us ivp50<0.8ms ivslow=2748/7733191[0m
+[0;32mI (3530568) run:   coupled pair: g=0.50 resid=9.911e-06 peer=live[0m
+[0;32mI (3530575) run:   heap int 320511  psram 4187876[0m
+[0;32mI (3540635) run: [0m
+[0;32mI (3540635) run: unit B  t=3539.8 s  tick 3490[0m
+[0;32mI (3540636) run:   L    182348 steps/s     36470 sym/s  h=0.0604  H1=1.6693 dH=0.0005[0m
+[0;32mI (3540640) run:   R    367418 steps/s     73484 sym/s  h=1.0885  H1=3.6478 dH=1.2199[0m
+[0;32mI (3540649) run:   cut x[ -8.67   0.50] y[ -8.65   0.50] z[ 25.00  27.32]  g=0.05[0m
+[0;32mI (3540657) run:   L n=125923948 blk=960   R n=265493356 blk=2025[0m
+[0;32mI (3540664) run:   link: sent=7870247 got=7755417 rej=4 gap=1029 age=52317us max=164875us ivavg=455us ivp50<0.8ms ivslow=2755/7755416[0m
+[0;32mI (3540676) run:   coupled pair: g=0.50 resid=9.911e-06 peer=live[0m
+[0;32mI (3540683) run:   heap int 320511  psram 4187876[0m
+[0;32mI (3550744) run: [0m
+[0;32mI (3550744) run: unit B  t=3550.0 s  tick 3500[0m
+[0;32mI (3550745) run:   L    183779 steps/s     36756 sym/s  h=0.0777  H1=2.1410 dH=0.0009[0m
+[0;32mI (3550749) run:   R    367349 steps/s     73470 sym/s  h=1.0858  H1=3.6464 dH=1.2188[0m
+[0;32mI (3550758) run:   cut x[ -8.55   0.50] y[ -8.47   0.50] z[ 25.00  27.06]  g=0.05[0m
+[0;32mI (3550766) run:   L n=126285415 blk=963   R n=266252343 blk=2031[0m
+[0;32mI (3550773) run:   link: sent=7892839 got=7777645 rej=4 gap=1033 age=52548us max=164875us ivavg=455us ivp50<0.8ms ivslow=2762/7777644[0m
+[0;32mI (3550785) run:   coupled pair: g=0.50 resid=9.911e-06 peer=live[0m
+[0;32mI (3550792) run:   heap int 320511  psram 4187876[0m
+[0;32mI (3560853) run: [0m
+[0;32mI (3560854) run: unit B  t=3560.1 s  tick 3510[0m
+[0;32mI (3560854) run:   L    171166 steps/s     34233 sym/s  h=0.0928  H1=2.3947 dH=0.0012[0m
+[0;32mI (3560859) run:   R    363365 steps/s     72673 sym/s  h=1.0861  H1=3.6457 dH=1.2181[0m
+[0;32mI (3560867) run:   cut x[ -8.46   0.50] y[ -8.50   0.50] z[ 25.00  27.01]  g=0.05[0m
+[0;32mI (3560875) run:   L n=126646768 blk=966   R n=267011318 blk=2037[0m
+[0;32mI (3560882) run:   link: sent=7915424 got=7800021 rej=4 gap=1037 age=52858us max=164875us ivavg=455us ivp50<0.8ms ivslow=2768/7800020[0m
+[0;32mI (3560895) run:   coupled pair: g=0.50 resid=9.911e-06 peer=live[0m
+[0;32mI (3560901) run:   heap int 320511  psram 4187876[0m
+[0;32mI (3570962) run: [0m
+[0;32mI (3570963) run: unit B  t=3570.2 s  tick 3520[0m
+[0;32mI (3570963) run:   L    174676 steps/s     34934 sym/s  h=0.1033  H1=2.5345 dH=0.0018[0m
+[0;32mI (3570968) run:   R    387532 steps/s     77506 sym/s  h=1.0874  H1=3.6451 dH=1.2178[0m
+[0;32mI (3570976) run:   cut x[ -8.52   0.50] y[ -8.48   0.50] z[ 25.00  27.00]  g=0.05[0m
+[0;32mI (3570984) run:   L n=127008768 blk=969   R n=267775425 blk=2042[0m
+[0;32mI (3570991) run:   link: sent=7938048 got=7822295 rej=4 gap=1040 age=80766us max=164875us ivavg=455us ivp50<0.8ms ivslow=2774/7822294[0m
+[0;32mI (3571004) run:   coupled pair: g=0.50 resid=9.911e-06 peer=live[0m
+[0;32mI (3571010) run:   heap int 320511  psram 4187876[0m
+[0;32mI (3581072) run: [0m
+[0;32mI (3581073) run: unit B  t=3580.3 s  tick 3530[0m
+[0;32mI (3581073) run:   L    183714 steps/s     36742 sym/s  h=0.1067  H1=2.5969 dH=0.0023[0m
+[0;32mI (3581078) run:   R    390733 steps/s     78147 sym/s  h=1.0857  H1=3.6446 dH=1.2173[0m
+[0;32mI (3581086) run:   cut x[ -8.53   0.50] y[ -8.48   0.50] z[ 25.00  27.00]  g=0.05[0m
+[0;32mI (3581094) run:   L n=127371805 blk=971   R n=268535137 blk=2048[0m
+[0;32mI (3581101) run:   link: sent=7960738 got=7844573 rej=4 gap=1043 age=54217us max=164875us ivavg=455us ivp50<0.8ms ivslow=2780/7844572[0m
+[0;32mI (3581114) run:   coupled pair: g=0.50 resid=9.911e-06 peer=live[0m
+[0;32mI (3581121) run:   heap int 320511  psram 4187876[0m
+[0;32mI (3591181) run: [0m
+[0;32mI (3591182) run: unit B  t=3590.4 s  tick 3540[0m
+[0;32mI (3591182) run:   L    183210 steps/s     36642 sym/s  h=0.1092  H1=2.6406 dH=0.0026[0m
+[0;32mI (3591187) run:   R    367478 steps/s     73496 sym/s  h=1.0889  H1=3.6447 dH=1.2174[0m
+[0;32mI (3591195) run:   cut x[ -8.45   0.50] y[ -8.49   0.50] z[ 25.00  27.00]  g=0.05[0m
+[0;32mI (3591203) run:   L n=127733094 blk=974   R n=269294298 blk=2054[0m
+[0;32mI (3591210) run:   link: sent=7983319 got=7866779 rej=4 gap=1047 age=54307us max=164875us ivavg=455us ivp50<0.8ms ivslow=2787/7866778[0m
+[0;32mI (3591223) run:   coupled pair: g=0.50 resid=9.911e-06 peer=live[0m
+[0;32mI (3591230) run:   heap int 320511  psram 4187876[0m

@@ -1,0 +1,17 @@
+t=  5.0 >>> cc   id=54000 (238 B)
+t=  5.0 <<< reply other id=52001 via=coord
+t=  5.0 <<< reply other id=52002 via=coord
+t=  5.5 task  cc   on=A
+t=  5.6 task  cc   on=B
+t= 11.0 >>> ping id=0 (51 B)
+t= 11.8 task  ping on=B
+t= 17.0 >>> cc   id=54001 (238 B)
+t= 23.0 >>> ping id=0 (51 B)
+t= 24.8 task  cc   on=B
+t= 29.1 >>> cc   id=54002 (238 B)
+t= 29.8 task  cc   on=B
+t= 35.1 >>> ping id=0 (51 B)
+--- summary ---
+sent: [(5.0, 'cc', 54000, 238), (11.0, 'ping', 0, 51), (17.0, 'cc', 54001, 238), (23.0, 'ping', 0, 51), (29.1, 'cc', 54002, 238), (35.1, 'ping', 0, 51)]
+cc  sent=3 replies=0  tasks_seen=4
+ping sent=3 replies=0 tasks_seen=1

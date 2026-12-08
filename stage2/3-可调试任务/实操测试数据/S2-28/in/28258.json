@@ -1,0 +1,56 @@
+{
+ "task_id": 28258,
+ "entry": "compress",
+ "src": "def compress(s):\n    ...\n",
+ "cases": [
+  {
+   "case_id": 0,
+   "args": [
+    ""
+   ],
+   "expect": ""
+  },
+  {
+   "case_id": 1,
+   "args": [
+    "a"
+   ],
+   "expect": "a"
+  },
+  {
+   "case_id": 2,
+   "args": [
+    "aabcccdd"
+   ],
+   "expect": "a2bc3d2"
+  },
+  {
+   "case_id": 3,
+   "args": [
+    "aaaaaaaaaaaa"
+   ],
+   "expect": "a12"
+  },
+  {
+   "case_id": 4,
+   "args": [
+    "abcd"
+   ],
+   "expect": "abcd"
+  },
+  {
+   "case_id": 5,
+   "args": [
+    "aaAAaa"
+   ],
+   "expect": "a2A2a2"
+  },
+  {
+   "case_id": 6,
+   "args": [
+    "aabbaabb"
+   ],
+   "expect": "a2b2a2b2"
+  }
+ ]
+}

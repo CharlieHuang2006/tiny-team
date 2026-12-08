@@ -1,0 +1,156 @@
+# boot capture port=/dev/cu.usbserial-COORD seconds=40 mac=02:00:00:00:00:01 (no bytes sent)
+  0.502 ets Jun  8 2016 00:22:57
+  0.502 
+  0.502 rst:0x1 (POWERON_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+  0.502 configsip: 0, SPIWP:0xee
+  0.502 clk_drv:0x00,q_dr�0080400,len:4
+  0.502 load:0x40080404,len:3904
+  0.502 entry 0x40080640
+  0.502 [0;32mI (31) boot: ESP-IDF v5.3.6-23-gc54ee794c20 2nd stage bootloader[0m
+  0.502 [0;32mI (31) boot: compile time Nov 27 2026 06:43:16[0m
+  0.502 [0;32mI (32) boot: Multicore bootloader[0m
+  0.502 [0;32mI (36) boot: chip revision: v1.1[0m
+  0.502 [0;32mI (40) boot.esp32: SPI Speed      : 40MHz[0m
+  0.502 [0;32mI (45) boot.esp32: SPI Mode       : DIO[0m
+  0.502 [0;32mI (49) boot.esp32: SPI Flash Size : 16MB[0m
+  0.502 [0;32mI (54) boot: Enabling RNG early entropy source...[0m
+  0.502 [0;32mI (59) boot: Partition Table:[0m
+  0.502 [0;32mI (63) boot: ## Label            Usage          Type ST Offset   Length[0m
+  0.502 [0;32mI (70) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+  0.502 [0;32mI (78) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+  0.502 [0;32mI (85) boot:  2 factory          factory app      00 00 00010000 00300000[0m
+  0.502 [0;32mI (93) boot: End of partition table[0m
+  0.502 [0;32mI (97) esp_image: segment 0: paddr=00010020 vaddr=3f400020 size=289e8h (166376) map[0m
+  0.502 [0;32mI (162) esp_image: segment 1: paddr=00038a10 vaddr=3ffb0000 size=04750h ( 18256) load[0m
+  0.502 [0;32mI (169) esp_image: segment 2: paddr=0003d168 vaddr=40080000 size=02eb0h ( 11952) load[0m
+  0.502 [0;32mI (174) esp_image: segment 3: paddr=00040020 vaddr=400d0020 size=c15a4h (791972) map[0m
+  0.502 [0;32mI (448) esp_image: segment 4: paddr=001015cc vaddr=40082eb0 size=18324h ( 99108) load[0m
+  0.502 [0;32mI (500) boot: Loaded app from partition at offset 0x10000[0m
+  0.502 [0;32mI (500) boot: Disabling RNG early entropy source...[0m
+  0.502 [0;32mI (513) cpu_start: Multicore app[0m
+  0.502 [0;32mI (521) cpu_start: Pro cpu start user code[0m
+  1.010 [0;32mI (521) cpu_start: cpu freq: 160000000 Hz[0m
+  1.010 [0;32mI (521) app_init: Application information:[0m
+  1.010 [0;32mI (524) app_init: Project name:     ternary_hud[0m
+  1.010 [0;32mI (530) app_init: App version:      dcf00ba-dirty[0m
+  1.010 [0;32mI (535) app_init: Compile time:     Nov 28 2026 07:37:27[0m
+  1.010 [0;32mI (541) app_init: ELF file SHA256:  79f2981a1...[0m
+  1.010 [0;32mI (546) app_init: ESP-IDF:          v5.3.6-23-gc54ee794c20[0m
+  1.010 [0;32mI (552) efuse_init: Min chip rev:     v0.0[0m
+  1.010 [0;32mI (557) efuse_init: Max chip rev:     v3.99 [0m
+  1.010 [0;32mI (562) efuse_init: Chip rev:         v1.1[0m
+  1.010 [0;32mI (567) heap_init: Initializing. RAM available for dynamic allocation:[0m
+  1.010 [0;32mI (574) heap_init: At 3FFAE6E0 len 00001920 (6 KiB): DRAM[0m
+  1.010 [0;32mI (580) heap_init: At 3FFBB970 len 00024690 (145 KiB): DRAM[0m
+  1.010 [0;32mI (586) heap_init: At 3FFE0440 len 00003AE0 (14 KiB): D/IRAM[0m
+  1.010 [0;32mI (593) heap_init: At 3FFE4350 len 0001BCB0 (111 KiB): D/IRAM[0m
+  1.010 [0;32mI (599) heap_init: At 4009B1D4 len 00004E2C (19 KiB): IRAM[0m
+  1.010 [0;32mI (607) spi_flash: detected chip: generic[0m
+  1.010 [0;32mI (610) spi_flash: flash io: dio[0m
+  1.010 [0;32mI (615) main_task: Started on CPU0[0m
+  1.010 [0;32mI (625) main_task: Calling app_main()[0m
+  1.010 [0;32mI (625) main: ternary-hud: 三进制 Lorenz 混沌计算单元启动[0m
+  1.010 [0;32mI (625) gpio: GPIO[4]| InputEn: 0| OutputEn: 1| OpenDrain: 0| Pullup: 0| Pulldown: 0| Intr:0 [0m
+  1.010 [0;32mI (635) gpio: GPIO[16]| InputEn: 0| OutputEn: 1| OpenDrain: 0| Pullup: 0| Pulldown: 0| Intr:0 [0m
+  1.010 [0;32mI (645) gpio: GPIO[23]| InputEn: 0| OutputEn: 1| OpenDrain: 0| Pullup: 0| Pulldown: 0| Intr:0 [0m
+  1.010 [0;32mI (775) lcd: ST7789 240x135 on SPI2, MOSI=19 SCLK=18 CS=5 DC=16 RST=23 BL=4[0m
+  1.010 [0;32mI (775) speaker: 混沌音频输���就绪 (DAC1=GPIO25, 20000Hz)[0m
+  1.010 I (825) wifi:wifi driver task: 3ffe725c, prio:23, stack:6656, core=0
+  1.010 I (835) wifi:wifi firmware version: d7c8292
+  1.010 I (835) wifi:wifi certification version: v7.0
+  1.010 I (835) wifi:config NVS flash: enabled
+  1.010 I (835) wifi:config nano formating: disabled
+  1.010 I (845) wifi:Init data frame dynamic rx buffer num: 32
+  1.010 I (845) wifi:Init static rx mgmt buffer num: 5
+  1.010 I (855) wifi:Init management short buffer num: 32
+  1.010 I (855) wifi:Init dynamic tx buffer num: 32
+  1.010 I (865) wifi:Init static rx buffer size: 1600
+  1.010 I (865) wifi:Init static rx buffer num: 10
+  1.010 I (865) wifi:Init dynamic rx buffer num: 32
+  1.010 [0;32mI (875) wifi_init: rx ba win: 6[0m
+  1.010 [0;32mI (875) wifi_init: accept mbox: 6[0m
+  1.010 [0;32mI (875) wifi_init: tcpip mbox: 32[0m
+  1.010 [0;32mI (885) wifi_init: udp mbox: 6[0m
+  1.010 [0;32mI (885) wifi_init: tcp mbox: 6[0m
+  1.010 [0;32mI (895) wifi_init: tcp tx win: 5760[0m
+  1.010 [0;32mI (895) wifi_init: tcp rx win: 5760[0m
+  1.010 [0;32mI (895) wifi_init: tcp mss: 1440[0m
+  1.010 [0;32mI (905) wifi_init: WiFi IRAM OP enabled[0m
+  1.010 [0;32mI (905) wifi_init: WiFi RX IRAM OP enabled[0m
+  1.010 I (915) wifi:Set ps type: 0, coexist: 0
+  1.010 
+  1.010 [0;32mI (915) phy_init: phy_version 4863,a3a4459,Oct 28 2025,14:30:06[0m
+  1.010 [0;32mI (1005) phy_init: Saving new calibration data due to checksum failure or outdated calibration data, mode(0)[0m
+  1.552 I (1025) wifi:mode : sta (02:00:00:00:00:01) + softAP (02:00:00:00:00:06)
+  1.552 I (1025) wifi:enable tsf
+  1.552 I (1025) wifi:Total power save buffer number: 16
+  1.552 I (1035) wifi:Init max length of beacon: 752/752
+  1.552 I (1035) wifi:Init max length of beacon: 752/752
+  1.552 I (1035) mesh: <nvs>read layer:0, err:0x1102
+  1.552 I (1035) mesh: <nvs>read assoc:0, err:0x1102
+  1.552 I (1045) wifi:Set ps type: 0, coexist: 0
+  1.552 
+  1.552 I (1055) wifi:Total power save buffer number: 16
+  1.552 [0;32mI (1315) mesh: esp_mesh_set_config 返回: ESP_OK (0x0)[0m
+  1.552 I (1315) mesh: [IO]disable self-organizing<reconnect>
+  1.552 I (1325) mesh: [CONFIG]connect to router:NONE, 02:00:00:00:00:05
+  1.552 [0;32mI (1335) mesh: mesh started[0m
+  1.552 [0;32mI (1335) mesh: esp_mesh_start 返回: ESP_OK (0x0)[0m
+  1.552 I (1335) mesh: [IO]disable self-organizing<stop reconnect>
+  1.552 E (1335) wifi:sta is connecting, cannot stop scan process
+  1.552 [0;32mI (1345) mesh: root 固��拓扑：关闭自组网=ESP_OK，停止扫描=ESP_ERR_WIFI_STATE[0m
+  1.552 [0;32mI (1355) mesh: ESP-MESH 启动，角色=root(中���人)，mesh_id=TMNTEA[0m
+  1.552 [0;32mI (1365) main: console rx: 4096 B ring buffer[0m
+  1.552 
+  1.552 [AI console ready] 输��� JSON 问题回车提交。例: {"tone":0.9,"noise":0.1,"energy":0.5}
+  1.552 
+  1.552 [0;32mI (1405) main: mesh_rx task started (blocking esp_mesh_recv, root)[0m
+  1.552 I (1405) wifi:station: 02:00:00:00:00:02 join, AID=1, bgn, 40U
+  1.552 [0;32mI (1435) mesh: mesh event id=25[0m
+  1.552 [0;32mI (1455) mesh: mesh event id=5[0m
+  1.552 [0;32mI (1455) mesh: child connected: 02:00:00:00:00:02[0m
+  2.096 I (1765) wifi:station: 02:00:00:00:00:03 join, AID=2, bgn, 40U
+  2.096 [0;32mI (1775) mesh: mesh event id=25[0m
+  3.116 [0;32mI (2835) mesh: mesh event id=5[0m
+  3.116 [0;32mI (2835) mesh: child connected: 02:00:00:00:00:03[0m
+  4.699 I (4185) mesh: [wifi]disconnected reason:201(), continuous:1/max:12, root, vote(,)<><>
+  4.699 [0;32mI (4185) mesh: mesh event id=8[0m
+  4.699 I (4185) mesh: <mesh_nwk_task_main,4597>parent is set<stop reconnect>g_is_wifi_connecting:0, g_is_wifi_disconnecting:0, g_mesh_stop_reconnection:1
+  4.699 [0;32mI (4205) mesh: mesh event id=21[0m
+  6.865 [0;31mE (6805) i2s_common: i2s_alloc_dma_desc(470): allocate DMA buffer failed[0m
+  6.865 [0;31mE (6805) i2s_std: i2s_std_set_slot(112): allocate memory for dma descriptor failed[0m
+  6.865 [0;31mE (6815) i2s_std: i2s_channel_init_std_mode(305): initialize channel failed while setting slot[0m
+  6.865 [0;33mW (6815) mic: I2S std mode init failed[0m
+  7.925 REC t=1s wave=+0.000 bal=-926510094425920 h1=1.104 L=64 C=4 R=100
+  8.990 REC t=2s wave=+0.000 bal=-926510094425920 h1=0.976 L=224 C=4 R=100
+ 10.058 REC t=3s wave=+0.000 bal=-926510094425920 h1=0.798 L=384 C=4 R=100
+ 11.164 REC t=4s wave=+0.000 bal=-926510094425920 h1=0.673 L=544 C=4 R=100
+ 12.201 REC t=5s wave=+0.000 bal=-926510094425920 h1=0.584 L=704 C=4 R=100
+ 13.284 REC t=6s wave=+0.000 bal=-926510094425920 h1=0.517 L=864 C=4 R=100
+ 14.338 REC t=7s wave=+0.000 bal=-926510094425920 h1=0.465 L=1024 C=4 R=100
+ 14.872 REC t=8s wave=+0.000 bal=-926510094425920 h1=0.424 L=1184 C=4 R=100
+ 15.933 REC t=9s wave=+0.000 bal=-926510094425920 h1=0.390 L=1344 C=4 R=100
+ 16.992 REC t=10s wave=+0.000 bal=-926510094425920 h1=0.361 L=1504 C=4 R=100
+ 18.050 REC t=11s wave=+0.000 bal=-926510094425920 h1=0.337 L=1664 C=4 R=100
+ 19.112 REC t=12s wave=+0.000 bal=-926510094425920 h1=0.316 L=1824 C=4 R=100
+ 20.163 REC t=13s wave=+0.000 bal=-926510094425920 h1=0.297 L=1984 C=4 R=100
+ 21.216 REC t=14s wave=+0.000 bal=-926510094425920 h1=0.281 L=2144 C=4 R=100
+ 22.284 REC t=15s wave=+0.000 bal=-926510094425920 h1=0.267 L=2304 C=4 R=100
+ 23.336 REC t=16s wave=+0.000 bal=-926510094425920 h1=0.254 L=2464 C=4 R=100
+ 23.878 REC t=17s wave=+0.000 bal=0 h1=0.338 L=2587 C=41 R=100
+ 24.935 REC t=18s wave=+0.000 bal=926086385551118 h1=0.544 L=2604 C=72 R=212
+ 25.983 REC t=19s wave=+0.000 bal=-926510094425920 h1=0.523 L=2764 C=72 R=212
+ 27.052 REC t=20s wave=+0.000 bal=-926510094425920 h1=0.504 L=2924 C=72 R=212
+ 28.102 REC t=21s wave=+0.000 bal=-926510094425920 h1=0.486 L=3084 C=72 R=212
+ 29.171 REC t=22s wave=+0.000 bal=926510094425920 h1=0.570 L=3157 C=91 R=280
+ 30.227 REC t=23s wave=+0.000 bal=-926510094425920 h1=0.688 L=3192 C=147 R=349
+ 31.278 REC t=24s wave=+0.000 bal=926510094425920 h1=0.737 L=3270 C=157 R=421
+ 32.360 REC t=25s wave=+0.000 bal=926510094425920 h1=0.827 L=3270 C=157 R=581
+ 32.873 REC t=26s wave=+0.000 bal=926510094425920 h1=0.896 L=3270 C=157 R=741
+ 33.938 REC t=27s wave=+0.000 bal=926510094425920 h1=0.992 L=3270 C=241 R=817
+ 35.000 REC t=28s wave=+0.000 bal=-926510094425920 h1=1.004 L=3360 C=248 R=880
+ 36.049 REC t=29s wave=+0.000 bal=-926510094425920 h1=0.984 L=3520 C=248 R=880
+ 37.113 REC t=30s wave=+0.000 bal=-926510094425920 h1=0.964 L=3680 C=248 R=880
+ 38.168 REC t=31s wave=+0.000 bal=-926510094425920 h1=0.945 L=3840 C=248 R=880
+ 39.232 REC t=32s wave=+0.000 bal=-926510094425920 h1=0.927 L=4000 C=248 R=880
+ 40.055 REC t=33s wave=+0.000 bal=0 h1=0.958 L=4094 C=314 R=880

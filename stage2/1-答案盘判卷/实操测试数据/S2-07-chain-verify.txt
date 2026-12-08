@@ -1,0 +1,9 @@
+# S2-07 独立复核：bb_verify.py 对 300 条窗口 dump（S2-07-chain.dump，--start 9817）
+# 用法：python3 2-黑盒记录/code/bb_verify.py --dump <dump> --start <窗口首 seq>
+records   : 300
+head      : eee4bc9ced30b3ca02bfed829a3158aa5c0041aa151336e4d36fac880dc8011e
+verdict   : OK
+  seq 9817   src minireply kind line      plen 85   t_host 0  sha 52ba27808dc4e597
+  seq 9818   src judgefinal kind line      plen 88   t_host 0  sha 72511f319ad60b2f
+  seq 9819   src minireply kind line      plen 85   t_host 0  sha 3cc4dbcc7013cef8
+BB_VERIFY_EXIT=0

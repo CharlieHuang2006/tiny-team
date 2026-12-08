@@ -1,0 +1,19 @@
+# S2-02r RED (before the fix): the CRC-forged edit passes verification
+2026-11-29 01:54
+test_crc_forged_edit_is_caught (test_forge.Forge.test_crc_forged_edit_is_caught) ... FAIL
+test_crc_is_still_a_torn_write_check (test_forge.Forge.test_crc_is_still_a_torn_write_check)
+CRC keeps its job: it is the cheap 'this record was cut short' test. ... ok
+
+======================================================================
+FAIL: test_crc_forged_edit_is_caught (test_forge.Forge.test_crc_forged_edit_is_caught)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "~/.cline/data/workspaces/chat/learning-loop/mini-team/Project Stage 2/2-黑盒记录/code/tests/test_forge.py", line 116, in test_crc_forged_edit_is_caught
+    self.assertFalse(res["ok"], "forged image verified: the chain only binds the CRC")
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: True is not false : forged image verified: the chain only binds the CRC
+
+----------------------------------------------------------------------
+Ran 2 tests in 0.001s
+
+FAILED (failures=1)

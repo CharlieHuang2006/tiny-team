@@ -1,0 +1,40 @@
+# port=/dev/cu.usbserial-COORD baud=115200 boot=5.0s requests=4
+[   0.00s boot] 
+[   0.00s] root, vote(,)<><>
+[   0.00s] [0;32mI (445166) mesh: mesh event id=8[0m
+ax:12, root, vote(,)<><>
+[   2.47s] [0;32mI (101616) mesh: mesh event id=I (448026) mesh: [wifi]disconnected reason:201(), continuous:2/max:12, root, vote(,)<><>
+[   2.47s] [0;32mI (448026) mesh: mesh event id=8[0m
+[   5.01s req00] >>> {"kind":"task","task_type":"team_ping","from":"deepseek","to":"coordinator","pad":"xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"}
+[   5.06s req00] Q: xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"}
+[   5.06s] A: {"error":"bad json"}
+[   5.06s] 
+[   5.07s] Q: r","pad":"xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"}
+[   5.07s] A: {"error":"bad json"}
+[   5.07s] 
+[   5.33s] I (450886) mesh: [wifi]disconnected reason:201(), continuous:3/max:12, root, vote(,)<><>
+[   5.33s] [0;32mI (450886) mesh: mesh event id=8[0m
+[   7.59s req01] >>> {"kind":"task","task_type":"team_ping","from":"deepseek","to":"coordinator","pad":"xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"}
+[   7.68s req01] Q: xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxg","from":"deepseek","to":"coordinator","pad":"xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"}
+[   7.68s] A: {"error":"bad json"}
+[   7.68s] 
+[   8.19s] I (453746) mesh: [wifi]disconnected reason:201(), continuous:4/max:12, root, vote(,)<><>
+[   8.19s] [0;32mI (453746) mesh: mesh event id=8[0m
+[  10.13s req02] >>> {"kind":"task","task_type":"team_ping","from":"deepseek","to":"coordinator","pad":"xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"}
+[  10.18s req02] Q: xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"}
+[  10.18s] A: {"error":"bad json"}
+[  10.18s] 
+[  11.05s] I (456606) mesh: [wifi]disconnected reason:201(), continuous:5/max:12, root, vote(,)<><>
+[  11.05s] [0;32mI (456606) mesh: mesh event id=8[0m
+[  12.67s req03] >>> {"kind":"task","task_type":"team_ping","from":"deepseek","to":"coordinator","pad":"xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"}
+[  12.72s req03] Q: xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"}
+[  12.73s] A: {"error":"bad json"}
+[  12.73s] 
+[  12.73s] Q: xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"}
+[  12.73s] A: {"error":"bad json"}
+[  12.73s] 
+[  13.91s] I (459476) mesh: [wifi]disconnected reason:201(), continuous:6/max:12, root, vote(,)<><>
+[  13.92s] [0;32mI (459476) mesh: mesh event id=8[0m
+[  16.78s tail] I (462336) mesh: [wifi]disconnected reason:201(), continuous:0/max:12, root, vote(,)<><>
+[  16.78s] [0;32mI (462336) mesh: mesh event id=8[0m
+# done, pending=4

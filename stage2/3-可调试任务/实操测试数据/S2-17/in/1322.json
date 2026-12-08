@@ -1,0 +1,48 @@
+{
+ "task_id": 1322,
+ "entry": "swap_case",
+ "cases": [
+  {
+   "case_id": 0,
+   "args": [
+    ""
+   ],
+   "expect": ""
+  },
+  {
+   "case_id": 1,
+   "args": [
+    "AbC"
+   ],
+   "expect": "aBc"
+  },
+  {
+   "case_id": 2,
+   "args": [
+    "a1"
+   ],
+   "expect": "A1"
+  },
+  {
+   "case_id": 3,
+   "args": [
+    "Zz"
+   ],
+   "expect": "zZ"
+  },
+  {
+   "case_id": 4,
+   "args": [
+    "123"
+   ],
+   "expect": "123"
+  },
+  {
+   "case_id": 5,
+   "args": [
+    "Hello, World!"
+   ],
+   "expect": "hELLO, wORLD!"
+  }
+ ]
+}

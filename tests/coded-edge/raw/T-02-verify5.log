@@ -1,0 +1,25 @@
+PASS  [00] mv case 0: 4x1, shard 0                        {"k":"r","i":100,"r":0,"s":"ok","v":"57cd9a2c033600fd","c":"97a0"} from mesh
+PASS  [01] mv case 1: 1x6, shard 1                        {"k":"r","i":101,"r":1,"s":"ok","v":"781e","c":"9fa7"} from mesh
+PASS  [02] mv case 2: 4x2, shard 2                        {"k":"r","i":102,"r":2,"s":"ok","v":"328e5d86e9b1f980","c":"0568"} from mesh
+PASS  [03] mv case 3: 4x3, shard 3                        {"k":"r","i":103,"r":3,"s":"ok","v":"036ab1b7609afb88","c":"e445"} from mesh
+PASS  [04] mv case 4: 3x2, shard 4                        {"k":"r","i":104,"r":4,"s":"ok","v":"9c53ef6ed55a","c":"9162"} from mesh
+PASS  [05] crc case 0: 0 bytes                            {"k":"r","i":200,"r":0,"s":"ok","v":"00000000","c":"d787"} from mesh
+PASS  [06] crc case 1: 1 bytes                            {"k":"r","i":201,"r":1,"s":"ok","v":"f4dbdf21","c":"5f8d"} from mesh
+PASS  [07] crc case 2: 5 bytes                            {"k":"r","i":202,"r":2,"s":"ok","v":"c5140659","c":"bdeb"} from mesh
+PASS  [08] crc case 3: 12 bytes                           {"k":"r","i":203,"r":3,"s":"ok","v":"fcdf71c1","c":"2d6f"} from mesh
+PASS  [09] crc case 4: 20 bytes                           {"k":"r","i":204,"r":4,"s":"ok","v":"6871283f","c":"8d58"} from mesh
+PASS  [10] unknown op must be refused, not guessed        {"k":"r","i":301,"r":0,"s":"err","e":{"c":"E_CAP_MISSING"}} from mesh
+PASS  [11] short matrix must not be read past its end     {"k":"r","i":302,"r":0,"s":"err","e":{"c":"E_BAD_ARG"}} from mesh
+PASS  [12] missing o                                      {"k":"r","i":303,"r":0,"s":"err","e":{"c":"E_BAD_ARG"}} from mesh
+PASS  [13] f=1: wrong value, checksum of the true value   {"k":"r","i":401,"r":0,"s":"ok","v":"0007","c":"3e8c"} from mesh
+PASS  [14] f=2: wrong value, checksum agrees with it (self-consistent lie) {"k":"r","i":402,"r":0,"s":"ok","v":"0007","c":"2ead"} from mesh
+PASS  [15] f=0: untouched control                         {"k":"r","i":403,"r":0,"s":"ok","v":"0006","c":"3e8c"} from mesh
+PASS  [16] d=1: silence by design (no reply with this id) no reply
+PASS  [17] y=1500: answer arrives ~1.5 s late             {"k":"r","i":405,"r":0,"s":"ok","v":"24c2316d","c":"7f2b"} from mesh  (+9.65s)
+PASS  [18] team_ping must still work                      2 team_ping result(s)
+PASS  [19] edge_compute no longer dresses TinyML up as the answer 1 edge_compute E_CAP_MISSING reply(s), 1 old-firmware 'ok' reply(s) (unflashed unit)
+PASS  [20] 254 B line: the longest one carried whole      {"k":"r","i":610,"r":0,"s":"ok","v":"57cd9a2c033600fd","c":"97a0"} from mesh
+PASS  [21] 255 B line: refused, never half-run            2 E_TOO_LONG line(s), 0 team_ping result(s) after it (the padded line must not run)
+PASS  [22] 329 B line: refused with E_TOO_LONG, no execution (385 B) 1 E_TOO_LONG line(s), 0 team_ping result(s) after it (the padded line must not run)
+
+23/23 passed

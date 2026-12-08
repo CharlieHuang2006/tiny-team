@@ -1,0 +1,40 @@
+```json
+{
+  "task_id": 1404,
+  "entry": "lis_len",
+  "src": "def lis_len(nums):\n    if len(nums) <= 1:\n        return len(nums)\n    dp = [1] * len(nums)\n    for i in range(1, len(nums)):\n        for j in range(i):\n            if nums[i] > nums[j] and dp[i] <= dp[j] + 1:\n                dp[i] = dp[j] + 1\n    return max(dp)\n",
+  "cases": [
+    {"case_id": 0, "args": [[]], "expect": 0},
+    {"case_id": 1, "args": [[1]], "expect": 1},
+    {"case_id": 2, "args": [[1, 1, 1, 1]], "expect": 1},
+    {"case_id": 3, "args": [[1, 1, 2, 3]], "expect": 2},
+    {"case_id": 4, "args": [[1, 2, 3, 4]], "expect": 4},
+    {"case_id": 5, "args": [[4, 3, 2, 1]], "expect": 4},
+    {"case_id": 6, "args": [[1, 2, 2, 3]], "expect": 3},
+    {"case_id": 7, "args": [[1, 2, 3, 4, 5]], "expect": 5},
+    {"case_id": 8, "args": [[-1, 1, 1, 1, 1]], "expect": 1},
+    {"case_id": 9, "args": [[1, 2, 2, 2, 2]], "expect": 1},
+    {"case_id": 10, "args": [[1, 1, 2, 2, 2, 2, 3, 4, 5]], "expect": 5},
+    {"case_id": 11, "args": [[0, 1, 2, 3]], "expect": 4},
+    {"case_id": 12, "args": [[-1, -2, -3, -4]], "expect": 4},
+    {"case_id": 13, "args": [[-1, 1, 2, 2, 2, 2, 3, 4, 5, 6]], "expect": 6},
+    {"case_id": 14, "args": [[-100, -99, -98, -97, -96, -95, -94, -93, -92, -91, -90]], "expect": 1},
+    {"case_id": 15, "args": [[-1, -1, -1, -1]], "expect": 1},
+    {"case_id": 16, "args": [[-1, -1, -1, -2]], "expect": 2},
+    {"case_id": 17, "args": [[-1, -1, -1, -2, -3]], "expect": 3}
+  ]
+}
+```json
+```json
+{
+  "task_id": 1404,
+  "entry": "lis_len",
+  "src": "def lis_len(nums):\n    if len(nums) <= 1:\n        return len(nums)\n    dp = [1] * len(nums)\n    for i in range(1, len(nums)):\n        for j in range(i):\n            if nums[i] > nums[j] and dp[i] <= dp[j] + 1:\n                dp[i] = dp[j] + 1\n    return max(dp)\n",
+  "cases": [
+    {"case_id": 0, "args": [[]], "expect": 0},
+    {"case_id": 1, "args": [[1]], "expect": 1},
+    {"case_id": 2, "args": [[1, 1, 1, 1]], "expect": 1},
+    {"case_id": 3, "args": [[1, 1, 2, 3]], "expect": 2},
+    {"case_id": 4, "args": [[1, 2, 3, 4]], "expect": 4},
+    {"case_id": 5, "args": [[4, 3, 2, 1]], "expect": 4},
+    {"case_id": 6, "args":

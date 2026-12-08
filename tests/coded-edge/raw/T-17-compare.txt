@@ -1,0 +1,40 @@
+sc   enc         policy    | real dec/fa/ok | ideal dec/fa/ok | measured dec/ok | diff
+F1   parity      accept_k  | 10/ 0/10 | 10/ 0/10 |  3/ 3 | +0
+F1   parity      strict    | 10/ 0/10 | 10/ 0/10 |  0/ 0 | +0
+F1   vandermonde accept_k  | 10/ 0/10 | 10/ 0/10 |  4/ 4 | +0
+F1   vandermonde strict    | 10/ 0/10 | 10/ 0/10 |  2/ 2 | +0
+F2   parity      accept_k  | 10/ 0/10 | 10/ 0/10 |  0/ 0 | +0
+F2   parity      strict    |  0/ 0/ 0 |  0/ 0/ 0 |  0/ 0 | +0
+F2   vandermonde accept_k  | 10/ 0/10 | 10/ 0/10 |  0/ 0 | +0
+F2   vandermonde strict    |  0/ 0/ 0 |  0/ 0/ 0 |  0/ 0 | +0
+F3   parity      accept_k  | 10/ 0/10 | 10/ 0/10 |  0/ 0 | +0
+F3   parity      strict    |  0/ 0/ 0 |  0/ 0/ 0 |  0/ 0 | +0
+F3   vandermonde accept_k  | 10/ 0/10 | 10/ 0/10 |  3/ 3 | +0
+F3   vandermonde strict    | 10/ 0/10 | 10/ 0/10 |  0/ 0 | +0
+F4   parity      accept_k  | 10/ 0/10 | 10/ 0/10 |  3/ 3 | +0
+F4   parity      strict    |  0/ 0/ 0 |  0/ 0/ 0 |  0/ 0 | +0
+F4   vandermonde accept_k  | 10/ 0/10 | 10/ 0/10 |  4/ 4 | +0
+F4   vandermonde strict    | 10/ 0/10 | 10/ 0/10 |  1/ 1 | +0
+F5   parity      accept_k  | 10/ 0/10 | 10/ 0/10 |  1/ 1 | +0
+F5   parity      strict    |  0/ 0/ 0 |  0/ 0/ 0 |  0/ 0 | +0
+F5   vandermonde accept_k  | 10/ 0/10 | 10/ 0/10 |  3/ 3 | +0
+F5   vandermonde strict    | 10/ 0/10 | 10/ 0/10 |  1/ 1 | +0
+F6   parity      accept_k  |  0/ 0/10 |  0/ 0/10 |  1/ 0 | +0
+F6   parity      strict    |  0/ 0/10 |  0/ 0/10 |  0/ 0 | +0
+F6   vandermonde accept_k  | 10/ 0/10 | 10/ 0/10 |  2/ 0 | +0
+F6   vandermonde strict    | 10/ 0/10 | 10/ 0/10 |  1/ 0 | +0
+F7   parity      accept_k  |  0/ 0/10 |  0/ 0/10 |  0/10 | +0
+F7   parity      strict    |  0/ 0/10 |  0/ 0/10 |  0/10 | +0
+F7   vandermonde accept_k  | 10/ 0/10 | 10/ 0/10 |  2/ 2 | +0
+F7   vandermonde strict    |  0/ 0/ 0 |  0/ 0/ 0 |  0/ 0 | +0
+F8   parity      accept_k  |  0/ 0/10 |  0/ 0/10 |  0/10 | +0
+F8   parity      strict    |  0/ 0/10 |  0/ 0/10 |  0/10 | +0
+F8   vandermonde accept_k  |  0/ 0/10 |  0/ 0/10 |  0/10 | +0
+F8   vandermonde strict    |  0/ 0/10 |  0/ 0/10 |  0/10 | +0
+F9a  parity      accept_k  | 10/ 0/10 | 10/ 0/10 |  3/ 3 | +0
+F9a  parity      strict    | 10/ 0/10 | 10/ 0/10 |  0/ 0 | +0
+F9a  vandermonde accept_k  | 10/ 0/10 | 10/ 0/10 |  4/ 4 | +0
+F9a  vandermonde strict    | 10/ 0/10 | 10/ 0/10 |  2/ 2 | +0
+
+F9 rows: [{"answered": 0, "board_codes": ["None"], "encoding": "parity", "file": "raw/T-17-F9-parity.jsonl", "line_bytes": [269, 285], "ok": 10, "runs": 10}, {"answered": 0, "board_codes": ["None"], "encoding": "vandermonde", "file": "raw/T-17-F9-vandermonde.jsonl", "line_bytes": [269, 285], "ok": 10, "runs": 10}]
+P1 rows: [{"child": "/dev/cu.usbmodem-A", "runs": 5, "decoded_ok": 5, "false_accept": 0, "recovered_median_s": 5.1}, {"child": "/dev/cu.usbmodem-B", "runs": 5, "decoded_ok": 5, "false_accept": 0, "recovered_median_s": 5.1}]

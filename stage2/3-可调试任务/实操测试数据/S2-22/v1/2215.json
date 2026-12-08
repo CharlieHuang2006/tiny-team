@@ -1,0 +1,13 @@
+{
+  "task_id": 2215,
+  "entry": "collapse_spaces",
+  "src": "def collapse_spaces(s):\n    out = \"\"\n    prev_space = False\n    for c in s:\n        if c == \" \":\n            if not prev_space:\n                out += c\n            prev_space = True\n        else:\n            out += c\n            prev_space = False\n    return out\n",
+  "cases": [
+    {"case_id": 0, "args": [""], "expect": ""},
+    {"case_id": 1, "args": ["a"], "expect": "a"},
+    {"case_id": 2, "args": ["a  b"], "expect": "a b"},
+    {"case_id": 3, "args": ["  a  b  "], "expect": " a b "},
+    {"case_id": 4, "args": ["   "], "expect": " "},
+    {"case_id": 5, "args": ["a b"], "expect": "a b"}
+  ]
+}

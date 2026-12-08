@@ -1,0 +1,12 @@
+# S2-08 ESP-IDF 嵌入包（ports/embed，同一 sandbox_config.h）
+command: code/mpy_sandbox/build_embed_pkg.sh
+package dir: ~/esp/mpy-build/embed-sandbox/package
+py .c sources: 133
+package mpconfigport.h sha256: 23b693f0a2376b924da0c130dd885e636c1fbf1a31fa7fdbdfd180f4a788f04a
+package sandbox_config.h sha256: 6a4308c1fff25b7309d28a6410bbf5e5133dd6cfac123378a262472a58bdad98
+code/sandbox_config.h       sha256: 6a4308c1fff25b7309d28a6410bbf5e5133dd6cfac123378a262472a58bdad98
+static lib (B build): 3998716 B  ~/esp/mini-team/edge/bench/build-s2-mpy-B/esp-idf/s2_mpy_embed/libs2_mpy_embed.a
+lib sha256: 3a0ca7f16e8f65bb34f9264faa6d9086bef65b5c3803bde99df5e7a5f592e7f6
+
+说明：包内两个头文件由构建脚本从 code/mpy_sandbox/ 复制，sha 相同即两端口配置相同；
+包是生成物，不放进 learning-loop（路径写在上面）。

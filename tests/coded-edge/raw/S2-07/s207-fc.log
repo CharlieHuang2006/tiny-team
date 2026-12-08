@@ -1,0 +1,55 @@
+esptool.py v4.12.0
+Serial port /dev/cu.usbserial-COORD
+Connecting.....
+Chip is ESP32-D0WDQ6 (revision v1.1)
+Features: WiFi, BT, Dual Core, 240MHz, VRef calibration in efuse, Coding Scheme None
+Crystal is 40MHz
+MAC: 02:00:00:00:00:01
+Uploading stub...
+Running stub...
+Stub running...
+Changing baud rate to 460800
+Changed.
+Configuring flash size...
+Flash will be erased from 0x00010000 to 0x000e8fff...
+Compressed 886832 bytes to 557269...
+Writing at 0x00010000... (2 %)
+Writing at 0x0001dc18... (5 %)
+Writing at 0x0002781b... (8 %)
+Writing at 0x00031064... (11 %)
+Writing at 0x00036926... (14 %)
+Writing at 0x0003c5fc... (17 %)
+Writing at 0x00042588... (20 %)
+Writing at 0x000484a4... (22 %)
+Writing at 0x0004e39f... (25 %)
+Writing at 0x0005435b... (28 %)
+Writing at 0x00059ff1... (31 %)
+Writing at 0x0005ff30... (34 %)
+Writing at 0x000654c7... (37 %)
+Writing at 0x0006a91b... (40 %)
+Writing at 0x00070116... (42 %)
+Writing at 0x00075deb... (45 %)
+Writing at 0x0007b57c... (48 %)
+Writing at 0x00081030... (51 %)
+Writing at 0x00086f53... (54 %)
+Writing at 0x0008c88e... (57 %)
+Writing at 0x000924c7... (60 %)
+Writing at 0x00098049... (62 %)
+Writing at 0x0009dc72... (65 %)
+Writing at 0x000a38dc... (68 %)
+Writing at 0x000a9605... (71 %)
+Writing at 0x000aefe2... (74 %)
+Writing at 0x000b462d... (77 %)
+Writing at 0x000bb205... (80 %)
+Writing at 0x000c38cb... (82 %)
+Writing at 0x000c9431... (85 %)
+Writing at 0x000d1851... (88 %)
+Writing at 0x000d70ab... (91 %)
+Writing at 0x000dd323... (94 %)
+Writing at 0x000e2e71... (97 %)
+Writing at 0x000e871e... (100 %)
+Wrote 886832 bytes (557269 compressed) at 0x00010000 in 13.9 seconds (effective 508.6 kbit/s)...
+Hash of data verified.
+
+Leaving...
+Hard resetting via RTS pin...

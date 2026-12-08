@@ -1,0 +1,39 @@
+test_every_task_has_two_wrong_solutions (test_bank.Bank.test_every_task_has_two_wrong_solutions) ... ok
+test_reference_solution_passes_every_case (test_bank.Bank.test_reference_solution_passes_every_case) ... ok
+test_ten_tasks_five_cases_each (test_bank.Bank.test_ten_tasks_five_cases_each) ... ok
+test_unknown_task_is_unknown (test_bank.Bank.test_unknown_task_is_unknown) ... ok
+test_verdicts_match_truth_and_no_false_pass (test_bank.Bank.test_verdicts_match_truth_and_no_false_pass) ... ok
+test_duplicate_case_is_refused (test_format.Library.test_duplicate_case_is_refused) ... ok
+test_header_layout (test_format.Library.test_header_layout) ... ok
+test_lookup_finds_every_entry (test_format.Library.test_lookup_finds_every_entry) ... ok
+test_lookup_misses_cleanly (test_format.Library.test_lookup_misses_cleanly) ... ok
+test_manifest_digest_matches_the_file (test_format.Library.test_manifest_digest_matches_the_file) ... ok
+test_sorted_and_counted (test_format.Library.test_sorted_and_counted) ... ok
+test_truncated_library_is_refused (test_format.Library.test_truncated_library_is_refused) ... ok
+test_exact_is_exact (test_format.Normalise.test_exact_is_exact) ... ok
+test_rstrip_lines_does_not_touch_content (test_format.Normalise.test_rstrip_lines_does_not_touch_content) ... ok
+test_rstrip_lines_keeps_interior_blank_lines (test_format.Normalise.test_rstrip_lines_keeps_interior_blank_lines) ... ok
+test_rstrip_lines_strips_and_drops_trailing_blanks (test_format.Normalise.test_rstrip_lines_strips_and_drops_trailing_blanks) ... ok
+test_empty_submission_is_header_only (test_format.Wire.test_empty_submission_is_header_only) ... ok
+test_parser_rejects_malformed (test_format.Wire.test_parser_rejects_malformed) ... ok
+test_reply_has_no_expected_hash (test_format.Wire.test_reply_has_no_expected_hash) ... ok
+test_request_and_fragments_fit_the_line_limit (test_format.Wire.test_request_and_fragments_fit_the_line_limit) ... ok
+test_digest_mismatch_is_error (test_judge.Sessions.test_digest_mismatch_is_error) ... ok
+test_fragment_without_request_is_refused (test_judge.Sessions.test_fragment_without_request_is_refused) ... ok
+test_happy_path (test_judge.Sessions.test_happy_path) ... ok
+test_interrupted_request_is_error_not_silence (test_judge.Sessions.test_interrupted_request_is_error_not_silence) ... ok
+test_length_mismatch_is_error (test_judge.Sessions.test_length_mismatch_is_error) ... ok
+test_fail_is_not_pass (test_judge.Verdicts.test_fail_is_not_pass) ... ok
+test_mismatch_never_becomes_pass (test_judge.Verdicts.test_mismatch_never_becomes_pass) ... ok
+test_pair_rules (test_judge.Verdicts.test_pair_rules) ... ok
+test_pass (test_judge.Verdicts.test_pass) ... ok
+test_rstrip_case (test_judge.Verdicts.test_rstrip_case) ... ok
+test_unknown_is_not_fail (test_judge.Verdicts.test_unknown_is_not_fail) ... ok
+test_at_least_twenty (test_vectors.Vectors.test_at_least_twenty) ... ok
+test_each_vector_reproduces_its_reply (test_vectors.Vectors.test_each_vector_reproduces_its_reply) ... ok
+test_required_cases_exist (test_vectors.Vectors.test_required_cases_exist) ... ok
+
+----------------------------------------------------------------------
+Ran 34 tests in 8.548s
+
+OK

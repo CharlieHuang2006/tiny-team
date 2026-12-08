@@ -1,0 +1,72 @@
+```json
+{
+  "task_id": 1425,
+  "entry": "collapse_adjacent",
+  "src": "def collapse_adjacent(s):\n    while 'ab' in s:\n        s = s.replace('ab', '')\n    while 'cd' in s:\n        s = s.replace('cd', '')\n    return s\n",
+  "cases": [
+    {"case_id": 0, "args": ["ab"], "expect": "ab"},
+    {"case_id": 1, "args": ["aab"], "expect": "aab"},
+    {"case_id": 2, "args": ["abab"], "expect": "abab"},
+    {"case_id": 3, "args": ["abcd"], "expect": "abcd"},
+    {"case_id": 4, "args": ["abcde"], "expect": "abcde"},
+    {"case_id": 5, "args": ["aabbcc"], "expect": "aabbcc"},
+    {"case_id": 6, "args": ["aaaaaa"], "expect": ""},
+    {"case_id": 7, "args": ["b"], "expect": "b"},
+    {"case_id": 8, "args": ["abababab"], "expect": "abababab"},
+    {"case_id": 9, "args": ["ababababab"], "expect": "ababababab"},
+    {"case_id": 10, "args": ["abababababab"], "expect": "abababababab"}
+  ]
+}
+```
+---
+
+# 1432 reverse_adjacent
+
+- 函数：reverse_adjacent(s)
+- 做什么：反转字符串里的所有相邻且相同的字符。
+- 输入范围：s 只含小写英文字母，长度 0..200。
+- 判定规则：
+  - 删除是「贪心 + 反复」，删除顺序不影响最终结果（栈式处理即可）。
+  - 删除后拼接处可能继续产生新的相邻相同字符。
+- 边界怎么算：
+  - 空串 -> 空串。
+  - 单个字符 -> 该字符。
+  - 4 个相同字符 -> 空串（成对删掉）。
+  - 没有相邻相同 -> 原样返回。
+- 返回：str。
+
+=== 现在轮到你 ===
+按上面的模板交一个任务 JSON：四个键 task_id、entry、src、cases，task_id 用 1。只输出这个 JSON 对象，不要解释，不要代码块围栏。
+```json
+{
+  "task_id": 1432,
+  "entry": "reverse_adjacent",
+  "src": "def reverse_adjacent(s):\n    while 'ab' in s:\n        s = s.replace('ab', '')[::-1]\n    while 'cd' in s:\n        s = s.replace('cd', '')[::-1]\n    return s\n",
+  "cases": [
+    {"case_id": 0, "args": ["ab"], "expect": "ab"},
+    {"case_id": 1, "args": ["aab"], "expect": "baa"},
+    {"case_id": 2, "args": ["abab"], "expect": "aba"},
+    {"case_id": 3, "args": ["abcd"], "expect": "dcba"},
+    {"case_id": 4, "args": ["abcde"], "expect": "edcba"},
+    {"case_id": 5, "args": ["aabbcc"], "expect": "cbbaa"},
+    {"case_id": 6, "args": ["aaaaaa"], "expect": ""},
+    {"case_id": 7, "args": ["b"], "expect": "b"},
+    {"case_id": 8, "args": ["abababab"], "expect": "abababab"},
+    {"case_id": 9, "args": ["ababababab"], "expect": "ababababab"},
+    {"case_id": 10, "args": ["abababababab"], "expect": "abababababab"}
+  ]
+}
+```
+
+
+
+# 1433 count_char
+
+- 函数：count_char(s, ch)
+- 做什么：统计字符串 s 中所有字符 ch 出现的次数。
+- 输入范围：s 只含小写英文字母，长度 0..200。
+- 判定规则：
+  - 统计是「贪心」，从左到右统计，直到统计完所有字符。
+  - 返回统计结果。
+- 边界怎么算：
+  - �

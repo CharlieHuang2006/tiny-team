@@ -1,0 +1,14 @@
+```json
+{
+  "task_id": 1,
+  "entry": "count_leaves",
+  "src": "def count_leaves(lst):\n    count = 0\n    for item in lst:\n        if isinstance(item, list):\n            count += count_leaves(item)\n        else:\n            count += 1\n    return count\n",
+  "cases": [
+    {"case_id": 0, "args": [[]], "expect": 0},
+    {"case_id": 1, "args": [[1, 2]]], "expect": 2}
+  ]
+}
+```python
+import json
+print(json.dumps({"task_id": 1, "entry": "count_leaves", "src": "def count_leaves(lst):\n    count = 0\n    for item in lst:\n        if isinstance(item, list):\n            count += count_leaves(item)\n        else:\n            count += 1\n    return count", "cases": [{"case_id": 0, "args": [[]], "expect": 0}, {"case_id": 1, "args": [[1, 2]]}, ]}, indent=4))
+```

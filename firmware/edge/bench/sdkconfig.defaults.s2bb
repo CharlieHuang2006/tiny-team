@@ -1,0 +1,10 @@
+# S2-03 black-box lane (-B build-s2-bb).
+#
+# Base: sdkconfig.t16-edge (ESP-NOW) + the USB-memory defaults, plus the bb
+# lane.  The probe is kept: it costs ~1 KB and lets the card be re-probed
+# without a rebuild.
+CONFIG_ESP_CONSOLE_SECONDARY_NONE=y
+CONFIG_BENCH_USBMEM=y
+CONFIG_BENCH_USBMEM_SEED=y
+CONFIG_BENCH_S2_PROBE=y
+CONFIG_BENCH_BB=y

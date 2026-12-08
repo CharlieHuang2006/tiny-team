@@ -1,0 +1,63 @@
+{
+ "task_id": 25243,
+ "entry": "int_to_roman",
+ "src": "def int_to_roman(n):\n    out = ''\n    while n >= 1000:\n        out = out + 'M'\n        n -= 1000\n    while n >= 500:\n        out = out + 'D'\n        n -= 500\n    while n >= 100:\n        out = out + 'C'\n        n -= 100\n    while n >= 50:\n        out = out + 'L'\n        n -= 50\n    while n >= 10:\n        out = out + 'X'\n        n -= 10\n    while n >= 5:\n        out = out + 'V'\n        n -= 5\n    while n >= 1:\n        out = out + 'I'\n        n -= 1\n    out = out.replace('DCCCC', 'CM').replace('CCCC', 'CD')\n    out = out.replace('LXXXX', 'XC').replace('XXXX', 'XL')\n    out = out.replace('VIIII', 'IX').replace('IIII', 'IV')\n    return out\n",
+ "cases": [
+  {
+   "case_id": 0,
+   "args": [
+    1
+   ],
+   "expect": "I"
+  },
+  {
+   "case_id": 1,
+   "args": [
+    4
+   ],
+   "expect": "IV"
+  },
+  {
+   "case_id": 2,
+   "args": [
+    9
+   ],
+   "expect": "IX"
+  },
+  {
+   "case_id": 3,
+   "args": [
+    40
+   ],
+   "expect": "XL"
+  },
+  {
+   "case_id": 4,
+   "args": [
+    58
+   ],
+   "expect": "LVIII"
+  },
+  {
+   "case_id": 5,
+   "args": [
+    1994
+   ],
+   "expect": "MCMXCIV"
+  },
+  {
+   "case_id": 6,
+   "args": [
+    3999
+   ],
+   "expect": "MMMCMXCIX"
+  },
+  {
+   "case_id": 7,
+   "args": [
+    444
+   ],
+   "expect": "CDXLIV"
+  }
+ ]
+}

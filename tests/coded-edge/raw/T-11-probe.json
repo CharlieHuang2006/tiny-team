@@ -1,0 +1,283 @@
+{
+ "burst": [],
+ "mac": "02:00:00:00:00:01",
+ "port": "/dev/cu.usbserial-COORD",
+ "runs": [
+  {
+   "dt": null,
+   "id": 6000,
+   "note": "no reply within 6 s (unknown, not 0)",
+   "ok": null,
+   "req_bytes": 237,
+   "run": 0,
+   "stale": 0
+  },
+  {
+   "dt": null,
+   "id": 6001,
+   "note": "no reply within 6 s (unknown, not 0)",
+   "ok": null,
+   "req_bytes": 237,
+   "run": 1,
+   "stale": 0
+  },
+  {
+   "dt": null,
+   "id": 6002,
+   "note": "no reply within 6 s (unknown, not 0)",
+   "ok": null,
+   "req_bytes": 237,
+   "run": 2,
+   "stale": 0
+  },
+  {
+   "dt": null,
+   "id": 6003,
+   "note": "no reply within 6 s (unknown, not 0)",
+   "ok": null,
+   "req_bytes": 237,
+   "run": 3,
+   "stale": 0
+  },
+  {
+   "dt": null,
+   "id": 6004,
+   "note": "no reply within 6 s (unknown, not 0)",
+   "ok": null,
+   "req_bytes": 237,
+   "run": 4,
+   "stale": 0
+  },
+  {
+   "dt": null,
+   "id": 6005,
+   "note": "no reply within 6 s (unknown, not 0)",
+   "ok": null,
+   "req_bytes": 237,
+   "run": 5,
+   "stale": 0
+  },
+  {
+   "dt": null,
+   "id": 6006,
+   "note": "no reply within 6 s (unknown, not 0)",
+   "ok": null,
+   "req_bytes": 237,
+   "run": 6,
+   "stale": 0
+  },
+  {
+   "dt": null,
+   "id": 6007,
+   "note": "no reply within 6 s (unknown, not 0)",
+   "ok": null,
+   "req_bytes": 237,
+   "run": 7,
+   "stale": 0
+  },
+  {
+   "dt": null,
+   "id": 6008,
+   "note": "no reply within 6 s (unknown, not 0)",
+   "ok": null,
+   "req_bytes": 237,
+   "run": 8,
+   "stale": 0
+  },
+  {
+   "dt": null,
+   "id": 6009,
+   "note": "no reply within 6 s (unknown, not 0)",
+   "ok": null,
+   "req_bytes": 237,
+   "run": 9,
+   "stale": 0
+  },
+  {
+   "dt": null,
+   "id": 6010,
+   "note": "no reply within 6 s (unknown, not 0)",
+   "ok": null,
+   "req_bytes": 237,
+   "run": 10,
+   "stale": 0
+  },
+  {
+   "dt": null,
+   "id": 6011,
+   "note": "no reply within 6 s (unknown, not 0)",
+   "ok": null,
+   "req_bytes": 237,
+   "run": 11,
+   "stale": 0
+  },
+  {
+   "dt": null,
+   "id": 6012,
+   "note": "no reply within 6 s (unknown, not 0)",
+   "ok": null,
+   "req_bytes": 237,
+   "run": 12,
+   "stale": 0
+  },
+  {
+   "dt": null,
+   "id": 6013,
+   "note": "no reply within 6 s (unknown, not 0)",
+   "ok": null,
+   "req_bytes": 237,
+   "run": 13,
+   "stale": 0
+  },
+  {
+   "dt": null,
+   "id": 6014,
+   "note": "no reply within 6 s (unknown, not 0)",
+   "ok": null,
+   "req_bytes": 237,
+   "run": 14,
+   "stale": 0
+  },
+  {
+   "dt": null,
+   "id": 6015,
+   "note": "no reply within 6 s (unknown, not 0)",
+   "ok": null,
+   "req_bytes": 237,
+   "run": 15,
+   "stale": 0
+  },
+  {
+   "dt": null,
+   "id": 6016,
+   "note": "no reply within 6 s (unknown, not 0)",
+   "ok": null,
+   "req_bytes": 237,
+   "run": 16,
+   "stale": 0
+  },
+  {
+   "dt": null,
+   "id": 6017,
+   "note": "no reply within 6 s (unknown, not 0)",
+   "ok": null,
+   "req_bytes": 237,
+   "run": 17,
+   "stale": 0
+  },
+  {
+   "dt": null,
+   "id": 6018,
+   "note": "no reply within 6 s (unknown, not 0)",
+   "ok": null,
+   "req_bytes": 237,
+   "run": 18,
+   "stale": 0
+  },
+  {
+   "dt": null,
+   "id": 6019,
+   "note": "no reply within 6 s (unknown, not 0)",
+   "ok": null,
+   "req_bytes": 237,
+   "run": 19,
+   "stale": 0
+  },
+  {
+   "dt": null,
+   "id": 6020,
+   "note": "no reply within 6 s (unknown, not 0)",
+   "ok": null,
+   "req_bytes": 237,
+   "run": 20,
+   "stale": 0
+  },
+  {
+   "dt": null,
+   "id": 6021,
+   "note": "no reply within 6 s (unknown, not 0)",
+   "ok": null,
+   "req_bytes": 237,
+   "run": 21,
+   "stale": 0
+  },
+  {
+   "dt": null,
+   "id": 6022,
+   "note": "no reply within 6 s (unknown, not 0)",
+   "ok": null,
+   "req_bytes": 237,
+   "run": 22,
+   "stale": 0
+  },
+  {
+   "dt": null,
+   "id": 6023,
+   "note": "no reply within 6 s (unknown, not 0)",
+   "ok": null,
+   "req_bytes": 237,
+   "run": 23,
+   "stale": 0
+  },
+  {
+   "dt": null,
+   "id": 6024,
+   "note": "no reply within 6 s (unknown, not 0)",
+   "ok": null,
+   "req_bytes": 237,
+   "run": 24,
+   "stale": 0
+  },
+  {
+   "dt": null,
+   "id": 6025,
+   "note": "no reply within 6 s (unknown, not 0)",
+   "ok": null,
+   "req_bytes": 237,
+   "run": 25,
+   "stale": 0
+  },
+  {
+   "dt": null,
+   "id": 6026,
+   "note": "no reply within 6 s (unknown, not 0)",
+   "ok": null,
+   "req_bytes": 237,
+   "run": 26,
+   "stale": 0
+  },
+  {
+   "dt": null,
+   "id": 6027,
+   "note": "no reply within 6 s (unknown, not 0)",
+   "ok": null,
+   "req_bytes": 237,
+   "run": 27,
+   "stale": 0
+  },
+  {
+   "dt": null,
+   "id": 6028,
+   "note": "no reply within 6 s (unknown, not 0)",
+   "ok": null,
+   "req_bytes": 237,
+   "run": 28,
+   "stale": 0
+  },
+  {
+   "dt": null,
+   "id": 6029,
+   "note": "no reply within 6 s (unknown, not 0)",
+   "ok": null,
+   "req_bytes": 237,
+   "run": 29,
+   "stale": 0
+  }
+ ],
+ "summary": {
+  "n_replied": 0,
+  "n_singles": 30,
+  "n_value_ok": 0
+ },
+ "tag": "after"
+}

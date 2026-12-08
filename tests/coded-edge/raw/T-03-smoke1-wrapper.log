@@ -1,0 +1,73 @@
+=== batch 0  id-base 1000  (mesh settled 25s)
+booting: draining 0s
+[00] seed=20261128 coded=False t_k=None copies=0 direct=False t=None local=0.010ms
+{
+ "arrived": {
+  "max": 0,
+  "median": 0,
+  "min": 0,
+  "n": 1
+ },
+ "block_rows": 10,
+ "coded_attempts": 1,
+ "coded_ok": 0,
+ "coded_t_all_s": {
+  "n": 0
+ },
+ "coded_t_k_s": {
+  "n": 0
+ },
+ "decode_ms": {
+  "n": 0
+ },
+ "direct_bytes": {
+  "max": 240,
+  "median": 240,
+  "min": 240,
+  "n": 1
+ },
+ "direct_ok": 0,
+ "direct_t_s": {
+  "n": 0
+ },
+ "encoding": "parity",
+ "k": 2,
+ "line_bytes_here": 240,
+ "line_cap_bytes": 254,
+ "local_ms": {
+  "max": 0.01,
+  "median": 0.01,
+  "min": 0.01,
+  "n": 1
+ },
+ "max_block_rows_here": 10,
+ "max_cells_per_shard": 64,
+ "n": 3,
+ "physical_copies": {
+  "max": 0,
+  "median": 0,
+  "min": 0,
+  "n": 1
+ },
+ "redundancy": 1.5,
+ "rejected": {
+  "max": 0,
+  "median": 0,
+  "min": 0,
+  "n": 1
+ },
+ "req_bytes": {
+  "max": 237,
+  "median": 237,
+  "min": 237,
+  "n": 1
+ },
+ "runs": 1,
+ "seed": 20261128,
+ "task": "mv",
+ "to_local": [],
+ "vec_len": 4
+}
+--- batch 0 rc=0
+{"coded_ok": 0, "name": "smoke1", "runs": 1, "summary": "raw/T-03-smoke1-summary.json"}
+wrapper rc=0

@@ -1,0 +1,48 @@
+{
+ "task_id": 1314,
+ "entry": "is_palindrome",
+ "cases": [
+  {
+   "case_id": 0,
+   "args": [
+    ""
+   ],
+   "expect": true
+  },
+  {
+   "case_id": 1,
+   "args": [
+    "a"
+   ],
+   "expect": true
+  },
+  {
+   "case_id": 2,
+   "args": [
+    "Ab a"
+   ],
+   "expect": true
+  },
+  {
+   "case_id": 3,
+   "args": [
+    "abc"
+   ],
+   "expect": false
+  },
+  {
+   "case_id": 4,
+   "args": [
+    "ab ba"
+   ],
+   "expect": true
+  },
+  {
+   "case_id": 5,
+   "args": [
+    "A b C"
+   ],
+   "expect": false
+  }
+ ]
+}

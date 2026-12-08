@@ -1,0 +1,402 @@
+# T-10 probe tag=after port=/dev/cu.usbserial-COORD baud=115200 runs=10 interval=10.0 burst=3 gap=0.3 base_id=4000 seed=20261201 reset=False settle=22
+>>> run=0 id=4000 237B t=0.000
+[r] t<=0.523 [route] cc -> mesh broadcast: {"t":"cc","i":4000,"o":"mv","r":0,"w":10,"n":4,"M":"244ee71bf79a3fcb261d3bce31722a43fe53ff3f114de427edc515d23ac523eb5280f4a3e2f909c9d3e17440d76f2cc99ff3a94618c14dfcc8352a16dc3f89fb9b048e82f530a5ea545599038d89d755","v":"d7a8b80240826530"}
+[r] t<=0.523 REC t=17s wave=-0.050 bal=617626324694534 h1=1.110 L=1889 C=200 R=575
+[r] t<=1.065 [0;32mI (24365) mesh: mesh event id=8[0m
+[r] t<=1.065 I (24365) mesh: [wifi]disconnected reason:201(), continuous:1/max:12, root, vote(,)<><>
+[r] t<=1.065 I (24425) wifi:max connection, deauth!
+[r] t<=1.592 REC t=18s wave=-0.023 bal=-926510094425920 h1=1.074 L=2049 C=200 R=575
+[r] t<=2.125 I (25585) wifi:station: 02:00:00:00:00:02 leave, AID = 1, reason = 15, bss_flags is 34311266, bss:0x3fffe564
+[r] t<=2.125 I (25595) wifi:new:<1,0>, old:<1,1>, ap:<1,1>, sta:<0,0>, prof:1, snd_ch_cfg:0x0
+[r] t<=2.125 I (25605) wifi:scan in process, ignore set current channel
+[r] t<=2.125 [0;32mI (25605) mesh: mesh event id=4[0m
+[r] t<=2.628 REC t=19s wave=+0.020 bal=-926510094425920 h1=1.042 L=2201 C=200 R=575
+[r] t<=3.664 REC t=20s wave=+0.017 bal=-926510094425920 h1=1.030 L=2343 C=218 R=575
+[r] t<=3.664 I (27245) mesh: [wifi]disconnected reason:201(), continuous:2/max:12, root, vote(,)<><>
+[r] t<=3.664 [0;32mI (27245) mesh: mesh event id=8[0m
+[r] t<=3.664 I (27305) wifi:max connection, deauth!
+[r] t<=3.664 I (27315) wifi:new:<1,1>, old:<1,0>, ap:<1,1>, sta:<0,0>, prof:1, snd_ch_cfg:0x0
+[r] t<=4.208 I (27315) wifi:scan in process, ignore set current channel
+[r] t<=4.208 I (27315) wifi:station: 02:00:00:00:00:02 join, AID=1, bgn, 40U
+[r] t<=4.208 [0;32mI (27335) mesh: mesh event id=25[0m
+[r] t<=4.208 REC t=21s wave=-0.107 bal=926510094425920 h1=1.068 L=2409 C=251 R=628
+[r] t<=4.759 I (28005) wifi:max connection, deauth!
+[r] t<=5.275 REC t=22s wave=+0.011 bal=-926510094425920 h1=1.120 L=2451 C=291 R=706
+[r] t<=5.275 I (28935) wifi:max connection, deauth!
+[r] t<=6.300 REC t=23s wave=+0.008 bal=926510094425920 h1=1.136 L=2532 C=306 R=770
+[r] t<=6.841 [0;32mI (30115) mesh: mesh event id=8[0m
+[r] t<=6.841 I (30115) mesh: [wifi]disconnected reason:201(), continuous:3/max:12, root, vote(,)<><>
+[r] t<=6.841 I (30275) wifi:max connection, deauth!
+[r] t<=7.358 REC t=24s wave=-0.025 bal=-193710244 h1=1.194 L=2550 C=369 R=849
+[r] t<=7.865 I (31185) wifi:max connection, deauth!
+[r] t<=7.865 I (31335) wifi:station: 02:00:00:00:00:02 leave, AID = 1, reason = 15, bss_flags is 34311266, bss:0x3fffe564
+[r] t<=7.865 I (31345) wifi:new:<1,0>, old:<1,1>, ap:<1,1>, sta:<0,0>, prof:1, snd_ch_cfg:0x0
+[r] t<=7.865 I (31355) wifi:scan in process, ignore set current channel
+[r] t<=7.865 [0;32mI (31355) mesh: mesh event id=4[0m
+[r] t<=7.865 I (31495) wifi:new:<1,1>, old:<1,0>, ap:<1,1>, sta:<0,0>, prof:1, snd_ch_cfg:0x0
+[r] t<=7.865 I (31505) wifi:scan in process, ignore set current channel
+[r] t<=7.865 I (31505) wifi:station: 02:00:00:00:00:02 join, AID=1, bgn, 40U
+[r] t<=7.865 W (31525) wifi:m f probe req l=0
+[r] t<=7.865 
+[r] t<=8.418 [0;32mI (31525) mesh: mesh event id=25[0m
+[r] t<=8.418 REC t=25s wave=+0.008 bal=926510094425920 h1=1.197 L=2640 C=377 R=903
+[r] t<=8.970 I (32205) wifi:max connection, deauth!
+[r] t<=9.483 REC t=26s wave=+0.029 bal=926510094425920 h1=1.228 L=2640 C=377 R=1055
+[r] t<=9.483 I (33005) mesh: [wifi]disconnected reason:201(), continuous:4/max:12, root, vote(,)<><>
+[r] t<=9.483 [0;32mI (33005) mesh: mesh event id=8[0m
+[r] t<=9.483 I (33025) wifi:max connection, deauth!
+[r] t<=10.519 REC t=27s wave=+0.051 bal=926510094425920 h1=1.252 L=2640 C=377 R=1215
+[r] t<=11.599 REC t=28s wave=-0.037 bal=926510094425920 h1=1.270 L=2640 C=377 R=1375
+[r] t<=11.599 I (35085) wifi:max connection, deauth!
+[r] t<=12.653 REC t=29s wave=+0.088 bal=926510094425920 h1=1.282 L=2640 C=377 R=1535
+[r] t<=12.653 I (35855) wifi:station: 02:00:00:00:00:02 leave, AID = 1, reason = 15, bss_flags is 756834, bss:0x3fffe564
+[r] t<=12.653 I (35865) wifi:new:<1,0>, old:<1,1>, ap:<1,1>, sta:<0,0>, prof:1, snd_ch_cfg:0x0
+[r] t<=12.653 I (35875) wifi:scan in process, ignore set current channel
+[r] t<=12.653 [0;32mI (35875) mesh: mesh event id=4[0m
+[r] t<=12.653 I (35875) mesh: [wifi]disconnected reason:201(), continuous:5/max:12, root, vote(,)<><>
+[r] t<=12.653 [0;32mI (35885) mesh: mesh event id=8[0m
+[r] t<=12.653 I (35905) wifi:max connection, deauth!
+[r] t<=13.689 REC t=30s wave=-0.103 bal=926510094425920 h1=1.307 L=2640 C=415 R=1649
+[r] t<=14.210 REC t=31s wave=+0.013 bal=-926510094425920 h1=1.298 L=2776 C=424 R=1664
+[r] t<=14.712 I (37955) wifi:max connection, deauth!
+[r] t<=15.232 I (38745) mesh: [wifi]disconnected reason:201(), continuous:6/max:12, root, vote(,)<><>
+[r] t<=15.232 [0;32mI (38745) mesh: mesh event id=8[0m
+[r] t<=15.232 I (38775) wifi:max connection, deauth!
+[r] t<=15.232 REC t=32s wave=+0.073 bal=-926510094425919 h1=1.282 L=2935 C=425 R=1664
+[r] t<=16.299 REC t=33s wave=+0.070 bal=-926510092034396 h1=1.282 L=3064 C=452 R=1668
+[r] t<=17.365 I (40805) wifi:max connection, deauth!
+[r] t<=17.365 I (40815) wifi:new:<1,1>, old:<1,0>, ap:<1,1>, sta:<0,0>, prof:1, snd_ch_cfg:0x0
+[r] t<=17.365 I (40815) wifi:scan in process, ignore set current channel
+[r] t<=17.365 I (40815) wifi:station: 02:00:00:00:00:02 join, AID=1, bgn, 40U
+[r] t<=17.365 [0;32mI (40835) mesh: mesh event id=25[0m
+[r] t<=17.365 REC t=34s wave=+0.010 bal=926510094425920 h1=1.291 L=3064 C=452 R=1828
+[r] t<=18.407 I (41625) mesh: [wifi]disconnected reason:201(), continuous:0/max:12, root, vote(,)<><>
+[r] t<=18.407 [0;32mI (41625) mesh: mesh event id=8[0m
+[r] t<=18.407 I (41625) wifi:max connection, deauth!
+[r] t<=18.407 REC t=35s wave=+0.014 bal=926510094425920 h1=1.297 L=3064 C=452 R=1988
+[r] t<=18.947 I (42065) wifi:station: 02:00:00:00:00:02 join, AID=1, bgn, 40U
+[r] t<=18.947 [0;32mI (42065) mesh: mesh event id=25[0m
+[r] t<=18.947 I (42555) wifi:max connection, deauth!
+[r] t<=19.494 REC t=36s wave=-0.042 bal=-926510094425920 h1=1.305 L=3100 C=472 R=2084
+    no reply within 20 s - unknown, not 0 s
+>>> run=1 id=4001 237B t=0.000
+[r] t<=0.537 REC t=37s wave=-0.003 bal=0 h1=1.319 L=3204 C=528 R=2084
+[r] t<=0.537 I (44085) wifi:max connection, deauth!
+[r] t<=0.537 I (44485) mesh: [wifi]disconnected reason:201(), continuous:1/max:12, root, vote(,)<><>
+[r] t<=0.537 [0;32mI (44485) mesh: mesh event id=8[0m
+[r] t<=0.537 I (44805) wifi:max connection, deauth!
+[r] t<=0.537 I (44805) wifi:max connection, deauth!
+[r] t<=0.537 W (44805) wifi:no need to send deauth when softap is sending deauth
+[r] t<=0.537 I (44805) wifi:max connection, deauth!
+[r] t<=0.537 W (44805) wifi:no need to send deauth when softap is sending deauth
+[r] t<=0.537 I (44825) wifi:max connection, deauth!
+[r] t<=0.537 W (44825) wifi:no need to send deauth when softap is sending deauth
+[r] t<=0.537 I (44825) wifi:max connection, deauth!
+[r] t<=0.537 W (44835) wifi:no need to send deauth when softap is sending deauth
+[r] t<=0.537 I (44835) wifi:max connection, deauth!
+[r] t<=0.537 W (44835) wifi:no need to send deauth when softap is sending deauth
+[r] t<=0.537 I (44855) wifi:max connection, deauth!
+[r] t<=0.537 W (44855) wifi:no need to send deauth when softap is sending deauth
+[r] t<=0.537 I (44855) wifi:max connection, deauth!
+[r] t<=0.537 W (44855) wifi:no need to send deauth when softap is sending deauth
+[r] t<=0.537 REC t=38s wave=-0.016 bal=-926510094425920 h1=1.336 L=3295 C=597 R=2084
+[r] t<=0.537 REC t=39s wave=+0.015 bal=926510094425920 h1=1.341 L=3300 C=603 R=2217
+[r] t<=0.537 I (45875) mesh: [scan]new scanning time:600ms, beacon interval:300ms
+[r] t<=0.537 I (46145) wifi:station: 02:00:00:00:00:02 leave, AID = 1, reason = 15, bss_flags is 34311266, bss:0x3fffe564
+[r] t<=0.537 I (46155) wifi:new:<1,0>, old:<1,1>, ap:<1,1>, sta:<0,0>, prof:1, snd_ch_cfg:0x0
+[r] t<=0.537 I (46165) wifi:scan in process, ignore set current channel
+[r] t<=0.537 I (46165) mesh: [scan]new scanning time:300ms, beacon interval:100ms
+[r] t<=0.537 [0;32mI (46165) mesh: mesh event id=4[0m
+[r] t<=0.537 REC t=40s wave=-0.021 bal=926510094425920 h1=1.343 L=3300 C=603 R=2377
+[r] t<=0.537 [0;32mI (47355) mesh: mesh event id=8[0m
+[r] t<=0.537 I (47355) mesh: [wifi]disconnected reason:201(), continuous:2/max:12, root, vote(,)<><>
+[r] t<=0.537 I (47475) wifi:new:<1,1>, old:<1,0>, ap:<1,1>, sta:<0,0>, prof:1, snd_ch_cfg:0x0
+[r] t<=0.537 I (47475) wifi:scan in process, ignore set current channel
+[r] t<=0.537 I (47475) wifi:station: 02:00:00:00:00:02 join, AID=1, bgn, 40U
+[r] t<=0.537 [0;32mI (47495) mesh: mesh event id=25[0m
+[r] t<=0.537 I (47665) wifi:max connection, deauth!
+[r] t<=0.537 REC t=41s wave=+0.017 bal=926510094425920 h1=1.344 L=3300 C=603 R=2537
+[r] t<=0.537 W (48445) wifi:m f probe req l=0
+[r] t<=0.537 
+[r] t<=0.537 I (48595) wifi:max connection, deauth!
+[r] t<=0.537 REC t=42s wave=-0.032 bal=926510094425920 h1=1.343 L=3300 C=603 R=2689
+[r] t<=0.537 W (48905) wifi:m f probe req l=0
+[r] t<=0.537 
+[r] t<=0.537 REC t=43s wave=-0.100 bal=926510094425920 h1=1.341 L=3300 C=603 R=2849
+[r] t<=0.537 I (50225) wifi:max connection, deauth!
+[r] t<=0.537 I (50235) mesh: [wifi]disconnected reason:201(), continuous:3/max:12, root, vote(,)<><>
+[r] t<=0.537 [0;32mI (50235) mesh: mesh event id=8[0m
+[r] t<=0.537 REC t=44s wave=+0.064 bal=926510094425920 h1=1.339 L=3300 C=603 R=3009
+[r] t<=0.537 I (51155) wifi:max connection, deauth!
+[r] t<=0.537 I (51585) wifi:station: 02:00:00:00:00:02 leave, AID = 1, reason = 15, bss_flags is 34311266, bss:0x3fffe564
+[r] t<=0.537 I (51585) wifi:new:<1,0>, old:<1,1>, ap:<1,1>, sta:<0,0>, prof:1, snd_ch_cfg:0x0
+[r] t<=0.537 I (51605) wifi:scan in process, ignore set current channel
+[r] t<=0.537 [0;32mI (51605) mesh: mesh event id=4[0m
+[r] t<=0.537 REC t=45s wave=+0.010 bal=926510094425920 h1=1.335 L=3300 C=603 R=3161
+[r] t<=0.537 REC t=46s wave=+0.021 bal=926510094425920 h1=1.331 L=3300 C=603 R=3321
+[r] t<=0.537 I (53095) wifi:max connection, deauth!
+[r] t<=0.537 [0;32mI (53105) mesh: mesh event id=8[0m
+[r] t<=0.537 I (53105) wifi:I (53105) mesh: [wifi]disconnected reason:201(), continuous:4/max:12, root, vote(,)<><>
+[r] t<=0.537 new:<1,1>, old:<1,0>, ap:<1,1>, sta:<0,0>, prof:1, snd_ch_cfg:0x0
+[r] t<=0.537 I (53125) wifi:station: 02:00:00:00:00:02 join, AID=1, bgn, 40U
+[r] t<=0.537 [0;32mI (53125) mesh: mesh event id=25[0m
+[r] t<=0.537 [route] cc -> mesh broadcast: {"t":"cc","i":4001,"o":"mv","r":0,"w":10,"n":4,"M":"2ae79c2b4f8702ffbaece06c21f6e715819e3c958be93c7b022d4d3179658eca093fdab45552a71d26af27cd132a8fde1121afa255724f7baa32ac845f067f8e698439747130ad18881f4a356d1e1cfa","v":"622d8bcaac37a472"}
+[r] t<=0.537 REC t=47s wave=+0.009 bal=926510094425920 h1=1.328 L=3300 C=609 R=3475
+[r] t<=1.582 REC t=48s wave=+0.009 bal=-926510094425920 h1=1.330 L=3368 C=627 R=3541
+[r] t<=2.610 REC t=49s wave=-0.017 bal=-926510094425920 h1=1.335 L=3498 C=657 R=3541
+[r] t<=2.610 [0;32mI (55985) mesh: mesh event id=8[0m
+[r] t<=2.610 I (55985) mesh: [wifi]disconnected reason:201(), continuous:5/max:12, root, vote(,)<><>
+[r] t<=2.610 I (56065) wifi:max connection, deauth!
+[r] t<=3.681 REC t=50s wave=+0.020 bal=926510094425920 h1=1.335 L=3563 C=668 R=3625
+[r] t<=3.681 I (57185) wifi:station: 02:00:00:00:00:02 leave, AID = 1, reason = 15, bss_flags is 34311266, bss:0x3fffe564
+[r] t<=3.681 I (57195) wifi:new:<1,0>, old:<1,1>, ap:<1,1>, sta:<0,0>, prof:1, snd_ch_cfg:0x0
+[r] t<=3.681 I (57205) wifi:scan in process, ignore set current channel
+[r] t<=3.681 [0;32mI (57205) mesh: mesh event id=4[0m
+[r] t<=4.224 REC t=51s wave=-0.074 bal=926510094425920 h1=1.330 L=3563 C=668 R=3777
+[r] t<=5.256 REC t=52s wave=-0.026 bal=-926510094425920 h1=1.346 L=3597 C=736 R=3835
+[r] t<=5.256 I (58855) mesh: [wifi]disconnected reason:201(), continuous:6/max:12, root, vote(,)<><>
+[r] t<=5.256 [0;32mI (58855) mesh: mesh event id=8[0m
+[r] t<=5.256 I (58935) wifi:new:<1,1>, old:<1,0>, ap:<1,1>, sta:<0,0>, prof:1, snd_ch_cfg:0x0
+[r] t<=5.256 I (58945) wifi:scan in process, ignore set current channel
+[r] t<=5.790 I (58945) wifi:station: 02:00:00:00:00:02 join, AID=1, bgn, 40U
+[r] t<=5.790 [0;32mI (58965) mesh: mesh event id=25[0m
+[r] t<=6.317 REC t=53s wave=+0.034 bal=926510094425920 h1=1.344 L=3669 C=743 R=3916
+[r] t<=6.848 I (60365) wifi:max connection, deauth!
+[r] t<=7.391 REC t=54s wave=-0.027 bal=926510094425920 h1=1.339 L=3669 C=743 R=4068
+[r] t<=8.408 [0;32mI (61715) mesh: mesh event id=8[0m
+[r] t<=8.408 I (61715) mesh: [wifi]disconnected reason:201(), continuous:0/max:12, root, vote(,)<><>
+[r] t<=8.408 REC t=55s wave=-0.016 bal=926510094425920 h1=1.334 L=3669 C=743 R=4228
+[r] t<=9.457 REC t=56s wave=-0.031 bal=926510094425920 h1=1.328 L=3669 C=743 R=4388
+[r] t<=9.457 I (63075) wifi:station: 02:00:00:00:00:02 leave, AID = 1, reason = 15, bss_flags is 34311266, bss:0x3fffe564
+[r] t<=9.457 I (63075) wifi:new:<1,0>, old:<1,1>, ap:<1,1>, sta:<0,0>, prof:1, snd_ch_cfg:0x0
+[r] t<=9.457 I (63085) wifi:scan in process, ignore set current channel
+[r] t<=9.457 [0;32mI (63085) mesh: mesh event id=4[0m
+[r] t<=10.005 I (63235) wifi:max connection, deauth!
+[r] t<=10.005 I (63235) wifi:max connection, deauth!
+[r] t<=10.525 REC t=57s wave=-0.010 bal=922697295683427 h1=1.330 L=3669 C=770 R=4513
+[r] t<=11.075 I (64585) mesh: [wifi]disconnected reason:201(), continuous:1/max:12, root, vote(,)<><>
+[r] t<=11.075 [0;32mI (64585) mesh: mesh event id=8[0m
+[r] t<=11.633 REC t=58s wave=+0.082 bal=-926510094425920 h1=1.346 L=3758 C=841 R=4513
+[r] t<=11.633 I (65185) wifi:max connection, deauth!
+[r] t<=11.633 I (65185) wifi:new:<1,1>, old:<1,0>, ap:<1,1>, sta:<0,0>, prof:1, snd_ch_cfg:0x0
+[r] t<=11.633 I (65185) wifi:scan in process, ignore set current channel
+[r] t<=11.633 I (65185) wifi:station: 02:00:00:00:00:02 join, AID=1, bgn, 40U
+[r] t<=11.633 [0;32mI (65215) mesh: mesh event id=25[0m
+[r] t<=12.180 REC t=59s wave=-0.056 bal=926510094425920 h1=1.343 L=3771 C=847 R=4646
+[r] t<=13.260 REC t=60s wave=-0.052 bal=926510094425920 h1=1.337 L=3771 C=847 R=4806
+[r] t<=13.260 REC DONE
+[r] t<=13.766 [0;32mI (67455) mesh: mesh event id=8[0m
+[r] t<=14.280 I (67455) mesh: [wifi]disconnected reason:201(), continuous:2/max:12, root, vote(,)<><>
+[r] t<=14.813 W (68225) wifi:m f probe req l=0
+[r] t<=14.813 
+[r] t<=15.338 W (68685) wifi:m f probe req l=0
+[r] t<=15.338 
+[r] t<=15.891 I (69505) wifi:station: 02:00:00:00:00:02 leave, AID = 1, reason = 15, bss_flags is 34311266, bss:0x3fffe564
+[r] t<=15.891 I (69505) wifi:new:<1,0>, old:<1,1>, ap:<1,1>, sta:<0,0>, prof:1, snd_ch_cfg:0x0
+[r] t<=15.891 I (69525) wifi:scan in process, ignore set current channel
+[r] t<=15.891 [0;32mI (69525) mesh: mesh event id=4[0m
+[r] t<=16.946 I (70305) wifi:max connection, deauth!
+[r] t<=16.946 I (70315) wifi:new:<1,1>, old:<1,0>, ap:<1,1>, sta:<0,0>, prof:1, snd_ch_cfg:0x0
+[r] t<=16.946 I (70315) wifi:scan in process, ignore set current channel
+[r] t<=16.946 I (70325) wifi:station: 02:00:00:00:00:02 join, AID=1, bgn, 40U
+[r] t<=16.946 [0;32mI (70345) mesh: mesh event id=25[0m
+[r] t<=16.946 I (70345) mesh: [wifi]disconnected reason:201(), continuous:3/max:12, root, vote(,)<><>
+[r] t<=16.946 [0;32mI (70345) mesh: mesh event id=8[0m
+[r] t<=17.490 I (71125) wifi:max connection, deauth!
+[r] t<=19.581 [0;32mI (73205) mesh: mesh event id=8[0m
+[r] t<=19.581 I (73205) mesh: [wifi]disconnected reason:201(), continuous:4/max:12, root, vote(,)<><>
+    no reply within 20 s - unknown, not 0 s
+>>> run=2 id=4002 237B t=0.000
+[r] t<=0.522 I (74405) wifi:station: 02:00:00:00:00:02 leave, AID = 1, reason = 15, bss_flags is 34311266, bss:0x3fffe564
+[r] t<=0.522 I (74415) wifi:new:<1,0>, old:<1,1>, ap:<1,1>, sta:<0,0>, prof:1, snd_ch_cfg:0x0
+[r] t<=0.522 I (74425) wifi:scan in process, ignore set current channel
+[r] t<=0.522 [0;32mI (74425) mesh: mesh event id=4[0m
+[r] t<=0.522 I (76075) mesh: [wifi]disconnected reason:201(), continuous:5/max:12, root, vote(,)<><>
+[r] t<=0.522 [0;32mI (76075) mesh: mesh event id=8[0m
+[r] t<=0.522 I (76135) wifi:max connection, deauth!
+[r] t<=0.522 I (76145) wifi:new:<1,1>, old:<1,0>, ap:<1,1>, sta:<0,0>, prof:1, snd_ch_cfg:0x0
+[r] t<=0.522 I (76145) wifi:scan in process, ignore set current channel
+[r] t<=0.522 I (76155) wifi:station: 02:00:00:00:00:03 join, AID=1, bgn, 40U
+[r] t<=0.522 [0;32mI (76175) mesh: mesh event id=25[0m
+[r] t<=0.522 I (76855) wifi:max connection, deauth!
+[r] t<=0.522 W (77615) wifi:m f probe req l=0
+[r] t<=0.522 
+[r] t<=0.522 [0;32mI (78945) mesh: mesh event id=8[0m
+[r] t<=0.522 I (78945) mesh: [wifi]disconnected reason:201(), continuous:6/max:12, root, vote(,)<><>
+[r] t<=0.522 I (79005) wifi:max connection, deauth!
+[r] t<=0.522 I (79725) wifi:max connection, deauth!
+[r] t<=0.522 I (79735) wifi:max connection, deauth!
+[r] t<=0.522 W (79735) wifi:no need to send deauth when softap is sending deauth
+[r] t<=0.522 I (80175) wifi:station: 02:00:00:00:00:03 leave, AID = 1, reason = 15, bss_flags is 34311266, bss:0x3fffe564
+[r] t<=0.522 I (80175) wifi:new:<1,0>, old:<1,1>, ap:<1,1>, sta:<0,0>, prof:1, snd_ch_cfg:0x0
+[r] t<=0.522 I (80185) wifi:scan in process, ignore set current channel
+[r] t<=0.522 [0;32mI (80195) mesh: mesh event id=4[0m
+[r] t<=0.522 I (80335) wifi:max connection, deauth!
+[r] t<=0.522 I (80645) wifi:max connection, deauth!
+[r] t<=0.522 I (81825) mesh: [wifi]disconnected reason:201(), continuous:0/max:12, root, vote(,)<><>
+[r] t<=0.522 [0;32mI (81825) mesh: mesh event id=8[0m
+[r] t<=0.522 I (81875) wifi:new:<1,1>, old:<1,0>, ap:<1,1>, sta:<0,0>, prof:1, snd_ch_cfg:0x0
+[r] t<=0.522 I (81885) wifi:scan in process, ignore set current channel
+[r] t<=0.522 I (81885) wifi:station: 02:00:00:00:00:02 join, AID=1, bgn, 40U
+[r] t<=0.522 [0;32mI (81905) mesh: mesh event id=25[0m
+[r] t<=0.522 I (82285) wifi:max connection, deauth!
+[r] t<=0.522 I (83205) wifi:max connection, deauth!
+[r] t<=0.522 [route] cc -> mesh broadcast: {"t":"cc","i":4002,"o":"mv","r":0,"w":10,"n":4,"M":"e16b20240b72e5452cc34f6f45624f3015e98b20e5695d192174d97117eca229894d6ce3e87170e9b0a1bdb3ae4b2682bff86c494e9a2cc78eb844ee8fe870e5867221a1a42964d6090064f1c39f8479","v":"762809a9fe0b734a"}
+[r] t<=1.064 [0;32mI (84695) mesh: mesh event id=8[0m
+[r] t<=1.064 I (84695) mesh: [wifi]disconnected reason:201(), continuous:1/max:12, root, vote(,)<><>
+[r] t<=1.611 W (85315) wifi:m f probe req l=0
+[r] t<=1.611 
+[r] t<=2.643 I (85905) wifi:station: 02:00:00:00:00:02 leave, AID = 1, reason = 15, bss_flags is 34311266, bss:0x3fffe564
+[r] t<=2.643 I (85905) wifi:new:<1,0>, old:<1,1>, ap:<1,1>, sta:<0,0>, prof:1, snd_ch_cfg:0x0
+[r] t<=2.643 I (85915) wifi:scan in process, ignore set current channel
+[r] t<=2.643 [0;32mI (85925) mesh: mesh event id=4[0m
+[r] t<=2.643 I (86075) wifi:max connection, deauth!
+[r] t<=4.214 I (87565) mesh: [wifi]disconnected reason:201(), continuous:2/max:12, root, vote(,)<><>
+[r] t<=4.214 [0;32mI (87565) mesh: mesh event id=8[0m
+[r] t<=4.214 I (87615) wifi:new:<1,1>, old:<1,0>, ap:<1,1>, sta:<0,0>, prof:1, snd_ch_cfg:0x0
+[r] t<=4.214 I (87615) wifi:scan in process, ignore set current channel
+[r] t<=4.214 I (87615) wifi:station: 02:00:00:00:00:02 join, AID=1, bgn, 40U
+[r] t<=4.214 [0;32mI (87635) mesh: mesh event id=25[0m
+[r] t<=4.770 I (88015) wifi:max connection, deauth!
+[r] t<=5.308 I (88935) wifi:max connection, deauth!
+[r] t<=5.308 W (88945) wifi:m f probe req l=0
+[r] t<=5.308 
+[r] t<=6.831 [0;32mI (90435) mesh: mesh event id=8[0m
+[r] t<=6.831 I (90435) mesh: [wifi]disconnected reason:201(), continuous:3/max:12, root, vote(,)<><>
+[r] t<=6.831 I (90475) wifi:max connection, deauth!
+[r] t<=7.848 I (91185) wifi:max connection, deauth!
+[r] t<=8.375 I (91635) wifi:station: 02:00:00:00:00:02 leave, AID = 1, reason = 15, bss_flags is 34311266, bss:0x3fffe564
+[r] t<=8.375 I (91635) wifi:new:<1,0>, old:<1,1>, ap:<1,1>, sta:<0,0>, prof:1, snd_ch_cfg:0x0
+[r] t<=8.375 I (91655) wifi:scan in process, ignore set current channel
+[r] t<=8.375 [0;32mI (91655) mesh: mesh event id=4[0m
+[r] t<=8.375 I (91815) wifi:new:<1,1>, old:<1,0>, ap:<1,1>, sta:<0,0>, prof:1, snd_ch_cfg:0x0
+[r] t<=8.375 I (91815) wifi:scan in process, ignore set current channel
+[r] t<=8.375 I (91815) wifi:station: 02:00:00:00:00:02 join, AID=1, bgn, 40U
+[r] t<=8.375 [0;32mI (91835) mesh: mesh event id=25[0m
+[r] t<=8.877 I (92525) wifi:max connection, deauth!
+[r] t<=9.916 I (93315) mesh: [wifi]disconnected reason:201(), continuous:4/max:12, root, vote(,)<><>
+[r] t<=9.916 [0;32mI (93315) mesh: mesh event id=8[0m
+[r] t<=9.916 I (93345) wifi:max connection, deauth!
+[r] t<=12.067 I (95385) wifi:max connection, deauth!
+[r] t<=12.615 I (96155) wifi:station: 02:00:00:00:00:02 leave, AID = 1, reason = 15, bss_flags is 34311266, bss:0x3fffe564
+[r] t<=12.615 I (96155) wifi:new:<1,0>, old:<1,1>, ap:<1,1>, sta:<0,0>, prof:1, snd_ch_cfg:0x0
+[r] t<=12.615 I (96165) wifi:scan in process, ignore set current channel
+[r] t<=12.615 [0;32mI (96175) mesh: mesh event id=4[0m
+[r] t<=12.615 [0;32mI (96185) mesh: mesh event id=8[0m
+[r] t<=12.615 I (96185) mesh: [wifi]disconnected reason:201(), continuous:5/max:12, root, vote(,)<><>
+[r] t<=12.615 I (96205) wifi:max connection, deauth!
+[r] t<=14.726 I (98255) wifi:max connection, deauth!
+[r] t<=15.742 I (99045) mesh: [wifi]disconnected reason:201(), continuous:6/max:12, root, vote(,)<><>
+[r] t<=15.742 [0;32mI (99045) mesh: mesh event id=8[0m
+[r] t<=16.785 I (100095) wifi:max connection, deauth!
+[r] t<=16.785 I (100105) wifi:new:<1,1>, old:<1,0>, ap:<1,1>, sta:<0,0>, prof:1, snd_ch_cfg:0x0
+[r] t<=16.785 I (100115) wifi:scan in process, ignore set current channel
+[r] t<=16.785 I (100115) wifi:station: 02:00:00:00:00:02 join, AID=1, bgn, 40U
+[r] t<=16.785 [0;32mI (100135) mesh: mesh event id=25[0m
+[r] t<=18.385 [0;32mI (101925) mesh: mesh event id=8[0m
+[r] t<=18.385 I (101925) mesh: [wifi]disconnected reason:201(), continuous:0/max:12, root, vote(,)<><>
+    no reply within 20 s - unknown, not 0 s
+>>> run=3 id=4003 237B t=0.000
+[r] t<=0.555 I (103985) wifi:max connection, deauth!
+[r] t<=0.555 I (103995) wifi:station: 02:00:00:00:00:02 join, AID=1, bgn, 40U
+[r] t<=0.555 [0;32mI (104005) mesh: mesh event id=25[0m
+[r] t<=0.555 I (104795) mesh: [wifi]disconnected reason:201(), continuous:1/max:12, root, vote(,)<><>
+[r] t<=0.555 [0;32mI (104795) mesh: mesh event id=8[0m
+[r] t<=0.555 I (104815) wifi:max connection, deauth!
+[r] t<=0.555 I (106175) mesh: [scan]new scanning time:600ms, beacon interval:300ms
+[r] t<=0.555 [0;32mI (107665) mesh: mesh event id=8[0m
+[r] t<=0.555 I (107665) mesh: [wifi]disconnected reason:201(), continuous:2/max:12, root, vote(,)<><>
+[r] t<=0.555 I (107775) wifi:max connection, deauth!
+[r] t<=0.555 I (108095) wifi:station: 02:00:00:00:00:02 leave, AID = 1, reason = 15, bss_flags is 34311266, bss:0x3fffe564
+[r] t<=0.555 I (108105) wifi:new:<1,0>, old:<1,1>, ap:<1,1>, sta:<0,0>, prof:1, snd_ch_cfg:0x0
+[r] t<=0.555 I (108115) wifi:scan in process, ignore set current channel
+[r] t<=0.555 [0;32mI (108115) mesh: mesh event id=4[0m
+[r] t<=0.555 I (108115) mesh: [scan]new scanning time:300ms, beacon interval:100ms
+[r] t<=0.555 I (108605) wifi:max connection, deauth!
+[r] t<=0.555 I (110535) mesh: [wifi]disconnected reason:201(), continuous:3/max:12, root, vote(,)<><>
+[r] t<=0.555 [0;32mI (110535) mesh: mesh event id=8[0m
+[r] t<=0.555 I (110545) wifi:max connection, deauth!
+[r] t<=0.555 I (113005) wifi:max connection, deauth!
+[r] t<=0.555 I (113405) mesh: [wifi]disconnected reason:201(), continuous:4/max:12, root, vote(,)<><>
+[r] t<=0.555 [0;32mI (113405) mesh: mesh event id=8[0m
+[r] t<=0.555 I (113445) wifi:new:<1,1>, old:<1,0>, ap:<1,1>, sta:<0,0>, prof:1, snd_ch_cfg:0x0
+[r] t<=0.555 I (113445) wifi:scan in process, ignore set current channel
+[r] t<=0.555 I (113445) wifi:station: 02:00:00:00:00:02 join, AID=1, bgn, 40U
+[r] t<=0.555 [0;32mI (113465) mesh: mesh event id=25[0m
+[r] t<=0.555 I (113715) wifi:max connection, deauth!
+[r] t<=0.555 I (113725) wifi:max connection, deauth!
+[r] t<=0.555 W (113725) wifi:no need to send deauth when softap is sending deauth
+[r] t<=0.555 I (113725) wifi:max connection, deauth!
+[r] t<=0.555 W (113735) wifi:no need to send deauth when softap is sending deauth
+[r] t<=0.555 I (113735) wifi:max connection, deauth!
+[r] t<=0.555 W (113735) wifi:no need to send deauth when softap is sending deauth
+[r] t<=0.555 I (113755) wifi:max connection, deauth!
+[r] t<=0.555 W (113755) wifi:no need to send deauth when softap is sending deauth
+[r] t<=0.555 I (113755) wifi:max connection, deauth!
+[r] t<=0.555 W (113755) wifi:no need to send deauth when softap is sending deauth
+[r] t<=0.555 I (113765) wifi:max connection, deauth!
+[r] t<=0.555 W (113765) wifi:no need to send deauth when softap is sending deauth
+[r] t<=0.555 I (113775) wifi:max connection, deauth!
+[r] t<=0.555 W (113785) wifi:no need to send deauth when softap is sending deauth
+[r] t<=0.555 I (113785) wifi:max connection, deauth!
+[r] t<=0.555 W (113785) wifi:no need to send deauth when softap is sending deauth
+[r] t<=0.555 [route] cc -> mesh broadcast: {"t":"cc","i":4003,"o":"mv","r":0,"w":10,"n":4,"M":"bb087d8102015a4815343440c51a2c2119a0fd9c8728d57b8f6d34265f3f2d078d2aa48455dce15d05635f27a0aa1376e49b97cff8a85f3d2e60e4ffb0ecf028608996f6021b77a3802a8d43f5786625","v":"323b00a190ac4bfa"}
+[r] t<=0.555 W (113865) wifi:m f probe req l=0
+[r] t<=0.555 
+[r] t<=2.168 I (115865) wifi:max connection, deauth!
+[r] t<=2.689 I (116265) mesh: [wifi]disconnected reason:201(), continuous:5/max:12, root, vote(,)<><>
+[r] t<=2.689 [0;32mI (116265) mesh: mesh event id=8[0m
+[r] t<=3.235 I (116585) wifi:max connection, deauth!
+[r] t<=3.235 I (116585) wifi:max connection, deauth!
+[r] t<=3.235 W (116585) wifi:no need to send deauth when softap is sending deauth
+[r] t<=3.235 I (116595) wifi:max connection, deauth!
+[r] t<=3.235 W (116595) wifi:no need to send deauth when softap is sending deauth
+[r] t<=3.235 I (116605) wifi:max connection, deauth!
+[r] t<=3.235 W (116605) wifi:no need to send deauth when softap is sending deauth
+[r] t<=3.235 I (116605) wifi:max connection, deauth!
+[r] t<=3.235 W (116615) wifi:no need to send deauth when softap is sending deauth
+[r] t<=3.235 I (116625) wifi:max connection, deauth!
+[r] t<=3.235 W (116625) wifi:no need to send deauth when softap is sending deauth
+[r] t<=3.235 I (116635) wifi:max connection, deauth!
+[r] t<=3.235 W (116635) wifi:no need to send deauth when softap is sending deauth
+[r] t<=3.235 I (116635) wifi:max connection, deauth!
+[r] t<=3.235 W (116645) wifi:no need to send deauth when softap is sending deauth
+[r] t<=3.763 I (117465) wifi:station: 02:00:00:00:00:02 leave, AID = 1, reason = 15, bss_flags is 34311266, bss:0x3fffe564
+[r] t<=3.763 I (117475) wifi:new:<1,0>, old:<1,1>, ap:<1,1>, sta:<0,0>, prof:1, snd_ch_cfg:0x0
+[r] t<=3.763 I (117485) wifi:scan in process, ignore set current channel
+[r] t<=3.763 [0;32mI (117485) mesh: mesh event id=4[0m
+[r] t<=3.763 I (117525) wifi:max connection, deauth!
+[r] t<=4.290 I (117535) wifi:max connection, deauth!
+[r] t<=5.855 I (119135) mesh: [wifi]disconnected reason:201(), continuous:6/max:12, root, vote(,)<><>
+[r] t<=5.855 [0;32mI (119135) mesh: mesh event id=8[0m
+[r] t<=8.484 [0;32mI (122005) mesh: mesh event id=8[0m
+[r] t<=8.484 I (122005) mesh: [wifi]disconnected reason:201(), continuous:0/max:12, root, vote(,)<><>
+[r] t<=8.484 I (122015) wifi:max connection, deauth!
+[r] t<=11.099 I (124475) wifi:max connection, deauth!
+[r] t<=11.620 I (124865) mesh: [wifi]disconnected reason:201(), continuous:1/max:12, root, vote(,)<><>
+[r] t<=11.620 [0;32mI (124865) mesh: mesh event id=8[0m
+[r] t<=11.620 I (124885) wifi:new:<1,1>, old:<1,0>, ap:<1,1>, sta:<0,0>, prof:1, snd_ch_cfg:0x0
+[r] t<=11.620 I (124885) wifi:scan in process, ignore set current channel
+[r] t<=11.620 I (124895) wifi:station: 02:00:00:00:00:02 join, AID=1, bgn, 40U
+[r] t<=11.620 [0;32mI (124915) mesh: mesh event id=25[0m
+[r] t<=11.620 I (125185) wifi:max connection, deauth!
+[r] t<=11.620 I (125195) wifi:max connection, deauth!
+[r] t<=11.620 W (125195) wifi:no need to send deauth when softap is sending deauth
+[r] t<=11.620 I (125195) wifi:max connection, deauth!
+[r] t<=11.620 W (125205) wifi:no need to send deauth when softap is sending deauth
+[r] t<=11.620 I (125205) wifi:max connection, deauth!
+[r] t<=11.620 W (125205) wifi:no need to send deauth when softap is sending deauth
+[r] t<=11.620 I (125225) wifi:max connection, deauth!
+[r] t<=11.620 W (125225) wifi:no need to send deauth when softap is sending deauth
+[r] t<=11.620 I (125225) wifi:max connection, deauth!
+[r] t<=11.620 W (125225) wifi:no need to send deauth when softap is sending deauth
+[r] t<=11.620 I (125235) wifi:max connection, deauth!
+[r] t<=11.620 W (125235) wifi:no need to send deauth when softap is sending deauth
+[r] t<=11.620 I (125235) wifi:max connection, deauth!
+[r] t<=11.620 W (125255) wifi:no need to send deauth when softap is sending deauth
+[r] t<=11.620 I (125255) wifi:max connection, deauth!
+[r] t<=11.620 W (125255) wifi:no need to send deauth when softap is sending deauth
+[r] t<=13.732 I (127335) wifi:max connection, deauth!
+[r] t<=14.267 I (127485) mesh: [scan]new scanning time:600ms, beacon interval:300ms
+[r] t<=14.267 [0;32mI (127735) mesh: mesh event id=8[0m
+[r] t<=14.267 I (127735) mesh: [wifi]disconnected reason:201(), continuous:2/max:12, root, vote(,)<><>

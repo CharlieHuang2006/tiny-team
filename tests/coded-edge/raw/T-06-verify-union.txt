@@ -1,0 +1,23 @@
+id     replies/probe      want   verdict
+100    2100               v=57cd9a2c033600fd PASS  (both boards answered)
+101    2100               v=781e PASS  (both boards answered)
+102    2100               v=328e5d86e9b1f980 PASS  (both boards answered)
+103    2200               v=036ab1b7609afb88 PASS  (both boards answered)
+104    2200               v=9c53ef6ed55a PASS  (both boards answered)
+200    2200               v=00000000 PASS  (both boards answered)
+201    2100               v=f4dbdf21 PASS  (both boards answered)
+202    2200               v=c5140659 PASS  (both boards answered)
+203    2100               v=fcdf71c1 PASS  (both boards answered)
+204    2100               v=6871283f PASS  (both boards answered)
+301    2000               err E_CAP_MISSING PASS  (both boards answered)
+302    2100               err E_BAD_ARG PASS  (both boards answered)
+303    1100               err E_BAD_ARG PARTIAL  (single reply in every probe)
+401    1200               v=0007 PASS  (both boards answered)
+402    1200               v=0007 PASS  (both boards answered)
+403    1200               v=0006 PASS  (both boards answered)
+405    1200               v=24c2316d PASS  (both boards answered)
+610    1000               v=57cd9a2c033600fd PARTIAL  (single reply in every probe)
+
+checked 18 cc cases; both boards 16, one board 2, failing 0
+E_UNKNOWN_TYPE: none (both units run the T-02+ firmware)
+RESULT: PARTIAL  (16/18 cases shown on both boards)

@@ -1,0 +1,94 @@
+# T-10 probe tag=t16c port=/dev/cu.usbserial-COORD baud=115200 runs=30 interval=2.0 burst=0 gap=0.3 base_id=4000 seed=20261201 reset=True settle=22
+# reset done, settle 22 s
+>>> run=0 id=4000 237B t=0.000
+<   id=4000 r=0 v=7e2cf941eec47eab4f7057dabf5ca32fb2cecd52 c=881e t=0.075
+    dt=0.075 s ok=True value_ok=True crc_ok=True stale=0
+>>> run=1 id=4001 237B t=0.000
+<   id=4001 r=0 v=3ce847dff43fbc7f544c70ffb2b7f7729c229cc3 c=18e3 t=0.075
+    dt=0.075 s ok=True value_ok=True crc_ok=True stale=0
+>>> run=2 id=4002 237B t=0.000
+<   id=4002 r=0 v=c7fb65d2ab63bf47ac261dd40e8f38ba5935aafa c=26bc t=0.076
+    dt=0.076 s ok=True value_ok=True crc_ok=True stale=0
+>>> run=3 id=4003 237B t=0.000
+<   id=4003 r=0 v=922343f1fe3f3064606a4d0a6b4aec7a6ae6ff21 c=b873 t=0.075
+    dt=0.075 s ok=True value_ok=True crc_ok=True stale=0
+>>> run=4 id=4004 237B t=0.000
+<   id=4004 r=0 v=d108153d824e88aca91ef7874fc42c715ea147d9 c=7753 t=0.075
+    dt=0.075 s ok=True value_ok=True crc_ok=True stale=0
+>>> run=5 id=4005 237B t=0.000
+<   id=4005 r=0 v=d78bdbb5eff95ca91f35ea15676ade5f479cab19 c=f529 t=0.075
+    dt=0.075 s ok=True value_ok=True crc_ok=True stale=0
+>>> run=6 id=4006 237B t=0.000
+<   id=4006 r=0 v=d7fa060f9927bbdcec13a255a6f3827795c0b9d0 c=bf10 t=0.074
+    dt=0.074 s ok=True value_ok=True crc_ok=True stale=0
+>>> run=7 id=4007 237B t=0.000
+<   id=4007 r=0 v=222658d2c436551bd2c462a13171682a66066c0e c=ee7a t=0.075
+    dt=0.075 s ok=True value_ok=True crc_ok=True stale=0
+>>> run=8 id=4008 237B t=0.000
+<   id=4008 r=0 v=f8a441b0588910123d894aead3ef6b0649a42b53 c=cbfa t=0.081
+    dt=0.081 s ok=True value_ok=True crc_ok=True stale=0
+>>> run=9 id=4009 237B t=0.000
+<   id=4009 r=0 v=16e411b37728f2f166d2de26b22acf7d9df1be47 c=002b t=0.075
+    dt=0.074 s ok=True value_ok=True crc_ok=True stale=0
+>>> run=10 id=4010 237B t=0.000
+<   id=4010 r=0 v=c8ccf8f73cf6e5858a1f0e3aef90ccbeeaff7ce7 c=9509 t=0.075
+    dt=0.075 s ok=True value_ok=True crc_ok=True stale=0
+>>> run=11 id=4011 237B t=0.000
+<   id=4011 r=0 v=948c084d1afd03836fb4345025db37bdb5acbc6f c=13c0 t=0.075
+    dt=0.075 s ok=True value_ok=True crc_ok=True stale=0
+>>> run=12 id=4012 237B t=0.000
+<   id=4012 r=0 v=46b94f82f0003cb6df35824546afe107adadaa6e c=b290 t=0.078
+    dt=0.078 s ok=True value_ok=True crc_ok=True stale=0
+>>> run=13 id=4013 237B t=0.000
+<   id=4013 r=0 v=c430a941177f735af980a970d6c40fb23ff04426 c=f9ab t=0.075
+    dt=0.075 s ok=True value_ok=True crc_ok=True stale=0
+>>> run=14 id=4014 237B t=0.000
+<   id=4014 r=0 v=11116036b83e8599eab516fce0e99edf542206eb c=7c2d t=0.075
+    dt=0.075 s ok=True value_ok=True crc_ok=True stale=0
+>>> run=15 id=4015 237B t=0.000
+<   id=4015 r=0 v=cd2587cf68691c1d0e3e9173bc137cbbfb74e17f c=fbbc t=0.074
+    dt=0.074 s ok=True value_ok=True crc_ok=True stale=0
+>>> run=16 id=4016 237B t=0.000
+<   id=4016 r=0 v=ed66e6f21474b60bad4c15659def081aa6bb47fd c=5ff5 t=0.075
+    dt=0.074 s ok=True value_ok=True crc_ok=True stale=0
+>>> run=17 id=4017 237B t=0.000
+<   id=4017 r=0 v=eab4adc15af0a2b0284de501e0c7363605f195cf c=6313 t=0.075
+    dt=0.075 s ok=True value_ok=True crc_ok=True stale=0
+>>> run=18 id=4018 237B t=0.000
+<   id=4018 r=0 v=84ac7d05345de8a2162a7e9093b5f1e6a3f44f21 c=557c t=0.075
+    dt=0.075 s ok=True value_ok=True crc_ok=True stale=0
+>>> run=19 id=4019 237B t=0.000
+<   id=4019 r=0 v=abc594dd09cfc323c6634998ec253555f9c6996c c=99c1 t=0.077
+    dt=0.077 s ok=True value_ok=True crc_ok=True stale=0
+>>> run=20 id=4020 237B t=0.000
+<   id=4020 r=0 v=87a8561d9daac2e9909902ebe939a6faeca2482c c=5558 t=0.076
+    dt=0.076 s ok=True value_ok=True crc_ok=True stale=0
+>>> run=21 id=4021 237B t=0.000
+<   id=4021 r=0 v=48e4ed5721c0e7b708f96cbfcbcc579eaee37e4c c=8ab1 t=0.074
+    dt=0.074 s ok=True value_ok=True crc_ok=True stale=0
+>>> run=22 id=4022 237B t=0.000
+<   id=4022 r=0 v=b84fb5160da20449e23e52c02ff46e46b42921dc c=de9b t=0.075
+    dt=0.074 s ok=True value_ok=True crc_ok=True stale=0
+>>> run=23 id=4023 237B t=0.000
+<   id=4023 r=0 v=74bf4d441baba3a1976d56dfeba612f8fb08c1a0 c=418b t=0.075
+    dt=0.074 s ok=True value_ok=True crc_ok=True stale=0
+>>> run=24 id=4024 237B t=0.000
+<   id=4024 r=0 v=9e26d26f1aa6083f0f6cb3860dd50323f1b89620 c=6aa5 t=0.075
+    dt=0.075 s ok=True value_ok=True crc_ok=True stale=0
+>>> run=25 id=4025 237B t=0.000
+<   id=4025 r=0 v=d8a7a03a3e215c4f16e266ba60675541ed604b6f c=c04c t=0.075
+    dt=0.075 s ok=True value_ok=True crc_ok=True stale=0
+>>> run=26 id=4026 237B t=0.000
+<   id=4026 r=0 v=bc7e9199f1280e8ddcd1be17a8b8dbff4e9b7a28 c=2c76 t=0.075
+    dt=0.075 s ok=True value_ok=True crc_ok=True stale=0
+>>> run=27 id=4027 237B t=0.000
+<   id=4027 r=0 v=423571c6cda7f66384df9358f70953dd48565109 c=a42d t=0.075
+    dt=0.075 s ok=True value_ok=True crc_ok=True stale=0
+>>> run=28 id=4028 237B t=0.000
+<   id=4028 r=0 v=1a6bdfb304b3f9ef56e23ed48d587545cfbf278b c=4cb6 t=0.077
+    dt=0.077 s ok=True value_ok=True crc_ok=True stale=0
+>>> run=29 id=4029 237B t=0.000
+<   id=4029 r=0 v=6cc1094603b6751ce83bb0592293fd9605e34afb c=e205 t=0.075
+    dt=0.074 s ok=True value_ok=True crc_ok=True stale=0
+
+# single: replies 30/30, value+crc ok 30/30, median 0.075 s, max 0.081 s

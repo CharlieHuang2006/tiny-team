@@ -1,0 +1,13 @@
+{
+  "task_id": 2203,
+  "entry": "gcd",
+  "src": "def gcd(a, b):\n    while b != 0:\n        t = a % b\n        a = b\n        b = t\n    return a\n",
+  "cases": [
+    {"case_id": 0, "args": [1, 1], "expect": 1},
+    {"case_id": 1, "args": [2, 4], "expect": 2},
+    {"case_id": 2, "args": [12, 18], "expect": 6},
+    {"case_id": 3, "args": [17, 5], "expect": 1},
+    {"case_id": 4, "args": [100, 75], "expect": 25},
+    {"case_id": 5, "args": [270, 192], "expect": 6}
+  ]
+}

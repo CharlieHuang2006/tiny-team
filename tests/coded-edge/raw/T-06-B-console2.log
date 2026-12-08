@@ -1,0 +1,155 @@
+# port=/dev/cu.usbmodem-B baud=115200 boot=75.0s requests=0
+[   0.00s boot] heap int 184463  psram 415Build:Mar 27 2021
+[   0.00s] rst:0x1 (POWERON),boot:0x18 (SPI_FAST_FLASH_BOOT)
+[   0.00s] SPIWP:0xee
+[   0.00s] mode:DIO, clock div:1
+[   0.00s] load:0x3fce2810,len:0x1828
+[   0.00s] load:0x403c8700,len:0x4
+[   0.00s] load:0x403c8704,len:0xce8
+[   3.17s] load:0xI (143110) wifi:<ba-add>idx:0 (ifx:0, 02:00:00:00:00:06), tid:5, ssn:0, winSize:64
+[   3.43s] [0;32mI (143365) run: mesh task: {"t":"cc","i":910,"o":"mv","r":0,"w":1,"n":1,"M":"0002","v":"0003"}[0m
+[   4.29s] I (144228) mesh: 5127<assoc>parent layer:1, channel:1, rssi:-25, assoc:2, rssi threshold<-78,-82,-85>
+[   4.56s] I (144499) mesh: 5161<active>parent layer:1(node), channel:1, rssi:-26, assoc:2(cnx rssi threshold:-120)my_assoc:0
+[   4.63s] W (144566) mesh: [mesh_schedule.c,3127] [WND-RX]max_wnd:9, 1200 ms timeout, seqno:0, xseqno:1, no_wnd_count:0, timeout_count:0
+[   5.83s] W (145766) mesh: [mesh_schedule.c,3127] [WND-RX]max_wnd:9, 1200 ms timeout, seqno:0, xseqno:1, no_wnd_count:0, timeout_count:1
+[   6.08s] I (146002) mesh: [SCAN][ch:1]AP:1, other(ID:0, RD:1), MAP:0, idle:0, candidate:0, root:0, topMAP:0[c:2,i:2][02:00:00:00:00:05][FIXED-ROOT]<weak>
+[   6.08s] I (146004) mesh: [FAIL][1]root:0, fail:1, normal:0[weak]
+[   6.08s] 
+[   6.08s] I (146009) mesh: 2004<arm>parent monitor, my layer:2(cap:3)(node), interval:397175ms, retries:3<>
+[   7.03s] W (146966) mesh: [mesh_schedule.c,3127] [WND-RX]max_wnd:9, 1200 ms timeout, seqno:0, xseqno:1, no_wnd_count:0, timeout_count:2
+[   8.23s] W (148166) mesh: [mesh_schedule.c,3127] [WND-RX]max_wnd:9, 1200 ms timeout, seqno:0, xseqno:1, no_wnd_count:0, timeout_count:3
+[   9.43s] W (149366) mesh: [mesh_schedule.c,3127] [WND-RX]max_wnd:9, 1200 ms timeout, seqno:0, xseqno:1, no_wnd_count:0, timeout_count:4
+[  10.63s] W (150566) mesh: [mesh_schedule.c,3127] [WND-RX]max_wnd:9, 1200 ms timeout, seqno:0, xseqno:1, no_wnd_count:0, timeout_count:5
+[  11.83s] W (151766) mesh: [mesh_schedule.c,3127] [WND-RX]max_wnd:9, 1200 ms timeout, seqno:0, xseqno:1, no_wnd_count:0, timeout_count:6
+[  13.03s] W (152966) mesh: [mesh_schedule.c,3127] [WND-RX]max_wnd:9, 1200 ms timeout, seqno:0, xseqno:1, no_wnd_count:0, timeout_count:7
+[  14.23s] W (154166) mesh: [mesh_schedule.c,3127] [WND-RX]max_wnd:9, 1200 ms timeout, seqno:0, xseqno:1, no_wnd_count:0, timeout_count:8
+[  15.43s] W (155366) mesh: [mesh_schedule.c,3127] [WND-RX]max_wnd:9, 1200 ms timeout, seqno:0, xseqno:1, no_wnd_count:0, timeout_count:9
+[  16.63s] W (156566) mesh: [mesh_schedule.c,3127] [WND-RX]max_wnd:9, 1200 ms timeout, seqno:0, xseqno:1, no_wnd_count:0, timeout_count:10
+[  17.83s] W (157767) mesh: [mesh_schedule.c,3127] [WND-RX]max_wnd:9, 1200 ms timeout, seqno:0, xseqno:1, no_wnd_count:0, timeout_count:11
+[  19.03s] W (158967) mesh: [mesh_schedule.c,3127] [WND-RX]max_wnd:9, 1200 ms timeout, seqno:0, xseqno:1, no_wnd_count:0, timeout_count:12
+[  20.23s] W (160168) mesh: [mesh_schedule.c,3127] [WND-RX]max_wnd:9, 1200 ms timeout, seqno:0, xseqno:1, no_wnd_count:0, timeout_count:13
+[  21.43s] W (161368) mesh: [mesh_schedule.c,3127] [WND-RX]max_wnd:9, 1200 ms timeout, seqno:0, xseqno:1, no_wnd_count:0, timeout_count:14
+[  22.63s] W (162568) mesh: [mesh_schedule.c,3127] [WND-RX]max_wnd:9, 1200 ms timeout, seqno:0, xseqno:1, no_wnd_count:0, timeout_count:15
+[  23.83s] W (163768) mesh: [mesh_schedule.c,3127] [WND-RX]max_wnd:9, 1200 ms timeout, seqno:0, xseqno:1, no_wnd_count:0, timeout_count:16
+[  25.03s] W (164968) mesh: [mesh_schedule.c,3127] [WND-RX]max_wnd:9, 1200 ms timeout, seqno:0, xseqno:1, no_wnd_count:0, timeout_count:17
+[  26.23s] W (166168) mesh: [mesh_schedule.c,3127] [WND-RX]max_wnd:9, 1200 ms timeout, seqno:0, xseqno:1, no_wnd_count:0, timeout_count:18
+[  27.43s] W (167368) mesh: [mesh_schedule.c,3127] [WND-RX]max_wnd:9, 1200 ms timeout, seqno:0, xseqno:1, no_wnd_count:0, timeout_count:19
+[  28.06s] I (167975) wifi:state: run -> init (0x4a0)
+[  28.06s] I (167978) wifi:pm stop, total sleep time: 0 us / 51954652 us
+[  28.06s] 
+[  28.06s] I (167979) wifi:<ba-del>idx:0, tid:5
+[  28.06s] I (167979) wifi:new:<1,0>, old:<1,1>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+[  28.06s] I (167987) mesh: [wifi]disconnected reason:4(disassoc due to inactivity), continuous:1/max:12, non-root, vote(,stopped)<><>
+[  28.06s] [0;32mI (167987) mesh: mesh event id=8[0m
+[  28.36s] I (168290) wifi:new:<1,1>, old:<1,0>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+[  28.36s] I (168291) wifi:state: init -> auth (0xb0)
+[  28.36s] I (168301) wifi:state: auth -> assoc (0x0)
+[  28.52s] I (168429) wifi:state: assoc -> run (0x10)
+[  28.52s] I (168432) mesh: <MESH_NWK_MIE_CHANGE><><><><ROOT ADDR><><><>
+[  28.52s] I (168433) mesh: <MESH_NWK_ROOT_ADDR>from assoc, layer:2, root_addr:38:18:2b:db:67:19, root_cap:2
+[  28.52s] I (168437) mesh: <MESH_NWK_ROOT_ADDR>idle, layer:2, root_addr:38:18:2b:db:67:19, conflict_roots.num:0<>
+[  28.52s] [0;32mI (168445) mesh: root address: 02:00:00:00:00:06[0m
+[  28.63s] W (168568) mesh: [mesh_schedule.c,3127] [WND-RX]max_wnd:9, 1200 ms timeout, seqno:0, xseqno:1, no_wnd_count:0, timeout_count:20
+[  29.63s] [0;32mI (169571) run: mesh task: {"t":"cc","i":911,"o":"mv","r":1,"w":1,"n":1,"M":"0002","v":"0003"}[0m
+[  29.71s] I (169591) wifi:connected with ESPM_DB6718, aid = 1, channel 1, 40U, bssid = 02:00:00:00:00:06
+[  29.71s] I (169592) wifi:security: WPA2-PSK, phy: bgn, rssi: -26, cipher(pairwise:0x3, group:0x3), pmf:1
+[  29.71s] I (169599) wifi:pm start, type: 0
+[  29.71s] 
+[  29.71s] I (169600) wifi:dp: 1, bi: 102400, li: 3, scale listen interval from 307200 us to 307200 us
+[  29.71s] I (169609) wifi:set rx beacon pti, rx_bcn_pti: 0, bcn_timeout: 25000, mt_pti: 0, mt_time: 10000
+[  29.71s] I (169619) mesh: 2004<arm>parent monitor, my layer:2(cap:3)(node), interval:8988ms, retries:1<normal connected>
+[  29.71s] [0;32mI (169627) mesh: mesh event id=7[0m
+[  29.71s] [0;32mI (169631) mesh: mesh event id=11[0m
+[  29.71s] [0;32mI (169635) mesh: root address: 02:00:00:00:00:06[0m
+[  30.50s] I (170441) wifi:AP's beacon interval = 102400 us, DTIM period = 1
+[  30.64s] [0;32mI (170575) run: mesh task: {"t":"cc","i":912,"o":"mv","r":2,"w":1,"n":1,"M":"0002","v":"0003"}[0m
+[  31.84s] W (171776) mesh: [mesh_schedule.c,3127] [WND-RX]max_wnd:9, 1200 ms timeout, seqno:0, xseqno:2, no_wnd_count:0, timeout_count:21
+[  33.04s] W (172976) mesh: [mesh_schedule.c,3127] [WND-RX]max_wnd:9, 1200 ms timeout, seqno:0, xseqno:2, no_wnd_count:0, timeout_count:22
+[  34.24s] W (174176) mesh: [mesh_schedule.c,3127] [WND-RX]max_wnd:9, 1200 ms timeout, seqno:0, xseqno:2, no_wnd_count:0, timeout_count:23
+[  35.44s] W (175376) mesh: [mesh_schedule.c,3127] [WND-RX]max_wnd:9, 1200 ms timeout, seqno:0, xseqno:2, no_wnd_count:0, timeout_count:24
+[  36.64s] W (176576) mesh: [mesh_schedule.c,3127] [WND-RX]max_wnd:9, 1200 ms timeout, seqno:0, xseqno:2, no_wnd_count:0, timeout_count:25
+[  37.84s] W (177776) mesh: [mesh_schedule.c,3127] [WND-RX]max_wnd:9, 1200 ms timeout, seqno:0, xseqno:2, no_wnd_count:0, timeout_count:26
+[  38.90s] I (178831) mesh: 5161<active>parent layer:0(node), channel:1, rssi:-26, assoc:0(cnx rssi threshold:-120)my_assoc:0
+[  39.04s] W (178976) mesh: [mesh_schedule.c,3127] [WND-RX]max_wnd:9, 1200 ms timeout, seqno:0, xseqno:2, no_wnd_count:0, timeout_count:27
+[  39.07s] I (179003) wifi:<ba-add>idx:0 (ifx:0, 02:00:00:00:00:06), tid:5, ssn:0, winSize:64
+[  40.09s] [0;32mI (180031) run: mesh task: {"t":"cc","i":913,"o":"mv","r":3,"w":1,"n":1,"M":"0002","v":"0003"}[0m
+[  40.41s] I (180334) mesh: [SCAN][ch:1]AP:2, other(ID:0, RD:2), MAP:0, idle:0, candidate:0, root:0, topMAP:0[c:2,i:2][02:00:00:00:00:05][FIXED-ROOT]<weak>
+[  40.41s] I (180336) mesh: [FAIL][1]root:0, fail:1, normal:0[weak]
+[  40.41s] 
+[  40.41s] I (180341) mesh: 2004<arm>parent monitor, my layer:2(cap:3)(node), interval:7853ms, retries:2<>
+[  41.17s] [0;32mI (181041) run: mesh task: {"t":"cc","i":914,"o":"mv","r":4,"w":1,"n":1,"M":"0002","v":"0003"}[0m
+[  41.17s] [0;32mI (181043) run: [0m
+[  41.17s] [0;32mI (181044) run: unit B  t= 180.1 s  tick 140[0m
+[  41.17s] [0;32mI (181047) run:   L    178753 steps/s     35750 sym/s  h=0.0372  H1=1.5436 dH=0.0001[0m
+[  41.17s] [0;32mI (181055) run:   R    381332 steps/s     76266 sym/s  h=1.0867  H1=3.6448 dH=1.2174[0m
+[  41.17s] [0;32mI (181064) run:   cut x[-11.04   0.50] y[-11.07   0.50] z[ 25.00  35.25]  g=0.05[0m
+[  41.17s] [0;32mI (181072) run:   L n=6131225 blk=46   R n=13102359 blk=99[0m
+[  41.17s] [0;32mI (181078) run:   link: sent=383202 got=376033 rej=1 gap=73 age=40595us max=116352us ivavg=466us ivp50<0.8ms ivslow=267/376031[0m
+[  41.17s] [0;32mI (181090) run:   coupled pair: g=2.00 resid=6.468e-06 peer=live[0m
+[  41.17s] [0;32mI (181097) run:   heap int 183439  psram 4159676[0m
+[  42.19s] [0;32mI (182130) run: mesh task: {"t":"cc","i":915,"o":"mv","r":5,"w":1,"n":1,"M":"0002","v":"0003"}[0m
+[  43.40s] W (183331) mesh: [mesh_schedule.c,3127] [WND-RX]max_wnd:9, 1200 ms timeout, seqno:0, xseqno:5, no_wnd_count:0, timeout_count:0
+[  44.60s] W (184531) mesh: [mesh_schedule.c,3127] [WND-RX]max_wnd:9, 1200 ms timeout, seqno:0, xseqno:5, no_wnd_count:0, timeout_count:1
+[  45.80s] W (185731) mesh: [mesh_schedule.c,3127] [WND-RX]max_wnd:9, 1200 ms timeout, seqno:0, xseqno:5, no_wnd_count:0, timeout_count:2
+[  47.00s] W (186931) mesh: [mesh_schedule.c,3127] [WND-RX]max_wnd:9, 1200 ms timeout, seqno:0, xseqno:5, no_wnd_count:0, timeout_count:3
+[  48.20s] W (188131) mesh: [mesh_schedule.c,3127] [WND-RX]max_wnd:9, 1200 ms timeout, seqno:0, xseqno:5, no_wnd_count:0, timeout_count:4
+[  48.46s] I (188391) mesh: 5161<active>parent layer:0(node), channel:1, rssi:-26, assoc:0(cnx rssi threshold:-120)my_assoc:0
+[  49.40s] W (189331) mesh: [mesh_schedule.c,3127] [WND-RX]max_wnd:9, 1200 ms timeout, seqno:0, xseqno:5, no_wnd_count:0, timeout_count:5
+[  49.97s] I (189894) mesh: [SCAN][ch:1]AP:2, other(ID:0, RD:2), MAP:0, idle:0, candidate:0, root:0, topMAP:0[c:2,i:2][02:00:00:00:00:05][FIXED-ROOT]<weak>
+[  49.97s] I (189896) mesh: [FAIL][1]root:0, fail:1, normal:0[weak]
+[  49.97s] 
+[  49.98s] I (189901) mesh: 2004<arm>parent monitor, my layer:2(cap:3)(node), interval:12035ms, retries:3<>
+[  50.60s] W (190531) mesh: [mesh_schedule.c,3127] [WND-RX]max_wnd:9, 1200 ms timeout, seqno:0, xseqno:5, no_wnd_count:0, timeout_count:6
+[  51.80s] W (191731) mesh: [mesh_schedule.c,3127] [WND-RX]max_wnd:9, 1200 ms timeout, seqno:0, xseqno:5, no_wnd_count:0, timeout_count:7
+[  53.00s] W (192932) mesh: [mesh_schedule.c,3127] [WND-RX]max_wnd:9, 1200 ms timeout, seqno:0, xseqno:5, no_wnd_count:0, timeout_count:8
+[  54.20s] W (194132) mesh: [mesh_schedule.c,3127] [WND-RX]max_wnd:9, 1200 ms timeout, seqno:0, xseqno:5, no_wnd_count:0, timeout_count:9
+[  55.40s] W (195332) mesh: [mesh_schedule.c,3127] [WND-RX]max_wnd:9, 1200 ms timeout, seqno:0, xseqno:5, no_wnd_count:0, timeout_count:10
+[  56.41s] I (196346) wifi:dp: 1, bi: 307200, li: 1, scale listen interval from 307200 us to 307200 us
+[  56.60s] W (196532) mesh: [mesh_schedule.c,3127] [WND-RX]max_wnd:9, 1200 ms timeout, seqno:0, xseqno:5, no_wnd_count:0, timeout_count:11
+[  57.80s] W (197732) mesh: [mesh_schedule.c,3127] [WND-RX]max_wnd:9, 1200 ms timeout, seqno:0, xseqno:5, no_wnd_count:0, timeout_count:12
+[  59.00s] W (198932) mesh: [mesh_schedule.c,3127] [WND-RX]max_wnd:9, 1200 ms timeout, seqno:0, xseqno:5, no_wnd_count:0, timeout_count:13
+[  60.20s] W (200132) mesh: [mesh_schedule.c,3127] [WND-RX]max_wnd:9, 1200 ms timeout, seqno:0, xseqno:5, no_wnd_count:0, timeout_count:14
+[  61.40s] W (201332) mesh: [mesh_schedule.c,3127] [WND-RX]max_wnd:9, 1200 ms timeout, seqno:0, xseqno:5, no_wnd_count:0, timeout_count:15
+[  62.30s] I (202234) mesh: 5161<active>parent layer:0(node), channel:1, rssi:-26, assoc:0(cnx rssi threshold:-120)my_assoc:0
+[  62.60s] W (202532) mesh: [mesh_schedule.c,3127] [WND-RX]max_wnd:9, 1200 ms timeout, seqno:0, xseqno:5, no_wnd_count:0, timeout_count:16
+[  63.82s] W (203732) mesh: [mesh_schedule.c,3127] [WND-RX]max_wnd:9, 1200 ms timeout, seqno:0, xseqno:5, no_wnd_count:0, timeout_count:17
+[  63.82s] I (203737) mesh: [SCAN][ch:1]AP:1, other(ID:0, RD:1), MAP:0, idle:0, candidate:0, root:0, topMAP:0[c:2,i:2][02:00:00:00:00:05][FIXED-ROOT]<weak>
+[  63.82s] I (203745) mesh: [FAIL][1]root:0, fail:1, normal:0[weak]
+[  63.82s] 
+[  63.82s] I (203750) mesh: 2004<arm>parent monitor, my layer:2(cap:3)(node), interval:299968ms, retries:3<>
+[  64.91s] I (204848) wifi:dp: 1, bi: 102400, li: 3, scale listen interval from 307200 us to 307200 us
+[  65.00s] W (204932) mesh: [mesh_schedule.c,3127] [WND-RX]max_wnd:9, 1200 ms timeout, seqno:0, xseqno:5, no_wnd_count:0, timeout_count:18
+[  66.20s] W (206132) mesh: [mesh_schedule.c,3127] [WND-RX]max_wnd:9, 1200 ms timeout, seqno:0, xseqno:5, no_wnd_count:0, timeout_count:19
+[  67.40s] W (207332) mesh: [mesh_schedule.c,3127] [WND-RX]max_wnd:9, 1200 ms timeout, seqno:0, xseqno:5, no_wnd_count:0, timeout_count:20
+[  68.60s] W (208532) mesh: [mesh_schedule.c,3127] [WND-RX]max_wnd:9, 1200 ms timeout, seqno:0, xseqno:5, no_wnd_count:0, timeout_count:21
+[  69.65s] [0;33mW (209550) run: ===== phase 3  g=0.05  T=512  1770 control steps =====[0m
+[  69.65s] [0;33mW (209551) run:   settled  x[-11.12   0.50]  y[-11.03   0.50]  z[ 24.69  27.76][0m
+[  69.65s] [0;33mW (209555) run:   diam  10.7877  drift   0.0474  errf 0.2078  err 0.3960  CLAMPED[0m
+[  69.65s] [0;33mW (209563) run:   h  closed 0.0419   open(R) 1.0892[0m
+[  69.65s] [0;33mW (209572) run: --- run 4055 phase 0: g=0.05 T=1 for 40 s ---[0m
+[  69.65s] [0;32mI (209575) run: autorun: run 4055/unbounded[0m
+[  69.65s] [0;32mI (209580) run: mesh task: {"t":"cc","i":916,"o":"mv","r":6,"w":1,"n":1,"M":"0002","v":"0003"}[0m
+[  69.81s] [0;32mI (209694) run: [0m
+[  69.81s] [0;32mI (209695) run: unit B  t= 208.6 s  tick 142[0m
+[  69.81s] [0;32mI (209695) run:   L    176356 steps/s     35271 sym/s  h=0.0419  H1=1.7677 dH=0.0001[0m
+[  69.81s] [0;32mI (209699) run:   R    373112 steps/s     74622 sym/s  h=1.0892  H1=3.6452 dH=1.2174[0m
+[  69.81s] [0;32mI (209708) run:   cut x[ -5.27   4.87] y[ -5.27   4.87] z[ 20.10  29.90]  g=0.05[0m
+[  69.81s] [0;32mI (209716) run:   L n=7135030 blk=54   R n=15237317 blk=116[0m
+[  69.81s] [0;32mI (209722) run:   link: sent=445940 got=437356 rej=1 gap=83 age=28381us max=116352us ivavg=466us ivp50<0.8ms ivslow=302/437355[0m
+[  69.81s] [0;32mI (209734) run:   coupled pair: g=2.00 resid=1.027e-05 peer=live[0m
+[  69.81s] [0;32mI (209741) run:   heap int 182767  psram 4159676[0m
+[  70.90s] [0;32mI (210774) run: mesh task: {"t":"cc","i":917,"o":"mv","r":7,"w":1,"n":1,"M":"0002","v":"0003"}[0m
+[  70.90s] [0;32mI (210779) run: [0m
+[  70.90s] [0;32mI (210779) run: unit B  t= 209.8 s  tick 143[0m
+[  70.90s] [0;32mI (210780) run:   L    163650 steps/s     32730 sym/s  h=0.0419  H1=0.7334 dH=0.0030[0m
+[  70.90s] [0;32mI (210788) run:   R    386038 steps/s     77208 sym/s  h=1.0892  H1=3.6560 dH=1.2273[0m
+[  70.90s] [0;32mI (210797) run:   cut x[ -8.47   2.47] y[ -8.47   2.47] z[ 21.90  28.10]  g=0.05[0m
+[  70.90s] [0;32mI (210805) run:   L n=7172447 blk=54   R n=15321836 blk=116[0m
+[  70.90s] [0;32mI (210811) run:   link: sent=448278 got=439501 rej=1 gap=84 age=32891us max=116352us ivavg=466us ivp50<0.8ms ivslow=308/439500[0m
+[  70.90s] [0;32mI (210823) run:   coupled pair: g=2.00 resid=1.027e-05 peer=live[0m
+[  70.90s] [0;32mI (210830) run:   heap int 182935  psram 4159676[0m
+[  71.93s] [0;32mI (211863) run: mesh task: {"t":"cc","i":918,"o":"mv","r":8,"w":1,"n":1,"M":"0002","v":"0003"}[0m
+[  73.13s] W (213064) mesh: [mesh_schedule.c,3127] [WND-RX]max_wnd:9, 1200 ms timeout, seqno:0, xseqno:8, no_wnd_count:0, timeout_count:0
+[  74.33s] W (214264) mesh: [mesh_schedule.c,3127] [WND-RX]max_wnd:9, 1200 ms timeout, seqno:0, xseqno:8, no_wnd_count:0, timeout_count:1
+[  75.53s tail] W (215464) mesh: [mesh_schedule.c,3127] [WND-RX]max_wnd:9, 1200 ms timeout, seqno:0, xseqno:8, no_wnd_count:0, timeout_count:2
+# done, pending=0

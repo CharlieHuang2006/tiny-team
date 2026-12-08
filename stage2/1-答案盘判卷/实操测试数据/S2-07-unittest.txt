@@ -1,0 +1,19 @@
+# S2-07 unittest (python)
+test_other_frames_are_refused (test_judge_final.Receipt.test_other_frames_are_refused) ... ok
+test_seq (test_judge_final.Receipt.test_seq) ... ok
+test_final_and_receipt_are_spoof (test_judge_final.Spoof.test_final_and_receipt_are_spoof) ... ok
+test_normal_judge_frames_are_not (test_judge_final.Spoof.test_normal_judge_frames_are_not) ... ok
+test_at_least_twenty (test_vectors.Vectors.test_at_least_twenty) ... ok
+test_each_vector_reproduces_its_reply (test_vectors.Vectors.test_each_vector_reproduces_its_reply) ... ok
+test_required_cases_exist (test_vectors.Vectors.test_required_cases_exist) ... ok
+
+----------------------------------------------------------------------
+Ran 55 tests in 8.637s
+
+OK
+
+# S2-07 unittest (2-黑盒记录)
+Ran 57 tests in 0.666s
+
+OK
+{"bytes_pending": 0, "frames": 2, "lines": 2, "messages": 2, "next_msg_id": 3, "offset": 96, "skipped": 0}

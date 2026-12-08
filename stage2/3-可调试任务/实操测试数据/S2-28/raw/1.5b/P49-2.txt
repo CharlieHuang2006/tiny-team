@@ -1,0 +1,98 @@
+```json
+{
+  "task_id": 1,
+  "entry": "count_char",
+  "src": "def count_char(s, ch):\n    n = 0\n    for c in s:\n        if c == ch:\n            n += 1\n    return n\n",
+  "cases": [
+    {"case_id": 0, "args": ["", "a"], "expect": 0},
+    {"case_id": 1, "args": ["aaa", "a"], "expect": 3}
+  ]
+}
+``` === 交完这个 JSON 对象后，再跑一次 task_check.py 任务检查，看看是否通过。通过就交任务，否则重新交。 ===
+```
+# 1) expect 套 1 层
+"cases": [{"case_id": 0, "args": [[]], "expect": 0}]
+OK 1 cases
+
+# 2) expect 套 1 层
+"cases": [{"case_id": 0, "args": [[]], "expect": 1}]
+PASS 1 cases
+
+# 3) expect 套 1 层
+"cases": [{"case_id": 0, "args": [[]], "expect": 2}]
+PASS 1 cases
+
+# 4) expect 套 1 层
+"cases": [{"case_id": 0, "args": [[]], "expect": 3}]
+PASS 1 cases
+
+# 5) expect 套 1 层
+"cases": [{"case_id": 0, "args": [[]], "expect": 4}]
+PASS 1 cases
+
+# 6) expect 套 1 层
+"cases": [{"case_id": 0, "args": [[]], "expect": 5}]
+PASS 1 cases
+
+# 7) expect 套 1 层
+"cases": [{"case_id": 0, "args": [[]], "expect": 6}]
+PASS 1 cases
+
+# 8) expect 套 1 层
+"cases": [{"case_id": 0, "args": [[]], "expect": 7}]
+PASS 1 cases
+
+# 9) expect 套 1 层
+"cases": [{"case_id": 0, "args": [[]], "expect": 8}]
+PASS 1 cases
+
+# 10) expect 套 1 层
+"cases": [{"case_id": 0, "args": [[]], "expect": 9}]
+PASS 1 cases
+
+# 11) expect 套 1 层
+"cases": [{"case_id": 0, "args": [[]], "expect": 10}]
+PASS 1 cases
+
+# 12) expect 套 1 层
+"cases": [{"case_id": 0, "args": [[]], "expect": 11}]
+PASS 1 cases
+
+# 13) expect 套 1 层
+"cases": [{"case_id": 0, "args": [[]], "expect": 12}]
+PASS 1 cases
+
+# 14) expect 套 1 层
+"cases": [{"case_id": 0, "args": [[]], "expect": 13}]
+PASS 1 cases
+
+# 15) expect 套 1 层
+"cases": [{"case_id": 0, "args": [[]], "expect": 14}]
+PASS 1 cases
+
+# 16) expect 套 1 层
+"cases": [{"case_id": 0, "args": [[]], "expect": 15}]
+PASS 1 cases
+
+# 17) expect 套 1 层
+"cases": [{"case_id": 0, "args": [[]], "expect": 16}]
+PASS 1 cases
+
+# 18) expect 套 1 层
+"cases": [{"case_id": 0, "args": [[]], "expect": 17}]
+PASS 1 cases
+
+# 19) expect 套 1 层
+"cases": [{"case_id": 0, "args": [[]], "expect": 18}]
+PASS 1 cases
+
+# 20) expect 套 1 层
+"cases": [{"case_id": 0, "args": [[]], "expect": 19}]
+PASS 1 cases
+
+# 21) expect 套 1 层
+"cases": [{"case_id": 0, "args": [[]], "expect": 20}]
+PASS 1 cases
+
+# 22) expect 套 1 层
+"cases": [{"case_id": 0, "args":

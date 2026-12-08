@@ -1,0 +1,99 @@
+=== 马上交了，谢谢 ===
+```json
+{
+  "task_id": 1,
+  "entry": "count_substr",
+  "src": "def count_substr(s, sub):\n    if sub == '' or s == '':\n        return 0\n    n = 0\n    pos = 0\n    while (pos := s.find(sub, pos)) != -1:\n        n += 1\n        pos += 1\n    return n\n",
+  "cases": [
+    {"case_id": 0, "args": ["", "a"], "expect": 0},
+    {"case_id": 1, "args": ["aaa", "a"], "expect": 3}
+  ]
+}
+``` === 交完了，感谢 ===
+```json
+{
+  "task_id": 1,
+  "entry": "count_substr",
+  "src": "def count_substr(s, sub):\n    if sub == '' or s == '':\n        return 0\n    n = 0\n    pos = 0\n    while (pos := s.find(sub, pos)) != -1:\n        n += 1\n        pos += 1\n    return n\n",
+  "cases": [
+    {"case_id": 0, "args": ["", "a"], "expect": 0},
+    {"case_id": 1, "args": ["aaa", "a"], "expect": 3}
+  ]
+}
+``` === 这道题的 spec ===
+统计子串 sub 在 s 里不重叠出现的次数：匹配到一次就跳过整个 sub 继续找。
+sub 为空或 s 为空时返回 0；例如 "aaaa" 找 "aa" → 2，"aaa" 找 "aa" → 1。
+
+=== 这道题的可见用例（visible.json）===
+{
+ "entry": "count_substr",
+ "visible_cases": [
+  {
+   "case_id": 0,
+   "args": [
+    "",
+    "a"
+   ],
+   "expect": 0
+  },
+  {
+   "case_id": 1,
+   "args": [
+    "aaa",
+    "a"
+   ],
+   "expect": 3
+  }
+ ]
+}
+=== 现在轮到你 ===
+按上面的模板交一个任务 JSON：四个键 task_id、entry、src、cases，task_id 用 1。只输出这个 JSON 对象，不要解释，不要代码块围栏。
+=== 马上交了，谢谢 ===
+```json
+{
+  "task_id": 1,
+  "entry": "count_substr",
+  "src": "def count_substr(s, sub):\n    if sub == '' or s == '':\n        return 0\n    n = 0\n    pos = 0\n    while (pos := s.find(sub, pos)) != -1:\n        n += 1\n        pos += 1\n    return n\n",
+  "cases": [
+    {"case_id": 0, "args": ["", "a"], "expect": 0},
+    {"case_id": 1, "args": ["aaa", "a"], "expect": 3}
+  ]
+}
+``` === 交完了，感谢 ===
+```json
+{
+  "task_id": 1,
+  "entry": "count_substr",
+  "src": "def count_substr(s, sub):\n    if sub == '' or s == '':\n        return 0\n    n = 0\n    pos = 0\n    while (pos := s.find(sub, pos)) != -1:\n        n += 1\n        pos += 1\n    return n\n",
+  "cases": [
+    {"case_id": 0, "args": ["", "a"], "expect": 0},
+    {"case_id": 1, "args": ["aaa", "a"], "expect": 3}
+  ]
+}
+``` === 这道题的 spec ===
+统计子串 sub 在 s 里不重叠出现的次数：匹配到一次就跳过整个 sub 继续找。
+sub 为空或 s 为空时返回 0；例如 "aaaa" 找 "aa" → 2，"aaa" 找 "aa" → 1。
+
+=== 这道题的可见用例（visible.json）===
+{
+ "entry": "count_substr",
+ "visible_cases": [
+  {
+   "case_id": 0,
+   "args": [
+    "",
+    "a"
+   ],
+   "expect": 0
+  },
+  {
+   "case_id": 1,
+   "args": [
+    "aaa",
+    "a"
+   ],
+   "expect": 3
+  }
+ ]
+}
+=== �

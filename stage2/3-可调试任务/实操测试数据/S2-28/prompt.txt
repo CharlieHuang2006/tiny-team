@@ -1,0 +1,12 @@
+# S2-28 提示文本存档说明
+
+每题一整段，逐字存于 `prompt/<P##>.txt`（同一题 4 份用同一段提示）。
+
+拼法 = `code/prompt/派活模板.md` 全文 + `=== 这道题的 spec ===` + 该题 `spec.md`
++ `=== 这道题的可见用例（visible.json）===` + 该题 `visible.json`
++ 末尾固定一句：`=== 现在轮到你 ===
+按上面的模板交一个任务 JSON：四个键 task_id、entry、src、cases，task_id 用 1。只输出这个 JSON 对象，不要解释，不要代码块围栏。`
+
+模板 sha256 = 81970759aba83f6e3d61ce1f71c23b17997a131851b2c865cd342268849945c3
+模板补丁来源 = S2-26（§2 三处）；题目来源 = ~/s2-iso/S2-23/in/P01..P52（只给 spec.md + visible.json，不给 ref.py）
+生成器 = build_prompts.py（本目录，机械拼接，无改写）

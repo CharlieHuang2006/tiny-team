@@ -1,0 +1,49 @@
+{
+ "task_id": 25031,
+ "entry": "title_words",
+ "src": "def title_words(s):\n    words = s.split(' ')\n    out = []\n    for w in words:\n        if w == '':\n            out.append('')\n        else:\n            out.append(w[0].upper() + w[2:].lower())\n    return ' '.join(out)\n",
+ "cases": [
+  {
+   "case_id": 0,
+   "args": [
+    ""
+   ],
+   "expect": ""
+  },
+  {
+   "case_id": 1,
+   "args": [
+    "hello world"
+   ],
+   "expect": "Hello World"
+  },
+  {
+   "case_id": 2,
+   "args": [
+    "HELLO"
+   ],
+   "expect": "Hello"
+  },
+  {
+   "case_id": 3,
+   "args": [
+    "a"
+   ],
+   "expect": "A"
+  },
+  {
+   "case_id": 4,
+   "args": [
+    "hELLo wORLD"
+   ],
+   "expect": "Hello World"
+  },
+  {
+   "case_id": 5,
+   "args": [
+    "abc DEF ghi"
+   ],
+   "expect": "Abc Def Ghi"
+  }
+ ]
+}

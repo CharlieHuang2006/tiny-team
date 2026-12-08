@@ -1,0 +1,15 @@
+```json
+{
+  "task_id": 1,
+  "entry": "swap_case",
+  "src": "def swap_case(s):\n    new_s = ''\n    for c in s:\n        if c.islower():\n            new_s += c.upper()\n        elif c.isupper():\n            new_s += c.lower()\n        else:\n            new_s += c\n    return new_s\n",
+  "cases": [
+    {"case_id": 0, "args": [""], "expect": ""},
+    {"case_id": 1, "args": ["AbC"], "expect": "aBc"},
+    {"case_id": 2, "args": ["123"], "expect": "123"},
+    {"case_id": 3, "args": ["aAa"], "expect": "AaA"},
+    {"case_id": 4, "args": ["!@#$%^&*()-_=+{}[]|;:'<>,.?/`~"], "expect": "!@#$%^&*()-_=+{}[]|;:'<>,.?/`~"}
+  ]
+}
+```json
+```

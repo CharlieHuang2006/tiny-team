@@ -1,0 +1,4 @@
+# S2-03 cost, 2026-11-29 03:12
+# single line (Mac write -> ack): n=30 median=0.272 s p95=0.367 s max=0.442 s
+# burst: 15 messages in 30.01 s -> 0.3 lines/s (acked 9)
+# bytes per record: 193.0 B average (140 B header + payload)

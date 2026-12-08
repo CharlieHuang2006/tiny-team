@@ -1,0 +1,2 @@
+# S2-30-fullcard.dump vs S2-29-fullcard.dump over seq 0..18767
+# identical 18768, differ 0, missing on one side 0, total 18768

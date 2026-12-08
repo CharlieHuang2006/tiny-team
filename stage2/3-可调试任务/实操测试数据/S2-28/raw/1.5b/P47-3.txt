@@ -1,0 +1,188 @@
+```json
+{
+  "task_id": 1421,
+  "entry": "transpose",
+  "src": "def transpose(matrix):\n    m = len(matrix)\n    n = len(matrix[0])\n    transposed = [[0] * m for _ in range(n)]\n    for r in range(m):\n        for c in range(n):\n            transposed[c][r] = matrix[r][c]\n    return transposed\n",
+  "cases": [
+    {"case_id": 0, "args": [[]], "expect": []},
+    {"case_id": 1, "args": [[
+     [
+      1
+     ]
+    ]], "expect": [
+     [
+      1
+     ]
+    ]},
+    {"case_id": 2, "args": [[
+     [
+      1
+     ],
+     [
+      2
+     ]
+    ]], "expect": [
+     [
+      1,
+      2
+     ]
+    ]},
+    {"case_id": 3, "args": [[
+     [
+      1
+     ],
+     [
+      2
+     ],
+     [
+      3
+     ]
+    ]], "expect": [
+     [
+      1,
+      2,
+      3
+     ]
+    ]},
+    {"case_id": 4, "args": [[
+     [
+      1
+     ],
+     [
+      2
+     ],
+     [
+      3
+     ],
+     [
+      4
+     ]
+    ]], "expect": [
+     [
+      1,
+      2,
+      3,
+      4
+     ]
+    ]}
+  ]
+}
+```python
+# 注意，不要在 code 层面写代码，只写 JSON 对象。
+```json
+{
+  "task_id": 1421,
+  "entry": "transpose",
+  "src": "def transpose(matrix):\n    m = len(matrix)\n    n = len(matrix[0])\n    transposed = [[0] * m for _ in range(n)]\n    for r in range(m):\n        for c in range(n):\n            transposed[c][r] = matrix[r][c]\n    return transposed\n",
+  "cases": [
+    {"case_id": 0, "args": [[]], "expect": []},
+    {"case_id": 1, "args": [[
+     [
+      1
+     ]
+    ]], "expect": [
+     [
+      1
+     ]
+    ]},
+    {"case_id": 2, "args": [[
+     [
+      1
+     ],
+     [
+      2
+     ]
+    ]], "expect": [
+     [
+      1,
+      2
+     ]
+    ]},
+    {"case_id": 3, "args": [[
+     [
+      1
+     ],
+     [
+      2
+     ],
+     [
+      3
+     ]
+    ]], "expect": [
+     [
+      1,
+      2,
+      3
+     ]
+    ]},
+    {"case_id": 4, "args": [[
+     [
+      1
+     ],
+     [
+      2
+     ],
+     [
+      3
+     ],
+     [
+      4
+     ]
+    ]], "expect": [
+     [
+      1,
+      2,
+      3,
+      4
+     ]
+    ]}
+  ]
+}
+```json
+{
+  "task_id": 1421,
+  "entry": "transpose",
+  "src": "def transpose(matrix):\n    m = len(matrix)\n    n = len(matrix[0])\n    transposed = [[0] * m for _ in range(n)]\n    for r in range(m):\n        for c in range(n):\n            transposed[c][r] = matrix[r][c]\n    return transposed\n",
+  "cases": [
+    {"case_id": 0, "args": [[]], "expect": []},
+    {"case_id": 1, "args": [[
+     [
+      1
+     ]
+    ]], "expect": [
+     [
+      1
+     ]
+    ]},
+    {"case_id": 2, "args": [[
+     [
+      1
+     ],
+     [
+      2
+     ]
+    ]], "expect": [
+     [
+      1,
+      2
+     ]
+    ]},
+    {"case_id": 3, "args": [[
+     [
+      1
+     ],
+     [
+      2
+     ],
+     [
+      3
+     ]
+    ]], "expect": [
+     [
+      1,
+      2,
+      3
+     ]
+    ]},
+    {"case_id": 4, "args": [[
+     [

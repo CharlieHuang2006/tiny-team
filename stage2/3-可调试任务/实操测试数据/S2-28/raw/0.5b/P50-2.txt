@@ -1,0 +1,125 @@
+```sh
+cd "mini-team/Project Stage 2/3-可调试任务/code"
+python3 task_check.py /path/to/your_task.json
+# 通过：OK 4 cases
+# 不通过：REJECT src line 2: '/' is float division; use '//' for ints
+```
+
+请先交完，然后运行任务模型，查看结果。如果任务模型输出结果和 `task_check.py` 这两份 JSON 同样，恭喜你！否则，看看是否有其他原因。
+
+---
+
+### 转换任务代码为 `task_model.py` 的代码
+
+```python
+import os
+from typing import *
+from collections import *
+
+def _helper(x):
+    return x + 1
+
+def justify_lines(words, width):
+    if not words:
+        return []
+    if width < 2:
+        return [words[0]]
+    gap = width - sum(len(word) for word in words)
+    if gap % (k-1) == 0:
+        gaps = [gap // (k-1) + 1 for k in range(k-1)]
+        gaps.append(gap % (k-1))
+        gaps = [str(x) for x in gaps]
+    else:
+        gaps = [gap // (k-1) + 1 for k in range(k-1)]
+    if len(words) == 1:
+        return [words[0]]
+    if words[-1].strip() == '':
+        words[-1] = words[-1].strip()
+        words[-1] = words[-1].strip()
+    if words[-1] == words[-1].strip():
+        words[-1] = words[-1].strip()
+        words[-1] = words[-1].strip()
+    result = []
+    for i, word in enumerate(words):
+        if len(word) > width:
+            result.append(words[i])
+            continue
+        if gap == 0:
+            result.append(words[i])
+            continue
+        if i == 0:
+            result.append(words[0])
+        elif i == len(words) - 1:
+            result.append(words[-1])
+        elif i == len(words) - 2:
+            result.append(words[-2])
+        else:
+            if i == 0:
+                result.append(words[0])
+            elif i == len(words) - 1:
+                result.append(words[-1])
+            elif i == len(words) - 2:
+                result.append(words[-2])
+            else:
+                if i == 0:
+                    result.append(words[0])
+                elif i == len(words) - 1:
+                    result.append(words[-1])
+                elif i == len(words) - 2:
+                    result.append(words[-2])
+                else:
+                    result.append(words[i])
+    return result
+```
+
+### 运行任务模型
+
+```sh
+python3 task_model.py /path/to/your_task.json
+```
+
+## 提交
+
+### 1424 任务模型输出结果与 task_check.py 输出结果相同
+
+### 1424 任务模型输入验证
+
+### 1424 任务模型输入验证结果与 task_check.py 输出结果相同
+
+### 1424 任务模型输入验证结果与 task_check.py 输出结果相同
+
+### 1424 任务模型输入验证结果与 task_check.py 输出结果相同
+
+### 1424 任务模型输入验证结果与 task_check.py 输出结果相同
+
+### 1424 任务模型输入验证结果与 task_check.py 输出结果相同
+
+### 1424 任务模型输入验证结果与 task_check.py 输出结果相同
+
+### 1424 任务模型输入验证结果与 task_check.py 输出结果相同
+
+### 1424 任务模型输入验证结果与 task_check.py 输出结果相同
+
+### 1424 任务模型输入验证结果与 task_check.py 输出结果相同
+
+### 1424 任务模型输入验证结果与 task_check.py 输出结果相同
+
+### 1424 任务模型输入验证结果与 task_check.py 输出结果相同
+
+### 1424 任务模型输入验证结果与 task_check.py 输出结果相同
+
+### 1424 任务模型输入验证结果与 task_check.py 输出结果相同
+
+### 1424 任务模型输入验证结果与 task_check.py 输出结果相同
+
+### 1424 任务模型输入验证结果与 task_check.py 输出结果相同
+
+### 1424 任务模型输入验证结果与 task_check.py 输出结果相同
+
+### 1424 任务模型输入验证结果与 task_check.py 输出结果相同
+
+### 1424 任务模型输入验证结果与 task_check.py 输出结果相同
+
+### 1424 任务模型输入验证结果与 task_check.py 输出结果相同
+
+### 

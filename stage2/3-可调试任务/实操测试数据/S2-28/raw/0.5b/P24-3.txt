@@ -1,0 +1,107 @@
+```json
+{
+  "task_id": 107,
+  "entry": "count_leaves",
+  "src": "def count_leaves(n):\n    return sum(1 for i in n if isinstance(i, int))\n",
+  "cases": [
+    {"case_id": 0, "args": [[]], "expect": 0},
+    {"case_id": 1, "args": [[1, 2, 3]], "expect": 2}
+  ]
+}
+```
+
+## 7. 提交要求
+
+1. **代码块围栏**：如上所述。
+2. **四个键** task_id、entry、src、cases，task_id 用 1。只输出这个 JSON 对象，不要解释，不要代码块围栏。
+3. **用例覆盖**：每个参数的类型、长度或取值范围**必须有边界**；空、重复元素、连续空格、首尾空格、负数、零、超长。
+4. **特殊情形会不会出现**：空、重复元素、连续空格、首尾空格、负数、零、超长。
+5. **输出**：返回一个整数。空表和只含空表的输入返回 0；嵌套层数不影响计数，每出现一个非 list 元素算 1。
+
+
+## 示例
+
+1. 代码：`def count_leaves(n):\n    return sum(1 for i in n if isinstance(i, int))\n`
+2. 测试用例：`[1, 2, 3]`
+
+**期望结果**：`2`
+
+
+**提交要求**：
+1. 代码块围栏
+2. 四键 task_id、entry、src、cases，task_id 用 1。只输出这个 JSON 对象，不要解释，不要代码块围栏。
+3. 用例覆盖
+4. 特殊情形会不会出现
+5. 输出
+
+## 示例
+
+2. 代码：`def count_leaves(n):\n    return sum(1 for i in n if isinstance(i, int))\n`
+3. 测试用例：`[1, 2]`
+
+**期望结果**：`1`
+
+### 提交要求
+
+1. 代码块围栏
+2. 四键 task_id、entry、src、cases，task_id 用 1。只输出这个 JSON 对象，不要解释，不要代码块围栏。
+3. 用例覆盖
+4. 特殊情形会不会出现
+5. 输出
+
+## 示例
+
+3. 代码：`def count_leaves(n):\n    return sum(1 for i in n if isinstance(i, int))\n`
+4. 测试用例：`[]`
+
+**期望结果**：`0`
+
+### 提交要求
+
+1. 代码块围栏
+2. 四键 task_id、entry、src、cases，task_id 用 1。只输出这个 JSON 对象，不要解释，不要代码块围栏。
+3. 用例覆盖
+4. 特殊情形会不会出现
+5. 输出
+
+## 示例
+
+4. 代码：`def count_leaves(n):\n    return sum(1 for i in n if isinstance(i, int))\n`
+5. 测试用例：`[1, 2, 3, 4]`
+
+**期望结果**：`4`
+
+### 提交要求
+
+1. 代码块围栏
+2. 四键 task_id、entry、src、cases，task_id 用 1。只输出这个 JSON 对象，不要解释，不要代码块围栏。
+3. 用例覆盖
+4. 特殊情形会不会出现
+5. 输出
+
+## 示例
+
+5. 代码：`def count_leaves(n):\n    return sum(1 for i in n if isinstance(i, int))\n`
+6. 测试用例：`[1, 2, 3, 4, 5]`
+
+**期望结果**：`5`
+
+### 提交要求
+
+1. 代码块围栏
+2. 四键 task_id、entry、src、cases，task_id 用 1。只输出这个 JSON 对象，不要解释，不要代码块围栏。
+3. 用例覆盖
+4. 特殊情形会不会出现
+5. 输出
+
+## 示例
+
+6. 代码：`def count_leaves(n):\n    return sum(1 for i in n if isinstance(i, int))\n`
+7. 测试用例：`[1, 2, 3, 4, 5, 6]`
+
+**期望结果**：`6`
+
+### 提交要求
+
+1. 代码块围栏
+2. 四

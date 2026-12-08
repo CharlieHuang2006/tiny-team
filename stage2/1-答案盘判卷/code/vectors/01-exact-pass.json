@@ -1,0 +1,17 @@
+{
+ "name": "01-exact-pass",
+ "note": "exact: identical bytes",
+ "entries": [
+  [
+   1,
+   0,
+   "exact",
+   "edeaaff3f1774ad2888673770c6d64097e391bc362d7d6fb34982ddf0efd18cb"
+  ]
+ ],
+ "frames": [
+  "ASQ|1|1|0|4|edeaaff3f1774ad2888673770c6d64097e391bc362d7d6fb34982ddf0efd18cb\n",
+  "AS1|1|0|1|YWJjCg==\n"
+ ],
+ "reply": "ASR|1|1|0|PASS|edeaaff3f1774ad2888673770c6d64097e391bc362d7d6fb34982ddf0efd18cb|B"
+}

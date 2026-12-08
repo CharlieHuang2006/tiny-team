@@ -1,0 +1,162 @@
+```json
+{
+  "task_id": 1,
+  "entry": "count_vowels",
+  "src": "def count_vowels(s):\n    count = 0\n    for c in s:\n        if c in \'aeiou\':\n            count += 1\n    return count\n",
+  "cases": [
+    {"case_id": 0, "args": ["", "a", "e", "i", "o", "u", "A", "E", "I", "O", "U", "a", "b", "c", "d", "e", "f", "g", "h", "i", "j", "k", "l", "m", "n", "o", "p", "q", "r", "s", "t", "u", "v", "w", "x", "y", "z"], "expect": 5}
+  ]
+}
+```
+
+# 7. 资源
+
+- 128 MB 空闲内存
+- 4 个任务
+
+## 8. 参考模型
+
+- **Task Model**：https://github.com/lucacourteny/TaskModel
+
+## 9. 你可以在哪个地方找帮助？
+
+---
+
+## 10. 任务示例代码（可选）
+
+```python
+# src: def count_char(s, ch):
+#     n = 0
+#     for c in s:
+#         if c == ch:
+#             n += 1
+#     return n
+
+# src: def count_char(s, ch):
+#     return 0
+
+# src: def count_char(s, ch):
+#     return 0
+
+# src: def count_char(s, ch):
+#     return 0
+
+# src: def count_char(s, ch):
+#     return 0
+
+# src: def count_char(s, ch):
+#     return 0
+
+# src: def count_char(s, ch):
+#     return 0
+
+# src: def count_char(s, ch):
+#     return 0
+
+# src: def count_char(s, ch):
+#     return 0
+
+# src: def count_char(s, ch):
+#     return 0
+
+# src: def count_char(s, ch):
+#     return 0
+
+# src: def count_char(s, ch):
+#     return 0
+
+# src: def count_char(s, ch):
+#     return 0
+
+# src: def count_char(s, ch):
+#     return 0
+
+# src: def count_char(s, ch):
+#     return 0
+
+# src: def count_char(s, ch):
+#     return 0
+
+# src: def count_char(s, ch):
+#     return 0
+
+# src: def count_char(s, ch):
+#     return 0
+
+# src: def count_char(s, ch):
+#     return 0
+
+# src: def count_char(s, ch):
+#     return 0
+
+# src: def count_char(s, ch):
+#     return 0
+
+# src: def count_char(s, ch):
+#     return 0
+
+# src: def count_char(s, ch):
+#     return 0
+
+# src: def count_char(s, ch):
+#     return 0
+
+# src: def count_char(s, ch):
+#     return 0
+
+# src: def count_char(s, ch):
+#     return 0
+
+# src: def count_char(s, ch):
+#     return 0
+
+# src: def count_char(s, ch):
+#     return 0
+
+# src: def count_char(s, ch):
+#     return 0
+
+# src: def count_char(s, ch):
+#     return 0
+
+# src: def count_char(s, ch):
+#     return 0
+
+# src: def count_char(s, ch):
+#     return 0
+
+# src: def count_char(s, ch):
+#     return 0
+
+# src: def count_char(s, ch):
+#     return 0
+
+# src: def count_char(s, ch):
+#     return 0
+
+# src: def count_char(s, ch):
+#     return 0
+
+# src: def count_char(s, ch):
+#     return 0
+
+# src: def count_char(s, ch):
+#     return 0
+
+# src: def count_char(s, ch):
+#     return 0
+
+# src: def count_char(s, ch):
+#     return 0
+
+# src: def count_char(s, ch):
+#     return 0
+
+# src: def count_char(s, ch):
+#     return 0
+
+# src: def count_char(s, ch):
+#     return 0
+
+# src: def count_char(s, ch):
+#     return 0

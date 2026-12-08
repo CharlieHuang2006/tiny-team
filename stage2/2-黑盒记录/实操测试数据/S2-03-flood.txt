@@ -1,0 +1,5 @@
+# S2-03 flood regression, 2026-11-29 04:29
+# injected 60 frames/s for 600 s: 35991 frames
+# E_BUSY lines: 1166   E_REJECT lines: 1111   bytes read back: 155121
+# after the flood: probe acked=True, dump of last records verified=True
+# (drops are the designed answer to overload; the Mac retries them)

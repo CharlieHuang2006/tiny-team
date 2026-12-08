@@ -1,0 +1,22 @@
+38:FIRST_S = 1.0          # how long to wait for the *first* fragment
+
+- [0, 1, 2, 3, 4, 5]
++ []
+
+----------------------------------------------------------------------
+Ran 5 tests in 7.449s
+
+FAILED (failures=2)
+0f1175bc8da1836d12851f62fa88fc57bba1cb413b1a39cfd0038e273993142b  bb_fetch.py
+208:    asm = Assembler()
+    self.assertEqual(asm.raw(s)[0], recs[s]["raw"])
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: None != b'BBR1\x01\x00\x00\x00\x00\x00\x00\x00\x0[443 chars]0000'
+
+----------------------------------------------------------------------
+Ran 5 tests in 9.756s
+
+FAILED (failures=1)
+0f1175bc8da1836d12851f62fa88fc57bba1cb413b1a39cfd0038e273993142b  bb_fetch.py
+0c89d0ae97db9504a72f00361259a3ea4d9323be8975692b6b4e3e9a096af5e5  bb_dump.py
+bdb32cf01234f01fff836a2be3977b9d84a91ee640b118e0e270a8aca7f81dd0  tests/test_fetch_latency.py

@@ -1,0 +1,104 @@
+```json
+{
+  "task_id": 7,
+  "entry": "count_char",
+  "src": "def count_char(s, ch):\n    n = 0\n    for c in s:\n        if c == ch:\n            n += 1\n    return n\n",
+  "cases": [
+    {"case_id": 0, "args": ["", "a"], "expect": 0},
+    {"case_id": 1, "args": ["aaa", "a"], "expect": 3}
+  ]
+}
+```
+
+
+---
+
+# 2412 edit_distance
+
+- 函数：edit_distance(a, b)
+- 做什么：返回把字符串 a 变成 b 需要的最少单字符操作数。允许的操作只有三种，每次各算 1：插入一个字符、删除一个字符、把一个字符替换成另一个字符。
+- 输入范围：a、b 只含小写英文字母 a-z，长度各 0..40。
+- 边界怎么算：
+  - a 和 b 都是空串 -> 0。
+  - a 空、b 非空 -> len(b)（逐个插入）。
+  - a 非空、b 空 -> len(a)（逐个删除）。
+  - 完全相同 -> 0。
+  - 长度相同但内容不同时，最少操作数可以小于长度（替换比删除+插入省），按标准编辑距离算。
+- 返回：int（>=0）。
+
+=== 这道题的可见用例（visible.json）===
+{
+ "entry": "edit_distance",
+ "visible_cases": [
+  {
+   "case_id": 0,
+   "args": [
+    "",
+    ""
+   ],
+   "expect": 0
+  },
+  {
+   "case_id": 1,
+   "args": [
+    "",
+    "abc"
+   ],
+   "expect": 3
+  }
+ ]
+}
+=== 现在轮到你 ===
+按上面的模板交一个任务 JSON：四个键 task_id、entry、src、cases，task_id 用 2。只输出这个 JSON 对象，不要解释，不要代码块围栏。
+```json
+{
+  "task_id": 2412,
+  "entry": "edit_distance",
+  "src": "def edit_distance(a, b):\n    if len(a) < len(b):\n        return edit_distance(b, a)\n    if len(b) == 0:\n        return len(a)\n    if a[0] == b[0]:\n        return edit_distance(a[1:], b[1:])\n    else:\n        return 1 + min(edit_distance(a, b[1:]), edit_distance(a[1:], b), edit_distance(a, b[:-1]))\n",
+  "cases": [
+    {"case_id": 0, "args": ["", ""], "expect": 0},
+    {"case_id": 1, "args": ["", "abc"], "expect": 3}
+  ]
+}
+```
+
+
+---
+
+# 3872 edit_distance
+
+- 函数：edit_distance(a, b)
+- 做什么：返回把字符串 a 变成 b 需要的最少单字符操作数。允许的操作只有三种，每次各算 1：插入一个字符、删除一个字符、把一个字符替换成另一个字符。
+- 输入范围：a、b 只含小写英文字母 a-z，长度各 0..40。
+- 边界怎么算：
+  - a 和 b 都是空串 -> 0。
+  - a 空、b 非空 -> len(b)（逐个插入）。
+  - a 非空、b 空 -> len(a)（逐个删除）。
+  - 完全相同 -> 0。
+  - 长度相同但内容不同时，最少操作数可以小于长度（替换比删除+插入省），按标准编辑距离算。
+- 返回：int（>=0）。
+
+=== 这道题的可见用例（visible.json）===
+{
+ "entry": "edit_distance",
+ "visible_cases": [
+  {
+   "case_id": 0,
+   "args": [
+    "",
+    ""
+   ],
+   "expect": 0
+  },
+  {
+   "case_id": 1,
+   "args": [
+    "",
+    "abc"
+   ],
+   "expect": 3
+  }
+ ]
+}
+=== 现在轮到你 ===
+按上面的模板交一个任务 JSON：四个键 task_id、entry、src、cases，task_id 用 3。只输出这个 JSON 对象，不要解释，不要代码块围栏。

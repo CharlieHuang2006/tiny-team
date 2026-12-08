@@ -1,0 +1,14 @@
+{
+  "task_id": 2209,
+  "entry": "digit_reverse",
+  "src": "def digit_reverse(n):\n    result = 0\n    while n > 0:\n        result = result * 10 + n % 10\n        n = n // 10\n    return result\n",
+  "cases": [
+    {"case_id": 0, "args": [0], "expect": 0},
+    {"case_id": 1, "args": [7], "expect": 7},
+    {"case_id": 2, "args": [10], "expect": 1},
+    {"case_id": 3, "args": [120], "expect": 21},
+    {"case_id": 4, "args": [1234], "expect": 4321},
+    {"case_id": 5, "args": [1000], "expect": 1},
+    {"case_id": 6, "args": [100000], "expect": 1}
+  ]
+}

@@ -1,0 +1,82 @@
+=== 需要说明的几点 ===
+- 不要使用内置函数和字面量，只用 `def` 和 `return`。
+- 不要用 `eval`、`exec` 等。要用清晰的代码。
+- 不要用 `input` 和 `help`。
+- 不要用 `sys.setrecursionlimit` 和 `dir`。
+- 不要用 `class` 和 `__build_class__`。
+- 不要用 `open` 和 `os`。
+- 不要用浮点数字面量 `1.5`。
+- 不要用 `str.swapcase`、`str.ljust`。
+- 不要用字符串切片的负步长切片。=== 现在轮到你 ===
+=== 需要说明的几点 ===
+- 不要使用内置函数和字面量，只用 `def` 和 `return`。
+- 不要用 `eval`、`exec` 等。要用清晰的代码。
+- 不要用 `input` 和 `help`。
+- 不要用 `sys.setrecursionlimit` 和 `dir`。
+- 不要用 `class` 和 `__build_class__`。
+- 不要用 `open` 和 `os`。
+- 不要用浮点数字面量 `1.5`。
+- 不要用 `str.swapcase`、`str.ljust`。
+- 不要用字符串切片的负步长切片。
+
+=== 这道题的 spec ===
+把单空格分隔的字符串按单词逆序，用单个空格重新拼起来。
+空串返回空串；单个单词原样返回；不做大小写或去空格处理。
+
+
+=== 这道题的可见用例（visible.json）===
+{
+ "entry": "reverse_words",
+ "visible_cases": [
+  {
+   "case_id": 0,
+   "args": [
+    ""
+   ],
+   "expect": ""
+  },
+  {
+   "case_id": 1,
+   "args": [
+    "a"
+   ],
+   "expect": "a"
+  }
+ ]
+}
+=== 现在轮到你 ===
+=== 需要说明的几点 ===
+- 不要使用内置函数和字面量，只用 `def` 和 `return`。
+- 不要用 `eval`、`exec` 等。要用清晰的代码。
+- 不要用 `input` 和 `help`。
+- 不要用 `sys.setrecursionlimit` 和 `dir`。
+- 不要用 `class` 和 `__build_class__`。
+- 不要用 `open` 和 `os`。
+- 不要用浮点数字面量 `1.5`。
+- 不要用 `str.swapcase`、`str.ljust`。
+- 不要用字符串切片的负步长切片。=== 现在轮到你 ===
+=== 需要说明的几点 ===
+- 不要使用内置函数和字面量，只用 `def` 和 `return`。
+- 不要用 `eval`、`exec` 等。要用清晰的代码。
+- 不要用 `input` 和 `help`。
+- 不要用 `sys.setrecursionlimit` 和 `dir`。
+- 不要用 `class` 和 `__build_class__`。
+- 不要用 `open` 和 `os`。
+- 不要用浮点数字面量 `1.5`。
+- 不要用 `str.swapcase`、`str.ljust`。
+- 不要用字符串切片的负步长切片。=== 现在轮到你 ===
+=== 需要说明的几点 ===
+- 不要使用内置函数和字面量，只用 `def` 和 `return`。
+- 不要用 `eval`、`exec` 等。要用清晰的代码。
+- 不要用 `input` 和 `help`。
+- 不要用 `sys.setrecursionlimit` 和 `dir`。
+- 不要用 `class` 和 `__build_class__`。
+- 不要用 `open` 和 `os`。
+- 不要用浮点数字面量 `1.5`。
+- 不要用 `str.swapcase`、`str.ljust`。
+- 不要用字符串切片的负步长切片。=== 现在轮到你 ===
+=== 需要说明的几点 ===
+- 不要使用内置函数和字面量，只用 `def` 和 `return`。
+- 不要用 `eval`、`exec` 等。要用清晰的代码。
+- 不要用 `input` 和 `help`。
+- 不要用 `sys.setrecursionlimit` 和

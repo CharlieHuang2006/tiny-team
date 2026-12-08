@@ -1,0 +1,87 @@
+{
+ "child_disconnects": {},
+ "child_last_timeout_count": {},
+ "child_wnd_lines": {},
+ "continuous_max_seen": null,
+ "duration_s": 120.0,
+ "first_last_reply": {
+  "A": {
+   "first_s": 2.1,
+   "last_s": 122.1,
+   "raw_lines": 25
+  },
+  "B": {
+   "first_s": null,
+   "last_s": null,
+   "raw_lines": 0
+  }
+ },
+ "interval_s": 5.0,
+ "phase": "t16-120",
+ "pings": 25,
+ "port": "/dev/cu.usbserial-COORD",
+ "reason201_continuous_counters": [],
+ "reason201_count": 0,
+ "reason201_first_s": null,
+ "replies_after_dedup": 5,
+ "replies_raw": 25,
+ "reply_latency_s": {
+  "A": {
+   "max_s": 0.032,
+   "mean_s": 0.028,
+   "median_s": 0.028,
+   "n": 25,
+   "over_1s": 0,
+   "over_3s": 0
+  },
+  "B": {
+   "n": 0
+  }
+ },
+ "reply_per_unit_dedup": {
+  "A": 5,
+  "B": 0
+ },
+ "reply_rate_pct": {
+  "A": 100.0,
+  "B": 0.0
+ },
+ "wifi_restarts_s": [],
+ "windows_30s": [
+  {
+   "A": 1,
+   "B": 0,
+   "pings": 6,
+   "t0_s": 0,
+   "t1_s": 30
+  },
+  {
+   "A": 1,
+   "B": 0,
+   "pings": 6,
+   "t0_s": 30,
+   "t1_s": 60
+  },
+  {
+   "A": 1,
+   "B": 0,
+   "pings": 6,
+   "t0_s": 60,
+   "t1_s": 90
+  },
+  {
+   "A": 1,
+   "B": 0,
+   "pings": 6,
+   "t0_s": 90,
+   "t1_s": 120
+  },
+  {
+   "A": 1,
+   "B": 0,
+   "pings": 1,
+   "t0_s": 120,
+   "t1_s": 150
+  }
+ ]
+}

@@ -1,0 +1,13 @@
+{
+  "task_id": 2216,
+  "entry": "longest_word_len",
+  "src": "def longest_word_len(s):\n    if s == \"\":\n        return 0\n    best = 0\n    cur = 0\n    for c in s:\n        if c == \" \":\n            if cur > best:\n                best = cur\n            cur = 0\n        else:\n            cur += 1\n    if cur > best:\n        best = cur\n    return best\n",
+  "cases": [
+    {"case_id": 0, "args": [""], "expect": 0},
+    {"case_id": 1, "args": ["a"], "expect": 1},
+    {"case_id": 2, "args": ["ab cd"], "expect": 2},
+    {"case_id": 3, "args": ["abc de"], "expect": 3},
+    {"case_id": 4, "args": ["one two three"], "expect": 5},
+    {"case_id": 5, "args": ["aa b cc"], "expect": 2}
+  ]
+}

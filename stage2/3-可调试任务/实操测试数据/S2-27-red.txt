@@ -1,0 +1,144 @@
+S2-27 host red -- the three host gates as they stood before 2026-11-30 06:39
+tree rebuilt by /tmp/mkred.sh (code/ is not in a VCS): task_check.check() counts the args list as a level,
+literal_payload_reasons() counts from the (args, expect) tuple, runner._ok(ARGS,0) checks the args tuple.
+
+..F.F...FF.FF..F.F
+======================================================================
+FAIL: test_four_level_argument_passes (test_s227_depth.Model.test_four_level_argument_passes)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/private/tmp/s227-red/code/tests/test_s227_depth.py", line 127, in test_four_level_argument_passes
+    self.assertEqual(self._verdict([DEEP4], DEEP4), "PASS")
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: 'REJECTED' != 'PASS'
+- REJECTED
++ PASS
+
+
+======================================================================
+FAIL: test_wire_case_uses_the_same_payload_rule (test_s227_depth.Model.test_wire_case_uses_the_same_payload_rule)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/private/tmp/s227-red/code/tests/test_s227_depth.py", line 141, in test_wire_case_uses_the_same_payload_rule
+    self.assertEqual(row["verdict"], "PASS", row)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: 'REJECTED' != 'PASS'
+- REJECTED
++ PASS
+ : {'case_id': 0, 'verdict': 'REJECTED', 'got_repr': None, 'exc_type': 'payload_not_literal', 'exc_line': None, 'ms': 0, 'trunc': False, 'reject': 'payload: nested deeper than 4'}
+
+======================================================================
+FAIL: test_argument_with_four_levels_is_accepted (test_s227_depth.TaskCheckPath.test_argument_with_four_levels_is_accepted)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/private/tmp/s227-red/code/tests/test_s227_depth.py", line 51, in test_argument_with_four_levels_is_accepted
+    self.assertEqual(task_check.check(make_task([DEEP4], 0)), [])
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: Lists differ: ['cases[0].args[0][0][0][0]: nested deeper[55 chars]n 4'] != []
+
+First list contains 2 additional elements.
+First extra element 0:
+'cases[0].args[0][0][0][0]: nested deeper than 4'
+
++ []
+- ['cases[0].args[0][0][0][0]: nested deeper than 4',
+-  'cases[0].args[0][0][0][1]: nested deeper than 4']
+
+======================================================================
+FAIL: test_deep_argument_at_the_eighth_position (test_s227_depth.TaskCheckPath.test_deep_argument_at_the_eighth_position)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/private/tmp/s227-red/code/tests/test_s227_depth.py", line 68, in test_deep_argument_at_the_eighth_position
+    self.assertEqual(task_check.check(make_task(args, 0)), [])
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: Lists differ: ['cases[0].args[7][0][0][0]: nested deeper[55 chars]n 4'] != []
+
+First list contains 2 additional elements.
+First extra element 0:
+'cases[0].args[7][0][0][0]: nested deeper than 4'
+
++ []
+- ['cases[0].args[7][0][0][0]: nested deeper than 4',
+-  'cases[0].args[7][0][0][1]: nested deeper than 4']
+
+======================================================================
+FAIL: test_the_args_list_is_not_counted_as_a_level (test_s227_depth.TaskCheckPath.test_the_args_list_is_not_counted_as_a_level)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/private/tmp/s227-red/code/tests/test_s227_depth.py", line 64, in test_the_args_list_is_not_counted_as_a_level
+    self.assertEqual(task_check.check(make_task([DEEP4], DEEP4)), [])
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: Lists differ: ['cases[0].args[0][0][0][0]: nested deeper[55 chars]n 4'] != []
+
+First list contains 2 additional elements.
+First extra element 0:
+'cases[0].args[0][0][0][0]: nested deeper than 4'
+
++ []
+- ['cases[0].args[0][0][0][0]: nested deeper than 4',
+-  'cases[0].args[0][0][0][1]: nested deeper than 4']
+
+======================================================================
+FAIL: test_deep_argument_first_and_eighth (test_s227_depth.WirePayloadPath.test_deep_argument_first_and_eighth)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/private/tmp/s227-red/code/tests/test_s227_depth.py", line 103, in test_deep_argument_first_and_eighth
+    self.assertEqual(
+    ~~~~~~~~~~~~~~~~^
+        task_check.literal_payload_reasons(wire_text(args, 0)), [],
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        args)
+        ^^^^^
+AssertionError: Lists differ: ['payload: nested deeper than 4', 'payload[52 chars]n 4'] != []
+
+First list contains 3 additional elements.
+First extra element 0:
+'payload: nested deeper than 4'
+
++ []
+- ['payload: nested deeper than 4',
+-  'payload: nested deeper than 4',
+-  'payload: nested deeper than 4'] : [[[[[1, 2], [3]]]], 0, 0, 0, 0, 0, 0, 0]
+
+======================================================================
+FAIL: test_four_levels_on_both_arms_is_literal (test_s227_depth.WirePayloadPath.test_four_levels_on_both_arms_is_literal)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/private/tmp/s227-red/code/tests/test_s227_depth.py", line 88, in test_four_levels_on_both_arms_is_literal
+    self.assertEqual(
+    ~~~~~~~~~~~~~~~~^
+        task_check.literal_payload_reasons(wire_text([DEEP4], DEEP4)), [])
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: Lists differ: ['payload: nested deeper than 4', 'payload[118 chars]n 4'] != []
+
+First list contains 5 additional elements.
+First extra element 0:
+'payload: nested deeper than 4'
+
++ []
+- ['payload: nested deeper than 4',
+-  'payload: nested deeper than 4',
+-  'payload: nested deeper than 4',
+-  'payload: nested deeper than 4',
+-  'payload: nested deeper than 4']
+
+======================================================================
+FAIL: test_payload_with_nine_arguments_is_refused (test_s227_depth.WirePayloadPath.test_payload_with_nine_arguments_is_refused)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/private/tmp/s227-red/code/tests/test_s227_depth.py", line 109, in test_payload_with_nine_arguments_is_refused
+    self.assertTrue(why, "nine arguments must be refused on the wire")
+    ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: [] is not true : nine arguments must be refused on the wire
+
+----------------------------------------------------------------------
+Ran 18 tests in 0.042s
+
+FAILED (failures=8)
+
+=== the same file on the current code ===
+..................
+----------------------------------------------------------------------
+Ran 18 tests in 0.046s
+
+OK

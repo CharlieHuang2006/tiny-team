@@ -1,0 +1,98 @@
+bank: {"after": {"A": {"bytes": 50, "count": 1, "digest": "6612d42cd2ba7a9176af0ffcbae1986c29a0bcacdc5b3d8caa5989591bc03c4a", "unit": "A"}, "B": {"bytes": 50, "count": 1, "digest": "6612d42cd2ba7a9176af0ffcbae1986c29a0bcacdc5b3d8caa5989591bc03c4a", "unit": "B"}}, "before": {"A": {"bytes": 50, "count": 1, "digest": "6612d42cd2ba7a9176af0ffcbae1986c29a0bcacdc5b3d8caa5989591bc03c4a", "unit": "A"}, "B": {"bytes": 50, "count": 1, "digest": "6612d42cd2ba7a9176af0ffcbae1986c29a0bcacdc5b3d8caa5989591bc03c4a", "unit": "B"}}, "digest": "6612d42cd2ba7a9176af0ffcbae1986c29a0bcacdc5b3d8caa5989591bc03c4a", "uploaded": false}
+chain next seq before the run: 10932
+chain next seq after the run: 11232 elapsed 91.5 s
+{
+ "ERROR": 0,
+ "FAIL": 65,
+ "JUDGE_MISMATCH": 0,
+ "PASS": 85,
+ "UNKNOWN": 0,
+ "bank": {
+  "after": {
+   "A": {
+    "bytes": 50,
+    "count": 1,
+    "digest": "6612d42cd2ba7a9176af0ffcbae1986c29a0bcacdc5b3d8caa5989591bc03c4a",
+    "unit": "A"
+   },
+   "B": {
+    "bytes": 50,
+    "count": 1,
+    "digest": "6612d42cd2ba7a9176af0ffcbae1986c29a0bcacdc5b3d8caa5989591bc03c4a",
+    "unit": "B"
+   }
+  },
+  "before": {
+   "A": {
+    "bytes": 50,
+    "count": 1,
+    "digest": "6612d42cd2ba7a9176af0ffcbae1986c29a0bcacdc5b3d8caa5989591bc03c4a",
+    "unit": "A"
+   },
+   "B": {
+    "bytes": 50,
+    "count": 1,
+    "digest": "6612d42cd2ba7a9176af0ffcbae1986c29a0bcacdc5b3d8caa5989591bc03c4a",
+    "unit": "B"
+   }
+  },
+  "digest": "6612d42cd2ba7a9176af0ffcbae1986c29a0bcacdc5b3d8caa5989591bc03c4a",
+  "uploaded": false
+ },
+ "bank_sha256": "6612d42cd2ba7a9176af0ffcbae1986c29a0bcacdc5b3d8caa5989591bc03c4a",
+ "chain": {
+  "by_src": {
+   "2": 150,
+   "4": 150
+  },
+  "chain_break": null,
+  "chain_ok": true,
+  "crosscheck": {
+   "field_mismatch": 0,
+   "matched": 150,
+   "no_record": 0,
+   "rows": 150,
+   "unlogged": 0,
+   "unlogged_with_record": 0,
+   "wrong_seq": 0
+  },
+  "detail_lines": [],
+  "fetched": 300,
+  "first_missing": [],
+  "head": "44c69d441ee0f369625eb998205992f6bc933e8cdcc18c8c2657be22f2ff9abb",
+  "missing": 0,
+  "new_judgefinal": 150,
+  "records": 300,
+  "tail": null,
+  "window": [
+   10932,
+   11232
+  ]
+ },
+ "compare": {
+  "against": "S2-07-chain.jsonl",
+  "compared": 150,
+  "details": [],
+  "different": 0,
+  "missing": 0,
+  "same": 150
+ },
+ "false_pass": 0,
+ "lost": 0,
+ "per_row_ms": 610.0,
+ "rows": 150,
+ "seconds": 91.5,
+ "seq_after": 11232,
+ "seq_before": 10932,
+ "sha_mismatch": 0,
+ "t_receipt_ms": {
+  "median": 506.5,
+  "p95": 555
+ },
+ "t_reply_ms": {
+  "median": 170.0,
+  "p95": 176
+ },
+ "truth_mismatch": 0,
+ "unlogged": 0
+}

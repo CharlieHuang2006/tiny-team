@@ -1,0 +1,116 @@
+# boot capture port=/dev/cu.usbserial-COORD seconds=30 mac=02:00:00:00:00:01 (no bytes sent)
+  0.506 len:3904 8 2016 00:22:57
+  0.506 
+  0.506 rst:0x1 (POWERON_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+  0.506 configsip: 0, SPIWP:0xee
+  0.506 clk_drv:0x00,q_drntr1C�[0;32mI (31) boot: ESP-IDF v5.3.6-23-gc54ee794c20 2nd stage bootloader[0m
+  0.506 [0;32mI (31) boot: compile time Nov 27 2026 06:43:16[0m
+  0.506 [0;32mI (32) boot: Multicore bootloader[0m
+  0.506 [0;32mI (36) boot: chip revision: v1.1[0m
+  0.506 [0;32mI (40) boot.esp32: SPI Speed      : 40MHz[0m
+  0.506 [0;32mI (45) boot.esp32: SPI Mode       : DIO[0m
+  0.506 [0;32mI (49) boot.esp32: SPI Flash Size : 16MB[0m
+  0.506 [0;32mI (54) boot: Enabling RNG early entropy source...[0m
+  0.506 [0;32mI (59) boot: Partition Table:[0m
+  0.506 [0;32mI (63) boot: ## Label            Usage          Type ST Offset   Length[0m
+  0.506 [0;32mI (70) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+  0.506 [0;32mI (78) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+  0.506 [0;32mI (85) boot:  2 factory          factory app      00 00 00010000 00300000[0m
+  0.506 [0;32mI (93) boot: End of partition table[0m
+  0.506 [0;32mI (97) esp_image: segment 0: paddr=00010020 vaddr=3f400020 size=1f890h (129168) map[0m
+  0.506 [0;32mI (150) esp_image: segment 1: paddr=0002f8b8 vaddr=3ffb0000 size=00760h (  1888) load[0m
+  0.506 [0;32mI (151) esp_image: segment 2: paddr=00030020 vaddr=400d0020 size=97bach (621484) map[0m
+  0.506 [0;32mI (368) esp_image: segment 3: paddr=000c7bd4 vaddr=3ffb0760 size=03f10h ( 16144) load[0m
+  0.506 [0;32mI (375) esp_image: segment 4: paddr=000cbaec vaddr=40080000 size=1b1d4h (111060) load[0m
+  0.506 [0;32mI (432) boot: Loaded app from partition at offset 0x10000[0m
+  0.506 [0;32mI (432) boot: Disabling RNG early entropy source...[0m
+  0.506 [0;32mI (444) cpu_start: Multicore app[0m
+  0.506 [0;32mI (453) cpu_start: Pro cpu start user code[0m
+  0.506 [0;32mI (453) cpu_start: cpu freq: 160000000 Hz[0m
+  0.506 [0;32mI (453) app_init: Application information:[0m
+  0.506 [0;32mI (456) app_init: Project name:     ternary_hud[0m
+  0.506 [0;32mI (461) app_init: App version:      dcf00ba-dirty[0m
+  0.506 [0;32mI (466) app_init: Compile time:     Nov 28 2026 18:12:27[0m
+  0.506 [0;32mI (472) app_init: ELF file SHA256:  7fcb4ff90...[0m
+  0.506 [0;32mI (478) app_init: ESP-IDF:          v5.3.6-23-gc54ee794c20[0m
+  0.506 [0;32mI (484) efuse_init: Min chip rev:     v0.0[0m
+  0.506 [0;32mI (488) efuse_init: Max chip rev:     v3.99 [0m
+  0.506 [0;32mI (493) efuse_init: Chip rev:         v1.1[0m
+  0.506 [0;32mI (499) heap_init: Initializing. RAM available for dynamic allocation:[0m
+  0.506 [0;32mI (506) heap_init: At 3FFAE6E0 len 00001920 (6 KiB): DRAM[0m
+  0.506 [0;32mI (512) heap_init: At 3FFBA900 len 00025700 (149 KiB): DRAM[0m
+  0.506 [0;32mI (518) heap_init: At 3FFE0440 len 00003AE0 (14 KiB): D/IRAM[0m
+  1.022 [0;32mI (524) heap_init: At 3FFE4350 len 0001BCB0 (111 KiB): D/IRAM[0m
+  1.022 [0;32mI (531) heap_init: At 4009B1D4 len 00004E2C (19 KiB): IRAM[0m
+  1.022 [0;32mI (538) spi_flash: detected chip: generic[0m
+  1.022 [0;32mI (541) spi_flash: flash io: dio[0m
+  1.022 [0;32mI (546) main_task: Started on CPU0[0m
+  1.022 [0;32mI (556) main_task: Calling app_main()[0m
+  1.022 [0;32mI (556) main: ternary-hud: 三进制 Lorenz 混沌计算单元启动[0m
+  1.022 [0;32mI (556) gpio: GPIO[4]| InputEn: 0| OutputEn: 1| OpenDrain: 0| Pullup: 0| Pulldown: 0| Intr:0 [0m
+  1.022 [0;32mI (566) gpio: GPIO[16]| InputEn: 0| OutputEn: 1| OpenDrain: 0| Pullup: 0| Pulldown: 0| Intr:0 [0m
+  1.022 [0;32mI (576) gpio: GPIO[23]| InputEn: 0| OutputEn: 1| OpenDrain: 0| Pullup: 0| Pulldown: 0| Intr:0 [0m
+  1.022 [0;32mI (706) lcd: ST7789 240x135 on SPI2, MOSI=19 SCLK=18 CS=5 DC=16 RST=23 BL=4[0m
+  1.022 [0;32mI (706) speaker: 混沌音频输���就绪 (DAC1=GPIO25, 20000Hz)[0m
+  1.022 I (756) wifi:wifi driver task: 3ffe3c14, prio:23, stack:6656, core=0
+  1.022 I (766) wifi:wifi firmware version: d7c8292
+  1.022 I (766) wifi:wifi certification version: v7.0
+  1.022 I (766) wifi:config NVS flash: enabled
+  1.022 I (766) wifi:config nano formating: disabled
+  1.022 I (776) wifi:Init data frame dynamic rx buffer num: 32
+  1.022 I (776) wifi:Init static rx mgmt buffer num: 5
+  1.022 I (786) wifi:Init management short buffer num: 32
+  1.022 I (786) wifi:Init dynamic tx buffer num: 32
+  1.022 I (796) wifi:Init static rx buffer size: 1600
+  1.022 I (796) wifi:Init static rx buffer num: 10
+  1.022 I (796) wifi:Init dynamic rx buffer num: 32
+  1.022 [0;32mI (806) wifi_init: rx ba win: 6[0m
+  1.022 [0;32mI (806) wifi_init: accept mbox: 6[0m
+  1.022 [0;32mI (806) wifi_init: tcpip mbox: 32[0m
+  1.022 [0;32mI (816) wifi_init: udp mbox: 6[0m
+  1.022 [0;32mI (816) wifi_init: tcp mbox: 6[0m
+  1.022 [0;32mI (826) wifi_init: tcp tx win: 5760[0m
+  1.022 [0;32mI (826) wifi_init: tcp rx win: 5760[0m
+  1.022 [0;32mI (826) wifi_init: tcp mss: 1440[0m
+  1.022 [0;32mI (836) wifi_init: WiFi IRAM OP enabled[0m
+  1.022 [0;32mI (836) wifi_init: WiFi RX IRAM OP enabled[0m
+  1.022 [0;32mI (846) phy_init: phy_version 4863,a3a4459,Oct 28 2025,14:30:06[0m
+  1.022 I (936) wifi:mode : sta (02:00:00:00:00:01)
+  1.022 I (936) wifi:enable tsf
+  1.022 I (946) wifi:Set ps type: 0, coexist: 0
+  1.022 
+  1.022 I (946) ESPNOW: espnow [version: 1.0] init
+  1.022 [0;32mI (946) enow: [ENOW] set_pmk -> ESP_OK pmk=6d..31(16 B)[0m
+  1.022 [0;32mI (946) enow: [ENOW] peer A 02:00:00:00:00:02 -> ESP_OK encrypt=1[0m
+  1.022 [0;32mI (956) enow: [ENOW] peer B 02:00:00:00:00:03 -> ESP_OK encrypt=1[0m
+  1.022 [0;32mI (956) enow: [ENOW] up: role=root(coordinator) STA MAC=02:00:00:00:00:01 ch=1/0 peers=2/2 encrypt=1 payload_max=240 lmk=16 B[0m
+  1.022 [0;32mI (976) main: console rx: 4096 B ring buffer[0m
+  1.022 
+  1.022 [AI console ready] 输入 JSON 问题回车提交。例: {"tone":0.9,"noise":0.1,"energy":0.5}
+  1.022 
+  6.867 [0;32mI (6356) mic: 声波三进制切片就绪 (INMP441, 16kHz, SCK=22 WS=33 SD=26)[0m
+  7.385 REC t=1s wave=+0.027 bal=-926510094425920 h1=1.134 L=87 C=4 R=85
+  8.441 REC t=2s wave=+0.038 bal=-926510094425920 h1=0.904 L=247 C=4 R=85
+  9.496 REC t=3s wave=-0.010 bal=-926510094425920 h1=0.726 L=407 C=4 R=85
+ 10.546 REC t=4s wave=-0.072 bal=-926510094425920 h1=0.609 L=567 C=4 R=85
+ 11.068 [0;32mI (10976) enow: [ENOW] tx_ok=0 tx_fail=0 rx=0 drop_unknown=0 drop_frag=0 tx_toobig=0 rxq_full=0 trunc=0[0m
+ 11.598 REC t=5s wave=-0.030 bal=-926510094425920 h1=0.526 L=727 C=4 R=85
+ 12.649 REC t=6s wave=-0.024 bal=926510094425920 h1=0.889 L=779 C=49 R=148
+ 13.705 REC t=7s wave=+0.018 bal=-926510094425920 h1=0.969 L=869 C=61 R=206
+ 14.763 REC t=8s wave=-0.114 bal=-926510094425920 h1=0.894 L=1029 C=61 R=206
+ 15.822 REC t=9s wave=+0.035 bal=11438396227480 h1=1.089 L=1071 C=151 R=234
+ 16.873 REC t=10s wave=-0.040 bal=-926510094425920 h1=1.133 L=1150 C=158 R=308
+ 17.927 REC t=11s wave=+0.016 bal=-926510094425920 h1=1.073 L=1310 C=158 R=308
+ 18.441 REC t=12s wave=+0.006 bal=-926510094425920 h1=1.019 L=1470 C=158 R=308
+ 19.494 REC t=13s wave=-0.048 bal=-926510094425920 h1=0.970 L=1630 C=158 R=308
+ 20.551 REC t=14s wave=+0.088 bal=-926510094425920 h1=0.926 L=1790 C=158 R=308
+ 21.062 [0;32mI (20976) enow: [ENOW] tx_ok=0 tx_fail=0 rx=0 drop_unknown=0 drop_frag=0 tx_toobig=0 rxq_full=0 trunc=0[0m
+ 21.599 REC t=15s wave=-0.066 bal=-926510094425920 h1=0.886 L=1950 C=158 R=308
+ 22.657 REC t=16s wave=-0.002 bal=-926510094425920 h1=0.849 L=2110 C=158 R=308
+ 23.709 REC t=17s wave=-0.004 bal=-926510094425920 h1=0.863 L=2235 C=193 R=308
+ 24.764 REC t=18s wave=-0.032 bal=926510094425920 h1=0.945 L=2275 C=202 R=419
+ 25.808 REC t=19s wave=+0.011 bal=926510094425920 h1=1.031 L=2275 C=202 R=579
+ 26.864 REC t=20s wave=+0.038 bal=926510094425920 h1=1.092 L=2275 C=202 R=739
+ 27.922 REC t=21s wave=+0.026 bal=-926510094425920 h1=1.109 L=2389 C=247 R=740
+ 28.437 REC t=22s wave=-0.043 bal=926510094425920 h1=1.159 L=2391 C=260 R=885
+ 29.496 REC t=23s wave=+0.029 bal=926509513295187 h1=1.201 L=2391 C=279 R=1026

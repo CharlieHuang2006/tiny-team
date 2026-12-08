@@ -1,0 +1,24 @@
+..............F...F.
+======================================================================
+FAIL: test_fields_add_up_to_the_thirty_singles (coded.tests.test_simlink.TestMeasuredWindow.test_fields_add_up_to_the_thirty_singles)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "~/.cline/data/workspaces/chat/learning-loop/mini-team/测试/coded/tests/test_simlink.py", line 153, in test_fields_add_up_to_the_thirty_singles
+    self.assertAlmostEqual(m["land_rate"], 7.0 / 30.0, places=12)
+    ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: 0.36666666666666664 != 0.23333333333333334 within 12 places (0.1333333333333333 difference)
+
+======================================================================
+FAIL: test_measured_window_rate_is_seven_of_thirty (coded.tests.test_simlink.TestProfiles.test_measured_window_rate_is_seven_of_thirty)
+T-12 C: the 6 s window is the honest denominator - 7 paired, not 11.
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "~/.cline/data/workspaces/chat/learning-loop/mini-team/测试/coded/tests/test_simlink.py", line 101, in test_measured_window_rate_is_seven_of_thirty
+    self.assertLess(ratio, 0.28)
+    ~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+AssertionError: 0.37233333333333335 not less than 0.28
+
+----------------------------------------------------------------------
+Ran 20 tests in 0.089s
+
+FAILED (failures=2)

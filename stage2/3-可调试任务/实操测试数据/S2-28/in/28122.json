@@ -1,0 +1,133 @@
+{
+ "task_id": 28122,
+ "entry": "count_islands",
+ "src": "def count_islands(grid):\n    if not grid:\n        return 0\n    rows = len(grid)\n    cols = len(grid[0])\n    islands = 0\n    for i in range(rows):\n        for j in range(cols):\n            if grid[i][j] == 1:\n                islands += 1\n                dfs(i, j, grid)\n    return islands\n\ndef dfs(i, j, grid):\n    if i < 0 or i >= rows or j < 0 or j >= cols or grid[i][j] == 0:\n        return\n    grid[i][j] = 0\n    dfs(i + 1, j, grid)\n    dfs(i - 1, j, grid)\n    dfs(i, j + 1, grid)\n    dfs(i, j - 1, grid)\n",
+ "cases": [
+  {
+   "case_id": 0,
+   "args": [
+    []
+   ],
+   "expect": 0
+  },
+  {
+   "case_id": 1,
+   "args": [
+    [
+     [
+      0
+     ]
+    ]
+   ],
+   "expect": 0
+  },
+  {
+   "case_id": 2,
+   "args": [
+    [
+     [
+      1
+     ]
+    ]
+   ],
+   "expect": 1
+  },
+  {
+   "case_id": 3,
+   "args": [
+    [
+     [
+      1,
+      1,
+      0
+     ],
+     [
+      1,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      1
+     ]
+    ]
+   ],
+   "expect": 2
+  },
+  {
+   "case_id": 4,
+   "args": [
+    [
+     [
+      1,
+      1,
+      1
+     ],
+     [
+      1,
+      1,
+      1
+     ],
+     [
+      1,
+      1,
+      1
+     ]
+    ]
+   ],
+   "expect": 1
+  },
+  {
+   "case_id": 5,
+   "args": [
+    [
+     [
+      1,
+      0,
+      1,
+      0,
+      1
+     ]
+    ]
+   ],
+   "expect": 3
+  },
+  {
+   "case_id": 6,
+   "args": [
+    [
+     [
+      1,
+      1,
+      0,
+      0,
+      0
+     ],
+     [
+      1,
+      1,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      1,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      1,
+      1
+     ]
+    ]
+   ],
+   "expect": 3
+  }
+ ]
+}

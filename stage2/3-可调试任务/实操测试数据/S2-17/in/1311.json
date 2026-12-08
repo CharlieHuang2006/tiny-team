@@ -1,0 +1,55 @@
+{
+ "task_id": 1311,
+ "entry": "binary_gap",
+ "cases": [
+  {
+   "case_id": 0,
+   "args": [
+    0
+   ],
+   "expect": 0
+  },
+  {
+   "case_id": 1,
+   "args": [
+    1
+   ],
+   "expect": 0
+  },
+  {
+   "case_id": 2,
+   "args": [
+    5
+   ],
+   "expect": 1
+  },
+  {
+   "case_id": 3,
+   "args": [
+    9
+   ],
+   "expect": 2
+  },
+  {
+   "case_id": 4,
+   "args": [
+    20
+   ],
+   "expect": 1
+  },
+  {
+   "case_id": 5,
+   "args": [
+    1041
+   ],
+   "expect": 5
+  },
+  {
+   "case_id": 6,
+   "args": [
+    6
+   ],
+   "expect": 0
+  }
+ ]
+}

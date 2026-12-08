@@ -1,0 +1,114 @@
+===
+请按 `Enter` 键后返回 JSON 对象。===
+
+## 7. 检查答案
+
+### 1. 检查 `task_check.py` 是否正确
+
+```sh
+cd "mini-team/Project Stage 2/3-可调试任务/code"
+python3 task_check.py /path/to/your_task.json
+# 通过：OK 5 cases
+# 不通过：REJECT src line 2: '/' is float division; use '//' for ints
+```
+
+### 2. 检查 `task_model.py` 是否正确
+
+```sh
+python3 task_model.py /path/to/your_task.json
+```
+
+### 3. 检查 `task_check.py` 是否可以正确运行
+
+```sh
+cd "mini-team/Project Stage 2/3-可调试任务/code"
+python3 task_check.py /path/to/your_task.json
+# 通过：OK 5 cases
+# 不通过：REJECT src line 2: '/' is float division; use '//' for ints
+```
+
+### 4. 检查 `task_check.py` 是否可以正确运行
+
+```sh
+cd "mini-team/Project Stage 2/3-可调试任务/code"
+python3 task_check.py /path/to/your_task.json
+# 通过：OK 5 cases
+# 不通过：REJECT src line 2: '/' is float division; use '//' for ints
+```
+
+### 5. 检查 `task_check.py` 是否可以正确运行
+
+```sh
+cd "mini-team/Project Stage 2/3-可调试任务/code"
+python3 task_check.py /path/to/your_task.json
+# 通过：OK 5 cases
+# 不通过：REJECT src line 2: '/' is float division; use '//' for ints
+```
+
+### 6. 检查 `task_check.py` 是否可以正确运行
+
+```sh
+cd "mini-team/Project Stage 2/3-可调试任务/code"
+python3 task_check.py /path/to/your_task.json
+# 通过：OK 5 cases
+# 不通过：REJECT src line 2: '/' is float division; use '//' for ints
+```
+
+### 7. 检查 `task_check.py` 是否可以正确运行
+
+```sh
+cd "mini-team/Project Stage 2/3-可调试任务/code"
+python3 task_check.py /path/to/your_task.json
+# 通过：OK 5 cases
+# 不通过：REJECT src line 2: '/' is float division; use '//' for ints
+```
+
+### 8. 检查 `task_check.py` 是否可以正确运行
+
+```sh
+cd "mini-team/Project Stage 2/3-可调试任务/code"
+python3 task_check.py /path/to/your_task.json
+# 通过：OK 5 cases
+# 不通过：REJECT src line 2: '/' is float division; use '//' for ints
+```
+
+### 9. 检查 `task_check.py` 是否可以正确运行
+
+```sh
+cd "mini-team/Project Stage 2/3-可调试任务/code"
+python3 task_check.py /path/to/your_task.json
+# 通过：OK 5 cases
+# 不通过：REJECT src line 2: '/' is float division; use '//' for ints
+```
+
+### 10. 检查 `task_check.py` 是否可以正确运行
+
+```sh
+cd "mini-team/Project Stage 2/3-可调试任务/code"
+python3 task_check.py /path/to/your_task.json
+# 通过：OK 5 cases
+# 不通过：REJECT src line 2: '/' is float division; use '//' for ints
+```
+
+### 11. 检查 `task_check.py` 是否可以正确运行
+
+```sh
+cd "mini-team/Project Stage 2/3-可调试任务/code"
+python3 task_check.py /path/to/your_task.json
+# 通过：OK 5 cases
+# 不通过：REJECT src line 2: '/' is float division; use '//' for ints
+```
+
+### 12. 检查 `task_check.py` 是否可以正确运行
+
+```sh
+cd "mini-team/Project Stage 2/3-可调试任务/code"
+python3 task_check.py /path/to/your_task.json
+# 通过：OK 5 cases
+# 不通过：REJECT src line 2: '/' is float division; use '//' for ints
+```
+
+### 13. 检查 `task_check.py` 是否可以正确运行
+
+```sh
+cd "mini-team/Project Stage 2/3-可调试任务/code"

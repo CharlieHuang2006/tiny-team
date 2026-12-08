@@ -1,0 +1,77 @@
+```json
+{
+  "task_id": 1,
+  "entry": "is_armstrong",
+  "src": "def is_armstrong(n):\n    if n == 0:\n        return True\n    if n < 0:\n        return False\n    digits = [int(d) for d in str(n)]\n    power_sum = sum(d ** len(digits) for d in digits)\n    return power_sum == n\n",
+  "cases": [
+    {"case_id": 0, "args": [0], "expect": true},
+    {"case_id": 1, "args": [9], "expect": true},
+    {"case_id": 2, "args": [153], "expect": true},
+    {"case_id": 3, "args": [9474], "expect": true},
+    {"case_id": 4, "args": [1634], "expect": true},
+    {"case_id": 5, "args": [100], "expect": false},
+    {"case_id": 6, "args": [10], "expect": false}
+  ]
+}
+```json
+```json
+{
+  "task_id": 2,
+  "entry": "count_char",
+  "src": "def count_char(s, ch):\n    n = 0\n    for c in s:\n        if c == ch:\n            n += 1\n    return n\n",
+  "cases": [
+    {"case_id": 0, "args": ["", "a"], "expect": 0},
+    {"case_id": 1, "args": ["aaa", "a"], "expect": 3},
+    {"case_id": 2, "args": ["abc", "a"], "expect": 1},
+    {"case_id": 3, "args": ["aaa", "b"], "expect": 0},
+    {"case_id": 4, "args": ["AaA", "A"], "expect": 2}
+  ]
+}
+```json
+```json
+{
+  "task_id": 3,
+  "entry": "f",
+  "src": "def f(a):\n    return a\n",
+  "cases": [
+    {"case_id": 0, "args": [2], "expect": 2}
+  ]
+}
+```json
+```json
+{
+  "task_id": 4,
+  "entry": "count_char",
+  "src": "def count_char(s, ch):\n    n = 0\n    for c in s:\n        if c == ch:\n            n += 1\n    return n\n",
+  "cases": [
+    {"case_id": 0, "args": ["", "a"], "expect": 0},
+    {"case_id": 1, "args": ["aaa", "a"], "expect": 3},
+    {"case_id": 2, "args": ["abc", "a"], "expect": 1},
+    {"case_id": 3, "args": ["aaa", "b"], "expect": 0},
+    {"case_id": 4, "args": ["AaA", "A"], "expect": 2}
+  ]
+}
+```json
+```json
+{
+  "task_id": 5,
+  "entry": "count_char",
+  "src": "def count_char(s, ch):\n    n = 0\n    for c in s:\n        if c == ch:\n            n += 1\n    return n\n",
+  "cases": [
+    {"case_id": 0, "args": ["", "a"], "expect": 0},
+    {"case_id": 1, "args": ["aaa", "a"], "expect": 3},
+    {"case_id": 2, "args": ["abc", "a"], "expect": 1},
+    {"case_id": 3, "args": ["aaa", "b"], "expect": 0},
+    {"case_id": 4, "args": ["AaA", "A"], "expect": 2}
+  ]
+}
+```json
+```json
+{
+  "task_id": 6,
+  "entry": "count_char",
+  "src": "def count_char(s, ch):\n    n = 0\n    for c in s:\n        if c == ch:\n            n += 1\n    return n\n",
+  "cases": [
+    {"case_id": 0, "args": ["", "a"], "expect": 0},
+    {"case_id": 1, "args": ["aaa", "a"], "expect": 3},
+    {"case_id": 2, "args": ["abc", "a"], "expect": 

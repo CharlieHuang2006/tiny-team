@@ -1,0 +1,113 @@
+```json
+{
+  "task_id": 1423,
+  "entry": "compress",
+  "src": "def compress(s):\n    n = 1\n    for i in range(len(s) - 1):\n        if s[i] == s[i + 1]:\n            n += 1\n        else:\n            if n < 10:\n                return s[:i + 1] + s[i + 1] * n\n            else:\n                return s[:i + 1] + s[i + 1] // 10 + s[i + 2:] + s[i + 2] // 10\n            n = 1\n    return s\n",
+  "cases": [
+    {"case_id": 0, "args": [""], "expect": ""},
+    {"case_id": 1, "args": ["a"], "expect": "a"},
+    {"case_id": 2, "args": ["abc"], "expect": "abc"},
+    {"case_id": 3, "args": ["aabbb"], "expect": "a2b3"},
+    {"case_id": 4, "args": ["aaa"], "expect": "aaa"}
+  ]
+}
+```json
+# 1424
+
+- 函数：split(s, delimiter)
+- 做什么：按 `delimiter` 分割字符串，结果列表为空时返回 `[]`。
+- 输入范围：s 长度 0..200，字符来自大小写英文字母（大小写不同视为不同字符）。
+- 判定规则：
+  - 不断用 `delimiter` 分割，结果列表不空时返回。
+  - 结果列表为空时返回 `[]`。
+- 边界怎么算：
+  - 空串 -> 空列表。
+  - 单个字符 -> 该字符本身（不写 1）。
+  - 没有任何重复（abcd）-> 原样返回。
+- 返回：list。
+
+=== 这道题的可见用例（visible.json）===
+{
+ "entry": "split",
+ "visible_cases": [
+  {
+   "case_id": 0,
+   "args": [
+    "",
+    "a"
+   ],
+   "expect": []
+  },
+  {
+   "case_id": 1,
+   "args": [
+    "a",
+    "a"
+   ],
+   "expect": ["a"]
+  },
+  {
+   "case_id": 2,
+   "args": [
+    "abc",
+    "b"
+   ],
+   "expect": ["a", "c"]
+  },
+  {
+   "case_id": 3,
+   "args": [
+    "ab",
+    "ab"
+   ],
+   "expect": ["ab"]
+  }
+ ]
+}
+=== 现在轮到你 ===
+```json
+{
+  "task_id": 1424,
+  "entry": "split",
+  "src": "def split(s, delimiter):\n    l = []\n    for i in range(len(s) + 1):\n        if i == len(s) or s[i] == delimiter:\n            l.append(s[:i].strip())\n    return l\n",
+  "cases": [
+    {"case_id": 0, "args": ["", "a"], "expect": []},
+    {"case_id": 1, "args": ["a", "a"], "expect": ["a"]},
+    {"case_id": 2, "args": ["abc", "b"], "expect": ["a", "c"]},
+    {"case_id": 3, "args": ["ab", "ab"], "expect": ["ab"]}
+  ]
+}
+```json
+# 1425
+
+- 函数：merge(a, b)
+- 做什么：合并两个有序的列表，返回一个新的有序列表。
+- 输入范围：a 和 b 都是有序的，长度 0..100。
+- 判定规则：
+  - 不会返回空列表。
+  - 不会返回重复元素。
+  - 结果长度小于等于两个输入列表长度。
+- 边界怎么算：
+  - 空列表 -> 空列表。
+  - 单个元素 -> 原样返回。
+  - 有序列表 -> 原样返回。
+  - 两个有序列表完全相同 -> 返回原样。
+- 返回：list。
+
+=== 这道题的可见用例（visible.json）===
+{
+ "entry": "merge",
+ "visible_cases": [
+  {
+   "case_id": 0,
+   "args": [
+    [],
+    []
+   ],
+   "expect": []
+  },
+  {
+   "case_id": 1,
+   "args": [
+    [1],
+    [1

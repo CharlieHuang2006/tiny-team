@@ -1,0 +1,56 @@
+请提供你的答案。
+
+### 附一注释
+
+注释不要涉及任何非 `task_check.py` 或 `task_model.py` 的代码。
+
+### 附二 spec
+
+```json
+{
+  "task_id": 1404,
+  "entry": "coin_change_ways",
+  "visible_cases": [
+    {
+      "case_id": 0,
+      "args": [
+        [],
+        0
+      ],
+      "expect": 1
+    },
+    {
+      "case_id": 1,
+      "args": [
+        [],
+        5
+      ],
+      "expect": 0
+    }
+  ]
+}
+```
+
+=== 这道题的 visible.json ===
+{
+ "entry": "coin_change_ways",
+ "visible_cases": [
+  {
+   "case_id": 0,
+   "args": [
+    [],
+    0
+   ],
+   "expect": 1
+  },
+  {
+   "case_id": 1,
+   "args": [
+    [],
+    5
+   ],
+   "expect": 0
+  }
+ ]
+}
+```

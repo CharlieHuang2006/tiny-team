@@ -1,0 +1,47 @@
+al:5571ms, retries:2<>
+moBuild:Mar 27 2021
+rst:0x1 (POWERON),boot:0xa (SPI_FAST_FLASH_BOOT)
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2810,len:0x1828
+load:0x403c8700,len:0x4
+load:0x403c8704,len:0xce8
+load:0x403cb700,len:0x2eb8
+entry 0x403c8918
+[0;32mI (27) boot: ESP-ID[0;32mI (25936) run: [0m
+[0;32mI (25936) run: unit A  t=  25.0 s  tick 20[0m
+[0;32mI (25937) run:   L    180264 steps/s     36053 sym/s  h=0.1095  H1=2.7208 dH=0.0070[0m
+[0;32mI (25941) run:   R    390413 steps/s     78083 sym/s  h=1.0888  H1=3.6477 dH=1.2199[0m
+[0;32mI (25949) run:   cut x[ -8.51   0.50] y[ -8.50   0.50] z[ 25.00  27.03]  g=0.05[0m
+[0;32mI (25957) run:   L n=708323 blk=5   R n=1530336 blk=11[0m
+[0;32mI (25963) run:   link: sent=44271 got=40153 rej=3 gap=10 age=78039us max=1050041us ivavg=502us ivp50<0.8ms ivslow=34/40152[0m
+[0;32mI (25975) run:   coupled pair: g=2.00 resid=7.509e-06 peer=live[0m
+[0;32mI (25981) run:   heap int 182447  psram 4159676[0m
+I (29059) mesh: 5161<active>parent layer:1(node), channel:1, rssi:-22, assoc:0(cnx rssi threshold:-120)my_assoc:1
+I (30562) mesh: [SCAN][ch:1]AP:1, other(ID:0, RD:1), MAP:0, idle:0, candidate:0, root:0, topMAP:0[c:2,i:2][02:00:00:00:00:05][FIXED-ROOT]<weak>
+I (30564) mesh: [FAIL][1]root:0, fail:1, normal:0[weak]
+
+I (30569) mesh: 2004<arm>parent monitor, my layer:2(cap:3)(node), interval:8927ms, retries:3<>
+[0;32mI (36051) run: [0m
+[0;32mI (36051) run: unit A  t=  35.1 s  tick 30[0m
+[0;32mI (36052) run:   L    166987 steps/s     33397 sym/s  h=0.1108  H1=2.7243 dH=0.0065[0m
+[0;32mI (36056) run:   R    362341 steps/s     72468 sym/s  h=1.0860  H1=3.6464 dH=1.2189[0m
+[0;32mI (36064) run:   cut x[ -8.49   0.50] y[ -8.47   0.50] z[ 25.00  27.03]  g=0.05[0m
+[0;32mI (36072) run:   L n=1060907 blk=8   R n=2285210 blk=17[0m
+[0;32mI (36078) run:   link: sent=66307 got=61990 rej=3 gap=14 age=31520us max=1050041us ivavg=489us ivp50<0.8ms ivslow=44/61989[0m
+[0;32mI (36089) run:   coupled pair: g=2.00 resid=7.509e-06 peer=live[0m
+[0;32mI (36096) run:   heap int 182447  psram 4159676[0m
+I (39720) mesh: 5161<active>parent layer:1(node), channel:1, rssi:-22, assoc:0(cnx rssi threshold:-120)my_assoc:1
+I (41222) mesh: [SCAN][ch:1]AP:1, other(ID:0, RD:1), MAP:0, idle:0, candidate:0, root:0, topMAP:0[c:2,i:2][02:00:00:00:00:05][FIXED-ROOT]<weak>
+I (41224) mesh: [FAIL][1]root:0, fail:1, normal:0[weak]
+
+I (41229) mesh: 2004<arm>parent monitor, my layer:2(cap:3)(node), interval:389383ms, retries:3<>
+[0;32mI (46168) run: [0m
+[0;32mI (46168) run: unit A  t=  45.2 s  tick 40[0m
+[0;32mI (46169) run:   L    177590 steps/s     35518 sym/s  h=0.1108  H1=2.7214 dH=0.0061[0m
+[0;32mI (46173) run:   R    364308 steps/s     72861 sym/s  h=1.0870  H1=3.6458 dH=1.2181[0m
+[0;32mI (46181) run:   cut x[ -8.46   0.50] y[ -8.55   0.50] z[ 25.00  27.02]  g=0.05[0m
+[0;32mI (46189) run:   L n=1416388 blk=10   R n=3040977 blk=23[0m
+[0;32mI (46195) run:   link: sent=88525 got=83817 rej=3 gap=17 age=31518us max=1050041us ivavg=482us ivp50<0.8ms ivslow=52/83816[0m
+[0;32mI (46207) run:   coupled pair: g=2.00 resid=7.509e-06 peer=live[0m
+[0;32mI (46213) run:   heap int 182447  psram 4159676[0m

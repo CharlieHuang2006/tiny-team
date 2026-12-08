@@ -1,0 +1,8 @@
+```json
+{
+  "task_id": 1408,
+  "entry": "int_to_roman",
+  "src": "def int_to_roman(n):\n    if n == 0:\n        return \'\'\n    elif n < 1000:\n        return int_to_roman(n % 1000) + str(n // 1000)\n    elif n < 900:\n        return int_to_roman(n % 900) + \'IX\' + str((n // 900) % 10)\n    elif n < 500:\n        return int_to_roman(n % 500) + \'LV\' + str((n // 500) % 10)\n    elif n < 400:\n        return int_to_roman(n % 400) + \'XL\' + str((n // 400) % 10)\n    elif n < 100:\n        return int_to_roman(n % 100) + \'X\' + str(n // 100)\n    elif n < 90:\n        return int_to_roman(n % 90) + \'IX\' + str((n // 90) % 10)\n    elif n < 50:\n        return int_to_roman(n % 50) + \'L\' + str(n // 50)\n    elif n < 40:\n        return int_to_roman(n % 40) + \'XL\' + str((n // 40) % 10)\n    elif n < 10:\n        return int_to_roman(n % 10) + \'X\' + str(n // 10)\n    elif n < 9:\n        return int_to_roman(n % 9) + \'IX\' + str((n // 9) % 10)\n    elif n < 5:\n        return int_to_roman(n % 5) + \'V\' + str(n // 5)\n    elif n < 4:\n        return int_to_roman(n % 4) + \'IV\' + str((n // 4) % 10)\n    elif n < 1:\n        return int_to_roman(n)\n    else:\n        return \'Invalid input\'
+  }
+}
+```

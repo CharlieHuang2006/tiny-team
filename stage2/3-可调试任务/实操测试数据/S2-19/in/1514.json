@@ -1,0 +1,62 @@
+{
+ "task_id": 1514,
+ "entry": "longest_valid_parens",
+ "cases": [
+  {
+   "case_id": 0,
+   "args": [
+    ""
+   ],
+   "expect": 0
+  },
+  {
+   "case_id": 1,
+   "args": [
+    "("
+   ],
+   "expect": 0
+  },
+  {
+   "case_id": 2,
+   "args": [
+    ")"
+   ],
+   "expect": 0
+  },
+  {
+   "case_id": 3,
+   "args": [
+    "(()"
+   ],
+   "expect": 2
+  },
+  {
+   "case_id": 4,
+   "args": [
+    ")()())"
+   ],
+   "expect": 4
+  },
+  {
+   "case_id": 5,
+   "args": [
+    "()(()"
+   ],
+   "expect": 2
+  },
+  {
+   "case_id": 6,
+   "args": [
+    "()(())"
+   ],
+   "expect": 6
+  },
+  {
+   "case_id": 7,
+   "args": [
+    "()()"
+   ],
+   "expect": 4
+  }
+ ]
+}

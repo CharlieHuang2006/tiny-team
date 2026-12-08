@@ -1,0 +1,8 @@
+line 238 B, id 51000
+>>> sent at t=4.0s
+t=   4.0 coord [mesh] {"k":"r","i":1010,"r":0,"s":"ok","v":"9c034e5d91d21322f68d2398438c2d22559ce5c9","c":"98c2"}
+t=   4.0 coord [mesh] {"k":"r","i":51000,"r":0,"s":"ok","v":"365750c78f313299ed0aa6aca5019c2df28b3542","c":"f0f6"}
+t=   4.0 coord [mesh] {"k":"r","i":1011,"r":1,"s":"ok","v":"7d8ce8b69a59a124b09af7fa2ce37e3422018571","c":"0334"}
+t=   4.1 coord [route] cc -> mesh broadcast: {"t":"cc","i":51000,"o":"mv","r":0,"w":10,"n":4,"M":"75ff1d52bbe9e2a2c7bb186cfcf403aaa3c764d463e95c22eee38c65dd2bb2600e8
+t=   5.5 B     [0;32mI (191834) run: mesh task: {"t":"cc","i":1016,"o":"mv","r":1,"w":10,"n":4,"M":"9bd770cc01873ce17defb450642c0e8a05db90886fdcd782fd83806a002bf094
+hits=5

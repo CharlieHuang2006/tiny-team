@@ -1,0 +1,56 @@
+{
+ "task_id": 25315,
+ "entry": "is_armstrong",
+ "src": "def is_armstrong(n):\n    if n < 0:\n        return False\n    if n == 0:\n        return False\n    digits = []\n    x = n\n    while x > 0:\n        digits.append(x % 10)\n        x = x // 10\n    p = len(digits)\n    total = 0\n    for d in digits:\n        total += d ** p\n    return total == n\n",
+ "cases": [
+  {
+   "case_id": 0,
+   "args": [
+    0
+   ],
+   "expect": true
+  },
+  {
+   "case_id": 1,
+   "args": [
+    9
+   ],
+   "expect": true
+  },
+  {
+   "case_id": 2,
+   "args": [
+    153
+   ],
+   "expect": true
+  },
+  {
+   "case_id": 3,
+   "args": [
+    9474
+   ],
+   "expect": true
+  },
+  {
+   "case_id": 4,
+   "args": [
+    100
+   ],
+   "expect": false
+  },
+  {
+   "case_id": 5,
+   "args": [
+    1634
+   ],
+   "expect": true
+  },
+  {
+   "case_id": 6,
+   "args": [
+    10
+   ],
+   "expect": false
+  }
+ ]
+}

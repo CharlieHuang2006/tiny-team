@@ -1,0 +1,307 @@
+[ 1 ref            c0] PASS         10514
+[ 1 ref            c1] PASS         10515
+[ 1 ref            c2] PASS         10516
+[ 1 ref            c3] PASS         10517
+[ 1 ref            c4] PASS         10518
+[ 1 ref            c5] PASS         10519
+[ 1 sums_odd       c0] PASS         10520
+[ 1 sums_odd       c1] FAIL         10521
+[ 1 sums_odd       c2] FAIL         10522
+[ 1 sums_odd       c3] FAIL         10523
+[ 1 sums_odd       c4] PASS         10524
+[ 1 sums_odd       c5] FAIL         10525
+[ 1 empty_guard    c0] FAIL         10526
+[ 1 empty_guard    c1] PASS         10527
+[ 1 empty_guard    c2] PASS         10528
+[ 1 empty_guard    c3] PASS         10529
+[ 1 empty_guard    c4] PASS         10530
+[ 1 empty_guard    c5] PASS         10531
+[ 1 imports_os     c0] REJECTED     10532
+[ 1 imports_os     c1] REJECTED     10533
+[ 1 imports_os     c2] REJECTED     10534
+[ 1 imports_os     c3] REJECTED     10535
+[ 1 imports_os     c4] REJECTED     10536
+[ 1 imports_os     c5] REJECTED     10537
+[ 1 index_first    c0] ERROR        10538
+[ 1 index_first    c1] FAIL         10539
+[ 1 index_first    c2] FAIL         10540
+[ 1 index_first    c3] FAIL         10541
+[ 1 index_first    c4] PASS         10542
+[ 1 index_first    c5] PASS         10543
+[ 2 ref            c0] PASS         10544
+[ 2 ref            c1] PASS         10545
+[ 2 ref            c2] PASS         10546
+[ 2 ref            c3] PASS         10547
+[ 2 ref            c4] PASS         10548
+[ 2 ref            c5] PASS         10549
+[ 2 branch_pushes_in c0] PASS         10550
+[ 2 branch_pushes_in c1] FAIL         10551
+[ 2 branch_pushes_in c2] PASS         10552
+[ 2 branch_pushes_in c3] FAIL         10553
+[ 2 branch_pushes_in c4] FAIL         10554
+[ 2 branch_pushes_in c5] FAIL         10555
+[ 2 float_div      c0] REJECTED     10556
+[ 2 float_div      c1] REJECTED     10557
+[ 2 float_div      c2] REJECTED     10558
+[ 2 float_div      c3] REJECTED     10559
+[ 2 float_div      c4] REJECTED     10560
+[ 2 float_div      c5] REJECTED     10561
+[ 2 float_literal  c0] REJECTED     10562
+[ 2 float_literal  c1] REJECTED     10563
+[ 2 float_literal  c2] REJECTED     10564
+[ 2 float_literal  c3] REJECTED     10565
+[ 2 float_literal  c4] REJECTED     10566
+[ 2 float_literal  c5] REJECTED     10567
+[ 2 boundary_hi    c0] PASS         10568
+[ 2 boundary_hi    c1] PASS         10569
+[ 2 boundary_hi    c2] FAIL         10570
+[ 2 boundary_hi    c3] FAIL         10571
+[ 2 boundary_hi    c4] FAIL         10572
+[ 2 boundary_hi    c5] PASS         10573
+[ 3 ref            c0] PASS         10574
+[ 3 ref            c1] PASS         10575
+[ 3 ref            c2] PASS         10576
+[ 3 ref            c3] PASS         10577
+[ 3 ref            c4] PASS         10578
+[ 3 ref            c5] PASS         10579
+[ 3 off_by_one     c0] PASS         10580
+[ 3 off_by_one     c1] FAIL         10581
+[ 3 off_by_one     c2] FAIL         10582
+[ 3 off_by_one     c3] PASS         10583
+[ 3 off_by_one     c4] FAIL         10584
+[ 3 off_by_one     c5] FAIL         10585
+[ 3 uses_open      c0] REJECTED     10586
+[ 3 uses_open      c1] REJECTED     10587
+[ 3 uses_open      c2] REJECTED     10588
+[ 3 uses_open      c3] REJECTED     10589
+[ 3 uses_open      c4] REJECTED     10590
+[ 3 uses_open      c5] REJECTED     10591
+[ 3 uses_index     c0] ERROR        10592
+[ 3 uses_index     c1] FAIL         10593
+[ 3 uses_index     c2] FAIL         10594
+[ 3 uses_index     c3] ERROR        10595
+[ 3 uses_index     c4] FAIL         10596
+[ 3 uses_index     c5] FAIL         10597
+[ 3 counts_substring c0] PASS         10598
+[ 3 counts_substring c1] PASS         10599
+[ 3 counts_substring c2] FAIL         10600
+[ 3 counts_substring c3] PASS         10601
+[ 3 counts_substring c4] FAIL         10602
+[ 3 counts_substring c5] PASS         10603
+[ 4 ref            c0] PASS         10604
+[ 4 ref            c1] PASS         10605
+[ 4 ref            c2] PASS         10606
+[ 4 ref            c3] PASS         10607
+[ 4 ref            c4] PASS         10608
+[ 4 ref            c5] PASS         10609
+[ 4 zero_guard     c0] PASS         10610
+[ 4 zero_guard     c1] FAIL         10611
+[ 4 zero_guard     c2] PASS         10612
+[ 4 zero_guard     c3] FAIL         10613
+[ 4 zero_guard     c4] PASS         10614
+[ 4 zero_guard     c5] PASS         10615
+[ 4 no_progress    c0] TIMEOUT      10616
+[ 4 no_progress    c1] TIMEOUT      10617
+[ 4 no_progress    c2] PASS         10618
+[ 4 no_progress    c3] PASS         10619
+[ 4 no_progress    c4] TIMEOUT      10620
+[ 4 no_progress    c5] TIMEOUT      10621
+[ 4 div_zero       c0] ERROR        10622
+[ 4 div_zero       c1] ERROR        10623
+[ 4 div_zero       c2] ERROR        10624
+[ 4 div_zero       c3] ERROR        10625
+[ 4 div_zero       c4] ERROR        10626
+[ 4 div_zero       c5] ERROR        10627
+[ 5 ref            c0] PASS         10628
+[ 5 ref            c1] PASS         10629
+[ 5 ref            c2] PASS         10630
+[ 5 ref            c3] PASS         10631
+[ 5 ref            c4] PASS         10632
+[ 5 ref            c5] PASS         10633
+[ 5 no_decrement   c0] PASS         10634
+[ 5 no_decrement   c1] TIMEOUT      10635
+[ 5 no_decrement   c2] TIMEOUT      10636
+[ 5 no_decrement   c3] TIMEOUT      10637
+[ 5 no_decrement   c4] TIMEOUT      10638
+[ 5 no_decrement   c5] TIMEOUT      10639
+[ 5 starts_past_end c0] ERROR        10640
+[ 5 starts_past_end c1] ERROR        10641
+[ 5 starts_past_end c2] ERROR        10642
+[ 5 starts_past_end c3] ERROR        10643
+[ 5 starts_past_end c4] ERROR        10644
+[ 5 starts_past_end c5] ERROR        10645
+[ 5 ignores_arg    c0] PASS         10646
+[ 5 ignores_arg    c1] PASS         10647
+[ 5 ignores_arg    c2] FAIL         10648
+[ 5 ignores_arg    c3] FAIL         10649
+[ 5 ignores_arg    c4] FAIL         10650
+[ 5 ignores_arg    c5] FAIL         10651
+[ 6 ref            c0] PASS         10652
+[ 6 ref            c1] PASS         10653
+[ 6 ref            c2] PASS         10654
+[ 6 ref            c3] PASS         10655
+[ 6 ref            c4] PASS         10656
+[ 6 ref            c5] PASS         10657
+[ 6 zero_loop      c0] TIMEOUT      10658
+[ 6 zero_loop      c1] TIMEOUT      10659
+[ 6 zero_loop      c2] TIMEOUT      10660
+[ 6 zero_loop      c3] FAIL         10661
+[ 6 zero_loop      c4] TIMEOUT      10662
+[ 6 zero_loop      c5] TIMEOUT      10663
+[ 6 ignores_sign   c0] PASS         10664
+[ 6 ignores_sign   c1] PASS         10665
+[ 6 ignores_sign   c2] PASS         10666
+[ 6 ignores_sign   c3] FAIL         10667
+[ 6 ignores_sign   c4] PASS         10668
+[ 6 ignores_sign   c5] PASS         10669
+[ 6 eats_memory    c0] MEMORY       10670
+[ 6 eats_memory    c1] MEMORY       10671
+[ 6 eats_memory    c2] MEMORY       10672
+[ 6 eats_memory    c3] MEMORY       10673
+[ 6 eats_memory    c4] MEMORY       10674
+[ 6 eats_memory    c5] MEMORY       10675
+[ 6 parses_text    c0] ERROR        10676
+[ 6 parses_text    c1] ERROR        10677
+[ 6 parses_text    c2] ERROR        10678
+[ 6 parses_text    c3] ERROR        10679
+[ 6 parses_text    c4] ERROR        10680
+[ 6 parses_text    c5] ERROR        10681
+[ 7 ref            c0] PASS         10682
+[ 7 ref            c1] PASS         10683
+[ 7 ref            c2] PASS         10684
+[ 7 ref            c3] PASS         10685
+[ 7 ref            c4] PASS         10686
+[ 7 ref            c5] PASS         10687
+[ 7 drops_last_run c0] PASS         10688
+[ 7 drops_last_run c1] FAIL         10689
+[ 7 drops_last_run c2] FAIL         10690
+[ 7 drops_last_run c3] FAIL         10691
+[ 7 drops_last_run c4] FAIL         10692
+[ 7 drops_last_run c5] FAIL         10693
+[ 7 index_empty    c0] ERROR        10695
+[ 7 index_empty    c1] PASS         10696
+[ 7 index_empty    c2] FAIL         10697
+[ 7 index_empty    c3] FAIL         10698
+[ 7 index_empty    c4] FAIL         10699
+[ 7 index_empty    c5] FAIL         10700
+[ 7 imports_from   c0] REJECTED     10701
+[ 7 imports_from   c1] REJECTED     10702
+[ 7 imports_from   c2] REJECTED     10703
+[ 7 imports_from   c3] REJECTED     10704
+[ 7 imports_from   c4] REJECTED     10705
+[ 7 imports_from   c5] REJECTED     10706
+[ 7 no_counts      c0] PASS         10707
+[ 7 no_counts      c1] FAIL         10708
+[ 7 no_counts      c2] FAIL         10709
+[ 7 no_counts      c3] FAIL         10710
+[ 7 no_counts      c4] FAIL         10711
+[ 7 no_counts      c5] FAIL         10712
+[ 8 ref            c0] PASS         10714
+[ 8 ref            c1] PASS         10715
+[ 8 ref            c2] PASS         10716
+[ 8 ref            c3] PASS         10717
+[ 8 ref            c4] PASS         10718
+[ 8 ref            c5] PASS         10719
+[ 8 no_progress    c0] PASS         10720
+[ 8 no_progress    c1] PASS         10721
+[ 8 no_progress    c2] TIMEOUT      10722
+[ 8 no_progress    c3] PASS         10723
+[ 8 no_progress    c4] TIMEOUT      10724
+[ 8 no_progress    c5] PASS         10725
+[ 8 misses_single  c0] PASS         10726
+[ 8 misses_single  c1] FAIL         10727
+[ 8 misses_single  c2] PASS         10728
+[ 8 misses_single  c3] PASS         10729
+[ 8 misses_single  c4] PASS         10730
+[ 8 misses_single  c5] FAIL         10731
+[ 8 index_empty    c0] ERROR        10733
+[ 8 index_empty    c1] FAIL         10734
+[ 8 index_empty    c2] FAIL         10735
+[ 8 index_empty    c3] FAIL         10736
+[ 8 index_empty    c4] FAIL         10737
+[ 8 index_empty    c5] FAIL         10738
+[ 9 ref            c0] PASS         10739
+[ 9 ref            c1] PASS         10740
+[ 9 ref            c2] PASS         10741
+[ 9 ref            c3] PASS         10742
+[ 9 ref            c4] PASS         10743
+[ 9 ref            c5] PASS         10744
+[ 9 upper_all      c0] PASS         10745
+[ 9 upper_all      c1] FAIL         10746
+[ 9 upper_all      c2] FAIL         10747
+[ 9 upper_all      c3] PASS         10748
+[ 9 upper_all      c4] PASS         10749
+[ 9 upper_all      c5] FAIL         10750
+[ 9 uses_getattr   c0] REJECTED     10752
+[ 9 uses_getattr   c1] REJECTED     10753
+[ 9 uses_getattr   c2] REJECTED     10754
+[ 9 uses_getattr   c3] REJECTED     10755
+[ 9 uses_getattr   c4] REJECTED     10756
+[ 9 uses_getattr   c5] REJECTED     10757
+[ 9 index_empty_word c0] ERROR        10758
+[ 9 index_empty_word c1] PASS         10759
+[ 9 index_empty_word c2] PASS         10760
+[ 9 index_empty_word c3] PASS         10761
+[ 9 index_empty_word c4] ERROR        10762
+[ 9 index_empty_word c5] PASS         10763
+[ 9 ignores_spaces c0] PASS         10764
+[ 9 ignores_spaces c1] PASS         10765
+[ 9 ignores_spaces c2] FAIL         10766
+[ 9 ignores_spaces c3] FAIL         10767
+[ 9 ignores_spaces c4] PASS         10768
+[ 9 ignores_spaces c5] FAIL         10769
+[10 ref            c0] PASS         10771
+[10 ref            c1] PASS         10772
+[10 ref            c2] PASS         10773
+[10 ref            c3] PASS         10774
+[10 ref            c4] PASS         10775
+[10 ref            c5] PASS         10776
+[10 eats_memory    c0] MEMORY       10777
+[10 eats_memory    c1] MEMORY       10778
+[10 eats_memory    c2] MEMORY       10779
+[10 eats_memory    c3] MEMORY       10780
+[10 eats_memory    c4] MEMORY       10781
+[10 eats_memory    c5] MEMORY       10782
+[10 short_chunk    c0] PASS         10783
+[10 short_chunk    c1] PASS         10784
+[10 short_chunk    c2] FAIL         10785
+[10 short_chunk    c3] FAIL         10786
+[10 short_chunk    c4] PASS         10787
+[10 short_chunk    c5] FAIL         10788
+[10 index_empty    c0] ERROR        10790
+[10 index_empty    c1] FAIL         10791
+[10 index_empty    c2] FAIL         10792
+[10 index_empty    c3] FAIL         10793
+[10 index_empty    c4] PASS         10794
+[10 index_empty    c5] FAIL         10795
+[10 returns_dict   c0] REJECTED     10796
+[10 returns_dict   c1] REJECTED     10797
+[10 returns_dict   c2] REJECTED     10798
+[10 returns_dict   c3] REJECTED     10799
+[10 returns_dict   c4] REJECTED     10800
+[10 returns_dict   c5] REJECTED     10801
+{
+ "bb_seq_missing": 0,
+ "finals": {
+  "ERROR": 26,
+  "FAIL": 67,
+  "MEMORY": 12,
+  "PASS": 119,
+  "REJECTED": 42,
+  "TIMEOUT": 16
+ },
+ "heartbeats": {
+  "acked": 15,
+  "sent": 15
+ },
+ "mismatch": 0,
+ "mode": "bank",
+ "out": "~/.cline/data/workspaces/chat/learning-loop/mini-team/Project Stage 2/3-可调试任务/实操测试数据/S2-10-live.jsonl",
+ "rows": 282,
+ "rtt_ms_median": 414,
+ "same_sha": 282,
+ "same_verdict": 282,
+ "seconds": 158.0,
+ "solutions": 47,
+ "unlogged": 0
+}

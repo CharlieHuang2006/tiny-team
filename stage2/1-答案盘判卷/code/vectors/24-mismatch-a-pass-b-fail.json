@@ -1,0 +1,21 @@
+{
+ "name": "24-mismatch-a-pass-b-fail",
+ "note": "A says PASS, B says FAIL",
+ "entries": [
+  [
+   1,
+   0,
+   "exact",
+   "edeaaff3f1774ad2888673770c6d64097e391bc362d7d6fb34982ddf0efd18cb"
+  ]
+ ],
+ "frames": [
+  "ASQ|25|1|0|4|edeaaff3f1774ad2888673770c6d64097e391bc362d7d6fb34982ddf0efd18cb\n",
+  "AS1|25|0|1|YWJjCg==\n"
+ ],
+ "reply": "ASM|25|1|0|PASS|FAIL|edeaaff3f1774ad2888673770c6d64097e391bc362d7d6fb34982ddf0efd18cb",
+ "inject": {
+  "judge": "B",
+  "verdict": "FAIL"
+ }
+}

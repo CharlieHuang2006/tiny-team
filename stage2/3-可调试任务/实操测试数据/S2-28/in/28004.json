@@ -1,0 +1,49 @@
+{
+ "task_id": 28004,
+ "entry": "digit_sum",
+ "src": "def digit_sum(n):\n    sum = 0\n    for c in str(abs(n)):\n        sum += int(c)\n    return sum\n",
+ "cases": [
+  {
+   "case_id": 0,
+   "args": [
+    0
+   ],
+   "expect": 0
+  },
+  {
+   "case_id": 1,
+   "args": [
+    7
+   ],
+   "expect": 7
+  },
+  {
+   "case_id": 2,
+   "args": [
+    12345
+   ],
+   "expect": 15
+  },
+  {
+   "case_id": 3,
+   "args": [
+    -987
+   ],
+   "expect": 24
+  },
+  {
+   "case_id": 4,
+   "args": [
+    1000000000
+   ],
+   "expect": 1
+  },
+  {
+   "case_id": 5,
+   "args": [
+    -1000000000
+   ],
+   "expect": 1
+  }
+ ]
+}

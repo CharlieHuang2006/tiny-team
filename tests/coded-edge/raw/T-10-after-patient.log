@@ -1,0 +1,514 @@
+# T-10 probe tag=after port=/dev/cu.usbserial-COORD baud=115200 runs=30 interval=3.0 burst=0 gap=0.3 base_id=6000 seed=20261201 reset=False settle=0
+>>> run=0 id=6000 237B t=0.000
+[r] t<=0.556 [route] cc -> mesh broadcast: {"t":"cc","i":6000,"o":"mv","r":0,"w":10,"n":4,"M":"244ee71bf79a3fcb261d3bce31722a43fe53ff3f114de427edc515d23ac523eb5280f4a3e2f909c9d3e17440d76f2cc99ff3a94618c14dfcc8352a16dc3f89fb9b048e82f530a5ea545599038d89d755","v":"d7a8b80240826530"}
+[r] t<=0.556 [0;32mI (276615) mesh: mesh event id=8[0m
+[r] t<=0.556 I (276615) mesh: [wifi]disconnected reason:201(), continuous:5/max:12, root, vote(,)<><>
+[r] t<=0.556 I (276675) wifi:new:<1,1>, old:<1,0>, ap:<1,1>, sta:<0,0>, prof:1, snd_ch_cfg:0x0
+[r] t<=0.556 I (276675) wifi:scan in process, ignore set current channel
+[r] t<=0.556 I (276675) wifi:station: 02:00:00:00:00:02 join, AID=1, bgn, 40U
+[r] t<=0.556 I (276695) wifi:station: 02:00:00:00:00:03 join, AID=2, bgn, 40U
+[r] t<=0.556 [0;32mI (276705) mesh: mesh event id=25[0m
+[r] t<=0.556 [0;32mI (276705) mesh: mesh event id=25[0m
+[r] t<=3.207 [0;32mI (279475) mesh: mesh event id=8[0m
+[r] t<=3.207 I (279475) mesh: [wifi]disconnected reason:201(), continuous:6/max:12, root, vote(,)<><>
+[r] t<=3.744 I (279765) wifi:station: 02:00:00:00:00:02 leave, AID = 1, reason = 15, bss_flags is 34311266, bss:0x3ffff924
+[r] t<=3.744 I (279765) wifi:station: 02:00:00:00:00:03 leave, AID = 2, reason = 15, bss_flags is 34311266, bss:0x3fffebb8
+[r] t<=3.744 I (279785) wifi:new:<1,0>, old:<1,1>, ap:<1,1>, sta:<0,0>, prof:1, snd_ch_cfg:0x0
+[r] t<=3.744 I (279785) wifi:scan in process, ignore set current channel
+[r] t<=3.744 [0;32mI (279795) mesh: mesh event id=4[0m
+[r] t<=3.744 [0;32mI (279805) mesh: mesh event id=4[0m
+[r] t<=6.018 [0;32mI (282345) mesh: mesh event id=8[0m
+[r] t<=6.018 I (282345) mesh: [wifi]disconnected reason:201(), continuous:0/max:12, root, vote(,)<><>
+    no reply within 6 s - unknown, not 0 s
+>>> run=1 id=6001 237B t=0.000
+[r] t<=0.520 I (282405) wifi:new:<1,1>, old:<1,0>, ap:<1,1>, sta:<0,0>, prof:1, snd_ch_cfg:0x0
+[r] t<=0.520 I (282415) wifi:scan in process, ignore set current channel
+[r] t<=0.520 I (282415) wifi:station: 02:00:00:00:00:02 join, AID=2, bgn, 40U
+[r] t<=0.520 [0;32mI (282435) mesh: mesh event id=25[0m
+[r] t<=0.520 [0;32mI (285215) mesh: mesh event id=8[0m
+[r] t<=0.520 I (285215) mesh: [wifi]disconnected reason:201(), continuous:1/max:12, root, vote(,)<><>
+[r] t<=0.520 I (285285) wifi:station: 02:00:00:00:00:03 join, AID=1, bgn, 40U
+[r] t<=0.520 [0;32mI (285295) mesh: mesh event id=25[0m
+[r] t<=0.520 [route] cc -> mesh broadcast: {"t":"cc","i":6001,"o":"mv","r":0,"w":10,"n":4,"M":"2ae79c2b4f8702ffbaece06c21f6e715819e3c958be93c7b022d4d3179658eca093fdab45552a71d26af27cd132a8fde1121afa255724f7baa32ac845f067f8e698439747130ad18881f4a356d1e1cfa","v":"622d8bcaac37a472"}
+[r] t<=0.520 I (285505) wifi:station: 02:00:00:00:00:02 leave, AID = 2, reason = 15, bss_flags is 34311266, bss:0x3fffebb8
+[r] t<=0.520 [0;32mI (285505) mesh: mesh event id=4[0m
+[r] t<=0.520 I (285695) wifi:station: 02:00:00:00:00:02 join, AID=2, bgn, 40U
+[r] t<=0.520 [0;32mI (285705) mesh: mesh event id=25[0m
+[r] t<=3.140 [0;32mI (288085) mesh: mesh event id=8[0m
+[r] t<=3.140 I (288085) mesh: [wifi]disconnected reason:201(), continuous:2/max:12, root, vote(,)<><>
+[r] t<=3.140 I (288385) wifi:station: 02:00:00:00:00:03 leave, AID = 1, reason = 15, bss_flags is 34311266, bss:0x3ffff924
+[r] t<=3.140 [0;32mI (288385) mesh: mesh event id=4[0m
+[r] t<=3.696 I (288865) wifi:station: 02:00:00:00:00:02 join, AID=2, bgn, 40U
+[r] t<=3.696 [0;32mI (288875) mesh: mesh event id=25[0m
+[r] t<=5.773 [0;32mI (290955) mesh: mesh event id=8[0m
+[r] t<=5.773 I (290955) mesh: [wifi]disconnected reason:201(), continuous:3/max:12, root, vote(,)<><>
+[r] t<=5.773 I (291015) wifi:station: 02:00:00:00:00:03 join, AID=1, bgn, 40U
+[r] t<=5.773 [0;32mI (291025) mesh: mesh event id=25[0m
+    no reply within 6 s - unknown, not 0 s
+>>> run=2 id=6002 237B t=0.000
+[r] t<=0.524 I (292005) wifi:station: 02:00:00:00:00:02 leave, AID = 2, reason = 15, bss_flags is 34311266, bss:0x3fffebb8
+[r] t<=0.524 [0;32mI (292005) mesh: mesh event id=4[0m
+[r] t<=0.524 [0;32mI (293825) mesh: mesh event id=8[0m
+[r] t<=0.524 I (293825) mesh: [wifi]disconnected reason:201(), continuous:4/max:12, root, vote(,)<><>
+[r] t<=0.524 I (293875) wifi:station: 02:00:00:00:00:02 join, AID=2, bgn, 40U
+[r] t<=0.524 [0;32mI (293885) mesh: mesh event id=25[0m
+[r] t<=0.524 [route] cc -> mesh broadcast: {"t":"cc","i":6002,"o":"mv","r":0,"w":10,"n":4,"M":"e16b20240b72e5452cc34f6f45624f3015e98b20e5695d192174d97117eca229894d6ce3e87170e9b0a1bdb3ae4b2682bff86c494e9a2cc78eb844ee8fe870e5867221a1a42964d6090064f1c39f8479","v":"762809a9fe0b734a"}
+[r] t<=2.083 I (296265) wifi:station: 02:00:00:00:00:03 leave, AID = 1, reason = 15, bss_flags is 34311266, bss:0x3ffff924
+[r] t<=2.083 [0;32mI (296265) mesh: mesh event id=4[0m
+[r] t<=2.625 [0;32mI (296685) mesh: mesh event id=8[0m
+[r] t<=2.625 I (296685) mesh: [wifi]disconnected reason:201(), continuous:5/max:12, root, vote(,)<><>
+[r] t<=2.625 I (296975) wifi:station: 02:00:00:00:00:02 leave, AID = 2, reason = 15, bss_flags is 34311266, bss:0x3fffebb8
+[r] t<=2.625 I (296975) wifi:new:<1,0>, old:<1,1>, ap:<1,1>, sta:<0,0>, prof:1, snd_ch_cfg:0x0
+[r] t<=2.625 I (296985) wifi:scan in process, ignore set current channel
+[r] t<=2.625 [0;32mI (296985) mesh: mesh event id=4[0m
+[r] t<=3.145 I (297165) wifi:new:<1,1>, old:<1,0>, ap:<1,1>, sta:<0,0>, prof:1, snd_ch_cfg:0x0
+[r] t<=3.145 I (297165) wifi:scan in process, ignore set current channel
+[r] t<=3.145 I (297165) wifi:station: 02:00:00:00:00:02 join, AID=1, bgn, 40U
+[r] t<=3.145 [0;32mI (297185) mesh: mesh event id=25[0m
+[r] t<=3.145 [0;32mI (297295) mesh: mesh event id=5[0m
+[r] t<=3.145 [0;32mI (297295) mesh: child connected: 02:00:00:00:00:02[0m
+[r] t<=5.245 [0;32mI (299555) mesh: mesh event id=8[0m
+[r] t<=5.245 I (299555) mesh: [wifi]disconnected reason:201(), continuous:6/max:12, root, vote(,)<><>
+    no reply within 6 s - unknown, not 0 s
+>>> run=3 id=6003 237B t=0.000
+[r] t<=0.504 [0;32mI (302415) mesh: mesh event id=8[0m
+[r] t<=0.504 I (302415) mesh: [wifi]disconnected reason:201(), continuous:0/max:12, root, vote(,)<><>
+[r] t<=0.504 I (302495) wifi:station: 02:00:00:00:00:03 join, AID=2, bgn, 40U
+[r] t<=0.504 [0;32mI (302495) mesh: mesh event id=25[0m
+[r] t<=0.504 [route] cc -> mesh broadcast: {"t":"cc","i":6003,"o":"mv","r":0,"w":10,"n":4,"M":"bb087d8102015a4815343440c51a2c2119a0fd9c8728d57b8f6d34265f3f2d078d2aa48455dce15d05635f27a0aa1376e49b97cff8a85f3d2e60e4ffb0ecf028608996f6021b77a3802a8d43f5786625","v":"323b00a190ac4bfa"}
+[r] t<=2.077 [0;32mI (305285) mesh: mesh event id=8[0m
+[r] t<=2.077 I (305285) mesh: [wifi]disconnected reason:201(), continuous:1/max:12, root, vote(,)<><>
+<   id=6003 r=0 v=922343f1fe3f3064606a4d0a6b4aec7a6ae6ff21 c=b873 t=2.578
+[r] t<=2.578 I (305565) wifi:station: 02:00:00:00:00:03 leave, AID = 2, reason = 15, bss_flags is 34311266, bss:0x3fffebb8
+[r] t<=2.578 [0;32mI (305575) mesh: mesh event id=4[0m
+[r] t<=2.578 I (306045) mesh: 1293[recv]cidx[0]02:00:00:00:00:02, xseqno duplicate check failure, new xseqno:8, in:0, out:0, pending:0
+[r] t<=2.578 I (306045) mesh: 1302[recv]cidx[0]02:00:00:00:00:02 xseqno loss, current/new:0/8, in:0, out:0, pending:0
+[r] t<=2.578 [mesh] {"k":"r","i":6003,"r":0,"s":"ok","v":"922343f1fe3f3064606a4d0a6b4aec7a6ae6ff21","c":"b873"}
+    dt=2.578 s ok=True value_ok=True crc_ok=True stale=0
+>>> run=4 id=6004 237B t=0.000
+[r] t<=0.511 I (307345) wifi:station: 02:00:00:00:00:03 join, AID=2, bgn, 40U
+[r] t<=0.511 [0;32mI (307355) mesh: mesh event id=25[0m
+[r] t<=0.511 [0;32mI (308155) mesh: mesh event id=8[0m
+[r] t<=0.511 I (308155) mesh: [wifi]disconnected reason:201(), continuous:2/max:12, root, vote(,)<><>
+[r] t<=0.511 [route] cc -> mesh broadcast: {"t":"cc","i":6004,"o":"mv","r":0,"w":10,"n":4,"M":"03b3b9ce68689f8c05cf04dba2eed20c64b7715cea8a91202f351b238637fb08d2758e63a7eeaeff1367ec34a01bf21eaffa428f24298d8906a666d86fcc641be6a86aee554cca213a8f573918aa0b23","v":"fb123000d469475b"}
+[r] t<=1.540 I (310605) wifi:station: 02:00:00:00:00:03 leave, AID = 2, reason = 15, bss_flags is 34311266, bss:0x3fffebb8
+[r] t<=1.540 [0;32mI (310605) mesh: mesh event id=4[0m
+[r] t<=2.077 [0;32mI (311025) mesh: mesh event id=8[0m
+[r] t<=2.077 I (311025) mesh: [wifi]disconnected reason:201(), continuous:3/max:12, root, vote(,)<><>
+[r] t<=2.077 I (311085) wifi:station: 02:00:00:00:00:03 join, AID=2, bgn, 40U
+[r] t<=2.077 [0;32mI (311095) mesh: mesh event id=25[0m
+[r] t<=5.222 I (313885) mesh: [wifi]disconnected reason:201(), continuous:4/max:12, root, vote(,)<><>
+[r] t<=5.222 [0;32mI (313885) mesh: mesh event id=8[0m
+[r] t<=5.222 I (314175) wifi:station: 02:00:00:00:00:03 leave, AID = 2, reason = 15, bss_flags is 34311266, bss:0x3fffebb8
+[r] t<=5.222 [0;32mI (314175) mesh: mesh event id=4[0m
+    no reply within 6 s - unknown, not 0 s
+>>> run=5 id=6005 237B t=0.000
+[r] t<=0.503 [0;32mI (316755) mesh: mesh event id=8[0m
+[r] t<=0.503 I (316755) mesh: [wifi]disconnected reason:201(), continuous:5/max:12, root, vote(,)<><>
+[r] t<=0.503 [route] cc -> mesh broadcast: {"t":"cc","i":6005,"o":"mv","r":0,"w":10,"n":4,"M":"983bd5ba11d5fe4fc1f4456da786ddc0516b8b64cf2ede2be6a159266359bc323ec505fe744aa222d1944ee10f0f775d7ff3a4075229dbfda1d8a3ba26c3ba046713fc4de6d0f78afbd6ec71b7b9c978","v":"81f2d5e0b614afce"}
+[r] t<=1.559 [0;32mI (319615) mesh: mesh event id=8[0m
+[r] t<=1.559 I (319615) mesh: [wifi]disconnected reason:201(), continuous:6/max:12, root, vote(,)<><>
+[r] t<=2.095 I (319685) wifi:station: 02:00:00:00:00:03 join, AID=2, bgn, 40U
+[r] t<=2.095 [0;32mI (319695) mesh: mesh event id=25[0m
+[r] t<=4.709 [0;32mI (322485) mesh: mesh event id=8[0m
+[r] t<=4.709 I (322485) mesh: [wifi]disconnected reason:201(), continuous:0/max:12, root, vote(,)<><>
+[r] t<=4.709 I (322765) wifi:station: 02:00:00:00:00:03 leave, AID = 2, reason = 15, bss_flags is 34311266, bss:0x3fffebb8
+[r] t<=4.709 [0;32mI (322775) mesh: mesh event id=4[0m
+<   id=6005 r=0 v=d78bdbb5eff95ca91f35ea15676ade5f479cab19 c=f529 t=4.969
+[r] t<=5.258 I (323085) mesh: 1302[recv]cidx[0]02:00:00:00:00:02 xseqno loss, current/new:8/10, in:8, out:8, pending:0
+[r] t<=5.258 [mesh] {"k":"r","i":6005,"r":0,"s":"ok","v":"d78bdbb5eff95ca91f35ea15676ade5f479cab19","c":"f529"}
+    dt=4.969 s ok=True value_ok=True crc_ok=True stale=0
+>>> run=6 id=6006 237B t=0.000
+[r] t<=0.521 [0;32mI (325355) mesh: mesh event id=8[0m
+[r] t<=0.521 I (325355) mesh: [wifi]disconnected reason:201(), continuous:1/max:12, root, vote(,)<><>
+[r] t<=0.521 I (325425) wifi:station: 02:00:00:00:00:03 join, AID=2, bgn, 40U
+[r] t<=0.521 [0;32mI (325435) mesh: mesh event id=25[0m
+[r] t<=0.521 [route] cc -> mesh broadcast: {"t":"cc","i":6006,"o":"mv","r":0,"w":10,"n":4,"M":"f4bd27aec9cf1a23ee6eb37b25022491a57d54294f814ca51576065e14d29b7397afceb151a1f9b4a439fd6a25c7897b8969e057a2ac3a0402eaaa79333767a06fa1204b35d1343c3d106088dd469815","v":"a44e9ce5cd3a7991"}
+[r] t<=0.521 [0;33mW (326445) mesh: mesh send 237 B failed: ESP_ERR_MESH_NO_MEMORY[0m
+[r] t<=2.070 [0;32mI (328215) mesh: mesh event id=8[0m
+[r] t<=2.070 I (328215) mesh: [wifi]disconnected reason:201(), continuous:2/max:12, root, vote(,)<><>
+[r] t<=3.112 I (329435) wifi:station: 02:00:00:00:00:03 leave, AID = 2, reason = 15, bss_flags is 34311266, bss:0x3fffebb8
+[r] t<=3.112 [0;32mI (329435) mesh: mesh event id=4[0m
+[r] t<=5.237 I (331085) mesh: [wifi]disconnected reason:201(), continuous:3/max:12, root, vote(,)<><>
+[r] t<=5.237 [0;32mI (331085) mesh: mesh event id=8[0m
+[r] t<=5.237 I (331155) wifi:station: 02:00:00:00:00:03 join, AID=2, bgn, 40U
+[r] t<=5.237 [0;32mI (331165) mesh: mesh event id=25[0m
+    no reply within 6 s - unknown, not 0 s
+>>> run=7 id=6007 237B t=0.000
+<   id=6007 r=0 v=222658d2c436551bd2c462a13171682a66066c0e c=ee7a t=0.076
+[r] t<=0.523 [0;32mI (333955) mesh: mesh event id=8[0m
+[r] t<=0.523 I (333955) mesh: [wifi]disconnected reason:201(), continuous:4/max:12, root, vote(,)<><>
+[r] t<=0.523 I (334235) wifi:station: 02:00:00:00:00:03 leave, AID = 2, reason = 15, bss_flags is 34311266, bss:0x3fffebb8
+[r] t<=0.523 [0;32mI (334245) mesh: mesh event id=4[0m
+[r] t<=0.523 [route] cc -> mesh broadcast: {"t":"cc","i":6007,"o":"mv","r":0,"w":10,"n":4,"M":"82d32acaac50080f8923d642acde5d6051001e009df672b43be299d584a4871d9978dc97a508a7b29ea443b09217e16c7005e88697f6ef95a1c864655eab11060eb5848434d07a4220ffb7595472177e","v":"d973b1de11fa7249"}
+[r] t<=0.523 [mesh] {"k":"r","i":6007,"r":0,"s":"ok","v":"222658d2c436551bd2c462a13171682a66066c0e","c":"ee7a"}
+    dt=0.076 s ok=True value_ok=True crc_ok=True stale=0
+>>> run=8 id=6008 237B t=0.000
+[r] t<=0.529 [0;32mI (336815) mesh: mesh event id=8[0m
+[r] t<=0.529 I (336815) mesh: [wifi]disconnected reason:201(), continuous:5/max:12, root, vote(,)<><>
+[r] t<=0.529 I (336895) wifi:station: 02:00:00:00:00:03 join, AID=2, bgn, 40U
+[r] t<=0.529 [0;32mI (336905) mesh: mesh event id=25[0m
+[r] t<=0.529 [route] cc -> mesh broadcast: {"t":"cc","i":6008,"o":"mv","r":0,"w":10,"n":4,"M":"49a9c4a8c4bab4385fe26b11f9bced288ae0bddf4684a364a2399d06c508f81754c8af20cb81064ac5333d80d82bbe723157bbd431183ae9e2603f6228784364e7d02e96bc35d7526de8b4d6a0c80b42","v":"467ea91490a2653b"}
+[r] t<=1.030 [0;32mI (339685) mesh: mesh event id=8[0m
+[r] t<=1.030 I (339685) mesh: [wifi]disconnected reason:201(), continuous:6/max:12, root, vote(,)<><>
+[r] t<=1.030 I (339975) wifi:station: 02:00:00:00:00:03 leave, AID = 2, reason = 15, bss_flags is 34311266, bss:0x3fffebb8
+[r] t<=1.030 [0;32mI (339975) mesh: mesh event id=4[0m
+[r] t<=3.146 I (341745) wifi:station: 02:00:00:00:00:03 join, AID=2, bgn, 40U
+[r] t<=3.146 [0;32mI (341755) mesh: mesh event id=25[0m
+[r] t<=3.660 [0;32mI (342555) mesh: mesh event id=8[0m
+[r] t<=3.660 I (342555) mesh: [wifi]disconnected reason:201(), continuous:0/max:12, root, vote(,)<><>
+    no reply within 6 s - unknown, not 0 s
+>>> run=9 id=6009 237B t=0.000
+[r] t<=0.505 I (345005) wifi:station: 02:00:00:00:00:03 leave, AID = 2, reason = 15, bss_flags is 34311266, bss:0x3fffebb8
+[r] t<=0.505 [0;32mI (345005) mesh: mesh event id=4[0m
+[r] t<=0.505 [0;32mI (345425) mesh: mesh event id=8[0m
+[r] t<=0.505 I (345425) mesh: [wifi]disconnected reason:201(), continuous:1/max:12, root, vote(,)<><>
+[r] t<=0.505 I (345495) wifi:station: 02:00:00:00:00:03 join, AID=2, bgn, 40U
+[r] t<=0.505 [0;32mI (345505) mesh: mesh event id=25[0m
+[r] t<=0.505 [route] cc -> mesh broadcast: {"t":"cc","i":6009,"o":"mv","r":0,"w":10,"n":4,"M":"d5048dd04d007bf278793f81afed25b06a9d4f3048f31bdfcd145c9c8b0ab7bc214ca228f1e2a9a7b7dbb2872a5673018bfdc58b93770ef280e48e46d82cfa79a7a310243ec8f4b577a41b29563a626a","v":"79ebe5d101996302"}
+[r] t<=0.505 [0;32mI (348285) mesh: mesh event id=8[0m
+[r] t<=0.505 I (348285) mesh: [wifi]disconnected reason:201(), continuous:2/max:12, root, vote(,)<><>
+[r] t<=1.043 I (348575) wifi:station: 02:00:00:00:00:03 leave, AID = 2, reason = 15, bss_flags is 34311266, bss:0x3fffebb8
+[r] t<=1.043 [0;32mI (348575) mesh: mesh event id=4[0m
+[r] t<=1.043 [mesh] {"k":"r","i":6008,"r":0,"s":"ok","v":"f8a441b0588910123d894aead3ef6b0649a42b53","c":"cbfa"}
+<   id=6009 r=0 v=16e411b37728f2f166d2de26b22acf7d9df1be47 c=002b t=1.065
+[r] t<=1.576 [mesh] {"k":"r","i":6009,"r":0,"s":"ok","v":"16e411b37728f2f166d2de26b22acf7d9df1be47","c":"002b"}
+    dt=1.065 s ok=True value_ok=True crc_ok=True stale=1
+>>> run=10 id=6010 237B t=0.000
+<   id=6010 r=0 v=c8ccf8f73cf6e5858a1f0e3aef90ccbeeaff7ce7 c=9509 t=0.137
+[r] t<=0.518 [0;32mI (351155) mesh: mesh event id=8[0m
+[r] t<=0.518 I (351155) mesh: [wifi]disconnected reason:201(), continuous:3/max:12, root, vote(,)<><>
+[r] t<=0.518 [route] cc -> mesh broadcast: {"t":"cc","i":6010,"o":"mv","r":0,"w":10,"n":4,"M":"7bc225a91a874a164aa6ba1366cda03969442049d234a47f365d6e7a9a50cf8634ba7bb5371de91abc90b6ee566cbb7cf0a3247e7e9a5b002498ec8da732aaf4dc1fc0f013404d894390e0aec98b5afe","v":"cf084a9c0c22593d"}
+[r] t<=0.518 [mesh] {"k":"r","i":6010,"r":0,"s":"ok","v":"c8ccf8f73cf6e5858a1f0e3aef90ccbeeaff7ce7","c":"9509"}
+    dt=0.137 s ok=True value_ok=True crc_ok=True stale=0
+>>> run=11 id=6011 237B t=0.000
+[r] t<=0.507 [0;32mI (354025) mesh: mesh event id=8[0m
+[r] t<=0.507 I (354025) mesh: [wifi]disconnected reason:201(), continuous:4/max:12, root, vote(,)<><>
+[r] t<=0.507 I (354095) wifi:station: 02:00:00:00:00:03 join, AID=2, bgn, 40U
+[r] t<=0.507 [0;32mI (354105) mesh: mesh event id=25[0m
+[r] t<=0.507 [route] cc -> mesh broadcast: {"t":"cc","i":6011,"o":"mv","r":0,"w":10,"n":4,"M":"4526f9ef4ddf48dd196fe627e2db284ab04ca580f21d7cb4a37e8a9b9deca5f9c96f0362154f217f5dd3be5276df3b5ebdbada527e15eac0d197605d4b759554192082536ef58c8cc7817dc96eeea8f2","v":"445bdb1b55074f9f"}
+[r] t<=1.030 [0;32mI (356895) mesh: mesh event id=8[0m
+[r] t<=1.030 I (356895) mesh: [wifi]disconnected reason:201(), continuous:5/max:12, root, vote(,)<><>
+[r] t<=1.562 I (357175) wifi:station: 02:00:00:00:00:03 leave, AID = 2, reason = 15, bss_flags is 34311266, bss:0x3fffebb8
+[r] t<=1.562 [0;32mI (357185) mesh: mesh event id=4[0m
+[r] t<=4.161 [0;32mI (359755) mesh: mesh event id=8[0m
+[r] t<=4.161 I (359755) mesh: [wifi]disconnected reason:201(), continuous:6/max:12, root, vote(,)<><>
+[r] t<=4.161 I (359825) wifi:station: 02:00:00:00:00:03 join, AID=2, bgn, 40U
+[r] t<=4.161 [0;32mI (359835) mesh: mesh event id=25[0m
+    no reply within 6 s - unknown, not 0 s
+>>> run=12 id=6012 237B t=0.000
+<   id=6012 r=0 v=46b94f82f0003cb6df35824546afe107adadaa6e c=b290 t=0.402
+[r] t<=0.522 [0;32mI (362625) mesh: mesh event id=8[0m
+[r] t<=0.522 I (362625) mesh: [wifi]disconnected reason:201(), continuous:0/max:12, root, vote(,)<><>
+[r] t<=0.522 I (362915) wifi:station: 02:00:00:00:00:03 leave, AID = 2, reason = 15, bss_flags is 34311266, bss:0x3fffebb8
+[r] t<=0.522 [0;32mI (362915) mesh: mesh event id=4[0m
+[r] t<=0.522 [route] cc -> mesh broadcast: {"t":"cc","i":6012,"o":"mv","r":0,"w":10,"n":4,"M":"48a25ac34939e0e58660e1c9784f97a2c7e17689df4de12197ecdbfc1ea405465821f36635995123c85b97b31d680cd80246fefb0e85e0cf1a49be90b1c7e7a1e013c5dd35c859e5e99283fd0938459e","v":"c6199e4d1167218d"}
+[r] t<=0.522 I (365485) mesh: 1302[recv]cidx[0]02:00:00:00:00:02 xseqno loss, current/new:14/16, in:14, out:14, pending:0
+[r] t<=0.522 [mesh] {"k":"r","i":6012,"r":0,"s":"ok","v":"46b94f82f0003cb6df35824546afe107adadaa6e","c":"b290"}
+[r] t<=0.522 [0;32mI (365495) mesh: mesh event id=8[0m
+[r] t<=0.522 I (365495) mesh: [wifi]disconnected reason:201(), continuous:1/max:12, root, vote(,)<><>
+    dt=0.402 s ok=True value_ok=True crc_ok=True stale=0
+>>> run=13 id=6013 237B t=0.000
+[r] t<=0.548 I (366275) wifi:station: 02:00:00:00:00:03 join, AID=2, bgn, 40U
+[r] t<=0.548 [0;32mI (366285) mesh: mesh event id=25[0m
+[r] t<=0.548 [0;32mI (368375) mesh: mesh event id=8[0m
+[r] t<=0.548 I (368375) mesh: [wifi]disconnected reason:201(), continuous:2/max:12, root, vote(,)<><>
+[r] t<=0.548 [route] cc -> mesh broadcast: {"t":"cc","i":6013,"o":"mv","r":0,"w":10,"n":4,"M":"178f4e0057971280e1a909b93d122a3df58ee862af7314d64ca2d0f18df80f9ea6cd8c6d066feafc1e1f1d319d259dc0b92debeb926a0883847f68292f29c74810e52b951b0f2fdd07d4ac3dc8e8e0d5","v":"fc1485c1cd74a0ee"}
+[r] t<=2.148 I (370425) wifi:station: 02:00:00:00:00:03 leave, AID = 2, reason = 15, bss_flags is 34311266, bss:0x3fffebb8
+[r] t<=2.148 [0;32mI (370435) mesh: mesh event id=4[0m
+[r] t<=2.688 [0;32mI (371245) mesh: mesh event id=8[0m
+[r] t<=2.688 I (371245) mesh: [wifi]disconnected reason:201(), continuous:3/max:12, root, vote(,)<><>
+[r] t<=3.210 I (371705) wifi:station: 02:00:00:00:00:03 join, AID=2, bgn, 40U
+[r] t<=3.210 [0;32mI (371715) mesh: mesh event id=25[0m
+[r] t<=5.822 [0;32mI (374115) mesh: mesh event id=8[0m
+[r] t<=5.822 I (374115) mesh: [wifi]disconnected reason:201(), continuous:4/max:12, root, vote(,)<><>
+    no reply within 6 s - unknown, not 0 s
+>>> run=14 id=6014 237B t=0.000
+[r] t<=0.525 I (375775) wifi:station: 02:00:00:00:00:03 leave, AID = 2, reason = 15, bss_flags is 34311266, bss:0x3fffebb8
+[r] t<=0.525 [0;32mI (375775) mesh: mesh event id=4[0m
+[r] t<=0.525 [0;32mI (376985) mesh: mesh event id=8[0m
+[r] t<=0.525 I (376985) mesh: [wifi]disconnected reason:201(), continuous:5/max:12, root, vote(,)<><>
+[r] t<=0.525 I (377445) wifi:station: 02:00:00:00:00:03 join, AID=2, bgn, 40U
+[r] t<=0.525 [0;32mI (377455) mesh: mesh event id=25[0m
+[r] t<=0.525 [route] cc -> mesh broadcast: {"t":"cc","i":6014,"o":"mv","r":0,"w":10,"n":4,"M":"5b3c1ec97c31448b8357864aa2d7545b8871a28bec102241c1d63b1fd7bc10ee8c84422617c9896248470b963fa7b6998d2ec42c1bf4a7ae875a9562ce32c0256966cb457b4590f9feca261072ca543d","v":"c1974896103c86b1"}
+[r] t<=2.643 [0;32mI (379855) mesh: mesh event id=8[0m
+[r] t<=2.643 I (379855) mesh: [wifi]disconnected reason:201(), continuous:6/max:12, root, vote(,)<><>
+[r] t<=4.247 I (381505) wifi:station: 02:00:00:00:00:03 leave, AID = 2, reason = 15, bss_flags is 34311266, bss:0x3fffebb8
+[r] t<=4.247 [0;32mI (381515) mesh: mesh event id=4[0m
+[r] t<=5.288 [0;32mI (382715) mesh: mesh event id=8[0m
+[r] t<=5.288 I (382715) mesh: [wifi]disconnected reason:201(), continuous:0/max:12, root, vote(,)<><>
+[r] t<=5.790 I (383175) wifi:station: 02:00:00:00:00:03 join, AID=2, bgn, 40U
+[r] t<=5.790 [0;32mI (383185) mesh: mesh event id=25[0m
+    no reply within 6 s - unknown, not 0 s
+>>> run=15 id=6015 237B t=0.000
+[r] t<=0.519 [0;32mI (385585) mesh: mesh event id=8[0m
+[r] t<=0.519 I (385585) mesh: [wifi]disconnected reason:201(), continuous:1/max:12, root, vote(,)<><>
+[r] t<=0.519 [route] cc -> mesh broadcast: {"t":"cc","i":6015,"o":"mv","r":0,"w":10,"n":4,"M":"1381707c346fc0378d27870ba0e1cb2aea58b9fa7f19d9db79ff28879dfc40230fd59ac3e4e7ab260cf976b780d4dac94ef5c6f0ff89932e6940b99ae87c5060085ca46ea85ad3186e6393b56fbefc84","v":"2360d47c9b6d5879"}
+[r] t<=1.065 I (387245) wifi:station: 02:00:00:00:00:03 leave, AID = 2, reason = 15, bss_flags is 34311266, bss:0x3fffebb8
+[r] t<=1.065 [0;32mI (387245) mesh: mesh event id=4[0m
+[r] t<=2.106 [0;32mI (388445) mesh: mesh event id=8[0m
+[r] t<=2.106 I (388445) mesh: [wifi]disconnected reason:201(), continuous:2/max:12, root, vote(,)<><>
+[r] t<=2.106 I (388505) wifi:station: 02:00:00:00:00:03 join, AID=2, bgn, 40U
+[r] t<=2.106 [0;32mI (388505) mesh: mesh event id=25[0m
+[r] t<=4.671 W (391145) wifi:inactive timer: now=17411b57 last_rx_time=16a4addd diff=280b, aid[1]02:00:00:00:00:02 leave
+[r] t<=4.671 I (391285) wifi:station: 02:00:00:00:00:02 leave, AID = 1, reason = 4, bss_flags is 756835, bss:0x3ffff924
+[r] t<=4.671 [0;32mI (391285) mesh: mesh event id=4[0m
+[r] t<=4.671 [0;32mI (391295) mesh: mesh event id=6[0m
+[r] t<=4.671 [0;32mI (391315) mesh: mesh event id=8[0m
+[r] t<=4.671 I (391315) mesh: [wifi]disconnected reason:201(), continuous:3/max:12, root, vote(,)<><>
+[r] t<=5.198 I (391375) wifi:station: 02:00:00:00:00:02 join, AID=1, bgn, 40U
+[r] t<=5.198 [0;32mI (391375) mesh: mesh event id=25[0m
+[r] t<=5.198 I (391605) wifi:station: 02:00:00:00:00:03 leave, AID = 2, reason = 15, bss_flags is 34311266, bss:0x3fffebb8
+[r] t<=5.198 [0;32mI (391605) mesh: mesh event id=4[0m
+[r] t<=5.198 I (391775) wifi:station: 02:00:00:00:00:03 join, AID=2, bgn, 40U
+[r] t<=5.198 [0;32mI (391785) mesh: mesh event id=25[0m
+    no reply within 6 s - unknown, not 0 s
+>>> run=16 id=6016 237B t=0.000
+[r] t<=0.509 I (394185) mesh: [wifi]disconnected reason:201(), continuous:4/max:12, root, vote(,)<><>
+[r] t<=0.509 [0;32mI (394185) mesh: mesh event id=8[0m
+[r] t<=0.509 I (394465) wifi:station: 02:00:00:00:00:02 leave, AID = 1, reason = 15, bss_flags is 34311266, bss:0x3fffef74
+[r] t<=0.509 [0;32mI (394475) mesh: mesh event id=4[0m
+[r] t<=0.509 I (394655) wifi:station: 02:00:00:00:00:02 join, AID=1, bgn, 40U
+[r] t<=0.509 [0;32mI (394655) mesh: mesh event id=25[0m
+[r] t<=0.509 I (394785) wifi:station: 02:00:00:00:00:03 leave, AID = 2, reason = 15, bss_flags is 34311266, bss:0x3ffff924
+[r] t<=0.509 [0;32mI (394795) mesh: mesh event id=4[0m
+[r] t<=0.509 I (394955) wifi:station: 02:00:00:00:00:03 join, AID=2, bgn, 40U
+[r] t<=0.509 [0;32mI (394965) mesh: mesh event id=25[0m
+[r] t<=0.509 [route] cc -> mesh broadcast: {"t":"cc","i":6016,"o":"mv","r":0,"w":10,"n":4,"M":"154a9062546c64a9ec550dae49b360662d02bf5d0846e72d52870a04ebefcdf6c87111995e4fe3f97e1563e4814e896645a2809fcbd03c76b754ba8d1ce6ce42fe4a642c736b011c4039e8db3e2a30df","v":"2f5a58939276aa74"}
+[r] t<=1.580 [0;32mI (397055) mesh: mesh event id=8[0m
+[r] t<=1.580 I (397055) mesh: [wifi]disconnected reason:201(), continuous:5/max:12, root, vote(,)<><>
+[r] t<=2.140 I (397665) wifi:station: 02:00:00:00:00:02 leave, AID = 1, reason = 15, bss_flags is 34311266, bss:0x3fffebb8
+[r] t<=2.140 [0;32mI (397675) mesh: mesh event id=4[0m
+[r] t<=2.656 I (398125) wifi:station: 02:00:00:00:00:02 join, AID=1, bgn, 40U
+[r] t<=2.656 [0;32mI (398135) mesh: mesh event id=25[0m
+[r] t<=3.682 I (399115) wifi:station: 02:00:00:00:00:03 leave, AID = 2, reason = 15, bss_flags is 34311266, bss:0x3fffef74
+[r] t<=3.682 [0;32mI (399115) mesh: mesh event id=4[0m
+[r] t<=4.202 [0;32mI (399515) mesh: mesh event id=5[0m
+[r] t<=4.202 [0;32mI (399515) mesh: child connected: 02:00:00:00:00:02[0m
+[r] t<=4.738 [0;32mI (399925) mesh: mesh event id=8[0m
+[r] t<=4.738 I (399925) mesh: [wifi]disconnected reason:201(), continuous:6/max:12, root, vote(,)<><>
+[r] t<=5.794 I (400995) wifi:station: 02:00:00:00:00:03 join, AID=2, bgn, 40U
+[r] t<=5.794 [0;32mI (401005) mesh: mesh event id=25[0m
+    no reply within 6 s - unknown, not 0 s
+>>> run=17 id=6017 237B t=0.000
+[r] t<=0.515 [0;32mI (402795) mesh: mesh event id=8[0m
+[r] t<=0.515 I (402795) mesh: [wifi]disconnected reason:201(), continuous:0/max:12, root, vote(,)<><>
+[r] t<=0.515 I (404005) wifi:station: 02:00:00:00:00:03 leave, AID = 2, reason = 15, bss_flags is 34311266, bss:0x3fffebb8
+[r] t<=0.515 [0;32mI (404015) mesh: mesh event id=4[0m
+[r] t<=0.515 I (404165) wifi:station: 02:00:00:00:00:03 join, AID=2, bgn, 40U
+[r] t<=0.515 [0;32mI (404175) mesh: mesh event id=25[0m
+[r] t<=0.515 [route] cc -> mesh broadcast: {"t":"cc","i":6017,"o":"mv","r":0,"w":10,"n":4,"M":"62a203b0d9669383448b476708bac96449a8e99f7257a88977b4fc73b0102686414fe76163667c0be3b869d5c3783338d10c88d30455208c490f4c662cfef8b9f782e0434cdf6797430076acc433cf5d","v":"9671514a357d23a0"}
+[r] t<=1.028 [0;32mI (405665) mesh: mesh event id=8[0m
+[r] t<=1.028 I (405665) mesh: [wifi]disconnected reason:201(), continuous:1/max:12, root, vote(,)<><>
+[r] t<=4.183 I (408495) wifi:station: 02:00:00:00:00:03 leave, AID = 2, reason = 15, bss_flags is 34311266, bss:0x3fffebb8
+[r] t<=4.183 [0;32mI (408495) mesh: mesh event id=4[0m
+[r] t<=4.183 [0;32mI (408525) mesh: mesh event id=8[0m
+[r] t<=4.183 I (408525) mesh: [wifi]disconnected reason:201(), continuous:2/max:12, root, vote(,)<><>
+[r] t<=4.183 I (408575) wifi:station: 02:00:00:00:00:03 join, AID=2, bgn, 40U
+[r] t<=4.183 [0;32mI (408585) mesh: mesh event id=25[0m
+    no reply within 6 s - unknown, not 0 s
+>>> run=18 id=6018 237B t=0.000
+[r] t<=0.529 [0;32mI (411395) mesh: mesh event id=8[0m
+[r] t<=0.529 I (411395) mesh: [wifi]disconnected reason:201(), continuous:3/max:12, root, vote(,)<><>
+[r] t<=0.529 I (411675) wifi:station: 02:00:00:00:00:03 leave, AID = 2, reason = 15, bss_flags is 34311266, bss:0x3fffebb8
+[r] t<=0.529 [0;32mI (411685) mesh: mesh event id=4[0m
+[r] t<=0.529 I (412465) wifi:station: 02:00:00:00:00:03 join, AID=2, bgn, 40U
+[r] t<=0.529 [0;32mI (412475) mesh: mesh event id=25[0m
+[r] t<=0.529 [route] cc -> mesh broadcast: {"t":"cc","i":6018,"o":"mv","r":0,"w":10,"n":4,"M":"96fc5852dc6a9805b5ee86ff82da514c8a85280faf919e84e2c22d4b347e5f707982280974f07fc68f6ffb299bfbff591c3e53eff33582d62f94cbc6d73f632b46643b137508d1b7bec44efbf4bee67e","v":"5c5596f71e533b32"}
+[r] t<=0.529 [0;32mI (414265) mesh: mesh event id=8[0m
+[r] t<=0.529 I (414265) mesh: [wifi]disconnected reason:201(), continuous:4/max:12, root, vote(,)<><>
+[r] t<=3.152 I (416705) wifi:station: 02:00:00:00:00:03 leave, AID = 2, reason = 15, bss_flags is 34311266, bss:0x3fffebb8
+[r] t<=3.152 [0;32mI (416705) mesh: mesh event id=4[0m
+[r] t<=3.678 [0;32mI (417125) mesh: mesh event id=8[0m
+[r] t<=3.678 I (417125) mesh: [wifi]disconnected reason:201(), continuous:5/max:12, root, vote(,)<><>
+[r] t<=3.678 I (417175) wifi:station: 02:00:00:00:00:03 join, AID=2, bgn, 40U
+[r] t<=3.678 [0;32mI (417185) mesh: mesh event id=25[0m
+    no reply within 6 s - unknown, not 0 s
+>>> run=19 id=6019 237B t=0.000
+[r] t<=0.527 [0;32mI (419995) mesh: mesh event id=8[0m
+[r] t<=0.527 I (419995) mesh: [wifi]disconnected reason:201(), continuous:6/max:12, root, vote(,)<><>
+[r] t<=0.527 I (420275) wifi:station: 02:00:00:00:00:03 leave, AID = 2, reason = 15, bss_flags is 34311266, bss:0x3fffebb8
+[r] t<=0.527 [0;32mI (420285) mesh: mesh event id=4[0m
+[r] t<=0.527 I (420445) wifi:station: 02:00:00:00:00:03 join, AID=2, bgn, 40U
+[r] t<=0.527 [0;32mI (420455) mesh: mesh event id=25[0m
+[r] t<=0.527 [0;32mI (422855) mesh: mesh event id=8[0m
+[r] t<=0.527 I (422855) mesh: [wifi]disconnected reason:201(), continuous:0/max:12, root, vote(,)<><>
+[r] t<=0.527 [route] cc -> mesh broadcast: {"t":"cc","i":6019,"o":"mv","r":0,"w":10,"n":4,"M":"9b8b16fb890ff45018524a3dffdd630c8e7a4b3839f590485a8c9b00e47503fa9a5f29c98acf0630ba564ef8ff2e3c2d2dfef78bf932bda3794d8c15cac841303aa22b5b7c5412bd3f661fc2b92af790","v":"8c41e4833bcb3a3c"}
+[r] t<=2.087 I (424515) wifi:station: 02:00:00:00:00:03 leave, AID = 2, reason = 15, bss_flags is 34311266, bss:0x3fffebb8
+[r] t<=2.087 [0;32mI (424525) mesh: mesh event id=4[0m
+[r] t<=3.125 [0;32mI (425725) mesh: mesh event id=8[0m
+[r] t<=3.125 I (425725) mesh: [wifi]disconnected reason:201(), continuous:1/max:12, root, vote(,)<><>
+[r] t<=4.180 I (426475) mesh: 1142[xrsp:1]the asked:19, max window:9, force to increase/decrease(up) xseqno:1 for child 02:00:00:00:00:02, xrsp_seqno:9, heap:3364
+[r] t<=4.180 I (426495) wifi:station: 02:00:00:00:00:03 join, AID=2, bgn, 40U
+[r] t<=4.180 [0;32mI (426505) mesh: mesh event id=25[0m
+[r] t<=6.030 [0;32mI (428595) mesh: mesh event id=8[0m
+[r] t<=6.030 I (428595) mesh: [wifi]disconnected reason:201(), continuous:2/max:12, root, vote(,)<><>
+    no reply within 6 s - unknown, not 0 s
+>>> run=20 id=6020 237B t=0.000
+[r] t<=0.524 I (430645) wifi:station: 02:00:00:00:00:03 leave, AID = 2, reason = 15, bss_flags is 34311266, bss:0x3fffebb8
+[r] t<=0.524 [0;32mI (430655) mesh: mesh event id=4[0m
+[r] t<=0.524 [0;32mI (431455) mesh: mesh event id=8[0m
+[r] t<=0.524 I (431455) mesh: [wifi]disconnected reason:201(), continuous:3/max:12, root, vote(,)<><>
+[r] t<=0.524 I (431915) wifi:station: 02:00:00:00:00:03 join, AID=2, bgn, 40U
+[r] t<=0.524 [route] cc -> mesh broadcast: {"t":"cc","i":6020,"o":"mv","r":0,"w":10,"n":4,"M":"0c00ad8a121eae8272568f9c11013be5f13c3c7a21b4bff00dedef8a31cf43cfa4b2a86b80db858cc50837a99da71b72262ad0a982d46f7804c9faeba02ae3a16463827b46122fedaaecd8d9129c2d6d","v":"6e0a2fb7ab70949e"}
+[r] t<=0.524 [0;32mI (431925) mesh: mesh event id=25[0m
+[r] t<=2.622 [0;32mI (434325) mesh: mesh event id=8[0m
+[r] t<=2.622 I (434325) mesh: [wifi]disconnected reason:201(), continuous:4/max:12, root, vote(,)<><>
+[r] t<=4.224 I (435985) wifi:station: 02:00:00:00:00:03 leave, AID = 2, reason = 15, bss_flags is 34311266, bss:0x3fffebb8
+[r] t<=4.224 [0;32mI (435985) mesh: mesh event id=4[0m
+[r] t<=5.828 [0;32mI (437195) mesh: mesh event id=8[0m
+[r] t<=5.828 I (437195) mesh: [wifi]disconnected reason:201(), continuous:5/max:12, root, vote(,)<><>
+[r] t<=5.828 I (437245) wifi:station: 02:00:00:00:00:03 join, AID=2, bgn, 40U
+[r] t<=5.828 [0;32mI (437255) mesh: mesh event id=25[0m
+    no reply within 6 s - unknown, not 0 s
+>>> run=21 id=6021 237B t=0.000
+[r] t<=0.527 [0;32mI (440055) mesh: mesh event id=8[0m
+[r] t<=0.527 I (440055) mesh: [wifi]disconnected reason:201(), continuous:6/max:12, root, vote(,)<><>
+[r] t<=0.527 I (440345) wifi:station: 02:00:00:00:00:03 leave, AID = 2, reason = 15, bss_flags is 34311266, bss:0x3fffebb8
+[r] t<=0.527 [0;32mI (440345) mesh: mesh event id=4[0m
+[r] t<=0.527 I (440515) wifi:station: 02:00:00:00:00:03 join, AID=2, bgn, 40U
+[r] t<=0.527 [0;32mI (440525) mesh: mesh event id=25[0m
+[r] t<=0.527 [route] cc -> mesh broadcast: {"t":"cc","i":6021,"o":"mv","r":0,"w":10,"n":4,"M":"7e70eaf83090174d847a370a7a38851c8ba926efa495625d1875d862a9a52a31571ad223fd7c9b05c60729bea87c7aec3b1cb2c817e3d7300bab6de1cd5c195c3aea9d6b2ce5eee81e22bbaffbd0d1af","v":"281aa7fec133a5db"}
+[r] t<=2.094 [0;32mI (442925) mesh: mesh event id=8[0m
+[r] t<=2.094 I (442925) mesh: [wifi]disconnected reason:201(), continuous:0/max:12, root, vote(,)<><>
+[r] t<=3.144 I (443525) wifi:station: 02:00:00:00:00:03 leave, AID = 2, reason = 15, bss_flags is 34311266, bss:0x3fffebb8
+[r] t<=3.144 [0;32mI (443535) mesh: mesh event id=4[0m
+[r] t<=3.144 I (443695) wifi:station: 02:00:00:00:00:03 join, AID=2, bgn, 40U
+[r] t<=3.144 [0;32mI (443705) mesh: mesh event id=25[0m
+[r] t<=5.260 [0;32mI (445795) mesh: mesh event id=8[0m
+[r] t<=5.260 I (445795) mesh: [wifi]disconnected reason:201(), continuous:1/max:12, root, vote(,)<><>
+    no reply within 6 s - unknown, not 0 s
+>>> run=22 id=6022 237B t=0.000
+[r] t<=0.527 I (447855) wifi:station: 02:00:00:00:00:03 leave, AID = 2, reason = 15, bss_flags is 34311266, bss:0x3fffebb8
+[r] t<=0.527 [0;32mI (447855) mesh: mesh event id=4[0m
+[r] t<=0.527 [0;32mI (448665) mesh: mesh event id=8[0m
+[r] t<=0.527 I (448665) mesh: [wifi]disconnected reason:201(), continuous:2/max:12, root, vote(,)<><>
+[r] t<=0.527 I (449125) wifi:station: 02:00:00:00:00:03 join, AID=2, bgn, 40U
+[r] t<=0.527 [0;32mI (449135) mesh: mesh event id=25[0m
+[r] t<=0.527 [route] cc -> mesh broadcast: {"t":"cc","i":6022,"o":"mv","r":0,"w":10,"n":4,"M":"aaec8ca081f9aa1711828e6bbb46c9cf1a6f19f71e1c2ad0f9418d92a696461e8361070db537f8b4573c0ba4a5694cbe82050a131378d87d7dfdf252ed9184e8dd1483fd88a4081ea2154a5457bec061","v":"1309b6ddbba32d82"}
+[r] t<=2.140 [0;32mI (451525) mesh: mesh event id=8[0m
+[r] t<=2.140 I (451525) mesh: [wifi]disconnected reason:201(), continuous:3/max:12, root, vote(,)<><>
+[r] t<=3.747 I (453185) wifi:station: 02:00:00:00:00:03 leave, AID = 2, reason = 15, bss_flags is 34311266, bss:0x3fffebb8
+[r] t<=3.747 [0;32mI (453195) mesh: mesh event id=4[0m
+[r] t<=4.782 [0;32mI (454395) mesh: mesh event id=8[0m
+[r] t<=4.782 I (454395) mesh: [wifi]disconnected reason:201(), continuous:4/max:12, root, vote(,)<><>
+[r] t<=5.297 I (454855) wifi:station: 02:00:00:00:00:03 join, AID=2, bgn, 40U
+[r] t<=5.297 [0;32mI (454865) mesh: mesh event id=25[0m
+    no reply within 6 s - unknown, not 0 s
+>>> run=23 id=6023 237B t=0.000
+[r] t<=0.517 I (457265) mesh: [wifi]disconnected reason:201(), continuous:5/max:12, root, vote(,)<><>
+[r] t<=0.517 [0;32mI (457265) mesh: mesh event id=8[0m
+[r] t<=0.517 I (458915) wifi:station: 02:00:00:00:00:03 leave, AID = 2, reason = 15, bss_flags is 34311266, bss:0x3fffebb8
+[r] t<=0.517 [0;32mI (458925) mesh: mesh event id=4[0m
+[r] t<=0.517 [route] cc -> mesh broadcast: {"t":"cc","i":6023,"o":"mv","r":0,"w":10,"n":4,"M":"1d50f5d16486db3bfc34c22a7e639a16842a469407de501adbb0ae4ebdd8849f2b7200f68fe1dde5000034801521dea9f99a3b13b8c4fa70b2f64e4ce76a4dbd80ca3421f7e8ccb7a382998df2b48ca1","v":"3b73bd49227d6ff0"}
+[r] t<=1.557 I (460105) mesh: 1142[xrsp:1]the asked:20, max window:9, force to increase/decrease(up) xseqno:2 for child 02:00:00:00:00:02, xrsp_seqno:10, heap:3364
+[r] t<=1.557 I (460115) mesh: 1293[recv]cidx[0]02:00:00:00:00:02, xseqno duplicate check failure, new xseqno:20, in:2, out:2, pending:0
+[r] t<=1.557 I (460125) mesh: 1302[recv]cidx[0]02:00:00:00:00:02 xseqno loss, current/new:0/20, in:2, out:2, pending:0
+[r] t<=1.557 [0;32mI (460135) mesh: mesh event id=8[0m
+[r] t<=1.557 I (460135) mesh: [wifi]disconnected reason:201(), continuous:6/max:12, root, vote(,)<><>
+[r] t<=1.557 [mesh] {"k":"r","i":6018,"r":0,"s":"ok","v":"84ac7d05345de8a2162a7e9093b5f1e6a3f44f21","c":"557c"}
+[r] t<=1.557 I (460175) wifi:station: 02:00:00:00:00:03 join, AID=2, bgn, 40U
+[r] t<=1.557 [0;32mI (460185) mesh: mesh event id=25[0m
+[r] t<=4.223 [0;32mI (463015) mesh: mesh event id=8[0m
+[r] t<=4.223 I (463015) mesh: [wifi]disconnected reason:201(), continuous:0/max:12, root, vote(,)<><>
+[r] t<=4.737 I (463295) wifi:station: 02:00:00:00:00:03 leave, AID = 2, reason = 15, bss_flags is 34311266, bss:0x3fffebb8
+[r] t<=4.737 [0;32mI (463305) mesh: mesh event id=4[0m
+    no reply within 6 s - unknown, not 0 s
+>>> run=24 id=6024 237B t=0.000
+[r] t<=0.509 [0;32mI (465875) mesh: mesh event id=8[0m
+[r] t<=0.509 I (465875) mesh: [wifi]disconnected reason:201(), continuous:1/max:12, root, vote(,)<><>
+[r] t<=0.509 [route] cc -> mesh broadcast: {"t":"cc","i":6024,"o":"mv","r":0,"w":10,"n":4,"M":"e43164cdee9bff2bfeeee3f5bfc516fd423cc3702ba94e952b49a378144f596595e9413ea0f800326bdd7367ca3f6872ee85173c3e0796eec2bec3a4f657b46032469bb933c54644652db3cafde75841","v":"701c3180746ac43b"}
+[r] t<=1.055 [0;32mI (468745) mesh: mesh event id=8[0m
+[r] t<=1.055 I (468745) mesh: [wifi]disconnected reason:201(), continuous:2/max:12, root, vote(,)<><>
+[r] t<=4.204 [0;32mI (471605) mesh: mesh event id=8[0m
+[r] t<=4.204 I (471605) mesh: [wifi]disconnected reason:201(), continuous:3/max:12, root, vote(,)<><>
+[r] t<=5.237 I (472975) wifi:station: 02:00:00:00:00:03 join, AID=2, bgn, 40U
+[r] t<=5.237 [0;32mI (472985) mesh: mesh event id=25[0m
+[r] t<=5.776 I (473305) mesh: [scan]new scanning time:600ms, beacon interval:300ms
+    no reply within 6 s - unknown, not 0 s
+>>> run=25 id=6025 237B t=0.000
+[r] t<=0.511 [0;32mI (474475) mesh: mesh event id=8[0m
+[r] t<=0.511 I (474475) mesh: [wifi]disconnected reason:201(), continuous:4/max:12, root, vote(,)<><>
+[r] t<=0.511 I (475995) wifi:station: 02:00:00:00:00:03 leave, AID = 2, reason = 15, bss_flags is 34311266, bss:0x3fffebb8
+[r] t<=0.511 [0;32mI (475995) mesh: mesh event id=4[0m
+[r] t<=0.511 I (475995) mesh: [scan]new scanning time:300ms, beacon interval:100ms
+[r] t<=0.511 W (476115) wifi:inactive timer: now=1c519c0e last_rx_time=1ba910c8 diff=2b25, aid[1]02:00:00:00:00:02 leave
+[r] t<=0.511 I (476135) wifi:station: 02:00:00:00:00:02 leave, AID = 1, reason = 4, bss_flags is 756835, bss:0x3ffff924
+[r] t<=0.511 I (476135) wifi:new:<1,0>, old:<1,1>, ap:<1,1>, sta:<0,0>, prof:1, snd_ch_cfg:0x0
+[r] t<=0.511 I (476145) wifi:scan in process, ignore set current channel
+[r] t<=0.511 [0;32mI (476155) mesh: mesh event id=4[0m
+[r] t<=0.511 [0;32mI (476155) mesh: mesh event id=6[0m
+[r] t<=0.511 [route] cc -> mesh broadcast: {"t":"cc","i":6025,"o":"mv","r":0,"w":10,"n":4,"M":"f9f228faa68bb498d9e4c728ce531c1a6e2b4cb6cce18554f8cca5bb67de13e13401191860dce1a6dc19e27b9a20e92cecc0c813f6140b6899a4765fd29c6903e73cd612b45d712b0264df706b4aedad","v":"a3cd919c1ab6c925"}
+[r] t<=0.511 [0;32mI (477335) mesh: mesh event id=8[0m
+[r] t<=0.511 I (477335) mesh: [wifi]disconnected reason:201(), continuous:5/max:12, root, vote(,)<><>
+[r] t<=1.057 I (477495) wifi:new:<1,1>, old:<1,0>, ap:<1,1>, sta:<0,0>, prof:1, snd_ch_cfg:0x0
+[r] t<=1.057 I (477495) wifi:scan in process, ignore set current channel
+[r] t<=1.057 I (477495) wifi:station: 02:00:00:00:00:03 join, AID=1, bgn, 40U
+[r] t<=1.057 [0;32mI (477515) mesh: mesh event id=25[0m
+[r] t<=1.057 [0;32mI (477655) mesh: mesh event id=5[0m
+[r] t<=1.057 [0;32mI (477655) mesh: child connected: 02:00:00:00:00:03[0m
+[r] t<=2.610 I (479435) wifi:station: 02:00:00:00:00:02 join, AID=2, bgn, 40U
+[r] t<=2.610 [0;32mI (479445) mesh: mesh event id=25[0m
+[r] t<=3.666 [0;32mI (480225) mesh: mesh event id=8[0m
+[r] t<=3.666 I (480225) mesh: [wifi]disconnected reason:201(), continuous:6/max:12, root, vote(,)<><>
+    no reply within 6 s - unknown, not 0 s
+>>> run=26 id=6026 237B t=0.000
+[r] t<=0.501 [0;32mI (483085) mesh: mesh event id=8[0m
+[r] t<=0.501 I (483085) mesh: [wifi]disconnected reason:201(), continuous:0/max:12, root, vote(,)<><>
+[r] t<=0.501 I (483525) wifi:station: 02:00:00:00:00:02 leave, AID = 2, reason = 15, bss_flags is 34311266, bss:0x3fffebb8
+[r] t<=0.501 [0;32mI (483525) mesh: mesh event id=4[0m
+[r] t<=0.501 I (485165) wifi:station: 02:00:00:00:00:02 join, AID=2, bgn, 40U
+[r] t<=0.501 [0;32mI (485175) mesh: mesh event id=25[0m
+[r] t<=0.501 [0;32mI (485955) mesh: mesh event id=8[0m
+[r] t<=0.501 I (485955) mesh: [wifi]disconnected reason:201(), continuous:1/max:12, root, vote(,)<><>
+[r] t<=0.501 [route] cc -> mesh broadcast: {"t":"cc","i":6026,"o":"mv","r":0,"w":10,"n":4,"M":"f9b2cc2be8c8f8e4d0b9f91cb48ae3201fde11b194795e151e9bd858d1903936c891479a692e4079e4c41814a93a3c40a780e7fe4f386663fcac3a639d868a2f62f9d01ac5131ccb42b3a9e5328b69b2","v":"5557c50973c27568"}
+[r] t<=3.138 [0;32mI (488825) mesh: mesh event id=8[0m
+[r] t<=3.138 I (488825) mesh: [wifi]disconnected reason:201(), continuous:2/max:12, root, vote(,)<><>
+[r] t<=3.686 I (489255) wifi:station: 02:00:00:00:00:02 leave, AID = 2, reason = 15, bss_flags is 34311266, bss:0x3fffebb8
+[r] t<=3.686 [0;32mI (489265) mesh: mesh event id=4[0m
+[r] t<=5.796 [0;32mI (491685) mesh: mesh event id=8[0m
+[r] t<=5.796 I (491685) mesh: [wifi]disconnected reason:201(), continuous:3/max:12, root, vote(,)<><>
+[r] t<=5.796 I (491715) wifi:station: 02:00:00:00:00:02 join, AID=2, bgn, 40U
+[r] t<=5.796 [0;32mI (491725) mesh: mesh event id=25[0m
+    no reply within 6 s - unknown, not 0 s
+>>> run=27 id=6027 237B t=0.000
+[r] t<=0.521 [0;32mI (494555) mesh: mesh event id=8[0m
+[r] t<=0.521 I (494555) mesh: [wifi]disconnected reason:201(), continuous:4/max:12, root, vote(,)<><>
+[r] t<=0.521 I (494835) wifi:station: 02:00:00:00:00:02 leave, AID = 2, reason = 15, bss_flags is 34311266, bss:0x3fffebb8
+[r] t<=0.521 [0;32mI (494845) mesh: mesh event id=4[0m
+[r] t<=0.521 [route] cc -> mesh broadcast: {"t":"cc","i":6027,"o":"mv","r":0,"w":10,"n":4,"M":"693260fb847e9e0c172ba5fe7d31802b7b986a6ee830239825143f9ebaa1afe73961c0626c9e37740be9cd01a05007f9444dad26cd6e5ee83d998b5020d7f142078f209e97a136e03cec2a8655d606bb","v":"7027a8ddbfabc2c4"}
+[r] t<=2.078 I (496635) wifi:station: 02:00:00:00:00:02 join, AID=2, bgn, 40U
+[r] t<=2.078 [0;32mI (496645) mesh: mesh event id=25[0m
+[r] t<=2.630 [0;32mI (497425) mesh: mesh event id=8[0m
+[r] t<=2.630 I (497425) mesh: [wifi]disconnected reason:201(), continuous:5/max:12, root, vote(,)<><>
+[r] t<=5.258 [0;32mI (500285) mesh: mesh event id=8[0m
+[r] t<=5.762 I (500285) mesh: [wifi]disconnected reason:201(), continuous:6/max:12, root, vote(,)<><>
+[r] t<=5.762 I (500725) wifi:station: 02:00:00:00:00:02 leave, AID = 2, reason = 15, bss_flags is 34311266, bss:0x3fffebb8
+[r] t<=5.762 [0;32mI (500725) mesh: mesh event id=4[0m
+    no reply within 6 s - unknown, not 0 s
+>>> run=28 id=6028 237B t=0.000
+[r] t<=0.522 I (502365) wifi:station: 02:00:00:00:00:02 join, AID=2, bgn, 40U
+[r] t<=0.522 [0;32mI (502375) mesh: mesh event id=25[0m
+[r] t<=0.522 [0;32mI (503155) mesh: mesh event id=8[0m
+[r] t<=0.522 I (503155) mesh: [wifi]disconnected reason:201(), continuous:0/max:12, root, vote(,)<><>
+[r] t<=0.522 [route] cc -> mesh broadcast: {"t":"cc","i":6028,"o":"mv","r":0,"w":10,"n":4,"M":"ae30a97bccec39c3ebb9f7c65bd52fcfa92b79313085ae31e5a4a2c59095fc031f39f467b59307d5862d7dd02d9492ce0dc8acc6137cfc7a9c835e9fca6fb60e7601acaf2e36ac4d60a0cca36c2748a3","v":"89eb918416c7a407"}
+[r] t<=2.102 [0;32mI (506025) mesh: mesh event id=8[0m
+[r] t<=2.102 I (506025) mesh: [wifi]disconnected reason:201(), continuous:1/max:12, root, vote(,)<><>
+<   id=6028 r=0 v=1a6bdfb304b3f9ef56e23ed48d587545cfbf278b c=4cb6 t=2.542
+[r] t<=2.663 I (506455) wifi:station: 02:00:00:00:00:02 leave, AID = 2, reason = 15, bss_flags is 34311266, bss:0x3fffebb8
+[r] t<=2.663 [0;32mI (506465) mesh: mesh event id=4[0m
+[r] t<=2.663 [mesh] {"k":"r","i":6026,"r":0,"s":"ok","v":"bc7e9199f1280e8ddcd1be17a8b8dbff4e9b7a28","c":"2c76"}
+[r] t<=2.663 [mesh] {"k":"r","i":6027,"r":0,"s":"ok","v":"423571c6cda7f66384df9358f70953dd48565109","c":"a42d"}
+[r] t<=2.663 [mesh] {"k":"r","i":6028,"r":0,"s":"ok","v":"1a6bdfb304b3f9ef56e23ed48d587545cfbf278b","c":"4cb6"}
+    dt=2.542 s ok=True value_ok=True crc_ok=True stale=2
+>>> run=29 id=6029 237B t=0.000
+[r] t<=0.502 [0;32mI (508885) mesh: mesh event id=8[0m
+[r] t<=0.502 I (508885) mesh: [wifi]disconnected reason:201(), continuous:2/max:12, root, vote(,)<><>
+[r] t<=0.502 [route] cc -> mesh broadcast: {"t":"cc","i":6029,"o":"mv","r":0,"w":10,"n":4,"M":"bbe131149112da618f0cd65cb1acfa613fdcae2d2a1be266c71db5c575088ca2d31a31ba8b331b2a39db5542c98d8e6cd4b8c6a2995d75165a1bbc9aff94a6b64372541cef10b6e36e1ba791496aabfd","v":"77d5bcf5d182ec1b"}
+[r] t<=2.107 [0;32mI (511755) mesh: mesh event id=8[0m
+[r] t<=2.107 I (511755) mesh: [wifi]disconnected reason:201(), continuous:3/max:12, root, vote(,)<><>
+[r] t<=5.260 I (514625) mesh: [wifi]disconnected reason:201(), continuous:4/max:12, root, vote(,)<><>
+[r] t<=5.260 [0;32mI (514625) mesh: mesh event id=8[0m
+    no reply within 6 s - unknown, not 0 s
+
+# single: replies 7/30, value+crc ok 7/30, median 1.065 s, max 4.969 s

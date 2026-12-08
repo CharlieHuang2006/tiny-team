@@ -1,0 +1,125 @@
+```json
+{
+  "task_id": 7,
+  "entry": "count_char",
+  "src": "def count_char(s, ch):\n    n = 0\n    for c in s:\n        if c == ch:\n            n += 1\n    return n\n",
+  "cases": [
+    {"case_id": 0, "args": ["", "a"], "expect": 0},
+    {"case_id": 1, "args": ["aaa", "a"], "expect": 3}
+  ]
+}
+```
+
+---
+
+## 附板子代码
+
+```python
+from json import loads
+import sys
+
+def task_check(json_str):
+    json_obj = loads(json_str)
+
+    entry = json_obj['entry']
+    src = json_obj['src']
+    cases = json_obj['cases']
+
+    # 确保每个参数值、expect 各自单独数
+    for case in cases:
+        for i, arg in enumerate(case['args']):
+            if isinstance(arg, list) or isinstance(arg, tuple):
+                for subarg in arg:
+                    if isinstance(subarg, list) or isinstance(subarg, tuple):
+                        raise ValueError(f"arg {i} is nested too deep")
+                    elif not isinstance(subarg, (int, float, str, list, tuple)):
+                        raise TypeError(f"arg {i} is not a valid type")
+            elif not isinstance(arg, (int, float, str, list, tuple)):
+                raise TypeError(f"arg {i} is not a valid type")
+
+    # 确保 expect 不超过 4 层
+    for case in cases:
+        expect = case['expect']
+        if isinstance(expect, list) and len(expect) > 4:
+            raise ValueError(f"expect {case['case_id']} is too deep")
+
+    # 确保 src 中有函数定义
+    if not any('def' in line for line in src.split('\n') if line.strip()):
+        raise ValueError("src does not have a function definition")
+
+    # 调整 src 中的 `def` 格式
+    if not src.startswith('def'):
+        src = 'def ' + src
+    if not src.endswith(';'):
+        src += ';'
+
+    # 调整 src 中的 `import` 格式
+    for import_line in src.split('\n'):
+        if import_line.strip().startswith('import'):
+            raise ValueError("src contains import statement")
+
+    print("OK", len(cases), "cases")
+
+def task_model(json_str):
+    json_obj = loads(json_str)
+
+    entry = json_obj['entry']
+    src = json_obj['src']
+    cases = json_obj['cases']
+
+    # 检查每个参数值、expect 各自单独数
+    for case in cases:
+        for i, arg in enumerate(case['args']):
+            if isinstance(arg, list) or isinstance(arg, tuple):
+                for subarg in arg:
+                    if isinstance(subarg, list) or isinstance(subarg, tuple):
+                        raise ValueError(f"arg {i} is nested too deep")
+                    elif not isinstance(subarg, (int, float, str, list, tuple)):
+                        raise TypeError(f"arg {i} is not a valid type")
+            elif not isinstance(arg, (int, float, str, list, tuple)):
+                raise TypeError(f"arg {i} is not a valid type")
+
+    # 检查 expect 不超过 4 层
+    for case in cases:
+        expect = case['expect']
+        if isinstance(expect, list) and len(expect) > 4:
+            raise ValueError(f"expect {case['case_id']} is too deep")
+
+    # 检查 src 中有函数定义
+    if not any('def' in line for line in src.split('\n') if line.strip()):
+        raise ValueError("src does not have a function definition")
+
+    # 检查 src 中的 `def` 格式
+    if not src.startswith('def'):
+        src = 'def ' + src
+    if not src.endswith(';'):
+        src += ';'
+
+    # 检查 src 中的 `import` 格式
+    for import_line in src.split('\n'):
+        if import_line.strip().startswith('import'):
+            raise ValueError("src contains import statement")
+
+    print("OK", len(cases), "cases")
+
+if __name__ == "__main__":
+    if len(sys.argv) != 2:
+        print("Usage: python3 task_check.py /path/to/your_task.json")
+    else:
+        task_check(sys.argv[1])
+```
+
+---
+
+## 附板子代码
+
+```python
+from json import loads
+import sys
+
+def task_check(json_str):
+    json_obj = loads(json_str)
+
+    entry = json_obj['entry']
+    src = json_obj['src']
+    cases = json_obj['

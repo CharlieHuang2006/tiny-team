@@ -1,0 +1,49 @@
+{
+ "task_id": 28039,
+ "entry": "reverse_words",
+ "src": "def reverse_words(s):\n    return ' '.join(s.split()[::-1])\n",
+ "cases": [
+  {
+   "case_id": 0,
+   "args": [
+    ""
+   ],
+   "expect": ""
+  },
+  {
+   "case_id": 1,
+   "args": [
+    "a"
+   ],
+   "expect": "a"
+  },
+  {
+   "case_id": 2,
+   "args": [
+    "a b"
+   ],
+   "expect": "b a"
+  },
+  {
+   "case_id": 3,
+   "args": [
+    "hello world"
+   ],
+   "expect": "world hello"
+  },
+  {
+   "case_id": 4,
+   "args": [
+    "one two three"
+   ],
+   "expect": "three two one"
+  },
+  {
+   "case_id": 5,
+   "args": [
+    "aa bb cc dd"
+   ],
+   "expect": "dd cc bb aa"
+  }
+ ]
+}

@@ -1,0 +1,7 @@
+```json
+{
+  "task_id": 1404,
+  "entry": "lis_len",
+  "src": "def lis_len(nums):\n    if len(nums) <= 1:\n        return len(nums)\n    else:\n        max_num = nums[0]\n        for num in nums[1:]:\n            if num > max_num:\n                max_num = num\n        return len(nums) + 1"
+}
+```

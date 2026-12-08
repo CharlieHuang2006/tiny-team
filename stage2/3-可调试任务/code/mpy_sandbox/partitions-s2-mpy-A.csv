@@ -1,0 +1,8 @@
+# S2-08 新分区表：S2 bench 固件 + 嵌入 MicroPython，unit A（ESP32-S3，8 MB flash）。
+# 与 IDF 默认 partitions_singleapp.csv 的差别只有 factory 大小（1 MB → 2 MB）。
+# nvs 仍在 0x9000、phy_init 仍在 0xf000、app 仍在 0x10000 —— 偏移一个没动，
+# 所以刷这张表不会清 NVS（S2-09 的整片备份/回滚步骤见 框架.md §7）。
+# app 实测 0x101410 B（1,053,712），2 MB 分区余量 47%。
+nvs,      data, nvs,     0x9000,  0x6000,
+phy_init, data, phy,     0xf000,  0x1000,
+factory,  app,  factory, 0x10000, 0x200000,

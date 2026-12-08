@@ -1,0 +1,112 @@
+```sh
+cd "mini-team/Project Stage 2/3-可调试任务/code"
+python3 task_check.py /path/to/your_task.json
+# 通过：OK 5 cases
+# 不通过：REJECT src line 2: '/' is float division; use '//' for ints
+```
+
+## 7. 交完后附任务结果
+
+`src` 和用例之外，再写一到三句话说明输入；任务结果写在 visible.json 中。spec 不进 JSON（JSON 还是四个键），和 JSON 一起交。
+必须写两样：
+
+1. **每个参数的类型、长度或取值范围**；
+2. **特殊情形会不会出现**：空、重复元素、连续空格、首尾空格、负数、零、超长。
+
+用例要盖住这些范围的**两端**（最小 / 最大、空 / 满、负 / 正各来一条）。不写清，两种都说得通的
+实现就会互相判错，谁也说不清是谁错。
+
+- 坏的 spec：`把每个词反转。`——没写长度，也没说会不会有连续空格、首尾空格，"a  b" 判成
+  "b  a"（保留空格）和 "b a"（压掉空格）都能自圆其说。
+- 好的 spec：`把每个词反转、词序不变。输入只含小写字母和空格，词间恰好 1 个空格，
+  无首尾空格，长度 0..200。`
+
+=== 这道题的 visible.json ===
+```json
+{
+ "entry": "max_gap",
+ "visible_cases": [
+  {
+   "case_id": 0,
+   "args": [
+    []
+   ],
+   "expect": 0
+  },
+  {
+   "case_id": 1,
+   "args": [
+    [
+     5
+    ]
+   ],
+   "expect": 0
+  }
+ ]
+}
+```
+=== 现在轮到你 ===
+按上面的模板交一个任务 JSON：四个键 task_id、entry、src、cases，task_id 用 1。只输出这个 JSON 对象，不要解释，不要代码块围栏。
+```sh
+cd "mini-team/Project Stage 2/3-可调试任务/code"
+python3 task_check.py /path/to/your_task.json
+# 通过：OK 5 cases
+# 不通过：REJECT src line 2: '/' is float division; use '//' for ints
+```
+
+## 8. 附 spec（附真实拒收理由）
+
+### 反例 1：偷用 import
+
+```json
+{
+  "task_id": 103,
+  "entry": "f",
+  "src": "import os\n\n\ndef f(a):\n    return a\n",
+  "cases": [{"case_id": 0, "args": [2], "expect": 2}]
+}
+```
+
+```
+REJECT src line 2: 'import' is banned (no import, no IO, no introspection, no class)
+```
+
+### 反例 2：用 `/` 做除法
+
+```json
+{
+  "task_id": 104,
+  "entry": "f",
+  "src": "def f(a):\n    return a / 2\n",
+  "cases": [{"case_id": 0, "args": [2], "expect": 1}]
+}
+```
+
+```
+REJECT src line 2: '/' is float division; use '//' for ints
+```
+
+### 反例 3：偷用 open（文件和内省同罪）
+
+```json
+{
+  "task_id": 105,
+  "entry": "f",
+  "src": "def _helper(x):\n    return x + 1\n\n\ndef f(a):\n    return _helper(a)\n",
+  "cases": [{"case_id": 0, "args": [2], "expect": 2}]
+}
+```
+
+```
+REJECT entry: the board calls the first def in src ('_helper'); entry='f' would never run.  Rename or reorder.
+```
+
+浮点字面量同理：`return 1.5` → `REJECT src line 2: float literal '1.5'`。
+
+### 反例 4：辅助函数写在入口前面（格式全对也会被拒）
+
+```json
+{
+  "task_id": 106,
+  "entry": "f",
+  "src": "def _helper(x):\n    return x + 1\n\n\ndef f(a):\n    return _helper(a)\n",

@@ -1,0 +1,108 @@
+```json
+{
+  "task_id": 1,
+  "entry": "sum_even",
+  "src": "def sum_even(nums):\n    total = 0\n    for x in nums:\n        if x % 2 == 0:\n            total += x\n    return total\n",
+  "cases": [
+    {"case_id": 0, "args": [[]], "expect": 0},
+    {"case_id": 1, "args": [[1, 3]], "expect": 0},
+    {"case_id": 2, "args": [[2, 4]], "expect": 6},
+    {"case_id": 3, "args": [[-2, 3, 6]], "expect": 4}
+  ]
+}
+```json
+
+---
+
+**请勿修改这个模板**。**请直接复制粘贴到任务提交页面**。模板里的注释是提示如何填表，不是填写规则。**如果需要修改**，请在模板中直接修改。**模板里的空行是提示插入内容的行，不要删除**。
+
+---
+
+### 检查
+
+**请先在你的本地环境检查**：
+
+```sh
+python3 task_check.py /path/to/your_task.json
+```
+
+**如果成功，再提交**，不要在提交页面添加其他内容。提交时请带上自己的名字和班级。班级名称最好写成全称，比如**“计算机科学与技术”**。
+
+---
+
+### 示例
+
+#### 示例 A：整数
+
+```json
+{
+  "task_id": 101,
+  "entry": "sum_even",
+  "src": "def sum_even(nums):\n    total = 0\n    for x in nums:\n        if x % 2 == 0:\n            total += x\n    return total\n",
+  "cases": [
+    {"case_id": 0, "args": [[]], "expect": 0},
+    {"case_id": 1, "args": [[1, 3]], "expect": 0},
+    {"case_id": 2, "args": [[2, 4]], "expect": 6},
+    {"case_id": 3, "args": [[-2, 3, 6]], "expect": 4}
+  ]
+}
+```
+
+#### 示例 B：字符串
+
+```json
+{
+  "task_id": 102,
+  "entry": "count_char",
+  "src": "def count_char(s, ch):\n    n = 0\n    for c in s:\n        if c == ch:\n            n += 1\n    return n\n",
+  "cases": [
+    {"case_id": 0, "args": ["", "a"], "expect": 0},
+    {"case_id": 1, "args": ["aaa", "a"], "expect": 3},
+    {"case_id": 2, "args": ["abc", "a"], "expect": 1},
+    {"case_id": 3, "args": ["aaa", "b"], "expect": 0},
+    {"case_id": 4, "args": ["AaA", "A"], "expect": 2}
+  ]
+}
+```
+
+---
+
+#### 示例 C：列表
+
+```json
+{
+  "task_id": 103,
+  "entry": "f",
+  "src": "def f(lst):\n    return sum(lst)\n",
+  "cases": [
+    {"case_id": 0, "args": [[1, 2, 3]], "expect": 6},
+    {"case_id": 1, "args": [[-1, -2, -3]], "expect": -6},
+    {"case_id": 2, "args": [[0, 0, 0]], "expect": 0},
+    {"case_id": 3, "args": [[10], [100], [1000]], "expect": 1210}
+  ]
+}
+```
+
+---
+
+#### 示例 D：字典
+
+```json
+{
+  "task_id": 104,
+  "entry": "f",
+  "src": "def f(d):\n    return len(d)\n",
+  "cases": [
+    {"case_id": 0, "args": [[1, 2, 3]], "expect": 3},
+    {"case_id": 1, "args": [[], [], []]], "expect": 0},
+    {"case_id": 2, "args": [[1, 2, 3], 4, 5], "expect": 4},
+    {"case_id": 3, "args": [[], {}, {}]], "expect": 3}
+  ]
+}
+```
+
+---
+
+#### 示例 E：循环
+
+```json

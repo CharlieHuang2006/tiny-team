@@ -1,0 +1,22 @@
+{
+ "name": "13-six-fragments-pass",
+ "note": "700 B submission, six fragments",
+ "entries": [
+  [
+   4,
+   1,
+   "exact",
+   "ab60da83ad387bacdc6696350cf696d3ddeb85b27c192fa18422ebab16fd04b4"
+  ]
+ ],
+ "frames": [
+  "ASQ|13|4|1|690|ab60da83ad387bacdc6696350cf696d3ddeb85b27c192fa18422ebab16fd04b4\n",
+  "AS1|13|0|6|cm93IDAwMDAgb2YgdGhlIGFuc3dlcgpyb3cgMDAwMSBvZiB0aGUgYW5zd2VyCnJvdyAwMDAyIG9mIHRoZSBhbnN3ZXIKcm93IDAwMDMgb2YgdGhlIGFuc3dlcgpyb3cgMDAwNCBvZiB0aGUgYW5zd2VyCnJvdyAwMDA1IG9mIHQ=\n",
+  "AS1|13|1|6|aGUgYW5zd2VyCnJvdyAwMDA2IG9mIHRoZSBhbnN3ZXIKcm93IDAwMDcgb2YgdGhlIGFuc3dlcgpyb3cgMDAwOCBvZiB0aGUgYW5zd2VyCnJvdyAwMDA5IG9mIHRoZSBhbnN3ZXIKcm93IDAwMTAgb2YgdGhlIGFuc3dlcgpyb3c=\n",
+  "AS1|13|2|6|IDAwMTEgb2YgdGhlIGFuc3dlcgpyb3cgMDAxMiBvZiB0aGUgYW5zd2VyCnJvdyAwMDEzIG9mIHRoZSBhbnN3ZXIKcm93IDAwMTQgb2YgdGhlIGFuc3dlcgpyb3cgMDAxNSBvZiB0aGUgYW5zd2VyCnJvdyAwMDE2IG9mIHRoZSA=\n",
+  "AS1|13|3|6|YW5zd2VyCnJvdyAwMDE3IG9mIHRoZSBhbnN3ZXIKcm93IDAwMTggb2YgdGhlIGFuc3dlcgpyb3cgMDAxOSBvZiB0aGUgYW5zd2VyCnJvdyAwMDIwIG9mIHRoZSBhbnN3ZXIKcm93IDAwMjEgb2YgdGhlIGFuc3dlcgpyb3cgMDA=\n",
+  "AS1|13|4|6|MjIgb2YgdGhlIGFuc3dlcgpyb3cgMDAyMyBvZiB0aGUgYW5zd2VyCnJvdyAwMDI0IG9mIHRoZSBhbnN3ZXIKcm93IDAwMjUgb2YgdGhlIGFuc3dlcgpyb3cgMDAyNiBvZiB0aGUgYW5zd2VyCnJvdyAwMDI3IG9mIHRoZSBhbnM=\n",
+  "AS1|13|5|6|d2VyCnJvdyAwMDI4IG9mIHRoZSBhbnN3ZXIKcm93IDAwMjkgb2YgdGhlIGFuc3dlcgo=\n"
+ ],
+ "reply": "ASR|13|4|1|PASS|ab60da83ad387bacdc6696350cf696d3ddeb85b27c192fa18422ebab16fd04b4|B"
+}

@@ -1,0 +1,9 @@
+# S2-05 leak check
+evidence scanned: 84980 characters; reply frames found: 243
+frames with a field count / verdict outside the whitelist: 0
+frames containing expected/answer/truth: 0
+shortest expected output in the bank: 1 B
+expected outputs >= 8 printable ASCII bytes searched: 0
+hits in any S2-05 evidence file: 0
+note: every bank answer is shorter than 8 B, so the plaintext search has no probe long enough to be meaningful; the structural check above is the primary test (S2-04 said the same).
+RESULT: PASS

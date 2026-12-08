@@ -1,0 +1,42 @@
+== coordinator  size ref=16777216 read=16777216
+   bootloader+parttable 0x000000+0x008000  IDENTICAL  ref=ab242417929f8ca4 read=ab242417929f8ca4
+   nvs                  0x009000+0x006000  DIFFERS  ref=d4fa3de8fe1e1f5e read=b9100b0f287ddbea
+   phy_init             0x00f000+0x001000  IDENTICAL  ref=f47a8ec3e9aff231 read=f47a8ec3e9aff231
+   app                  0x010000+0x300000  IDENTICAL  ref=545ae57db160c92c read=545ae57db160c92c
+   nvs pages (4 KiB each):
+     0x09000 state 0xfffffffc->0xfffffffc seq 38->62 diff_bytes=3328  span=0x009004-0x009fff
+     0x0a000 state 0xfffffffe->0xfffffffe seq 39->63 diff_bytes=1565  span=0x00a004-0x00a699
+     0x0b000 state 0xfffffffc->0xfffffffc seq 29->29 diff_bytes=0     span=-
+     0x0c000 state 0xffffffff->0xffffffff seq 4294967295->4294967295 diff_bytes=0     span=-
+     0x0d000 state 0xfffffffc->0xfffffffc seq 17->17 diff_bytes=0     span=-
+     0x0e000 state 0xfffffffc->0xfffffffc seq 18->18 diff_bytes=0     span=-
+   total differing bytes=4893, outside nvs=0
+
+== A  size ref=8388608 read=8388608
+   bootloader+parttable 0x000000+0x008000  IDENTICAL  ref=65b336d65c012176 read=65b336d65c012176
+   nvs                  0x009000+0x006000  DIFFERS  ref=d3ea3db951de5d5a read=6c20ef588afd12d8
+   phy_init             0x00f000+0x001000  IDENTICAL  ref=f47a8ec3e9aff231 read=f47a8ec3e9aff231
+   app                  0x010000+0x100000  IDENTICAL  ref=faaf089ffc631ee0 read=faaf089ffc631ee0
+   nvs pages (4 KiB each):
+     0x09000 state 0xfffffffe->0xfffffffc seq 1961->1990 diff_bytes=3154  span=0x009000-0x009fbd
+     0x0a000 state 0xfffffffc->0xfffffffc seq 1952->2622 diff_bytes=2573  span=0x00a004-0x00aedd
+     0x0b000 state 0xfffffffc->0xfffffffc seq 1957->1957 diff_bytes=1     span=0x00b03f-0x00b03f
+     0x0c000 state 0xffffffff->0xffffffff seq 4294967295->4294967295 diff_bytes=0     span=-
+     0x0d000 state 0xfffffffc->0xfffffffe seq 1960->2623 diff_bytes=3467  span=0x00d000-0x00dfff
+     0x0e000 state 0xfffffffc->0xfffffffc seq 1810->1810 diff_bytes=0     span=-
+   total differing bytes=9195, outside nvs=0
+
+== B  size ref=16777216 read=16777216
+   bootloader+parttable 0x000000+0x008000  IDENTICAL  ref=46ef316dac3ca9e7 read=46ef316dac3ca9e7
+   nvs                  0x009000+0x006000  DIFFERS  ref=5d9bc20a4c3b370e read=fca5ff2ca09d7067
+   phy_init             0x00f000+0x001000  IDENTICAL  ref=f47a8ec3e9aff231 read=f47a8ec3e9aff231
+   app                  0x010000+0x100000  IDENTICAL  ref=11fcfb5bf72146c6 read=11fcfb5bf72146c6
+   nvs pages (4 KiB each):
+     0x09000 state 0xfffffffc->0xfffffffc seq 2710->2804 diff_bytes=2036  span=0x009004-0x009fbd
+     0x0a000 state 0xffffffff->0xfffffffe seq 4294967295->3421 diff_bytes=1074  span=0x00a000-0x00a51d
+     0x0b000 state 0xfffffffe->0xffffffff seq 2718->4294967295 diff_bytes=3420  span=0x00b000-0x00be5d
+     0x0c000 state 0xfffffffc->0xfffffffc seq 2685->3420 diff_bytes=2217  span=0x00c004-0x00cef8
+     0x0d000 state 0xfffffffc->0xfffffffc seq 2717->2742 diff_bytes=2383  span=0x00d004-0x00dfdd
+     0x0e000 state 0xfffffffc->0xfffffffc seq 2684->2684 diff_bytes=0     span=-
+   total differing bytes=11130, outside nvs=0
+

@@ -1,0 +1,59 @@
+WARNING: Deprecated: Choice 'default_reset' for option '--before' is deprecated. Use 'default-reset' instead.
+WARNING: Deprecated: Choice 'hard_reset' for option '--after' is deprecated. Use 'hard-reset' instead.
+WARNING: Deprecated: Command 'write_flash' is deprecated. Use 'write-flash' instead.
+esptool v5.6.0
+Serial port /dev/cu.usbmodem-B:
+Connecting....
+Detecting chip type... ESP32-S3
+Connected to ESP32-S3 on /dev/cu.usbmodem-B:
+Chip type:          ESP32-S3 (QFN56) (revision v0.2)
+Features:           Wi-Fi, BT 5 (LE), Dual Core + LP Core, 240MHz, Embedded PSRAM 8MB (AP_3v3)
+Crystal frequency:  40MHz
+MAC:                02:00:00:00:00:03
+
+Uploading stub flasher...
+Running stub flasher...
+Stub flasher running.
+Changing baud rate to 460800...
+Changed.
+
+Configuring flash size...
+Flash will be erased from 0x00010000 to 0x000d7fff...
+Compressed 815584 bytes to 508919...
+Writing at 0x0001d244 ╸                                3.2% 16.00kB/496.99kB [0s] 
+Writing at 0x0002698e ━╸                               6.4% 32.00kB/496.99kB [0s] 
+Writing at 0x000319b2 ━━╸                              9.7% 48.00kB/496.99kB [1s] 
+Writing at 0x00037ccc ━━━╸                            12.9% 64.00kB/496.99kB [1s] 
+Writing at 0x0003e0f0 ━━━━╸                           16.1% 80.00kB/496.99kB [1s] 
+Writing at 0x000442ce ━━━━━╸                          19.3% 96.00kB/496.99kB [2s] 
+Writing at 0x0004a54c ━━━━━━╸                         22.5% 112.00kB/496.99kB [2s] 
+Writing at 0x00050514 ━━━━━━━╸                        25.8% 128.00kB/496.99kB [3s] 
+Writing at 0x000562d7 ━━━━━━━━╸                       29.0% 144.00kB/496.99kB [3s] 
+Writing at 0x0005be72 ━━━━━━━━━╸                      32.2% 160.00kB/496.99kB [3s] 
+Writing at 0x00060fa8 ━━━━━━━━━━╸                     35.4% 176.00kB/496.99kB [4s] 
+Writing at 0x000660d8 ━━━━━━━━━━━╸                    38.6% 192.00kB/496.99kB [4s] 
+Writing at 0x0006b79c ━━━━━━━━━━━━╸                   41.9% 208.00kB/496.99kB [4s] 
+Writing at 0x00070eeb ━━━━━━━━━━━━━╸                  45.1% 224.00kB/496.99kB [5s] 
+Writing at 0x00076320 ━━━━━━━━━━━━━━                  48.3% 240.00kB/496.99kB [5s] 
+Writing at 0x0007b987 ━━━━━━━━━━━━━━━                 51.5% 256.00kB/496.99kB [6s] 
+Writing at 0x00081ab9 ━━━━━━━━━━━━━━━━                54.7% 272.00kB/496.99kB [6s] 
+Writing at 0x00087348 ━━━━━━━━━━━━━━━━━               57.9% 288.00kB/496.99kB [6s] 
+Writing at 0x0008ce70 ━━━━━━━━━━━━━━━━━━              61.2% 304.00kB/496.99kB [7s] 
+Writing at 0x00092c56 ━━━━━━━━━━━━━━━━━━━             64.4% 320.00kB/496.99kB [7s] 
+Writing at 0x0009870e ━━━━━━━━━━━━━━━━━━━━            67.6% 336.00kB/496.99kB [8s] 
+Writing at 0x0009e597 ━━━━━━━━━━━━━━━━━━━━━           70.8% 352.00kB/496.99kB [8s] 
+Writing at 0x000a3ed5 ━━━━━━━━━━━━━━━━━━━━━━          74.0% 368.00kB/496.99kB [8s] 
+Writing at 0x000a95b1 ━━━━━━━━━━━━━━━━━━━━━━━         77.3% 384.00kB/496.99kB [9s] 
+Writing at 0x000b2161 ━━━━━━━━━━━━━━━━━━━━━━━━        80.5% 400.00kB/496.99kB [9s] 
+Writing at 0x000b7cc8 ━━━━━━━━━━━━━━━━━━━━━━━━━       83.7% 416.00kB/496.99kB [9s] 
+Writing at 0x000befcd ━━━━━━━━━━━━━━━━━━━━━━━━━━      86.9% 432.00kB/496.99kB [10s] 
+Writing at 0x000c4eaa ━━━━━━━━━━━━━━━━━━━━━━━━━━━     90.1% 448.00kB/496.99kB [10s] 
+Writing at 0x000cae31 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━    93.4% 464.00kB/496.99kB [11s] 
+Writing at 0x000d13e1 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━╸   96.6% 480.00kB/496.99kB [11s] 
+Writing at 0x000d6ccd ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━╸  99.8% 496.00kB/496.99kB [11s] 
+Writing at 0x000d71e0 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 100.0% 496.99kB/496.99kB [11s] 
+Wrote 815584 bytes (508919 compressed) at 0x00010000 in 12.0 seconds (544.9 kbit/s).
+Verifying written data...
+Hash of data verified.
+
+Hard resetting via RTS pin...

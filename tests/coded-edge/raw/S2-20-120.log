@@ -1,0 +1,142 @@
+# phase=S2-20-120 port=/dev/cu.usbserial-COORD baud=115200 duration=120s interval=5.0s reset=False child_logs=False
+[0.000 coord] [RX] bytes=134363 pend=0 pend_max=0 up=1415s
+[0.903 coord] [0;32mI (1420991) enow: [ENOW] tx_ok=3984 tx_fail=0 rx=3041 dro[RX] bytes=134363 pend=0 pend_max=0 up=1425s
+[2.026 tx] >>> {"kind":"task","task_type":"team_ping","to":"team"}
+[2.042 coord] [route] task -> mesh broadcast: {"kind":"task","task_type":"team_ping","to":"team"}
+[2.055 coord] [mesh] {"kind":"result","status":"ok","task_type":"team_ping","from":"edge-coding","to":"coordinator","unit":"A"}
+[2.064 coord] [mesh] {"kind":"result","status":"ok","task_type":"team_ping","from":"edge-debugging","to":"coordinator","unit":"B"}
+[5.890 coord] [0;32mI (1430991) enow: [ENOW] tx_ok=3986 tx_fail=0 rx=3043 drop_unknown=0 drop_frag=0 tx_toobig=0 rxq_full=0 trunc=0[0m
+[5.902 coord] [RX] bytes=134415 pend=0 pend_max=0 up=1430s
+[7.027 tx] >>> {"kind":"task","task_type":"team_ping","to":"team"}
+[7.043 coord] [route] task -> mesh broadcast: {"kind":"task","task_type":"team_ping","to":"team"}
+[7.056 coord] [mesh] {"kind":"result","status":"ok","task_type":"team_ping","from":"edge-coding","to":"coordinator","unit":"A"}
+[7.066 coord] [mesh] {"kind":"result","status":"ok","task_type":"team_ping","from":"edge-debugging","to":"coordinator","unit":"B"}
+[10.903 coord] [RX] bytes=134467 pend=0 pend_max=0 up=1435s
+[12.035 tx] >>> {"kind":"task","task_type":"team_ping","to":"team"}
+[12.051 coord] [route] task -> mesh broadcast: {"kind":"task","task_type":"team_ping","to":"team"}
+[12.064 coord] [mesh] {"kind":"result","status":"ok","task_type":"team_ping","from":"edge-coding","to":"coordinator","unit":"A"}
+[12.073 coord] [mesh] {"kind":"result","status":"ok","task_type":"team_ping","from":"edge-debugging","to":"coordinator","unit":"B"}
+[15.891 coord] [0;32mI (1440991) enow: [ENOW] tx_ok=3990 tx_fail=0 rx=3047 drop_unknown=0 drop_frag=0 tx_toobig=0 rxq_full=0 trunc=0[0m
+[15.903 coord] [RX] bytes=134519 pend=0 pend_max=0 up=1440s
+[17.036 tx] >>> {"kind":"task","task_type":"team_ping","to":"team"}
+[17.052 coord] [route] task -> mesh broadcast: {"kind":"task","task_type":"team_ping","to":"team"}
+[17.065 coord] [mesh] {"kind":"result","status":"ok","task_type":"team_ping","from":"edge-coding","to":"coordinator","unit":"A"}
+[17.074 coord] [mesh] {"kind":"result","status":"ok","task_type":"team_ping","from":"edge-debugging","to":"coordinator","unit":"B"}
+[20.903 coord] [RX] bytes=134571 pend=0 pend_max=0 up=1445s
+[22.027 tx] >>> {"kind":"task","task_type":"team_ping","to":"team"}
+[22.042 coord] [route] task -> mesh broadcast: {"kind":"task","task_type":"team_ping","to":"team"}
+[22.056 coord] [mesh] {"kind":"result","status":"ok","task_type":"team_ping","from":"edge-coding","to":"coordinator","unit":"A"}
+[22.065 coord] [mesh] {"kind":"result","status":"ok","task_type":"team_ping","from":"edge-debugging","to":"coordinator","unit":"B"}
+[25.890 coord] [0;32mI (1450991) enow: [ENOW] tx_ok=3994 tx_fail=0 rx=3051 drop_unknown=0 drop_frag=0 tx_toobig=0 rxq_full=0 trunc=0[0m
+[25.903 coord] [RX] bytes=134623 pend=0 pend_max=0 up=1450s
+[27.031 tx] >>> {"kind":"task","task_type":"team_ping","to":"team"}
+[27.046 coord] [route] task -> mesh broadcast: {"kind":"task","task_type":"team_ping","to":"team"}
+[27.060 coord] [mesh] {"kind":"result","status":"ok","task_type":"team_ping","from":"edge-coding","to":"coordinator","unit":"A"}
+[27.069 coord] [mesh] {"kind":"result","status":"ok","task_type":"team_ping","from":"edge-debugging","to":"coordinator","unit":"B"}
+[30.903 coord] [RX] bytes=134675 pend=0 pend_max=0 up=1455s
+[32.036 tx] >>> {"kind":"task","task_type":"team_ping","to":"team"}
+[32.052 coord] [route] task -> mesh broadcast: {"kind":"task","task_type":"team_ping","to":"team"}
+[32.065 coord] [mesh] {"kind":"result","status":"ok","task_type":"team_ping","from":"edge-coding","to":"coordinator","unit":"A"}
+[32.074 coord] [mesh] {"kind":"result","status":"ok","task_type":"team_ping","from":"edge-debugging","to":"coordinator","unit":"B"}
+[35.892 coord] [0;32mI (1460991) enow: [ENOW] tx_ok=3998 tx_fail=0 rx=3055 drop_unknown=0 drop_frag=0 tx_toobig=0 rxq_full=0 trunc=0[0m
+[35.903 coord] [RX] bytes=134727 pend=0 pend_max=0 up=1460s
+[37.036 tx] >>> {"kind":"task","task_type":"team_ping","to":"team"}
+[37.052 coord] [route] task -> mesh broadcast: {"kind":"task","task_type":"team_ping","to":"team"}
+[37.065 coord] [mesh] {"kind":"result","status":"ok","task_type":"team_ping","from":"edge-coding","to":"coordinator","unit":"A"}
+[37.074 coord] [mesh] {"kind":"result","status":"ok","task_type":"team_ping","from":"edge-debugging","to":"coordinator","unit":"B"}
+[40.903 coord] [RX] bytes=134779 pend=0 pend_max=0 up=1465s
+[42.027 tx] >>> {"kind":"task","task_type":"team_ping","to":"team"}
+[42.043 coord] [route] task -> mesh broadcast: {"kind":"task","task_type":"team_ping","to":"team"}
+[42.056 coord] [mesh] {"kind":"result","status":"ok","task_type":"team_ping","from":"edge-coding","to":"coordinator","unit":"A"}
+[42.065 coord] [mesh] {"kind":"result","status":"ok","task_type":"team_ping","from":"edge-debugging","to":"coordinator","unit":"B"}
+[45.891 coord] [0;32mI (1470991) enow: [ENOW] tx_ok=4002 tx_fail=0 rx=3059 drop_unknown=0 drop_frag=0 tx_toobig=0 rxq_full=0 trunc=0[0m
+[45.903 coord] [RX] bytes=134831 pend=0 pend_max=0 up=1470s
+[47.033 tx] >>> {"kind":"task","task_type":"team_ping","to":"team"}
+[47.049 coord] [route] task -> mesh broadcast: {"kind":"task","task_type":"team_ping","to":"team"}
+[47.062 coord] [mesh] {"kind":"result","status":"ok","task_type":"team_ping","from":"edge-coding","to":"coordinator","unit":"A"}
+[47.071 coord] [mesh] {"kind":"result","status":"ok","task_type":"team_ping","from":"edge-debugging","to":"coordinator","unit":"B"}
+[50.903 coord] [RX] bytes=134883 pend=0 pend_max=0 up=1475s
+[52.036 tx] >>> {"kind":"task","task_type":"team_ping","to":"team"}
+[52.052 coord] [route] task -> mesh broadcast: {"kind":"task","task_type":"team_ping","to":"team"}
+[52.065 coord] [mesh] {"kind":"result","status":"ok","task_type":"team_ping","from":"edge-coding","to":"coordinator","unit":"A"}
+[52.074 coord] [mesh] {"kind":"result","status":"ok","task_type":"team_ping","from":"edge-debugging","to":"coordinator","unit":"B"}
+[55.891 coord] [0;32mI (1480991) enow: [ENOW] tx_ok=4006 tx_fail=0 rx=3063 drop_unknown=0 drop_frag=0 tx_toobig=0 rxq_full=0 trunc=0[0m
+[55.903 coord] [RX] bytes=134935 pend=0 pend_max=0 up=1480s
+[57.027 tx] >>> {"kind":"task","task_type":"team_ping","to":"team"}
+[57.042 coord] [route] task -> mesh broadcast: {"kind":"task","task_type":"team_ping","to":"team"}
+[57.056 coord] [mesh] {"kind":"result","status":"ok","task_type":"team_ping","from":"edge-coding","to":"coordinator","unit":"A"}
+[57.065 coord] [mesh] {"kind":"result","status":"ok","task_type":"team_ping","from":"edge-debugging","to":"coordinator","unit":"B"}
+[60.904 coord] [RX] bytes=134987 pend=0 pend_max=0 up=1485s
+[62.033 tx] >>> {"kind":"task","task_type":"team_ping","to":"team"}
+[62.049 coord] [route] task -> mesh broadcast: {"kind":"task","task_type":"team_ping","to":"team"}
+[62.062 coord] [mesh] {"kind":"result","status":"ok","task_type":"team_ping","from":"edge-coding","to":"coordinator","unit":"A"}
+[62.071 coord] [mesh] {"kind":"result","status":"ok","task_type":"team_ping","from":"edge-debugging","to":"coordinator","unit":"B"}
+[65.891 coord] [0;32mI (1490991) enow: [ENOW] tx_ok=4010 tx_fail=0 rx=3067 drop_unknown=0 drop_frag=0 tx_toobig=0 rxq_full=0 trunc=0[0m
+[65.903 coord] [RX] bytes=135039 pend=0 pend_max=0 up=1490s
+[67.030 tx] >>> {"kind":"task","task_type":"team_ping","to":"team"}
+[67.046 coord] [route] task -> mesh broadcast: {"kind":"task","task_type":"team_ping","to":"team"}
+[67.059 coord] [mesh] {"kind":"result","status":"ok","task_type":"team_ping","from":"edge-coding","to":"coordinator","unit":"A"}
+[67.069 coord] [mesh] {"kind":"result","status":"ok","task_type":"team_ping","from":"edge-debugging","to":"coordinator","unit":"B"}
+[70.904 coord] [RX] bytes=135091 pend=0 pend_max=0 up=1495s
+[72.035 tx] >>> {"kind":"task","task_type":"team_ping","to":"team"}
+[72.051 coord] [route] task -> mesh broadcast: {"kind":"task","task_type":"team_ping","to":"team"}
+[72.064 coord] [mesh] {"kind":"result","status":"ok","task_type":"team_ping","from":"edge-coding","to":"coordinator","unit":"A"}
+[72.074 coord] [mesh] {"kind":"result","status":"ok","task_type":"team_ping","from":"edge-debugging","to":"coordinator","unit":"B"}
+[75.891 coord] [0;32mI (1500991) enow: [ENOW] tx_ok=4014 tx_fail=0 rx=3071 drop_unknown=0 drop_frag=0 tx_toobig=0 rxq_full=0 trunc=0[0m
+[75.904 coord] [RX] bytes=135143 pend=0 pend_max=0 up=1500s
+[77.029 tx] >>> {"kind":"task","task_type":"team_ping","to":"team"}
+[77.044 coord] [route] task -> mesh broadcast: {"kind":"task","task_type":"team_ping","to":"team"}
+[77.058 coord] [mesh] {"kind":"result","status":"ok","task_type":"team_ping","from":"edge-coding","to":"coordinator","unit":"A"}
+[77.067 coord] [mesh] {"kind":"result","status":"ok","task_type":"team_ping","from":"edge-debugging","to":"coordinator","unit":"B"}
+[80.904 coord] [RX] bytes=135195 pend=0 pend_max=0 up=1505s
+[82.033 tx] >>> {"kind":"task","task_type":"team_ping","to":"team"}
+[82.049 coord] [route] task -> mesh broadcast: {"kind":"task","task_type":"team_ping","to":"team"}
+[82.062 coord] [mesh] {"kind":"result","status":"ok","task_type":"team_ping","from":"edge-coding","to":"coordinator","unit":"A"}
+[82.072 coord] [mesh] {"kind":"result","status":"ok","task_type":"team_ping","from":"edge-debugging","to":"coordinator","unit":"B"}
+[85.891 coord] [0;32mI (1510991) enow: [ENOW] tx_ok=4018 tx_fail=0 rx=3075 drop_unknown=0 drop_frag=0 tx_toobig=0 rxq_full=0 trunc=0[0m
+[85.904 coord] [RX] bytes=135247 pend=0 pend_max=0 up=1510s
+[87.036 tx] >>> {"kind":"task","task_type":"team_ping","to":"team"}
+[87.052 coord] [route] task -> mesh broadcast: {"kind":"task","task_type":"team_ping","to":"team"}
+[87.065 coord] [mesh] {"kind":"result","status":"ok","task_type":"team_ping","from":"edge-coding","to":"coordinator","unit":"A"}
+[87.074 coord] [mesh] {"kind":"result","status":"ok","task_type":"team_ping","from":"edge-debugging","to":"coordinator","unit":"B"}
+[90.904 coord] [RX] bytes=135299 pend=0 pend_max=0 up=1515s
+[92.027 tx] >>> {"kind":"task","task_type":"team_ping","to":"team"}
+[92.042 coord] [route] task -> mesh broadcast: {"kind":"task","task_type":"team_ping","to":"team"}
+[92.057 coord] [mesh] {"kind":"result","status":"ok","task_type":"team_ping","from":"edge-coding","to":"coordinator","unit":"A"}
+[92.066 coord] [mesh] {"kind":"result","status":"ok","task_type":"team_ping","from":"edge-debugging","to":"coordinator","unit":"B"}
+[95.891 coord] [0;32mI (1520991) enow: [ENOW] tx_ok=4022 tx_fail=0 rx=3079 drop_unknown=0 drop_frag=0 tx_toobig=0 rxq_full=0 trunc=0[0m
+[95.904 coord] [RX] bytes=135351 pend=0 pend_max=0 up=1520s
+[97.027 tx] >>> {"kind":"task","task_type":"team_ping","to":"team"}
+[97.043 coord] [route] task -> mesh broadcast: {"kind":"task","task_type":"team_ping","to":"team"}
+[97.056 coord] [mesh] {"kind":"result","status":"ok","task_type":"team_ping","from":"edge-coding","to":"coordinator","unit":"A"}
+[97.065 coord] [mesh] {"kind":"result","status":"ok","task_type":"team_ping","from":"edge-debugging","to":"coordinator","unit":"B"}
+[100.904 coord] [RX] bytes=135403 pend=0 pend_max=0 up=1525s
+[102.035 tx] >>> {"kind":"task","task_type":"team_ping","to":"team"}
+[102.051 coord] [route] task -> mesh broadcast: {"kind":"task","task_type":"team_ping","to":"team"}
+[102.065 coord] [mesh] {"kind":"result","status":"ok","task_type":"team_ping","from":"edge-coding","to":"coordinator","unit":"A"}
+[102.074 coord] [mesh] {"kind":"result","status":"ok","task_type":"team_ping","from":"edge-debugging","to":"coordinator","unit":"B"}
+[105.891 coord] [0;32mI (1530991) enow: [ENOW] tx_ok=4026 tx_fail=0 rx=3083 drop_unknown=0 drop_frag=0 tx_toobig=0 rxq_full=0 trunc=0[0m
+[105.904 coord] [RX] bytes=135455 pend=0 pend_max=0 up=1530s
+[107.036 tx] >>> {"kind":"task","task_type":"team_ping","to":"team"}
+[107.052 coord] [route] task -> mesh broadcast: {"kind":"task","task_type":"team_ping","to":"team"}
+[107.069 coord] [mesh] {"kind":"result","status":"ok","task_type":"team_ping","from":"edge-coding","to":"coordinator","unit":"A"}
+[107.074 coord] [mesh] {"kind":"result","status":"ok","task_type":"team_ping","from":"edge-debugging","to":"coordinator","unit":"B"}
+[110.905 coord] [RX] bytes=135507 pend=0 pend_max=0 up=1535s
+[112.033 tx] >>> {"kind":"task","task_type":"team_ping","to":"team"}
+[112.049 coord] [route] task -> mesh broadcast: {"kind":"task","task_type":"team_ping","to":"team"}
+[112.064 coord] [mesh] {"kind":"result","status":"ok","task_type":"team_ping","from":"edge-coding","to":"coordinator","unit":"A"}
+[112.073 coord] [mesh] {"kind":"result","status":"ok","task_type":"team_ping","from":"edge-debugging","to":"coordinator","unit":"B"}
+[115.892 coord] [0;32mI (1540991) enow: [ENOW] tx_ok=4030 tx_fail=0 rx=3087 drop_unknown=0 drop_frag=0 tx_toobig=0 rxq_full=0 trunc=0[0m
+[115.904 coord] [RX] bytes=135559 pend=0 pend_max=0 up=1540s
+[117.027 tx] >>> {"kind":"task","task_type":"team_ping","to":"team"}
+[117.042 coord] [route] task -> mesh broadcast: {"kind":"task","task_type":"team_ping","to":"team"}
+[117.056 coord] [mesh] {"kind":"result","status":"ok","task_type":"team_ping","from":"edge-coding","to":"coordinator","unit":"A"}
+[117.065 coord] [mesh] {"kind":"result","status":"ok","task_type":"team_ping","from":"edge-debugging","to":"coordinator","unit":"B"}
+[120.905 coord] [RX] bytes=135611 pend=0 pend_max=0 up=1545s
+[122.031 tx] >>> {"kind":"task","task_type":"team_ping","to":"team"}
+[122.047 coord] [route] task -> mesh broadcast: {"kind":"task","task_type":"team_ping","to":"team"}
+[122.061 coord] [mesh] {"kind":"result","status":"ok","task_type":"team_ping","from":"edge-coding","to":"coordinator","unit":"A"}
+[122.070 coord] [mesh] {"kind":"result","status":"ok","task_type":"team_ping","from":"edge-debugging","to":"coordinator","unit":"B"}
+[125.892 coord] [0;32mI (1550991) enow: [ENOW] tx_ok=4034 tx_fail=0 rx=3091 drop_unknown=0 drop_frag=0 tx_toobig=0 rxq_full=0 trunc=0[0m
+[125.904 coord] [RX] bytes=135663 pend=0 pend_max=0 up=1550s
+# done, 25 pings, 50 replies

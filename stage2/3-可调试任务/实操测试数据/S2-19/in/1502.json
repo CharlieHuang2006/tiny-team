@@ -1,0 +1,62 @@
+{
+ "task_id": 1502,
+ "entry": "lcs_len",
+ "cases": [
+  {
+   "case_id": 0,
+   "args": [
+    "",
+    "abc"
+   ],
+   "expect": 0
+  },
+  {
+   "case_id": 1,
+   "args": [
+    "abc",
+    "def"
+   ],
+   "expect": 0
+  },
+  {
+   "case_id": 2,
+   "args": [
+    "abc",
+    "abc"
+   ],
+   "expect": 3
+  },
+  {
+   "case_id": 3,
+   "args": [
+    "abcde",
+    "ace"
+   ],
+   "expect": 3
+  },
+  {
+   "case_id": 4,
+   "args": [
+    "abcbdab",
+    "bdcaba"
+   ],
+   "expect": 4
+  },
+  {
+   "case_id": 5,
+   "args": [
+    "aab",
+    "aba"
+   ],
+   "expect": 2
+  },
+  {
+   "case_id": 6,
+   "args": [
+    "aaaa",
+    "aa"
+   ],
+   "expect": 2
+  }
+ ]
+}

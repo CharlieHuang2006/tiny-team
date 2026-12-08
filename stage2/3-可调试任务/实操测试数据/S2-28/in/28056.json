@@ -1,0 +1,63 @@
+{
+ "task_id": 28056,
+ "entry": "count_char",
+ "src": "def count_char(s, ch):\n    n = 0\n    ...\n",
+ "cases": [
+  {
+   "case_id": 0,
+   "args": [
+    "abc",
+    1
+   ],
+   "expect": "bcd"
+  },
+  {
+   "case_id": 1,
+   "args": [
+    "xyz",
+    3
+   ],
+   "expect": "abc"
+  },
+  {
+   "case_id": 2,
+   "args": [
+    "",
+    5
+   ],
+   "expect": ""
+  },
+  {
+   "case_id": 3,
+   "args": [
+    "aZ",
+    1
+   ],
+   "expect": "bZ"
+  },
+  {
+   "case_id": 4,
+   "args": [
+    "abc",
+    0
+   ],
+   "expect": "abc"
+  },
+  {
+   "case_id": 5,
+   "args": [
+    "zz",
+    1
+   ],
+   "expect": "aa"
+  },
+  {
+   "case_id": 6,
+   "args": [
+    "abc",
+    -1
+   ],
+   "expect": "zab"
+  }
+ ]
+}

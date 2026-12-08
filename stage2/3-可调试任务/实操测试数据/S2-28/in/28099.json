@@ -1,0 +1,71 @@
+{
+ "task_id": 28099,
+ "entry": "int_to_base",
+ "src": "def int_to_base(n, base):\n    if n == 0:\n        return '0'\n    elif n < 0:\n        n = abs(n)\n        n = str(n)[::-1] + '-' + n[::-1]\n    else:\n        return ''.join(str(int(i) for i in str(n)))",
+ "cases": [
+  {
+   "case_id": 0,
+   "args": [
+    0,
+    2
+   ],
+   "expect": "0"
+  },
+  {
+   "case_id": 1,
+   "args": [
+    10,
+    2
+   ],
+   "expect": "1010"
+  },
+  {
+   "case_id": 2,
+   "args": [
+    255,
+    16
+   ],
+   "expect": "ff"
+  },
+  {
+   "case_id": 3,
+   "args": [
+    -255,
+    16
+   ],
+   "expect": "-ff"
+  },
+  {
+   "case_id": 4,
+   "args": [
+    35,
+    36
+   ],
+   "expect": "z"
+  },
+  {
+   "case_id": 5,
+   "args": [
+    1000,
+    7
+   ],
+   "expect": "2626"
+  },
+  {
+   "case_id": 6,
+   "args": [
+    0,
+    36
+   ],
+   "expect": "0"
+  },
+  {
+   "case_id": 7,
+   "args": [
+    -1,
+    2
+   ],
+   "expect": "-1"
+  }
+ ]
+}

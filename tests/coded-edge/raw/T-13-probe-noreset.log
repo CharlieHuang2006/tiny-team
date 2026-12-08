@@ -1,0 +1,222 @@
+# T-10 probe tag=t13-noreset port=/dev/cu.usbserial-COORD baud=115200 runs=15 interval=3.0 burst=0 gap=0.3 base_id=8000 seed=20261201 reset=False settle=22
+>>> run=0 id=8000 237B t=0.000
+[r] t<=0.511 [route] cc -> mesh broadcast: {"t":"cc","i":8000,"o":"mv","r":0,"w":10,"n":4,"M":"244ee71bf79a3fcb261d3bce31722a43fe53ff3f114de427edc515d23ac523eb5280f4a3e2f909c9d3e17440d76f2cc99ff3a94618c14dfcc8352a16dc3f89fb9b048e82f530a5ea545599038d89d755","v":"d7a8b80240826530"}
+[r] t<=0.511 I (733675) wifi:max connection, deauth!
+[r] t<=1.051 I (734085) mesh: [wifi]disconnected reason:201(), continuous:4/max:12, root, vote(,)<><>
+[r] t<=1.051 [0;32mI (734085) mesh: mesh event id=8[0m
+[r] t<=3.618 I (736945) mesh: [wifi]disconnected reason:201(), continuous:5/max:12, root, vote(,)<><>
+[r] t<=3.618 [0;32mI (736945) mesh: mesh event id=8[0m
+    no reply within 6 s - unknown, not 0 s
+>>> run=1 id=8001 237B t=0.000
+[r] t<=0.556 I (739805) mesh: [wifi]disconnected reason:201(), continuous:6/max:12, root, vote(,)<><>
+[r] t<=0.556 [0;32mI (739805) mesh: mesh event id=8[0m
+[r] t<=0.556 I (739835) wifi:max connection, deauth!
+[r] t<=0.556 [route] cc -> mesh broadcast: {"t":"cc","i":8001,"o":"mv","r":0,"w":10,"n":4,"M":"2ae79c2b4f8702ffbaece06c21f6e715819e3c958be93c7b022d4d3179658eca093fdab45552a71d26af27cd132a8fde1121afa255724f7baa32ac845f067f8e698439747130ad18881f4a356d1e1cfa","v":"622d8bcaac37a472"}
+[r] t<=0.556 [0;32mI (742665) mesh: mesh event id=8[0m
+[r] t<=0.556 I (742665) mesh: [wifi]disconnected reason:201(), continuous:0/max:12, root, vote(,)<><>
+[r] t<=3.149 I (745555) mesh: [wifi]disconnected reason:201(), continuous:1/max:12, root, vote(,)<><>
+[r] t<=3.149 [0;32mI (745555) mesh: mesh event id=8[0m
+[r] t<=3.149 I (745655) wifi:max connection, deauth!
+[r] t<=3.149 I (745665) wifi:max connection, deauth!
+[r] t<=6.016 I (748415) mesh: [wifi]disconnected reason:201(), continuous:2/max:12, root, vote(,)<><>
+[r] t<=6.016 [0;32mI (748415) mesh: mesh event id=8[0m
+    no reply within 6 s - unknown, not 0 s
+>>> run=2 id=8002 237B t=0.000
+[r] t<=0.521 I (751275) mesh: [wifi]disconnected reason:201(), continuous:3/max:12, root, vote(,)<><>
+[r] t<=0.521 [0;32mI (751275) mesh: mesh event id=8[0m
+[r] t<=0.521 [route] cc -> mesh broadcast: {"t":"cc","i":8002,"o":"mv","r":0,"w":10,"n":4,"M":"e16b20240b72e5452cc34f6f45624f3015e98b20e5695d192174d97117eca229894d6ce3e87170e9b0a1bdb3ae4b2682bff86c494e9a2cc78eb844ee8fe870e5867221a1a42964d6090064f1c39f8479","v":"762809a9fe0b734a"}
+[r] t<=2.082 I (753345) wifi:max connection, deauth!
+[r] t<=2.598 I (754135) mesh: [wifi]disconnected reason:201(), continuous:4/max:12, root, vote(,)<><>
+[r] t<=2.598 [0;32mI (754135) mesh: mesh event id=8[0m
+[r] t<=3.138 I (754265) wifi:max connection, deauth!
+[r] t<=4.195 I (755795) wifi:max connection, deauth!
+[r] t<=5.773 I (756995) mesh: [wifi]disconnected reason:201(), continuous:5/max:12, root, vote(,)<><>
+[r] t<=5.773 [0;32mI (756995) mesh: mesh event id=8[0m
+[r] t<=5.773 I (757025) wifi:max connection, deauth!
+    no reply within 6 s - unknown, not 0 s
+>>> run=3 id=8003 237B t=0.000
+[r] t<=0.551 I (759855) mesh: [wifi]disconnected reason:201(), continuous:6/max:12, root, vote(,)<><>
+[r] t<=0.551 [0;32mI (759855) mesh: mesh event id=8[0m
+[r] t<=0.551 [route] cc -> mesh broadcast: {"t":"cc","i":8003,"o":"mv","r":0,"w":10,"n":4,"M":"bb087d8102015a4815343440c51a2c2119a0fd9c8728d57b8f6d34265f3f2d078d2aa48455dce15d05635f27a0aa1376e49b97cff8a85f3d2e60e4ffb0ecf028608996f6021b77a3802a8d43f5786625","v":"323b00a190ac4bfa"}
+[r] t<=2.111 I (762715) mesh: [wifi]disconnected reason:201(), continuous:0/max:12, root, vote(,)<><>
+[r] t<=2.111 [0;32mI (762715) mesh: mesh event id=8[0m
+[r] t<=2.658 I (762865) wifi:max connection, deauth!
+[r] t<=2.658 I (762865) wifi:max connection, deauth!
+[r] t<=3.171 I (763475) wifi:max connection, deauth!
+[r] t<=3.171 I (763485) wifi:max connection, deauth!
+[r] t<=3.721 I (764095) wifi:max connection, deauth!
+[r] t<=3.721 I (764095) wifi:max connection, deauth!
+[r] t<=5.253 I (765585) mesh: [wifi]disconnected reason:201(), continuous:1/max:12, root, vote(,)<><>
+[r] t<=5.253 [0;32mI (765585) mesh: mesh event id=8[0m
+[r] t<=5.253 I (765625) wifi:max connection, deauth!
+[r] t<=5.253 I (765635) wifi:max connection, deauth!
+    no reply within 6 s - unknown, not 0 s
+>>> run=4 id=8004 237B t=0.000
+[r] t<=0.556 I (768445) mesh: [wifi]disconnected reason:201(), continuous:2/max:12, root, vote(,)<><>
+[r] t<=0.556 [0;32mI (768445) mesh: mesh event id=8[0m
+[r] t<=0.556 [route] cc -> mesh broadcast: {"t":"cc","i":8004,"o":"mv","r":0,"w":10,"n":4,"M":"03b3b9ce68689f8c05cf04dba2eed20c64b7715cea8a91202f351b238637fb08d2758e63a7eeaeff1367ec34a01bf21eaffa428f24298d8906a666d86fcc641be6a86aee554cca213a8f573918aa0b23","v":"fb123000d469475b"}
+[r] t<=2.103 I (771305) mesh: [wifi]disconnected reason:201(), continuous:3/max:12, root, vote(,)<><>
+[r] t<=2.103 [0;32mI (771305) mesh: mesh event id=8[0m
+[r] t<=4.711 I (774165) mesh: [wifi]disconnected reason:201(), continuous:4/max:12, root, vote(,)<><>
+[r] t<=4.711 [0;32mI (774165) mesh: mesh event id=8[0m
+[r] t<=4.711 I (774225) wifi:max connection, deauth!
+    no reply within 6 s - unknown, not 0 s
+>>> run=5 id=8005 237B t=0.000
+[r] t<=0.504 I (777035) mesh: [wifi]disconnected reason:201(), continuous:5/max:12, root, vote(,)<><>
+[r] t<=0.504 [0;32mI (777035) mesh: mesh event id=8[0m
+[r] t<=0.504 [route] cc -> mesh broadcast: {"t":"cc","i":8005,"o":"mv","r":0,"w":10,"n":4,"M":"983bd5ba11d5fe4fc1f4456da786ddc0516b8b64cf2ede2be6a159266359bc323ec505fe744aa222d1944ee10f0f775d7ff3a4075229dbfda1d8a3ba26c3ba046713fc4de6d0f78afbd6ec71b7b9c978","v":"81f2d5e0b614afce"}
+[r] t<=1.577 I (779895) mesh: [wifi]disconnected reason:201(), continuous:6/max:12, root, vote(,)<><>
+[r] t<=1.577 [0;32mI (779895) mesh: mesh event id=8[0m
+[r] t<=4.202 I (782755) mesh: [wifi]disconnected reason:201(), continuous:0/max:12, root, vote(,)<><>
+[r] t<=4.202 [0;32mI (782755) mesh: mesh event id=8[0m
+    no reply within 6 s - unknown, not 0 s
+>>> run=6 id=8006 237B t=0.000
+[r] t<=0.510 I (785605) wifi:max connection, deauth!
+[r] t<=0.510 I (785615) mesh: [wifi]disconnected reason:201(), continuous:1/max:12, root, vote(,)<><>
+[r] t<=0.510 [0;32mI (785615) mesh: mesh event id=8[0m
+[r] t<=0.510 I (785905) wifi:max connection, deauth!
+[r] t<=0.510 I (786225) wifi:max connection, deauth!
+[r] t<=0.510 I (786515) wifi:max connection, deauth!
+[r] t<=0.510 I (786825) wifi:max connection, deauth!
+[r] t<=0.510 I (787135) wifi:max connection, deauth!
+[r] t<=0.510 [route] cc -> mesh broadcast: {"t":"cc","i":8006,"o":"mv","r":0,"w":10,"n":4,"M":"f4bd27aec9cf1a23ee6eb37b25022491a57d54294f814ca51576065e14d29b7397afceb151a1f9b4a439fd6a25c7897b8969e057a2ac3a0402eaaa79333767a06fa1204b35d1343c3d106088dd469815","v":"a44e9ce5cd3a7991"}
+[r] t<=1.040 I (788475) mesh: [wifi]disconnected reason:201(), continuous:2/max:12, root, vote(,)<><>
+[r] t<=1.040 [0;32mI (788475) mesh: mesh event id=8[0m
+[r] t<=3.665 I (791335) mesh: [wifi]disconnected reason:201(), continuous:3/max:12, root, vote(,)<><>
+[r] t<=3.665 [0;32mI (791335) mesh: mesh event id=8[0m
+[r] t<=4.204 I (791435) wifi:max connection, deauth!
+    no reply within 6 s - unknown, not 0 s
+>>> run=7 id=8007 237B t=0.000
+[r] t<=0.547 I (794195) mesh: [wifi]disconnected reason:201(), continuous:4/max:12, root, vote(,)<><>
+[r] t<=0.547 I (794195) wifi:max connection, deauth!
+[r] t<=0.547 [0;32mI (794195) mesh: mesh event id=8[0m
+[r] t<=0.547 I (794505) wifi:max connection, deauth!
+[r] t<=0.547 I (794815) wifi:max connection, deauth!
+[r] t<=0.547 I (795435) wifi:max connection, deauth!
+[r] t<=0.547 I (795435) wifi:max connection, deauth!
+[r] t<=0.547 W (795435) wifi:no need to send deauth when softap is sending deauth
+[r] t<=0.547 I (795435) wifi:max connection, deauth!
+[r] t<=0.547 W (795435) wifi:no need to send deauth when softap is sending deauth
+[r] t<=0.547 I (796655) wifi:max connection, deauth!
+[r] t<=0.547 I (796665) wifi:max connection, deauth!
+[r] t<=0.547 [route] cc -> mesh broadcast: {"t":"cc","i":8007,"o":"mv","r":0,"w":10,"n":4,"M":"82d32acaac50080f8923d642acde5d6051001e009df672b43be299d584a4871d9978dc97a508a7b29ea443b09217e16c7005e88697f6ef95a1c864655eab11060eb5848434d07a4220ffb7595472177e","v":"d973b1de11fa7249"}
+[r] t<=0.547 I (797065) mesh: [wifi]disconnected reason:201(), continuous:5/max:12, root, vote(,)<><>
+[r] t<=0.547 [0;32mI (797065) mesh: mesh event id=8[0m
+[r] t<=3.186 I (799925) mesh: [wifi]disconnected reason:201(), continuous:6/max:12, root, vote(,)<><>
+[r] t<=3.186 [0;32mI (799925) mesh: mesh event id=8[0m
+[r] t<=6.057 I (802785) mesh: [wifi]disconnected reason:201(), continuous:0/max:12, root, vote(,)<><>
+[r] t<=6.057 [0;32mI (802785) mesh: mesh event id=8[0m
+[r] t<=6.057 I (802795) wifi:max connection, deauth!
+[r] t<=6.057 I (802805) wifi:max connection, deauth!
+    no reply within 6 s - unknown, not 0 s
+>>> run=8 id=8008 237B t=0.000
+[r] t<=0.511 I (805645) mesh: [wifi]disconnected reason:201(), continuous:1/max:12, root, vote(,)<><>
+[r] t<=0.511 [0;32mI (805645) mesh: mesh event id=8[0m
+[r] t<=0.511 [route] cc -> mesh broadcast: {"t":"cc","i":8008,"o":"mv","r":0,"w":10,"n":4,"M":"49a9c4a8c4bab4385fe26b11f9bced288ae0bddf4684a364a2399d06c508f81754c8af20cb81064ac5333d80d82bbe723157bbd431183ae9e2603f6228784364e7d02e96bc35d7526de8b4d6a0c80b42","v":"467ea91490a2653b"}
+[r] t<=2.086 I (807715) wifi:max connection, deauth!
+[r] t<=2.086 I (807715) wifi:max connection, deauth!
+[r] t<=3.156 I (808505) mesh: [wifi]disconnected reason:201(), continuous:2/max:12, root, vote(,)<><>
+[r] t<=3.156 [0;32mI (808505) mesh: mesh event id=8[0m
+[r] t<=5.761 I (811375) mesh: [wifi]disconnected reason:201(), continuous:3/max:12, root, vote(,)<><>
+[r] t<=5.761 [0;32mI (811375) mesh: mesh event id=8[0m
+[r] t<=5.761 I (811405) wifi:max connection, deauth!
+[r] t<=5.761 I (811405) wifi:max connection, deauth!
+    no reply within 6 s - unknown, not 0 s
+>>> run=9 id=8009 237B t=0.000
+[r] t<=0.510 I (814235) mesh: [wifi]disconnected reason:201(), continuous:4/max:12, root, vote(,)<><>
+[r] t<=0.510 [0;32mI (814235) mesh: mesh event id=8[0m
+[r] t<=0.510 [route] cc -> mesh broadcast: {"t":"cc","i":8009,"o":"mv","r":0,"w":10,"n":4,"M":"d5048dd04d007bf278793f81afed25b06a9d4f3048f31bdfcd145c9c8b0ab7bc214ca228f1e2a9a7b7dbb2872a5673018bfdc58b93770ef280e48e46d82cfa79a7a310243ec8f4b577a41b29563a626a","v":"79ebe5d101996302"}
+[r] t<=2.640 I (817095) mesh: [wifi]disconnected reason:201(), continuous:5/max:12, root, vote(,)<><>
+[r] t<=2.640 [0;32mI (817095) mesh: mesh event id=8[0m
+[r] t<=2.640 I (817235) wifi:max connection, deauth!
+[r] t<=2.640 I (817245) wifi:max connection, deauth!
+[r] t<=3.150 I (817855) wifi:max connection, deauth!
+[r] t<=3.150 I (817855) wifi:max connection, deauth!
+[r] t<=3.706 I (818465) wifi:max connection, deauth!
+[r] t<=3.706 I (818465) wifi:max connection, deauth!
+[r] t<=5.309 I (819955) mesh: [wifi]disconnected reason:201(), continuous:6/max:12, root, vote(,)<><>
+[r] t<=5.309 [0;32mI (819955) mesh: mesh event id=8[0m
+[r] t<=5.309 I (820005) wifi:max connection, deauth!
+[r] t<=5.309 I (820015) wifi:max connection, deauth!
+    no reply within 6 s - unknown, not 0 s
+>>> run=10 id=8010 237B t=0.000
+[r] t<=0.521 I (822815) mesh: [wifi]disconnected reason:201(), continuous:0/max:12, root, vote(,)<><>
+[r] t<=0.521 [0;32mI (822815) mesh: mesh event id=8[0m
+[r] t<=0.521 [route] cc -> mesh broadcast: {"t":"cc","i":8010,"o":"mv","r":0,"w":10,"n":4,"M":"7bc225a91a874a164aa6ba1366cda03969442049d234a47f365d6e7a9a50cf8634ba7bb5371de91abc90b6ee566cbb7cf0a3247e7e9a5b002498ec8da732aaf4dc1fc0f013404d894390e0aec98b5afe","v":"cf084a9c0c22593d"}
+[r] t<=2.114 [0;32mI (825675) mesh: mesh event id=8[0m
+[r] t<=2.114 I (825675) mesh: [wifi]disconnected reason:201(), continuous:1/max:12, root, vote(,)<><>
+[r] t<=4.754 I (828545) mesh: [wifi]disconnected reason:201(), continuous:2/max:12, root, vote(,)<><>
+[r] t<=4.754 [0;32mI (828545) mesh: mesh event id=8[0m
+[r] t<=4.754 I (828605) wifi:max connection, deauth!
+    no reply within 6 s - unknown, not 0 s
+>>> run=11 id=8011 237B t=0.000
+[r] t<=0.556 I (831405) mesh: [wifi]disconnected reason:201(), continuous:3/max:12, root, vote(,)<><>
+[r] t<=0.556 [0;32mI (831405) mesh: mesh event id=8[0m
+[r] t<=0.556 [route] cc -> mesh broadcast: {"t":"cc","i":8011,"o":"mv","r":0,"w":10,"n":4,"M":"4526f9ef4ddf48dd196fe627e2db284ab04ca580f21d7cb4a37e8a9b9deca5f9c96f0362154f217f5dd3be5276df3b5ebdbada527e15eac0d197605d4b759554192082536ef58c8cc7817dc96eeea8f2","v":"445bdb1b55074f9f"}
+[r] t<=1.608 I (834265) mesh: [wifi]disconnected reason:201(), continuous:4/max:12, root, vote(,)<><>
+[r] t<=1.608 [0;32mI (834265) mesh: mesh event id=8[0m
+[r] t<=4.248 I (837125) mesh: [wifi]disconnected reason:201(), continuous:5/max:12, root, vote(,)<><>
+[r] t<=4.248 [0;32mI (837125) mesh: mesh event id=8[0m
+[r] t<=4.248 I (837205) wifi:max connection, deauth!
+    no reply within 6 s - unknown, not 0 s
+>>> run=12 id=8012 237B t=0.000
+[r] t<=0.509 I (839975) wifi:max connection, deauth!
+[r] t<=0.509 I (839985) mesh: [wifi]disconnected reason:201(), continuous:6/max:12, root, vote(,)<><>
+[r] t<=0.509 [0;32mI (839985) mesh: mesh event id=8[0m
+[r] t<=0.509 I (840275) wifi:max connection, deauth!
+[r] t<=0.509 I (840585) wifi:max connection, deauth!
+[r] t<=0.509 I (840895) wifi:max connection, deauth!
+[r] t<=0.509 I (841205) wifi:max connection, deauth!
+[r] t<=0.509 I (841505) wifi:max connection, deauth!
+[r] t<=0.509 [route] cc -> mesh broadcast: {"t":"cc","i":8012,"o":"mv","r":0,"w":10,"n":4,"M":"48a25ac34939e0e58660e1c9784f97a2c7e17689df4de12197ecdbfc1ea405465821f36635995123c85b97b31d680cd80246fefb0e85e0cf1a49be90b1c7e7a1e013c5dd35c859e5e99283fd0938459e","v":"c6199e4d1167218d"}
+[r] t<=1.059 I (842845) mesh: [wifi]disconnected reason:201(), continuous:0/max:12, root, vote(,)<><>
+[r] t<=1.059 [0;32mI (842845) mesh: mesh event id=8[0m
+[r] t<=4.155 I (845715) mesh: [wifi]disconnected reason:201(), continuous:1/max:12, root, vote(,)<><>
+[r] t<=4.155 [0;32mI (845715) mesh: mesh event id=8[0m
+[r] t<=4.155 I (845805) wifi:max connection, deauth!
+    no reply within 6 s - unknown, not 0 s
+>>> run=13 id=8013 237B t=0.000
+[r] t<=0.514 I (848575) mesh: [wifi]disconnected reason:201(), continuous:2/max:12, root, vote(,)<><>
+[r] t<=0.514 I (848575) wifi:max connection, deauth!
+[r] t<=0.514 [0;32mI (848575) mesh: mesh event id=8[0m
+[r] t<=0.514 I (848915) wifi:max connection, deauth!
+[r] t<=0.514 I (848915) wifi:max connection, deauth!
+[r] t<=0.514 W (848915) wifi:no need to send deauth when softap is sending deauth
+[r] t<=0.514 I (848915) wifi:max connection, deauth!
+[r] t<=0.514 W (848925) wifi:no need to send deauth when softap is sending deauth
+[r] t<=0.514 I (848935) wifi:max connection, deauth!
+[r] t<=0.514 W (848935) wifi:no need to send deauth when softap is sending deauth
+[r] t<=0.514 I (848945) wifi:max connection, deauth!
+[r] t<=0.514 W (848945) wifi:no need to send deauth when softap is sending deauth
+[r] t<=0.514 I (848945) wifi:max connection, deauth!
+[r] t<=0.514 W (848945) wifi:no need to send deauth when softap is sending deauth
+[r] t<=0.514 I (848965) wifi:max connection, deauth!
+[r] t<=0.514 W (848965) wifi:no need to send deauth when softap is sending deauth
+[r] t<=0.514 I (848975) wifi:max connection, deauth!
+[r] t<=0.514 W (848975) wifi:no need to send deauth when softap is sending deauth
+[r] t<=0.514 I (849185) wifi:max connection, deauth!
+[r] t<=0.514 [route] cc -> mesh broadcast: {"t":"cc","i":8013,"o":"mv","r":0,"w":10,"n":4,"M":"178f4e0057971280e1a909b93d122a3df58ee862af7314d64ca2d0f18df80f9ea6cd8c6d066feafc1e1f1d319d259dc0b92debeb926a0883847f68292f29c74810e52b951b0f2fdd07d4ac3dc8e8e0d5","v":"fc1485c1cd74a0ee"}
+[r] t<=0.514 I (851435) mesh: [wifi]disconnected reason:201(), continuous:3/max:12, root, vote(,)<><>
+[r] t<=0.514 [0;32mI (851435) mesh: mesh event id=8[0m
+[r] t<=3.602 I (854295) mesh: [wifi]disconnected reason:201(), continuous:4/max:12, root, vote(,)<><>
+[r] t<=3.602 [0;32mI (854295) mesh: mesh event id=8[0m
+    no reply within 6 s - unknown, not 0 s
+>>> run=14 id=8014 237B t=0.000
+[r] t<=0.508 I (857165) mesh: [wifi]disconnected reason:201(), continuous:5/max:12, root, vote(,)<><>
+[r] t<=0.508 [0;32mI (857165) mesh: mesh event id=8[0m
+[r] t<=0.508 I (857175) wifi:max connection, deauth!
+[r] t<=0.508 I (857185) wifi:max connection, deauth!
+[r] t<=0.508 I (860025) mesh: [wifi]disconnected reason:201(), continuous:6/max:12, root, vote(,)<><>
+[r] t<=0.508 [0;32mI (860025) mesh: mesh event id=8[0m
+[r] t<=0.508 [route] cc -> mesh broadcast: {"t":"cc","i":8014,"o":"mv","r":0,"w":10,"n":4,"M":"5b3c1ec97c31448b8357864aa2d7545b8871a28bec102241c1d63b1fd7bc10ee8c84422617c9896248470b963fa7b6998d2ec42c1bf4a7ae875a9562ce32c0256966cb457b4590f9feca261072ca543d","v":"c1974896103c86b1"}
+[r] t<=2.097 I (862095) wifi:max connection, deauth!
+[r] t<=2.097 I (862095) wifi:max connection, deauth!
+[r] t<=3.129 I (862885) mesh: [wifi]disconnected reason:201(), continuous:0/max:12, root, vote(,)<><>
+[r] t<=3.129 [0;32mI (862885) mesh: mesh event id=8[0m
+[r] t<=5.671 I (865745) mesh: [wifi]disconnected reason:201(), continuous:1/max:12, root, vote(,)<><>
+[r] t<=5.671 [0;32mI (865745) mesh: mesh event id=8[0m
+[r] t<=5.671 I (865775) wifi:max connection, deauth!
+[r] t<=5.671 I (865775) wifi:max connection, deauth!
+    no reply within 6 s - unknown, not 0 s
+
+# single: replies 0/15, value+crc ok 0/15, median n/a s, max n/a s

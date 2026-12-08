@@ -1,0 +1,56 @@
+{
+ "task_id": 1525,
+ "entry": "collapse_adjacent",
+ "src": "def collapse_adjacent(s):\n    stack = []\n    for c in s:\n        if len(stack) > 0 and stack[len(stack) - 1] == c:\n            stack.pop()\n        else:\n            stack.append(c)\n    return ''.join(stack)\n",
+ "cases": [
+  {
+   "case_id": 0,
+   "args": [
+    ""
+   ],
+   "expect": ""
+  },
+  {
+   "case_id": 1,
+   "args": [
+    "a"
+   ],
+   "expect": "a"
+  },
+  {
+   "case_id": 2,
+   "args": [
+    "abbaca"
+   ],
+   "expect": "ca"
+  },
+  {
+   "case_id": 3,
+   "args": [
+    "abba"
+   ],
+   "expect": ""
+  },
+  {
+   "case_id": 4,
+   "args": [
+    "aaaa"
+   ],
+   "expect": ""
+  },
+  {
+   "case_id": 5,
+   "args": [
+    "abcde"
+   ],
+   "expect": "abcde"
+  },
+  {
+   "case_id": 6,
+   "args": [
+    "aab"
+   ],
+   "expect": "b"
+  }
+ ]
+}

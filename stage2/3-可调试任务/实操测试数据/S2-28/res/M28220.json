@@ -1,0 +1,1 @@
+{"aid": "M28220", "entry": "int_to_base", "verdict": "DIFF", "witness": [255, 16], "ref_out": "str:'ff'", "cand_out": "str:'FF'", "n_tried": 2018, "note": "\u7b2c 10 \u4e2a\u8f93\u5165\u7ed3\u679c\u4e0d\u540c"}

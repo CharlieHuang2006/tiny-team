@@ -1,0 +1,48 @@
+=== MUTATION import-ban (drop __import__ from lockdown) -> rc 1
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "~/.cline/data/workspaces/chat/learning-loop/mini-team/Project Stage 2/3-可调试任务/code/tests/test_model.py", line 112, in test_import_of_a_builtin_module_is_blocked
+    self.assertEqual(row["verdict"], "ERROR")
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: 'PASS' != 'ERROR'
+- PASS
++ ERROR
+
+
+----------------------------------------------------------------------
+Ran 1 test in 0.005s
+
+FAILED (failures=1)
+
+=== MUTATION timeout (200 ms -> 1e9 ms) -> rc 1
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "~/.cline/data/workspaces/chat/learning-loop/mini-team/Project Stage 2/3-可调试任务/code/tests/test_model.py", line 75, in test_over_limit_but_terminating_is_timeout
+    self.assertEqual(row["verdict"], "TIMEOUT")
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: 'PASS' != 'TIMEOUT'
+- PASS
++ TIMEOUT
+
+
+----------------------------------------------------------------------
+Ran 1 test in 0.958s
+
+FAILED (failures=1)
+
+=== MUTATION heap (256 KiB -> 8 MiB) -> rc 1
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "~/.cline/data/workspaces/chat/learning-loop/mini-team/Project Stage 2/3-可调试任务/code/tests/test_model.py", line 86, in test_fixed_heap_is_256k
+    self.assertEqual(row["verdict"], "MEMORY")
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: 'FAIL' != 'MEMORY'
+- FAIL
++ MEMORY
+
+
+----------------------------------------------------------------------
+Ran 1 test in 0.004s
+
+FAILED (failures=1)
+

@@ -1,0 +1,104 @@
+{
+ "task_id": 25010,
+ "entry": "justify_lines",
+ "src": "def justify_lines(words, width):\n    out = []\n    n = len(words)\n    i = 0\n    while i < n:\n        total = len(words[i])\n        j = i + 1\n        while j < n and total + (j - i) + len(words[j]) <= width:\n            total += len(words[j])\n            j += 1\n        line = ' '.join(words[i:j])\n        out.append(line.ljust(width))\n        i = j\n    return out\n",
+ "cases": [
+  {
+   "case_id": 0,
+   "args": [
+    [],
+    5
+   ],
+   "expect": []
+  },
+  {
+   "case_id": 1,
+   "args": [
+    [
+     "a"
+    ],
+    4
+   ],
+   "expect": [
+    "a"
+   ]
+  },
+  {
+   "case_id": 2,
+   "args": [
+    [
+     "ab",
+     "cd"
+    ],
+    5
+   ],
+   "expect": [
+    "ab cd"
+   ]
+  },
+  {
+   "case_id": 3,
+   "args": [
+    [
+     "a",
+     "b",
+     "c",
+     "d"
+    ],
+    3
+   ],
+   "expect": [
+    "a b",
+    "c d"
+   ]
+  },
+  {
+   "case_id": 4,
+   "args": [
+    [
+     "this",
+     "is",
+     "an",
+     "example",
+     "of",
+     "text",
+     "justification"
+    ],
+    16
+   ],
+   "expect": [
+    "this    is    an",
+    "example  of text",
+    "justification"
+   ]
+  },
+  {
+   "case_id": 5,
+   "args": [
+    [
+     "a",
+     "bb",
+     "ccc"
+    ],
+    7
+   ],
+   "expect": [
+    "a    bb",
+    "ccc"
+   ]
+  },
+  {
+   "case_id": 6,
+   "args": [
+    [
+     "hello",
+     "world"
+    ],
+    11
+   ],
+   "expect": [
+    "hello world"
+   ]
+  }
+ ]
+}

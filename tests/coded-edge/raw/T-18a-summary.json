@@ -1,0 +1,74 @@
+{
+ "cells": [
+  {
+   "arrived_mean": 3,
+   "decoded_ok": 10,
+   "encoding": "parity",
+   "false_accept": 0,
+   "file": "raw/T-18a-F9a-parity-strict.jsonl",
+   "located": 0,
+   "policy": "strict",
+   "refused_inconsistent": 0,
+   "refused_short": 0,
+   "refused_unverified": 0,
+   "rows": 10,
+   "rows_ok": 10,
+   "runs": 10,
+   "scenario": "F9a",
+   "t_k_median_s": 0.626
+  },
+  {
+   "arrived_mean": 4,
+   "decoded_ok": 10,
+   "encoding": "vandermonde",
+   "false_accept": 0,
+   "file": "raw/T-18a-F9a-vandermonde-strict.jsonl",
+   "located": 0,
+   "policy": "strict",
+   "refused_inconsistent": 0,
+   "refused_short": 0,
+   "refused_unverified": 0,
+   "rows": 10,
+   "rows_ok": 10,
+   "runs": 10,
+   "scenario": "F9a",
+   "t_k_median_s": 0.83
+  }
+ ],
+ "encodings": "parity,vandermonde",
+ "f9": [
+  {
+   "answered": 0,
+   "board_codes": [
+    "E_TOO_LONG"
+   ],
+   "encoding": "parity",
+   "file": "raw/T-18a-F9-parity.jsonl",
+   "line_bytes": [
+    269,
+    285
+   ],
+   "ok": 10,
+   "runs": 10
+  },
+  {
+   "answered": 0,
+   "board_codes": [
+    "E_TOO_LONG"
+   ],
+   "encoding": "vandermonde",
+   "file": "raw/T-18a-F9-vandermonde.jsonl",
+   "line_bytes": [
+    269,
+    285
+   ],
+   "ok": 10,
+   "runs": 10
+  }
+ ],
+ "p1": [],
+ "policies": "strict",
+ "profile": "esp-now-real",
+ "runs": 10,
+ "seeds": 20261128
+}

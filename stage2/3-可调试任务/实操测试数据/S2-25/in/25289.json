@@ -1,0 +1,63 @@
+{
+ "task_id": 25289,
+ "entry": "simplify_path",
+ "src": "import os\n\n\ndef simplify_path(path):\n    return os.path.normpath(path)\n",
+ "cases": [
+  {
+   "case_id": 0,
+   "args": [
+    "/"
+   ],
+   "expect": "/"
+  },
+  {
+   "case_id": 1,
+   "args": [
+    "/home/"
+   ],
+   "expect": "/home"
+  },
+  {
+   "case_id": 2,
+   "args": [
+    "/../"
+   ],
+   "expect": "/"
+  },
+  {
+   "case_id": 3,
+   "args": [
+    "/home//foo/"
+   ],
+   "expect": "/home/foo"
+  },
+  {
+   "case_id": 4,
+   "args": [
+    "/a/./b/../../c/"
+   ],
+   "expect": "/c"
+  },
+  {
+   "case_id": 5,
+   "args": [
+    "/..."
+   ],
+   "expect": "/..."
+  },
+  {
+   "case_id": 6,
+   "args": [
+    "/a/b/c/../.."
+   ],
+   "expect": "/a"
+  },
+  {
+   "case_id": 7,
+   "args": [
+    "//"
+   ],
+   "expect": "/"
+  }
+ ]
+}

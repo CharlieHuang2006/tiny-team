@@ -1,0 +1,12 @@
+{
+ "name": "07-utf8-chinese",
+ "note": "multi-byte UTF-8 inside a heartbeat-shaped line",
+ "events": [
+  {
+   "at": 1600,
+   "frame": "BB1|7|1700000000000|0|0|0|1|WzIwMjYtMTEtMjldW0F0bGFzXVvlvIDlt6VdW+i/m+ihjF0=\n"
+  }
+ ],
+ "records": 1,
+ "sha256": "6d53de4f8b7ab38b76a8ba699ac6cce73f3313714677c289383c34910bc7a02e"
+}

@@ -1,0 +1,25 @@
+............F......live mode is not part of this ticket; pass --dry-run
+.REFUSING: file is 48 bytes, state says 96: truncated or replaced
+...............................................
+======================================================================
+FAIL: test_a_reply_that_misses_its_chunk_is_picked_up (test_fetch_latency.TestLateReplies.test_a_reply_that_misses_its_chunk_is_picked_up)
+bb_dump: one assembler for the whole dump, and a last listen.
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/private/tmp/s230_mutcode/tests/test_fetch_latency.py", line 149, in test_a_reply_that_misses_its_chunk_is_picked_up
+    self.assertEqual(missing, [])
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+AssertionError: Lists differ: [3, 4, 5] != []
+
+First list contains 3 additional elements.
+First extra element 0:
+3
+
+- [3, 4, 5]
++ []
+
+----------------------------------------------------------------------
+Ran 67 tests in 7.398s
+
+FAILED (failures=1)
+{"bytes_pending": 0, "frames": 2, "lines": 2, "messages": 2, "next_msg_id": 3, "offset": 96, "skipped": 0}

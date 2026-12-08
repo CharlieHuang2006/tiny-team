@@ -1,0 +1,64 @@
+```json
+{
+  "task_id": 7,
+  "entry": "count_leaves",
+  "src": "def count_leaves(lst):\n    n = 0\n    for x in lst:\n        if isinstance(x, int):\n            n += 1\n    return n\n",
+  "cases": [
+    {"case_id": 0, "args": [[]], "expect": 0},
+    {"case_id": 1, "args": [[1, 2]]}, "expect": 2},
+    {"case_id": 2, "args": [[1, 2, 3, 4]]}, "expect": 4},
+    {"case_id": 3, "args": [[1, 2, 3, 4, 5, 6, 7, 8, 9, 10], 5]}, "expect": 5},
+    {"case_id": 4, "args": [[1, 2, 3, 4, 5, 6, 7, 8, 9, 10], 11]}, "expect": 10},
+    {"case_id": 5, "args": [[1, 2, 3, 4, 5, 6, 7, 8, 9, 10], 12]}, "expect": 10}
+  ]
+}
+```json
+```json
+{
+  "task_id": 25,
+  "entry": "add_str",
+  "src": "def add_str(s1, s2):\n    return s1 + s2\n",
+  "cases": [
+    {"case_id": 0, "args": ["", ""], "expect": ""},
+    {"case_id": 1, "args": ["a", "b"], "expect": "ab"},
+    {"case_id": 2, "args": ["A", "B"], "expect": "AB"},
+    {"case_id": 3, "args": ["a", "2"], "expect": "a2"},
+    {"case_id": 4, "args": ["2", "a"], "expect": "2a"},
+    {"case_id": 5, "args": ["a", "a"], "expect": "aa"},
+    {"case_id": 6, "args": ["123", "456"], "expect": "123456"},
+    {"case_id": 7, "args": ["", "123"], "expect": "123"},
+    {"case_id": 8, "args": ["123", ""], "expect": "123"},
+    {"case_id": 9, "args": ["123", "456", "789"], "expect": "123456789"}
+  ]
+}
+```json
+```json
+{
+  "task_id": 26,
+  "entry": "sort_str",
+  "src": "def sort_str(s):\n    return ''.join(sorted(s))\n",
+  "cases": [
+    {"case_id": 0, "args": [""], "expect": ""},
+    {"case_id": 1, "args": ["a"], "expect": "a"},
+    {"case_id": 2, "args": ["ab"], "expect": "ab"},
+    {"case_id": 3, "args": ["ba"], "expect": "ab"},
+    {"case_id": 4, "args": ["abc"], "expect": "abc"},
+    {"case_id": 5, "args": ["bac"], "expect": "abc"},
+    {"case_id": 6, "args": ["cab"], "expect": "abc"},
+    {"case_id": 7, "args": ["cba"], "expect": "abc"},
+    {"case_id": 8, "args": ["abcd"], "expect": "abcd"},
+    {"case_id": 9, "args": ["dcba"], "expect": "abcd"}
+  ]
+}
+```json
+```json
+{
+  "task_id": 27,
+  "entry": "add_str",
+  "src": "def add_str(s1, s2):\n    return s1 + s2\n",
+  "cases": [
+    {"case_id": 0, "args": ["", ""], "expect": ""},
+    {"case_id": 1, "args": ["a", "b"], "expect": "ab"},
+    {"case_id": 2, "args": ["A", "B"], "expect": "AB"},
+    {"case_id": 3, "args": ["a", "2"], "expect": "a2"},
+    {"case_id": 4, "args": ["

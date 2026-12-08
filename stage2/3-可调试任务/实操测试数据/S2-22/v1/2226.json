@@ -1,0 +1,13 @@
+{
+  "task_id": 2226,
+  "entry": "all_positive",
+  "src": "def all_positive(nums):\n    for x in nums:\n        if x <= 0:\n            return False\n    return True\n",
+  "cases": [
+    {"case_id": 0, "args": [[]], "expect": true},
+    {"case_id": 1, "args": [[1]], "expect": true},
+    {"case_id": 2, "args": [[1, 2, 3]], "expect": true},
+    {"case_id": 3, "args": [[1, 0]], "expect": false},
+    {"case_id": 4, "args": [[-1, 2]], "expect": false},
+    {"case_id": 5, "args": [[0]], "expect": false}
+  ]
+}

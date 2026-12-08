@@ -1,0 +1,109 @@
+```json
+{
+  "task_id": 7,
+  "entry": "count_char",
+  "src": "def count_char(s, ch):\n    n = 0\n    for c in s:\n        if c == ch:\n            n += 1\n    return n\n",
+  "cases": [
+    {"case_id": 0, "args": ["", "a"], "expect": 0},
+    {"case_id": 1, "args": ["aaa", "a"], "expect": 3}
+  ]
+}
+```
+
+---
+
+## 交任务的步骤
+
+1. 按上面的模板写一个 JSON 对象，四个键 task_id、entry、src、cases，task_id 用 1。
+2. 将这个 JSON 对象保存为 `task.json`。
+3. 将 `task.json` 和 `entry.py` 一起上传到 mini-team/Project Stage 2/3-可调试任务/code 目录下。
+4. 打开浏览器，访问 `http://192.168.100.1:8080`，按 `Enter` 键开始任务。
+
+---
+
+## 交任务的参考模型
+
+```sh
+cd "mini-team/Project Stage 2/3-可调试任务/code"
+python3 task_model.py /path/to/your_task.json
+```
+
+参考模型会输出一个类似下面的 JSON 对象，包含任务信息和测试用例信息：
+
+```json
+{
+  "task_id": 1,
+  "entry": "count_char",
+  "src": "def count_char(s, ch):\n    n = 0\n    for c in s:\n        if c == ch:\n            n += 1\n    return n\n",
+  "cases": [
+    {"case_id": 0, "args": ["", "a"], "expect": 0},
+    {"case_id": 1, "args": ["aaa", "a"], "expect": 3}
+  ],
+  "task_info": "Task 1: Implement a function that counts the occurrences of a specific character in a string."
+}
+```
+
+参考模型会输出一个类似下面的 JSON 对象，包含任务信息和测试用例信息：
+
+```json
+{
+  "task_id": 7,
+  "entry": "count_char",
+  "src": "def count_char(s, ch):\n    n = 0\n    for c in s:\n        if c == ch:\n            n += 1\n    return n\n",
+  "cases": [
+    {"case_id": 0, "args": ["", "a"], "expect": 0},
+    {"case_id": 1, "args": ["aaa", "a"], "expect": 3}
+  ],
+  "task_info": "Task 7: Implement a function that counts the occurrences of a specific character in a string."
+}
+```
+
+
+
+---
+
+## 交任务的参考模型
+
+```sh
+cd "mini-team/Project Stage 2/3-可调试任务/code"
+python3 task_model.py /path/to/your_task.json
+```
+
+参考模型会输出一个类似下面的 JSON 对象，包含任务信息和测试用例信息：
+
+```json
+{
+  "task_id": 1,
+  "entry": "count_char",
+  "src": "def count_char(s, ch):\n    n = 0\n    for c in s:\n        if c == ch:\n            n += 1\n    return n\n",
+  "cases": [
+    {"case_id": 0, "args": ["", "a"], "expect": 0},
+    {"case_id": 1, "args": ["aaa", "a"], "expect": 3}
+  ],
+  "task_info": "Task 1: Implement a function that counts the occurrences of a specific character in a string."
+}
+```
+
+---
+
+---
+
+## 交任务的参考模型
+
+```sh
+cd "mini-team/Project Stage 2/3-可调试任务/code"
+python3 task_model.py /path/to/your_task.json
+```
+
+参考模型会输出一个类似下面的 JSON 对象，包含任务信息和测试用例信息：
+
+```json
+{
+  "task_id": 1,
+  "entry": "count_char",
+  "src": "def count_char(s, ch):\n    n = 0\n    for c in s:\n        if c == ch:\n            n += 1\n    return n\n",
+  "cases": [
+    {"case_id": 0, "args": ["", "a"], "expect": 0},
+    {"case_id": 1, "args": ["aaa", "a"], "expect": 3}
+  ],
+  "task_info": "Task 1

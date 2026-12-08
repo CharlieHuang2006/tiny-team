@@ -1,0 +1,1 @@
+{"aid": "M28135", "entry": "collapse_adjacent", "verdict": "DIFF", "witness": ["aa"], "ref_out": "str:''", "cand_out": "str:'a'", "n_tried": 2014, "note": "\u7b2c 3 \u4e2a\u8f93\u5165\u7ed3\u679c\u4e0d\u540c"}

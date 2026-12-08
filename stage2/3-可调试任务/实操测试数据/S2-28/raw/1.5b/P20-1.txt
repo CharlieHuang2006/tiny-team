@@ -1,0 +1,2 @@
+在下面的地址提交你的 JSON：http://localhost:8081/submit/task.json
+你的任务 ID 会在返回的 JSON 中显示。你可以在提交后通过 `http://localhost:8081/submit/task.json` 查看你的任务进度。

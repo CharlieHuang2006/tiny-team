@@ -1,0 +1,135 @@
+```json
+{
+  "task_id": 7,
+  "entry": "count_char",
+  "src": "def count_char(s, ch):\n    n = 0\n    for c in s:\n        if c == ch:\n            n += 1\n    return n\n",
+  "cases": [
+    {"case_id": 0, "args": ["", "a"], "expect": 0},
+    {"case_id": 1, "args": ["aaa", "a"], "expect": 3}
+  ]
+}
+```
+
+---
+
+## 附板子代码
+
+```python
+from json import loads
+import sys
+
+def task_check(task_file):
+    try:
+        with open(task_file, "r") as f:
+            task = loads(f.read())
+    except Exception as e:
+        print(f"Error reading task file: {e}")
+        return
+
+    if not isinstance(task, dict) or "task_id" not in task or "entry" not in task or "src" not in task or "cases" not in task:
+        print("Error: The task file is not in the correct format.")
+        return
+
+    task_id = task["task_id"]
+    entry = task["entry"]
+    src = task["src"]
+    cases = task["cases"]
+
+    if not isinstance(task_id, int) or task_id < 1:
+        print(f"Error: task_id must be an integer greater than 0.")
+        return
+
+    if not isinstance(entry, str) or not entry:
+        print(f"Error: entry must be a non-empty string.")
+        return
+
+    if not isinstance(src, str) or not src:
+        print(f"Error: src must be a non-empty string.")
+        return
+
+    if not isinstance(cases, list) or len(cases) == 0:
+        print(f"Error: cases must be a non-empty list.")
+        return
+
+    for case in cases:
+        if not isinstance(case, dict) or "case_id" not in case or "args" not in case or "expect" not in case:
+            print(f"Error: Each case must be a dictionary with 'case_id', 'args', and 'expect'.")
+            return
+
+        case_id = case["case_id"]
+        args = case["args"]
+        expect = case["expect"]
+
+        if not isinstance(case_id, int) or case_id < 0:
+            print(f"Error: case_id must be an integer greater than or equal to 0.")
+            return
+
+        if not isinstance(args, list) or len(args) == 0:
+            print(f"Error: args must be a non-empty list.")
+            return
+
+        if not isinstance(expect, (bool, int, str, list, tuple)):
+            print(f"Error: expect must be a boolean, integer, string, list, or tuple.")
+            return
+
+        if not isinstance(src, str) or not src:
+            print(f"Error: src must be a non-empty string.")
+            return
+
+        if not isinstance(entry, str) or not entry:
+            print(f"Error: entry must be a non-empty string.")
+            return
+
+        if entry != entry.lower() and entry != entry.upper():
+            print(f"Error: entry must be a single word with only uppercase or lowercase letters.")
+            return
+
+        if entry != entry.capitalize():
+            print(f"Error: entry must be a single word with only uppercase letters.")
+            return
+
+        if entry != entry.title():
+            print(f"Error: entry must be a single word with only uppercase letters.")
+            return
+
+        if entry != entry.swapcase():
+            print(f"Error: entry must be a single word with only uppercase letters.")
+            return
+
+        if entry != entry.upper():
+            print(f"Error: entry must be a single word with only uppercase letters.")
+            return
+
+        if entry != entry.lower():
+            print(f"Error: entry must be a single word with only uppercase letters.")
+            return
+
+        if entry != entry.upper():
+            print(f"Error: entry must be a single word with only uppercase letters.")
+            return
+
+        if entry != entry.lower():
+            print(f"Error: entry must be a single word with only uppercase letters.")
+            return
+
+        if entry != entry.upper():
+            print(f"Error: entry must be a single word with only uppercase letters.")
+            return
+
+        if entry != entry.lower():
+            print(f"Error: entry must be a single word with only uppercase letters.")
+            return
+
+        if entry != entry.upper():
+            print(f"Error: entry must be a single word with only uppercase letters.")
+            return
+
+        if entry != entry.lower():
+            print(f"Error: entry must be a single word with only uppercase letters.")
+            return
+
+        if entry != entry.upper():
+            print(f"Error: entry must be a single word with only uppercase letters.")
+            return
+
+        if entry

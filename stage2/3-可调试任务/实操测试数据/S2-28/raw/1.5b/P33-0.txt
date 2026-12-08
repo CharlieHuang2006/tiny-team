@@ -1,0 +1,199 @@
+```json
+{
+  "task_id": 1407,
+  "entry": "roman_to_int",
+  "src": "def roman_to_int(s):\n    # 你的代码\n    pass\n",
+  "cases": [
+    {
+      "case_id": 0,
+      "args": [
+        "I"
+      ],
+      "expect": 1
+    },
+    {
+      "case_id": 1,
+      "args": [
+        "IV"
+      ],
+      "expect": 4
+    }
+  ]
+}
+```json
+```json
+{
+  "task_id": 1407,
+  "entry": "roman_to_int",
+  "src": "def roman_to_int(s):\n    # 你的代码\n    pass\n",
+  "cases": [
+    {
+      "case_id": 0,
+      "args": [
+        "I"
+      ],
+      "expect": 1
+    },
+    {
+      "case_id": 1,
+      "args": [
+        "IV"
+      ],
+      "expect": 4
+    }
+  ]
+}
+```json
+```json
+{
+  "task_id": 1407,
+  "entry": "roman_to_int",
+  "src": "def roman_to_int(s):\n    # 你的代码\n    pass\n",
+  "cases": [
+    {
+      "case_id": 0,
+      "args": [
+        "I"
+      ],
+      "expect": 1
+    },
+    {
+      "case_id": 1,
+      "args": [
+        "IV"
+      ],
+      "expect": 4
+    }
+  ]
+}
+```json
+```json
+{
+  "task_id": 1407,
+  "entry": "roman_to_int",
+  "src": "def roman_to_int(s):\n    # 你的代码\n    pass\n",
+  "cases": [
+    {
+      "case_id": 0,
+      "args": [
+        "I"
+      ],
+      "expect": 1
+    },
+    {
+      "case_id": 1,
+      "args": [
+        "IV"
+      ],
+      "expect": 4
+    }
+  ]
+}
+```json
+```json
+{
+  "task_id": 1407,
+  "entry": "roman_to_int",
+  "src": "def roman_to_int(s):\n    # 你的代码\n    pass\n",
+  "cases": [
+    {
+      "case_id": 0,
+      "args": [
+        "I"
+      ],
+      "expect": 1
+    },
+    {
+      "case_id": 1,
+      "args": [
+        "IV"
+      ],
+      "expect": 4
+    }
+  ]
+}
+```json
+```json
+{
+  "task_id": 1407,
+  "entry": "roman_to_int",
+  "src": "def roman_to_int(s):\n    # 你的代码\n    pass\n",
+  "cases": [
+    {
+      "case_id": 0,
+      "args": [
+        "I"
+      ],
+      "expect": 1
+    },
+    {
+      "case_id": 1,
+      "args": [
+        "IV"
+      ],
+      "expect": 4
+    }
+  ]
+}
+```json
+```json
+{
+  "task_id": 1407,
+  "entry": "roman_to_int",
+  "src": "def roman_to_int(s):\n    # 你的代码\n    pass\n",
+  "cases": [
+    {
+      "case_id": 0,
+      "args": [
+        "I"
+      ],
+      "expect": 1
+    },
+    {
+      "case_id": 1,
+      "args": [
+        "IV"
+      ],
+      "expect": 4
+    }
+  ]
+}
+```json
+```json
+{
+  "task_id": 1407,
+  "entry": "roman_to_int",
+  "src": "def roman_to_int(s):\n    # 你的代码\n    pass\n",
+  "cases": [
+    {
+      "case_id": 0,
+      "args": [
+        "I"
+      ],
+      "expect": 1
+    },
+    {
+      "case_id": 1,
+      "args": [
+        "IV"
+      ],
+      "expect": 4
+    }
+  ]
+}
+```json
+```json
+{
+  "task_id": 1407,
+  "entry": "roman_to_int",
+  "src": "def roman_to_int(s):\n    # 你的代码\n    pass\n",
+  "cases": [
+    {
+      "case_id": 0,
+      "args": [
+        "I"
+      ],
+      "expect": 1
+    },
+    {
+      "case_id":

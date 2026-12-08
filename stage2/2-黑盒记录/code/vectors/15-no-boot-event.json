@@ -1,0 +1,12 @@
+{
+ "name": "15-no-boot-event",
+ "note": "boot count stays 0 when the stream never says otherwise",
+ "events": [
+  {
+   "at": 3000,
+   "frame": "BB1|17|1700000000000|0|0|0|1|Sg==\n"
+  }
+ ],
+ "records": 1,
+ "sha256": "76d7f170c96fcfe3e44c0ec691c6a0a9b1ef47fa8bf3f9e1adadca3a2fe5e49d"
+}

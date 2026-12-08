@@ -1,0 +1,18 @@
+# T-18b F2-F5 with both child consoles on /dev/cu.usbserial-COORD
+F2  parity      strict    ok= 0/10 fa=0 dec= 0 refused=0/10/0 t_k=0.411
+F2  parity      accept_k  ok=10/10 fa=0 dec=10 refused=0/0/0 t_k=0.41
+F2  vandermonde strict    ok= 0/10 fa=0 dec= 0 refused=0/10/0 t_k=0.407
+F2  vandermonde accept_k  ok=10/10 fa=0 dec=10 refused=0/0/0 t_k=0.409
+F3  parity      strict    ok= 0/10 fa=0 dec= 0 refused=0/10/0 t_k=0.613
+F3  parity      accept_k  ok=10/10 fa=0 dec=10 refused=0/0/0 t_k=0.613
+F3  vandermonde strict    ok=10/10 fa=0 dec=10 refused=0/0/0 t_k=0.816
+F3  vandermonde accept_k  ok=10/10 fa=0 dec=10 refused=0/0/0 t_k=0.816
+F4  parity      strict    ok= 0/10 fa=0 dec= 0 refused=0/10/0 t_k=2.067
+F4  parity      accept_k  ok=10/10 fa=0 dec=10 refused=0/0/0 t_k=2.06
+F4  vandermonde strict    ok=10/10 fa=0 dec=10 refused=0/0/0 t_k=2.069
+F4  vandermonde accept_k  ok=10/10 fa=0 dec=10 refused=0/0/0 t_k=2.165
+F5  parity      strict    ok= 0/10 fa=0 dec= 0 refused=0/10/0 t_k=0.612
+F5  parity      accept_k  ok=10/10 fa=0 dec=10 refused=0/0/0 t_k=0.614
+F5  vandermonde strict    ok=10/10 fa=0 dec=10 refused=0/0/0 t_k=0.821
+F5  vandermonde accept_k  ok=10/10 fa=0 dec=10 refused=0/0/0 t_k=0.825
+# child restarts: {"A": [], "B": []}

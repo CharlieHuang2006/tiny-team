@@ -1,0 +1,20 @@
+# S2-04 mutations (normalisation broken; comparison broken)
+# each run: python3 -m unittest discover -s tests
+
+## M1: rstrip_lines returns the input unchanged
+ : 06-rstrip-forgives-trailing-blank-lines.json
+
+----------------------------------------------------------------------
+Ran 34 tests in 3.928s
+
+FAILED (failures=8)
+
+## M2: judge() always returns PASS
+ : 14-two-fragments-fail.json
+
+----------------------------------------------------------------------
+Ran 34 tests in 2.855s
+
+FAILED (failures=8)
+
+## restored: judge_model.py back from /tmp/jm.orig; suite green again (S2-04-unittest.txt)

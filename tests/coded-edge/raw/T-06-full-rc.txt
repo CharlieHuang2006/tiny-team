@@ -1,0 +1,3 @@
+A rc=0
+coordinator rc=0
+B rc=0

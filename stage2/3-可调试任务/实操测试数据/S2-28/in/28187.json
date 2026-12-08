@@ -1,0 +1,49 @@
+{
+ "task_id": 28187,
+ "entry": "swap_case",
+ "src": "def swap_case(s):\n    new_s = ''\n    for c in s:\n        if c.islower():\n            new_s += c.upper()\n        elif c.isupper():\n            new_s += c.lower()\n        else:\n            new_s += c\n    return new_s\n",
+ "cases": [
+  {
+   "case_id": 0,
+   "args": [
+    ""
+   ],
+   "expect": ""
+  },
+  {
+   "case_id": 1,
+   "args": [
+    "AbC"
+   ],
+   "expect": "aBc"
+  },
+  {
+   "case_id": 2,
+   "args": [
+    "a1"
+   ],
+   "expect": "A1"
+  },
+  {
+   "case_id": 3,
+   "args": [
+    "Zz"
+   ],
+   "expect": "zZ"
+  },
+  {
+   "case_id": 4,
+   "args": [
+    "123"
+   ],
+   "expect": "123"
+  },
+  {
+   "case_id": 5,
+   "args": [
+    "Hello, World!"
+   ],
+   "expect": "hELLO, wORLD!"
+  }
+ ]
+}

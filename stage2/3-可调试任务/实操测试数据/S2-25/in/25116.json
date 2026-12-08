@@ -1,0 +1,158 @@
+{
+ "task_id": 25116,
+ "entry": "spiral_order",
+ "src": "def spiral_order(matrix):\n    if len(matrix) == 0:\n        return []\n    top = 0\n    bottom = len(matrix) - 1\n    left = 0\n    right = len(matrix[0]) - 1\n    out = []\n    while top <= bottom and left <= right:\n        for c in range(left, right):\n            out.append(matrix[top][c])\n        top += 1\n        for r in range(top, bottom + 1):\n            out.append(matrix[r][right])\n        right -= 1\n        if top <= bottom:\n            for c in range(right, left - 1, -1):\n                out.append(matrix[bottom][c])\n            bottom -= 1\n        if left <= right:\n            for r in range(bottom, top - 1, -1):\n                out.append(matrix[r][left])\n            left += 1\n    return out\n",
+ "cases": [
+  {
+   "case_id": 0,
+   "args": [
+    []
+   ],
+   "expect": []
+  },
+  {
+   "case_id": 1,
+   "args": [
+    [
+     [
+      1
+     ]
+    ]
+   ],
+   "expect": [
+    1
+   ]
+  },
+  {
+   "case_id": 2,
+   "args": [
+    [
+     [
+      1,
+      2,
+      3
+     ]
+    ]
+   ],
+   "expect": [
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "case_id": 3,
+   "args": [
+    [
+     [
+      1
+     ],
+     [
+      2
+     ],
+     [
+      3
+     ]
+    ]
+   ],
+   "expect": [
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "case_id": 4,
+   "args": [
+    [
+     [
+      1,
+      2
+     ],
+     [
+      3,
+      4
+     ]
+    ]
+   ],
+   "expect": [
+    1,
+    2,
+    4,
+    3
+   ]
+  },
+  {
+   "case_id": 5,
+   "args": [
+    [
+     [
+      1,
+      2,
+      3
+     ],
+     [
+      4,
+      5,
+      6
+     ],
+     [
+      7,
+      8,
+      9
+     ]
+    ]
+   ],
+   "expect": [
+    1,
+    2,
+    3,
+    6,
+    9,
+    8,
+    7,
+    4,
+    5
+   ]
+  },
+  {
+   "case_id": 6,
+   "args": [
+    [
+     [
+      1,
+      2,
+      3,
+      4
+     ],
+     [
+      5,
+      6,
+      7,
+      8
+     ],
+     [
+      9,
+      10,
+      11,
+      12
+     ]
+    ]
+   ],
+   "expect": [
+    1,
+    2,
+    3,
+    4,
+    8,
+    12,
+    11,
+    10,
+    9,
+    5,
+    6,
+    7
+   ]
+  }
+ ]
+}

@@ -1,0 +1,229 @@
+=== 推荐用例（visible.json）===
+{
+ "entry": "count_char",
+ "visible_cases": [
+  {
+   "case_id": 0,
+   "args": [
+    "",
+    "a"
+   ],
+   "expect": 0
+  },
+  {
+   "case_id": 1,
+   "args": [
+    "aaa",
+    "a"
+   ],
+   "expect": 3
+  },
+  {
+   "case_id": 2,
+   "args": [
+    "abc",
+    "a"
+   ],
+   "expect": 1
+  },
+  {
+   "case_id": 3,
+   "args": [
+    "aaa",
+    "b"
+   ],
+   "expect": 0
+  },
+  {
+   "case_id": 4,
+   "args": [
+    "AaA",
+    "A"
+   ],
+   "expect": 2
+  }
+ ]
+} === 推荐用例（visible.json）===
+{
+ "entry": "sum_even",
+ "visible_cases": [
+  {
+   "case_id": 0,
+   "args": [
+    []
+   ],
+   "expect": 0
+  },
+  {
+   "case_id": 1,
+   "args": [
+    [
+     1, 3
+    ]
+   ],
+   "expect": 0
+  },
+  {
+   "case_id": 2,
+   "args": [
+    [
+     2, 4
+    ]
+   ],
+   "expect": 6
+  },
+  {
+   "case_id": 3,
+   "args": [
+    [
+     -2, 3, 6
+    ]
+   ],
+   "expect": 4
+  }
+ ]
+} === 推荐用例（visible.json）===
+{
+ "entry": "max_gap",
+ "visible_cases": [
+  {
+   "case_id": 0,
+   "args": [
+    []
+   ],
+   "expect": 0
+  },
+  {
+   "case_id": 1,
+   "args": [
+    [
+     5, 1
+    ]
+   ],
+   "expect": 4
+  },
+  {
+   "case_id": 2,
+   "args": [
+    [
+     1, 5, 1
+    ]
+   ],
+   "expect": 4
+  },
+  {
+   "case_id": 3,
+   "args": [
+    [
+     1, 1, 1, 1, 1
+    ]
+   ],
+   "expect": 4
+  }
+ ]
+} === 推荐用例（visible.json）===
+{
+ "entry": "count_char",
+ "visible_cases": [
+  {
+   "case_id": 0,
+   "args": [
+    "",
+    "a"
+   ],
+   "expect": 0
+  },
+  {
+   "case_id": 1,
+   "args": [
+    "aaa",
+    "a"
+   ],
+   "expect": 3
+  },
+  {
+   "case_id": 2,
+   "args": [
+    "abc",
+    "a"
+   ],
+   "expect": 1
+  },
+  {
+   "case_id": 3,
+   "args": [
+    "aaa",
+    "b"
+   ],
+   "expect": 0
+  },
+  {
+   "case_id": 4,
+   "args": [
+    "AaA",
+    "A"
+   ],
+   "expect": 2
+  },
+  {
+   "case_id": 5,
+   "args": [
+    "aaaaaaa",
+    "a"
+   ],
+   "expect": 6
+  }
+ ]
+} === 推荐用例（visible.json）===
+{
+ "entry": "sum_even",
+ "visible_cases": [
+  {
+   "case_id": 0,
+   "args": [
+    []
+   ],
+   "expect": 0
+  },
+  {
+   "case_id": 1,
+   "args": [
+    [
+     1, 3, 5, 7, 9
+    ]
+   ],
+   "expect": 8
+  },
+  {
+   "case_id": 2,
+   "args": [
+    [
+     2, 4, 6, 8
+    ]
+   ],
+   "expect": 6
+  },
+  {
+   "case_id": 3,
+   "args": [
+    [
+     -2, -4, -6, -8
+    ]
+   ],
+   "expect": 8
+  }
+ ]
+} === 推荐用例（visible.json）===
+{
+ "entry": "max_gap",
+ "visible_cases": [
+  {
+   "case_id": 0,
+   "args": [
+    []
+   ],
+   "expect": 0
+  },
+  {
+   "case_id": 1,
+   "args":

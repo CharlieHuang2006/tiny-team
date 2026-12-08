@@ -1,0 +1,20 @@
+{
+ "name": "13-out-of-order-fragments",
+ "note": "fragment 1 before fragment 0 still reassembles; stamped at completion",
+ "events": [
+  {
+   "at": 2300,
+   "frame": "BB1|14|1700000000000|0|0|2|3|SUlJSUlJSUlJSUlJSUlJSUlJSUlJSUlJSUlJSUlJSUlJSUlJSUlJSUlJSUk=\n"
+  },
+  {
+   "at": 2300,
+   "frame": "BB1|14|1700000000000|0|0|1|3|SUlJSUlJSUlJSUlJSUlJSUlJSUlJSUlJSUlJSUlJSUlJSUlJSUlJSUlJSUlJSUlJSUlJSUlJSUlJSUlJSUlJSUlJSUlJSUlJSUlJSUlJSUlJSUlJSUlJSUlJSUlJSUlJSUlJSUlJSUlJSUlJSUlJSUlJSUlJSUlJSUlJSUlJSUk=\n"
+  },
+  {
+   "at": 2300,
+   "frame": "BB1|14|1700000000000|0|0|0|3|SUlJSUlJSUlJSUlJSUlJSUlJSUlJSUlJSUlJSUlJSUlJSUlJSUlJSUlJSUlJSUlJSUlJSUlJSUlJSUlJSUlJSUlJSUlJSUlJSUlJSUlJSUlJSUlJSUlJSUlJSUlJSUlJSUlJSUlJSUlJSUlJSUlJSUlJSUlJSUlJSUlJSUlJSUk=\n"
+  }
+ ],
+ "records": 1,
+ "sha256": "1962bb38fd2910f85b10fccc01ae359e188a6246713f7af9eee7cd709857d9be"
+}

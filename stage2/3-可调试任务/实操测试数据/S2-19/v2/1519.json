@@ -1,0 +1,184 @@
+{
+ "task_id": 1519,
+ "entry": "rotate90",
+ "src": "def rotate90(matrix):\n    if len(matrix) == 0:\n        return []\n    rows = len(matrix)\n    cols = len(matrix[0])\n    out = []\n    for c in range(cols):\n        line = []\n        for r in range(rows - 1, -1, -1):\n            line.append(matrix[r][c])\n        out.append(line)\n    return out\n",
+ "cases": [
+  {
+   "case_id": 0,
+   "args": [
+    []
+   ],
+   "expect": []
+  },
+  {
+   "case_id": 1,
+   "args": [
+    [
+     [
+      1
+     ]
+    ]
+   ],
+   "expect": [
+    [
+     1
+    ]
+   ]
+  },
+  {
+   "case_id": 2,
+   "args": [
+    [
+     [
+      1,
+      2
+     ],
+     [
+      3,
+      4
+     ]
+    ]
+   ],
+   "expect": [
+    [
+     3,
+     1
+    ],
+    [
+     4,
+     2
+    ]
+   ]
+  },
+  {
+   "case_id": 3,
+   "args": [
+    [
+     [
+      1,
+      2,
+      3
+     ],
+     [
+      4,
+      5,
+      6
+     ],
+     [
+      7,
+      8,
+      9
+     ]
+    ]
+   ],
+   "expect": [
+    [
+     7,
+     4,
+     1
+    ],
+    [
+     8,
+     5,
+     2
+    ],
+    [
+     9,
+     6,
+     3
+    ]
+   ]
+  },
+  {
+   "case_id": 4,
+   "args": [
+    [
+     [
+      1,
+      2,
+      3,
+      4
+     ],
+     [
+      5,
+      6,
+      7,
+      8
+     ]
+    ]
+   ],
+   "expect": [
+    [
+     5,
+     1
+    ],
+    [
+     6,
+     2
+    ],
+    [
+     7,
+     3
+    ],
+    [
+     8,
+     4
+    ]
+   ]
+  },
+  {
+   "case_id": 5,
+   "args": [
+    [
+     [
+      1
+     ],
+     [
+      2
+     ],
+     [
+      3
+     ]
+    ]
+   ],
+   "expect": [
+    [
+     3,
+     2,
+     1
+    ]
+   ]
+  },
+  {
+   "case_id": 6,
+   "args": [
+    [
+     [
+      1,
+      2
+     ],
+     [
+      3,
+      4
+     ],
+     [
+      5,
+      6
+     ]
+    ]
+   ],
+   "expect": [
+    [
+     5,
+     3,
+     1
+    ],
+    [
+     6,
+     4,
+     2
+    ]
+   ]
+  }
+ ]
+}

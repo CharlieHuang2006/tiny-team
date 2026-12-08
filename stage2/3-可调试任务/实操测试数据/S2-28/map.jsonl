@@ -1,0 +1,468 @@
+{"task_id": 28001, "kind": "model", "model": "0.5b", "pid": "P01", "k": 0, "extract": "OK", "entry_model": "digit_sum", "entry_used": "digit_sum", "entry_task": "digit_sum", "n_cases": 6}
+{"task_id": 28002, "kind": "model", "model": "0.5b", "pid": "P01", "k": 1, "extract": "OK", "entry_model": "digit_sum", "entry_used": "digit_sum", "entry_task": "digit_sum", "n_cases": 6}
+{"task_id": 28003, "kind": "model", "model": "0.5b", "pid": "P01", "k": 2, "extract": "OK", "entry_model": "sum_even", "entry_used": "sum_even", "entry_task": "digit_sum", "n_cases": 6}
+{"task_id": 28004, "kind": "model", "model": "0.5b", "pid": "P01", "k": 3, "extract": "OK", "entry_model": "digit_sum", "entry_used": "digit_sum", "entry_task": "digit_sum", "n_cases": 6}
+{"task_id": 28005, "kind": "model", "model": "0.5b", "pid": "P02", "k": 0, "extract": "OK", "entry_model": "max_gap", "entry_used": "max_gap", "entry_task": "max_gap", "n_cases": 6}
+{"task_id": 28006, "kind": "model", "model": "0.5b", "pid": "P02", "k": 1, "extract": "OK", "entry_model": "count_char", "entry_used": "count_char", "entry_task": "max_gap", "n_cases": 6}
+{"task_id": 28007, "kind": "model", "model": "0.5b", "pid": "P02", "k": 2, "extract": "OK", "entry_model": "f", "entry_used": "f", "entry_task": "max_gap", "n_cases": 6}
+{"task_id": 28008, "kind": "model", "model": "0.5b", "pid": "P02", "k": 3, "extract": "OK", "entry_model": "f", "entry_used": "f", "entry_task": "max_gap", "n_cases": 6}
+{"task_id": 28009, "kind": "model", "model": "0.5b", "pid": "P03", "k": 0, "extract": "OK", "entry_model": "sum_multiples", "entry_used": "sum_multiples", "entry_task": "sum_multiples", "n_cases": 6}
+{"task_id": null, "kind": "model", "model": "0.5b", "pid": "P03", "k": 1, "extract": "EXTRACT_FAIL", "entry_model": null, "entry_used": null}
+{"task_id": 28010, "kind": "model", "model": "0.5b", "pid": "P03", "k": 2, "extract": "OK", "entry_model": "sum_multiples", "entry_used": "sum_multiples", "entry_task": "sum_multiples", "n_cases": 6}
+{"task_id": 28011, "kind": "model", "model": "0.5b", "pid": "P03", "k": 3, "extract": "OK", "entry_model": "sum_multiples", "entry_used": "sum_multiples", "entry_task": "sum_multiples", "n_cases": 6}
+{"task_id": 28012, "kind": "model", "model": "0.5b", "pid": "P04", "k": 0, "extract": "OK", "entry_model": "count_primes_below", "entry_used": "count_primes_below", "entry_task": "count_primes_below", "n_cases": 7}
+{"task_id": null, "kind": "model", "model": "0.5b", "pid": "P04", "k": 1, "extract": "EXTRACT_FAIL", "entry_model": null, "entry_used": null}
+{"task_id": 28013, "kind": "model", "model": "0.5b", "pid": "P04", "k": 2, "extract": "OK", "entry_model": "f", "entry_used": "f", "entry_task": "count_primes_below", "n_cases": 7}
+{"task_id": 28014, "kind": "model", "model": "0.5b", "pid": "P04", "k": 3, "extract": "OK", "entry_model": "f", "entry_used": "f", "entry_task": "count_primes_below", "n_cases": 7}
+{"task_id": 28015, "kind": "model", "model": "0.5b", "pid": "P05", "k": 0, "extract": "OK", "entry_model": "lcm", "entry_used": "lcm", "entry_task": "lcm", "n_cases": 7}
+{"task_id": null, "kind": "model", "model": "0.5b", "pid": "P05", "k": 1, "extract": "EXTRACT_FAIL", "entry_model": null, "entry_used": null}
+{"task_id": 28016, "kind": "model", "model": "0.5b", "pid": "P05", "k": 2, "extract": "OK", "entry_model": "count_char", "entry_used": "count_char", "entry_task": "lcm", "n_cases": 7}
+{"task_id": 28017, "kind": "model", "model": "0.5b", "pid": "P05", "k": 3, "extract": "OK", "entry_model": "lcm", "entry_used": "lcm", "entry_task": "lcm", "n_cases": 7}
+{"task_id": null, "kind": "model", "model": "0.5b", "pid": "P06", "k": 0, "extract": "EXTRACT_FAIL", "entry_model": null, "entry_used": null}
+{"task_id": 28018, "kind": "model", "model": "0.5b", "pid": "P06", "k": 1, "extract": "OK", "entry_model": "second_largest", "entry_used": "second_largest", "entry_task": "second_largest", "n_cases": 6}
+{"task_id": 28019, "kind": "model", "model": "0.5b", "pid": "P06", "k": 2, "extract": "OK", "entry_model": "count_char", "entry_used": "count_char", "entry_task": "second_largest", "n_cases": 6}
+{"task_id": null, "kind": "model", "model": "0.5b", "pid": "P06", "k": 3, "extract": "EXTRACT_FAIL", "entry_model": null, "entry_used": null}
+{"task_id": 28020, "kind": "model", "model": "0.5b", "pid": "P07", "k": 0, "extract": "OK", "entry_model": "digit_root", "entry_used": "digit_root", "entry_task": "digit_root", "n_cases": 6}
+{"task_id": 28021, "kind": "model", "model": "0.5b", "pid": "P07", "k": 1, "extract": "OK", "entry_model": "count_char", "entry_used": "count_char", "entry_task": "digit_root", "n_cases": 6}
+{"task_id": 28022, "kind": "model", "model": "0.5b", "pid": "P07", "k": 2, "extract": "OK", "entry_model": "count_char", "entry_used": "count_char", "entry_task": "digit_root", "n_cases": 6}
+{"task_id": 28023, "kind": "model", "model": "0.5b", "pid": "P07", "k": 3, "extract": "OK", "entry_model": "digit_root", "entry_used": "digit_root", "entry_task": "digit_root", "n_cases": 6}
+{"task_id": 28024, "kind": "model", "model": "0.5b", "pid": "P08", "k": 0, "extract": "OK", "entry_model": "count_inversions", "entry_used": "count_inversions", "entry_task": "count_inversions", "n_cases": 7}
+{"task_id": 28025, "kind": "model", "model": "0.5b", "pid": "P08", "k": 1, "extract": "OK", "entry_model": "count_inversions", "entry_used": "count_inversions", "entry_task": "count_inversions", "n_cases": 7}
+{"task_id": 28026, "kind": "model", "model": "0.5b", "pid": "P08", "k": 2, "extract": "OK", "entry_model": "count_char", "entry_used": "count_char", "entry_task": "count_inversions", "n_cases": 7}
+{"task_id": 28027, "kind": "model", "model": "0.5b", "pid": "P08", "k": 3, "extract": "OK", "entry_model": "f", "entry_used": "f", "entry_task": "count_inversions", "n_cases": 7}
+{"task_id": 28028, "kind": "model", "model": "0.5b", "pid": "P09", "k": 0, "extract": "OK", "entry_model": "is_armstrong", "entry_used": "is_armstrong", "entry_task": "is_armstrong", "n_cases": 7}
+{"task_id": null, "kind": "model", "model": "0.5b", "pid": "P09", "k": 1, "extract": "EXTRACT_FAIL", "entry_model": null, "entry_used": null}
+{"task_id": 28029, "kind": "model", "model": "0.5b", "pid": "P09", "k": 2, "extract": "OK", "entry_model": "is_armstrong", "entry_used": "is_armstrong", "entry_task": "is_armstrong", "n_cases": 7}
+{"task_id": 28030, "kind": "model", "model": "0.5b", "pid": "P09", "k": 3, "extract": "OK", "entry_model": "count_char", "entry_used": "count_char", "entry_task": "is_armstrong", "n_cases": 7}
+{"task_id": 28031, "kind": "model", "model": "0.5b", "pid": "P10", "k": 0, "extract": "OK", "entry_model": "clamp_list", "entry_used": "clamp_list", "entry_task": "clamp_list", "n_cases": 6}
+{"task_id": null, "kind": "model", "model": "0.5b", "pid": "P10", "k": 1, "extract": "EXTRACT_FAIL", "entry_model": null, "entry_used": null}
+{"task_id": null, "kind": "model", "model": "0.5b", "pid": "P10", "k": 2, "extract": "EXTRACT_FAIL", "entry_model": null, "entry_used": null}
+{"task_id": null, "kind": "model", "model": "0.5b", "pid": "P10", "k": 3, "extract": "EXTRACT_FAIL", "entry_model": null, "entry_used": null}
+{"task_id": 28032, "kind": "model", "model": "0.5b", "pid": "P11", "k": 0, "extract": "OK", "entry_model": "sum_even", "entry_used": "sum_even", "entry_task": "binary_gap", "n_cases": 7}
+{"task_id": null, "kind": "model", "model": "0.5b", "pid": "P11", "k": 1, "extract": "EXTRACT_FAIL", "entry_model": null, "entry_used": null}
+{"task_id": 28033, "kind": "model", "model": "0.5b", "pid": "P11", "k": 2, "extract": "OK", "entry_model": "sum_even", "entry_used": "sum_even", "entry_task": "binary_gap", "n_cases": 7}
+{"task_id": 28034, "kind": "model", "model": "0.5b", "pid": "P11", "k": 3, "extract": "OK", "entry_model": "count_char", "entry_used": "count_char", "entry_task": "binary_gap", "n_cases": 7}
+{"task_id": 28035, "kind": "model", "model": "0.5b", "pid": "P12", "k": 0, "extract": "OK", "entry_model": "count_divisors", "entry_used": "count_divisors", "entry_task": "count_divisors", "n_cases": 7}
+{"task_id": 28036, "kind": "model", "model": "0.5b", "pid": "P12", "k": 1, "extract": "OK", "entry_model": "count_divisors", "entry_used": "count_divisors", "entry_task": "count_divisors", "n_cases": 7}
+{"task_id": 28037, "kind": "model", "model": "0.5b", "pid": "P12", "k": 2, "extract": "OK", "entry_model": "sum_even", "entry_used": "sum_even", "entry_task": "count_divisors", "n_cases": 7}
+{"task_id": 28038, "kind": "model", "model": "0.5b", "pid": "P12", "k": 3, "extract": "OK", "entry_model": "sum_even", "entry_used": "sum_even", "entry_task": "count_divisors", "n_cases": 7}
+{"task_id": 28039, "kind": "model", "model": "0.5b", "pid": "P13", "k": 0, "extract": "OK", "entry_model": "reverse_words", "entry_used": "reverse_words", "entry_task": "reverse_words", "n_cases": 6}
+{"task_id": 28040, "kind": "model", "model": "0.5b", "pid": "P13", "k": 1, "extract": "OK", "entry_model": "count_char", "entry_used": "count_char", "entry_task": "reverse_words", "n_cases": 6}
+{"task_id": 28041, "kind": "model", "model": "0.5b", "pid": "P13", "k": 2, "extract": "OK", "entry_model": "count_char", "entry_used": "count_char", "entry_task": "reverse_words", "n_cases": 6}
+{"task_id": 28042, "kind": "model", "model": "0.5b", "pid": "P13", "k": 3, "extract": "OK", "entry_model": "reverse_words", "entry_used": "reverse_words", "entry_task": "reverse_words", "n_cases": 6}
+{"task_id": 28043, "kind": "model", "model": "0.5b", "pid": "P14", "k": 0, "extract": "OK", "entry_model": "is_palindrome", "entry_used": "is_palindrome", "entry_task": "is_palindrome", "n_cases": 6}
+{"task_id": null, "kind": "model", "model": "0.5b", "pid": "P14", "k": 1, "extract": "EXTRACT_FAIL", "entry_model": null, "entry_used": null}
+{"task_id": 28044, "kind": "model", "model": "0.5b", "pid": "P14", "k": 2, "extract": "OK", "entry_model": "count_char", "entry_used": "count_char", "entry_task": "is_palindrome", "n_cases": 6}
+{"task_id": 28045, "kind": "model", "model": "0.5b", "pid": "P14", "k": 3, "extract": "OK", "entry_model": "sum_even", "entry_used": "sum_even", "entry_task": "is_palindrome", "n_cases": 6}
+{"task_id": 28046, "kind": "model", "model": "0.5b", "pid": "P15", "k": 0, "extract": "OK", "entry_model": "count_vowels", "entry_used": "count_vowels", "entry_task": "count_vowels", "n_cases": 6}
+{"task_id": 28047, "kind": "model", "model": "0.5b", "pid": "P15", "k": 1, "extract": "OK", "entry_model": "count_vowels", "entry_used": "count_vowels", "entry_task": "count_vowels", "n_cases": 6}
+{"task_id": 28048, "kind": "model", "model": "0.5b", "pid": "P15", "k": 2, "extract": "OK", "entry_model": "count_vowels", "entry_used": "count_vowels", "entry_task": "count_vowels", "n_cases": 6}
+{"task_id": null, "kind": "model", "model": "0.5b", "pid": "P15", "k": 3, "extract": "EXTRACT_FAIL", "entry_model": null, "entry_used": null}
+{"task_id": 28049, "kind": "model", "model": "0.5b", "pid": "P16", "k": 0, "extract": "OK", "entry_model": "run_length_encode", "entry_used": "run_length_encode", "entry_task": "run_length_encode", "n_cases": 7}
+{"task_id": 28050, "kind": "model", "model": "0.5b", "pid": "P16", "k": 1, "extract": "OK", "entry_model": "run_length_encode", "entry_used": "run_length_encode", "entry_task": "run_length_encode", "n_cases": 7}
+{"task_id": 28051, "kind": "model", "model": "0.5b", "pid": "P16", "k": 2, "extract": "OK", "entry_model": "count_char", "entry_used": "count_char", "entry_task": "run_length_encode", "n_cases": 7}
+{"task_id": null, "kind": "model", "model": "0.5b", "pid": "P16", "k": 3, "extract": "EXTRACT_FAIL", "entry_model": null, "entry_used": null}
+{"task_id": 28052, "kind": "model", "model": "0.5b", "pid": "P17", "k": 0, "extract": "OK", "entry_model": "remove_dups", "entry_used": "remove_dups", "entry_task": "remove_dups", "n_cases": 7}
+{"task_id": null, "kind": "model", "model": "0.5b", "pid": "P17", "k": 1, "extract": "EXTRACT_FAIL", "entry_model": null, "entry_used": null}
+{"task_id": 28053, "kind": "model", "model": "0.5b", "pid": "P17", "k": 2, "extract": "OK", "entry_model": "remove_dups", "entry_used": "remove_dups", "entry_task": "remove_dups", "n_cases": 7}
+{"task_id": 28054, "kind": "model", "model": "0.5b", "pid": "P17", "k": 3, "extract": "OK", "entry_model": "count_char", "entry_used": "count_char", "entry_task": "remove_dups", "n_cases": 7}
+{"task_id": 28055, "kind": "model", "model": "0.5b", "pid": "P18", "k": 0, "extract": "OK", "entry_model": "caesar_shift", "entry_used": "caesar_shift", "entry_task": "caesar_shift", "n_cases": 7}
+{"task_id": null, "kind": "model", "model": "0.5b", "pid": "P18", "k": 1, "extract": "EXTRACT_FAIL", "entry_model": null, "entry_used": null}
+{"task_id": null, "kind": "model", "model": "0.5b", "pid": "P18", "k": 2, "extract": "EXTRACT_FAIL", "entry_model": null, "entry_used": null}
+{"task_id": 28056, "kind": "model", "model": "0.5b", "pid": "P18", "k": 3, "extract": "OK", "entry_model": "count_char", "entry_used": "count_char", "entry_task": "caesar_shift", "n_cases": 7}
+{"task_id": null, "kind": "model", "model": "0.5b", "pid": "P19", "k": 0, "extract": "EXTRACT_FAIL", "entry_model": null, "entry_used": null}
+{"task_id": null, "kind": "model", "model": "0.5b", "pid": "P19", "k": 1, "extract": "EXTRACT_FAIL", "entry_model": null, "entry_used": null}
+{"task_id": 28057, "kind": "model", "model": "0.5b", "pid": "P19", "k": 2, "extract": "OK", "entry_model": "count_char", "entry_used": "count_char", "entry_task": "longest_word", "n_cases": 6}
+{"task_id": 28058, "kind": "model", "model": "0.5b", "pid": "P19", "k": 3, "extract": "OK", "entry_model": "sum_even", "entry_used": "sum_even", "entry_task": "longest_word", "n_cases": 6}
+{"task_id": 28059, "kind": "model", "model": "0.5b", "pid": "P20", "k": 0, "extract": "OK", "entry_model": "title_words", "entry_used": "title_words", "entry_task": "title_words", "n_cases": 6}
+{"task_id": 28060, "kind": "model", "model": "0.5b", "pid": "P20", "k": 1, "extract": "OK", "entry_model": "title_words", "entry_used": "title_words", "entry_task": "title_words", "n_cases": 6}
+{"task_id": null, "kind": "model", "model": "0.5b", "pid": "P20", "k": 2, "extract": "EXTRACT_FAIL", "entry_model": null, "entry_used": null}
+{"task_id": null, "kind": "model", "model": "0.5b", "pid": "P20", "k": 3, "extract": "EXTRACT_FAIL", "entry_model": null, "entry_used": null}
+{"task_id": 28061, "kind": "model", "model": "0.5b", "pid": "P21", "k": 0, "extract": "OK", "entry_model": "count_substr", "entry_used": "count_substr", "entry_task": "count_substr", "n_cases": 7}
+{"task_id": null, "kind": "model", "model": "0.5b", "pid": "P21", "k": 1, "extract": "EXTRACT_FAIL", "entry_model": null, "entry_used": null}
+{"task_id": null, "kind": "model", "model": "0.5b", "pid": "P21", "k": 2, "extract": "EXTRACT_FAIL", "entry_model": null, "entry_used": null}
+{"task_id": null, "kind": "model", "model": "0.5b", "pid": "P21", "k": 3, "extract": "EXTRACT_FAIL", "entry_model": null, "entry_used": null}
+{"task_id": 28062, "kind": "model", "model": "0.5b", "pid": "P22", "k": 0, "extract": "OK", "entry_model": "swap_case", "entry_used": "swap_case", "entry_task": "swap_case", "n_cases": 6}
+{"task_id": null, "kind": "model", "model": "0.5b", "pid": "P22", "k": 1, "extract": "EXTRACT_FAIL", "entry_model": null, "entry_used": null}
+{"task_id": null, "kind": "model", "model": "0.5b", "pid": "P22", "k": 2, "extract": "EXTRACT_FAIL", "entry_model": null, "entry_used": null}
+{"task_id": 28063, "kind": "model", "model": "0.5b", "pid": "P22", "k": 3, "extract": "OK", "entry_model": "swap_case", "entry_used": "swap_case", "entry_task": "swap_case", "n_cases": 6}
+{"task_id": 28064, "kind": "model", "model": "0.5b", "pid": "P23", "k": 0, "extract": "OK", "entry_model": "flatten_sum", "entry_used": "flatten_sum", "entry_task": "flatten_sum", "n_cases": 7}
+{"task_id": 28065, "kind": "model", "model": "0.5b", "pid": "P23", "k": 1, "extract": "OK", "entry_model": "flatten_sum", "entry_used": "flatten_sum", "entry_task": "flatten_sum", "n_cases": 7}
+{"task_id": 28066, "kind": "model", "model": "0.5b", "pid": "P23", "k": 2, "extract": "OK", "entry_model": "sum_even", "entry_used": "sum_even", "entry_task": "flatten_sum", "n_cases": 7}
+{"task_id": 28067, "kind": "model", "model": "0.5b", "pid": "P23", "k": 3, "extract": "OK", "entry_model": "flatten_sum", "entry_used": "flatten_sum", "entry_task": "flatten_sum", "n_cases": 7}
+{"task_id": 28068, "kind": "model", "model": "0.5b", "pid": "P24", "k": 0, "extract": "OK", "entry_model": "count_leaves", "entry_used": "count_leaves", "entry_task": "count_leaves", "n_cases": 6}
+{"task_id": 28069, "kind": "model", "model": "0.5b", "pid": "P24", "k": 1, "extract": "OK", "entry_model": "count_leaves", "entry_used": "count_leaves", "entry_task": "count_leaves", "n_cases": 6}
+{"task_id": 28070, "kind": "model", "model": "0.5b", "pid": "P24", "k": 2, "extract": "OK", "entry_model": "count_leaves", "entry_used": "count_leaves", "entry_task": "count_leaves", "n_cases": 6}
+{"task_id": 28071, "kind": "model", "model": "0.5b", "pid": "P24", "k": 3, "extract": "OK", "entry_model": "count_leaves", "entry_used": "count_leaves", "entry_task": "count_leaves", "n_cases": 6}
+{"task_id": 28072, "kind": "model", "model": "0.5b", "pid": "P25", "k": 0, "extract": "OK", "entry_model": "max_depth", "entry_used": "max_depth", "entry_task": "max_depth", "n_cases": 7}
+{"task_id": 28073, "kind": "model", "model": "0.5b", "pid": "P25", "k": 1, "extract": "OK", "entry_model": "f", "entry_used": "f", "entry_task": "max_depth", "n_cases": 7}
+{"task_id": null, "kind": "model", "model": "0.5b", "pid": "P25", "k": 2, "extract": "EXTRACT_FAIL", "entry_model": null, "entry_used": null}
+{"task_id": 28074, "kind": "model", "model": "0.5b", "pid": "P25", "k": 3, "extract": "OK", "entry_model": "sum_even", "entry_used": "sum_even", "entry_task": "max_depth", "n_cases": 7}
+{"task_id": 28075, "kind": "model", "model": "0.5b", "pid": "P26", "k": 0, "extract": "OK", "entry_model": "sum_by_depth", "entry_used": "sum_by_depth", "entry_task": "sum_by_depth", "n_cases": 6}
+{"task_id": 28076, "kind": "model", "model": "0.5b", "pid": "P26", "k": 1, "extract": "OK", "entry_model": "count_char", "entry_used": "count_char", "entry_task": "sum_by_depth", "n_cases": 6}
+{"task_id": 28077, "kind": "model", "model": "0.5b", "pid": "P26", "k": 2, "extract": "OK", "entry_model": "count_char", "entry_used": "count_char", "entry_task": "sum_by_depth", "n_cases": 6}
+{"task_id": 28078, "kind": "model", "model": "0.5b", "pid": "P26", "k": 3, "extract": "OK", "entry_model": "sum_by_depth", "entry_used": "sum_by_depth", "entry_task": "sum_by_depth", "n_cases": 6}
+{"task_id": null, "kind": "model", "model": "0.5b", "pid": "P27", "k": 0, "extract": "EXTRACT_FAIL", "entry_model": null, "entry_used": null}
+{"task_id": 28079, "kind": "model", "model": "0.5b", "pid": "P27", "k": 1, "extract": "OK", "entry_model": "edit_distance", "entry_used": "edit_distance", "entry_task": "edit_distance", "n_cases": 8}
+{"task_id": null, "kind": "model", "model": "0.5b", "pid": "P27", "k": 2, "extract": "EXTRACT_FAIL", "entry_model": null, "entry_used": null}
+{"task_id": 28080, "kind": "model", "model": "0.5b", "pid": "P27", "k": 3, "extract": "OK", "entry_model": "edit_distance", "entry_used": "edit_distance", "entry_task": "edit_distance", "n_cases": 8}
+{"task_id": null, "kind": "model", "model": "0.5b", "pid": "P28", "k": 0, "extract": "EXTRACT_FAIL", "entry_model": null, "entry_used": null}
+{"task_id": 28081, "kind": "model", "model": "0.5b", "pid": "P28", "k": 1, "extract": "OK", "entry_model": "lcs_len", "entry_used": "lcs_len", "entry_task": "lcs_len", "n_cases": 7}
+{"task_id": 28082, "kind": "model", "model": "0.5b", "pid": "P28", "k": 2, "extract": "OK", "entry_model": "lcs_len", "entry_used": "lcs_len", "entry_task": "lcs_len", "n_cases": 7}
+{"task_id": 28083, "kind": "model", "model": "0.5b", "pid": "P28", "k": 3, "extract": "OK", "entry_model": "lcs_len", "entry_used": "lcs_len", "entry_task": "lcs_len", "n_cases": 7}
+{"task_id": null, "kind": "model", "model": "0.5b", "pid": "P29", "k": 0, "extract": "EXTRACT_FAIL", "entry_model": null, "entry_used": null}
+{"task_id": null, "kind": "model", "model": "0.5b", "pid": "P29", "k": 1, "extract": "EXTRACT_FAIL", "entry_model": null, "entry_used": null}
+{"task_id": 28084, "kind": "model", "model": "0.5b", "pid": "P29", "k": 2, "extract": "OK", "entry_model": "coin_change_ways", "entry_used": "coin_change_ways", "entry_task": "coin_change_ways", "n_cases": 7}
+{"task_id": 28085, "kind": "model", "model": "0.5b", "pid": "P29", "k": 3, "extract": "OK", "entry_model": "coin_change_ways", "entry_used": "coin_change_ways", "entry_task": "coin_change_ways", "n_cases": 7}
+{"task_id": null, "kind": "model", "model": "0.5b", "pid": "P30", "k": 0, "extract": "EXTRACT_FAIL", "entry_model": null, "entry_used": null}
+{"task_id": 28086, "kind": "model", "model": "0.5b", "pid": "P30", "k": 1, "extract": "OK", "entry_model": "sum_even", "entry_used": "sum_even", "entry_task": "lis_len", "n_cases": 8}
+{"task_id": 28087, "kind": "model", "model": "0.5b", "pid": "P30", "k": 2, "extract": "OK", "entry_model": "f", "entry_used": "f", "entry_task": "lis_len", "n_cases": 8}
+{"task_id": 28088, "kind": "model", "model": "0.5b", "pid": "P30", "k": 3, "extract": "OK", "entry_model": "lis_len", "entry_used": "lis_len", "entry_task": "lis_len", "n_cases": 8}
+{"task_id": null, "kind": "model", "model": "0.5b", "pid": "P31", "k": 0, "extract": "EXTRACT_FAIL", "entry_model": null, "entry_used": null}
+{"task_id": 28089, "kind": "model", "model": "0.5b", "pid": "P31", "k": 1, "extract": "OK", "entry_model": "count_char", "entry_used": "count_char", "entry_task": "max_subarray_sum", "n_cases": 7}
+{"task_id": 28090, "kind": "model", "model": "0.5b", "pid": "P31", "k": 2, "extract": "OK", "entry_model": "sum_even", "entry_used": "sum_even", "entry_task": "max_subarray_sum", "n_cases": 7}
+{"task_id": null, "kind": "model", "model": "0.5b", "pid": "P31", "k": 3, "extract": "EXTRACT_FAIL", "entry_model": null, "entry_used": null}
+{"task_id": 28091, "kind": "model", "model": "0.5b", "pid": "P32", "k": 0, "extract": "OK", "entry_model": "eval_expr", "entry_used": "eval_expr", "entry_task": "eval_expr", "n_cases": 8}
+{"task_id": 28092, "kind": "model", "model": "0.5b", "pid": "P32", "k": 1, "extract": "OK", "entry_model": "f", "entry_used": "f", "entry_task": "eval_expr", "n_cases": 8}
+{"task_id": 28093, "kind": "model", "model": "0.5b", "pid": "P32", "k": 2, "extract": "OK", "entry_model": "eval_expr", "entry_used": "eval_expr", "entry_task": "eval_expr", "n_cases": 8}
+{"task_id": 28094, "kind": "model", "model": "0.5b", "pid": "P32", "k": 3, "extract": "OK", "entry_model": "eval_expr", "entry_used": "eval_expr", "entry_task": "eval_expr", "n_cases": 8}
+{"task_id": 28095, "kind": "model", "model": "0.5b", "pid": "P33", "k": 0, "extract": "OK", "entry_model": "roman_to_int", "entry_used": "roman_to_int", "entry_task": "roman_to_int", "n_cases": 8}
+{"task_id": null, "kind": "model", "model": "0.5b", "pid": "P33", "k": 1, "extract": "EXTRACT_FAIL", "entry_model": null, "entry_used": null}
+{"task_id": null, "kind": "model", "model": "0.5b", "pid": "P33", "k": 2, "extract": "EXTRACT_FAIL", "entry_model": null, "entry_used": null}
+{"task_id": 28096, "kind": "model", "model": "0.5b", "pid": "P33", "k": 3, "extract": "OK", "entry_model": "roman_to_int", "entry_used": "roman_to_int", "entry_task": "roman_to_int", "n_cases": 8}
+{"task_id": null, "kind": "model", "model": "0.5b", "pid": "P34", "k": 0, "extract": "EXTRACT_FAIL", "entry_model": null, "entry_used": null}
+{"task_id": null, "kind": "model", "model": "0.5b", "pid": "P34", "k": 1, "extract": "EXTRACT_FAIL", "entry_model": null, "entry_used": null}
+{"task_id": 28097, "kind": "model", "model": "0.5b", "pid": "P34", "k": 2, "extract": "OK", "entry_model": "sum_even", "entry_used": "sum_even", "entry_task": "int_to_roman", "n_cases": 8}
+{"task_id": null, "kind": "model", "model": "0.5b", "pid": "P34", "k": 3, "extract": "EXTRACT_FAIL", "entry_model": null, "entry_used": null}
+{"task_id": null, "kind": "model", "model": "0.5b", "pid": "P35", "k": 0, "extract": "EXTRACT_FAIL", "entry_model": null, "entry_used": null}
+{"task_id": null, "kind": "model", "model": "0.5b", "pid": "P35", "k": 1, "extract": "EXTRACT_FAIL", "entry_model": null, "entry_used": null}
+{"task_id": 28098, "kind": "model", "model": "0.5b", "pid": "P35", "k": 2, "extract": "OK", "entry_model": "count_char", "entry_used": "count_char", "entry_task": "int_to_base", "n_cases": 8}
+{"task_id": 28099, "kind": "model", "model": "0.5b", "pid": "P35", "k": 3, "extract": "OK", "entry_model": "int_to_base", "entry_used": "int_to_base", "entry_task": "int_to_base", "n_cases": 8}
+{"task_id": 28100, "kind": "model", "model": "0.5b", "pid": "P36", "k": 0, "extract": "OK", "entry_model": "merge_intervals", "entry_used": "merge_intervals", "entry_task": "merge_intervals", "n_cases": 7}
+{"task_id": null, "kind": "model", "model": "0.5b", "pid": "P36", "k": 1, "extract": "EXTRACT_FAIL", "entry_model": null, "entry_used": null}
+{"task_id": null, "kind": "model", "model": "0.5b", "pid": "P36", "k": 2, "extract": "EXTRACT_FAIL", "entry_model": null, "entry_used": null}
+{"task_id": 28101, "kind": "model", "model": "0.5b", "pid": "P36", "k": 3, "extract": "OK", "entry_model": "your_function", "entry_used": "your_function", "entry_task": "merge_intervals", "n_cases": 7}
+{"task_id": 28102, "kind": "model", "model": "0.5b", "pid": "P37", "k": 0, "extract": "OK", "entry_model": "sum_even", "entry_used": "sum_even", "entry_task": "insert_interval", "n_cases": 7}
+{"task_id": 28103, "kind": "model", "model": "0.5b", "pid": "P37", "k": 1, "extract": "OK", "entry_model": "count_char", "entry_used": "count_char", "entry_task": "insert_interval", "n_cases": 7}
+{"task_id": null, "kind": "model", "model": "0.5b", "pid": "P37", "k": 2, "extract": "EXTRACT_FAIL", "entry_model": null, "entry_used": null}
+{"task_id": null, "kind": "model", "model": "0.5b", "pid": "P37", "k": 3, "extract": "EXTRACT_FAIL", "entry_model": null, "entry_used": null}
+{"task_id": 28104, "kind": "model", "model": "0.5b", "pid": "P38", "k": 0, "extract": "OK", "entry_model": "sum_even", "entry_used": "sum_even", "entry_task": "interval_intersection", "n_cases": 6}
+{"task_id": 28105, "kind": "model", "model": "0.5b", "pid": "P38", "k": 1, "extract": "OK", "entry_model": "interval_intersection", "entry_used": "interval_intersection", "entry_task": "interval_intersection", "n_cases": 6}
+{"task_id": null, "kind": "model", "model": "0.5b", "pid": "P38", "k": 2, "extract": "EXTRACT_FAIL", "entry_model": null, "entry_used": null}
+{"task_id": 28106, "kind": "model", "model": "0.5b", "pid": "P38", "k": 3, "extract": "OK", "entry_model": "sum_even", "entry_used": "sum_even", "entry_task": "interval_intersection", "n_cases": 6}
+{"task_id": 28107, "kind": "model", "model": "0.5b", "pid": "P39", "k": 0, "extract": "OK", "entry_model": "sum_even", "entry_used": "sum_even", "entry_task": "total_covered", "n_cases": 8}
+{"task_id": 28108, "kind": "model", "model": "0.5b", "pid": "P39", "k": 1, "extract": "OK", "entry_model": "count_char", "entry_used": "count_char", "entry_task": "total_covered", "n_cases": 8}
+{"task_id": null, "kind": "model", "model": "0.5b", "pid": "P39", "k": 2, "extract": "EXTRACT_FAIL", "entry_model": null, "entry_used": null}
+{"task_id": 28109, "kind": "model", "model": "0.5b", "pid": "P39", "k": 3, "extract": "OK", "entry_model": "total_covered", "entry_used": "total_covered", "entry_task": "total_covered", "n_cases": 8}
+{"task_id": null, "kind": "model", "model": "0.5b", "pid": "P40", "k": 0, "extract": "EXTRACT_FAIL", "entry_model": null, "entry_used": null}
+{"task_id": null, "kind": "model", "model": "0.5b", "pid": "P40", "k": 1, "extract": "EXTRACT_FAIL", "entry_model": null, "entry_used": null}
+{"task_id": 28110, "kind": "model", "model": "0.5b", "pid": "P40", "k": 2, "extract": "OK", "entry_model": "count_char", "entry_used": "count_char", "entry_task": "longest_valid_parens", "n_cases": 8}
+{"task_id": null, "kind": "model", "model": "0.5b", "pid": "P40", "k": 3, "extract": "EXTRACT_FAIL", "entry_model": null, "entry_used": null}
+{"task_id": null, "kind": "model", "model": "0.5b", "pid": "P41", "k": 0, "extract": "EXTRACT_FAIL", "entry_model": null, "entry_used": null}
+{"task_id": null, "kind": "model", "model": "0.5b", "pid": "P41", "k": 1, "extract": "EXTRACT_FAIL", "entry_model": null, "entry_used": null}
+{"task_id": null, "kind": "model", "model": "0.5b", "pid": "P41", "k": 2, "extract": "EXTRACT_FAIL", "entry_model": null, "entry_used": null}
+{"task_id": 28111, "kind": "model", "model": "0.5b", "pid": "P41", "k": 3, "extract": "OK", "entry_model": "simplify_path", "entry_used": "simplify_path", "entry_task": "simplify_path", "n_cases": 8}
+{"task_id": 28112, "kind": "model", "model": "0.5b", "pid": "P42", "k": 0, "extract": "OK", "entry_model": "min_add_to_valid", "entry_used": "min_add_to_valid", "entry_task": "min_add_to_valid", "n_cases": 8}
+{"task_id": null, "kind": "model", "model": "0.5b", "pid": "P42", "k": 1, "extract": "EXTRACT_FAIL", "entry_model": null, "entry_used": null}
+{"task_id": 28113, "kind": "model", "model": "0.5b", "pid": "P42", "k": 2, "extract": "OK", "entry_model": "min_add_to_valid", "entry_used": "min_add_to_valid", "entry_task": "min_add_to_valid", "n_cases": 8}
+{"task_id": 28114, "kind": "model", "model": "0.5b", "pid": "P42", "k": 3, "extract": "OK", "entry_model": "min_add_to_valid", "entry_used": "min_add_to_valid", "entry_task": "min_add_to_valid", "n_cases": 8}
+{"task_id": null, "kind": "model", "model": "0.5b", "pid": "P43", "k": 0, "extract": "EXTRACT_FAIL", "entry_model": null, "entry_used": null}
+{"task_id": 28115, "kind": "model", "model": "0.5b", "pid": "P43", "k": 1, "extract": "OK", "entry_model": "remove_outer_parens", "entry_used": "remove_outer_parens", "entry_task": "remove_outer_parens", "n_cases": 8}
+{"task_id": 28116, "kind": "model", "model": "0.5b", "pid": "P43", "k": 2, "extract": "OK", "entry_model": "sum_even", "entry_used": "sum_even", "entry_task": "remove_outer_parens", "n_cases": 8}
+{"task_id": 28117, "kind": "model", "model": "0.5b", "pid": "P43", "k": 3, "extract": "OK", "entry_model": "remove_outer_parens", "entry_used": "remove_outer_parens", "entry_task": "remove_outer_parens", "n_cases": 8}
+{"task_id": 28118, "kind": "model", "model": "0.5b", "pid": "P44", "k": 0, "extract": "OK", "entry_model": "sum_even", "entry_used": "sum_even", "entry_task": "spiral_order", "n_cases": 7}
+{"task_id": 28119, "kind": "model", "model": "0.5b", "pid": "P44", "k": 1, "extract": "OK", "entry_model": "count_char", "entry_used": "count_char", "entry_task": "spiral_order", "n_cases": 7}
+{"task_id": 28120, "kind": "model", "model": "0.5b", "pid": "P44", "k": 2, "extract": "OK", "entry_model": "spiral_order", "entry_used": "spiral_order", "entry_task": "spiral_order", "n_cases": 7}
+{"task_id": null, "kind": "model", "model": "0.5b", "pid": "P44", "k": 3, "extract": "EXTRACT_FAIL", "entry_model": null, "entry_used": null}
+{"task_id": null, "kind": "model", "model": "0.5b", "pid": "P45", "k": 0, "extract": "EXTRACT_FAIL", "entry_model": null, "entry_used": null}
+{"task_id": null, "kind": "model", "model": "0.5b", "pid": "P45", "k": 1, "extract": "EXTRACT_FAIL", "entry_model": null, "entry_used": null}
+{"task_id": 28121, "kind": "model", "model": "0.5b", "pid": "P45", "k": 2, "extract": "OK", "entry_model": "count_char", "entry_used": "count_char", "entry_task": "rotate90", "n_cases": 7}
+{"task_id": null, "kind": "model", "model": "0.5b", "pid": "P45", "k": 3, "extract": "EXTRACT_FAIL", "entry_model": null, "entry_used": null}
+{"task_id": 28122, "kind": "model", "model": "0.5b", "pid": "P46", "k": 0, "extract": "OK", "entry_model": "count_islands", "entry_used": "count_islands", "entry_task": "count_islands", "n_cases": 7}
+{"task_id": 28123, "kind": "model", "model": "0.5b", "pid": "P46", "k": 1, "extract": "OK", "entry_model": "f", "entry_used": "f", "entry_task": "count_islands", "n_cases": 7}
+{"task_id": 28124, "kind": "model", "model": "0.5b", "pid": "P46", "k": 2, "extract": "OK", "entry_model": "f", "entry_used": "f", "entry_task": "count_islands", "n_cases": 7}
+{"task_id": null, "kind": "model", "model": "0.5b", "pid": "P46", "k": 3, "extract": "EXTRACT_FAIL", "entry_model": null, "entry_used": null}
+{"task_id": null, "kind": "model", "model": "0.5b", "pid": "P47", "k": 0, "extract": "EXTRACT_FAIL", "entry_model": null, "entry_used": null}
+{"task_id": 28125, "kind": "model", "model": "0.5b", "pid": "P47", "k": 1, "extract": "OK", "entry_model": "count_char", "entry_used": "count_char", "entry_task": "transpose", "n_cases": 6}
+{"task_id": null, "kind": "model", "model": "0.5b", "pid": "P47", "k": 2, "extract": "EXTRACT_FAIL", "entry_model": null, "entry_used": null}
+{"task_id": 28126, "kind": "model", "model": "0.5b", "pid": "P47", "k": 3, "extract": "OK", "entry_model": "transpose", "entry_used": "transpose", "entry_task": "transpose", "n_cases": 6}
+{"task_id": null, "kind": "model", "model": "0.5b", "pid": "P48", "k": 0, "extract": "EXTRACT_FAIL", "entry_model": null, "entry_used": null}
+{"task_id": 28127, "kind": "model", "model": "0.5b", "pid": "P48", "k": 1, "extract": "OK", "entry_model": "longest_palindrome_len", "entry_used": "longest_palindrome_len", "entry_task": "longest_palindrome_len", "n_cases": 8}
+{"task_id": 28128, "kind": "model", "model": "0.5b", "pid": "P48", "k": 2, "extract": "OK", "entry_model": "f", "entry_used": "f", "entry_task": "longest_palindrome_len", "n_cases": 8}
+{"task_id": 28129, "kind": "model", "model": "0.5b", "pid": "P48", "k": 3, "extract": "OK", "entry_model": "longest_palindrome_len", "entry_used": "longest_palindrome_len", "entry_task": "longest_palindrome_len", "n_cases": 8}
+{"task_id": 28130, "kind": "model", "model": "0.5b", "pid": "P49", "k": 0, "extract": "OK", "entry_model": "compress", "entry_used": "compress", "entry_task": "compress", "n_cases": 7}
+{"task_id": 28131, "kind": "model", "model": "0.5b", "pid": "P49", "k": 1, "extract": "OK", "entry_model": "count_char", "entry_used": "count_char", "entry_task": "compress", "n_cases": 7}
+{"task_id": 28132, "kind": "model", "model": "0.5b", "pid": "P49", "k": 2, "extract": "OK", "entry_model": "compress", "entry_used": "compress", "entry_task": "compress", "n_cases": 7}
+{"task_id": null, "kind": "model", "model": "0.5b", "pid": "P49", "k": 3, "extract": "EXTRACT_FAIL", "entry_model": null, "entry_used": null}
+{"task_id": null, "kind": "model", "model": "0.5b", "pid": "P50", "k": 0, "extract": "EXTRACT_FAIL", "entry_model": null, "entry_used": null}
+{"task_id": null, "kind": "model", "model": "0.5b", "pid": "P50", "k": 1, "extract": "EXTRACT_FAIL", "entry_model": null, "entry_used": null}
+{"task_id": null, "kind": "model", "model": "0.5b", "pid": "P50", "k": 2, "extract": "EXTRACT_FAIL", "entry_model": null, "entry_used": null}
+{"task_id": null, "kind": "model", "model": "0.5b", "pid": "P50", "k": 3, "extract": "EXTRACT_FAIL", "entry_model": null, "entry_used": null}
+{"task_id": 28133, "kind": "model", "model": "0.5b", "pid": "P51", "k": 0, "extract": "OK", "entry_model": "collapse_adjacent", "entry_used": "collapse_adjacent", "entry_task": "collapse_adjacent", "n_cases": 7}
+{"task_id": 28134, "kind": "model", "model": "0.5b", "pid": "P51", "k": 1, "extract": "OK", "entry_model": "count_char", "entry_used": "count_char", "entry_task": "collapse_adjacent", "n_cases": 7}
+{"task_id": null, "kind": "model", "model": "0.5b", "pid": "P51", "k": 2, "extract": "EXTRACT_FAIL", "entry_model": null, "entry_used": null}
+{"task_id": 28135, "kind": "model", "model": "0.5b", "pid": "P51", "k": 3, "extract": "OK", "entry_model": "collapse_adjacent", "entry_used": "collapse_adjacent", "entry_task": "collapse_adjacent", "n_cases": 7}
+{"task_id": null, "kind": "model", "model": "0.5b", "pid": "P52", "k": 0, "extract": "EXTRACT_FAIL", "entry_model": null, "entry_used": null}
+{"task_id": 28136, "kind": "model", "model": "0.5b", "pid": "P52", "k": 1, "extract": "OK", "entry_model": "sum_even", "entry_used": "sum_even", "entry_task": "longest_common_prefix", "n_cases": 7}
+{"task_id": 28137, "kind": "model", "model": "0.5b", "pid": "P52", "k": 2, "extract": "OK", "entry_model": "sum_even", "entry_used": "sum_even", "entry_task": "longest_common_prefix", "n_cases": 7}
+{"task_id": null, "kind": "model", "model": "0.5b", "pid": "P52", "k": 3, "extract": "EXTRACT_FAIL", "entry_model": null, "entry_used": null}
+{"task_id": null, "kind": "model", "model": "1.5b", "pid": "P01", "k": 0, "extract": "EXTRACT_FAIL", "entry_model": null, "entry_used": null}
+{"task_id": null, "kind": "model", "model": "1.5b", "pid": "P01", "k": 1, "extract": "EXTRACT_FAIL", "entry_model": null, "entry_used": null}
+{"task_id": null, "kind": "model", "model": "1.5b", "pid": "P01", "k": 2, "extract": "EXTRACT_FAIL", "entry_model": null, "entry_used": null}
+{"task_id": null, "kind": "model", "model": "1.5b", "pid": "P01", "k": 3, "extract": "EXTRACT_FAIL", "entry_model": null, "entry_used": null}
+{"task_id": null, "kind": "model", "model": "1.5b", "pid": "P02", "k": 0, "extract": "EXTRACT_FAIL", "entry_model": null, "entry_used": null}
+{"task_id": 28138, "kind": "model", "model": "1.5b", "pid": "P02", "k": 1, "extract": "OK", "entry_model": "count_char", "entry_used": "count_char", "entry_task": "max_gap", "n_cases": 6}
+{"task_id": null, "kind": "model", "model": "1.5b", "pid": "P02", "k": 2, "extract": "EXTRACT_FAIL", "entry_model": null, "entry_used": null}
+{"task_id": 28139, "kind": "model", "model": "1.5b", "pid": "P02", "k": 3, "extract": "OK", "entry_model": "max_gap", "entry_used": "max_gap", "entry_task": "max_gap", "n_cases": 6}
+{"task_id": null, "kind": "model", "model": "1.5b", "pid": "P03", "k": 0, "extract": "EXTRACT_FAIL", "entry_model": null, "entry_used": null}
+{"task_id": 28140, "kind": "model", "model": "1.5b", "pid": "P03", "k": 1, "extract": "OK", "entry_model": "count_char", "entry_used": "count_char", "entry_task": "sum_multiples", "n_cases": 6}
+{"task_id": 28141, "kind": "model", "model": "1.5b", "pid": "P03", "k": 2, "extract": "OK", "entry_model": "sum_multiples", "entry_used": "sum_multiples", "entry_task": "sum_multiples", "n_cases": 6}
+{"task_id": null, "kind": "model", "model": "1.5b", "pid": "P03", "k": 3, "extract": "EXTRACT_FAIL", "entry_model": null, "entry_used": null}
+{"task_id": null, "kind": "model", "model": "1.5b", "pid": "P04", "k": 0, "extract": "EXTRACT_FAIL", "entry_model": null, "entry_used": null}
+{"task_id": 28142, "kind": "model", "model": "1.5b", "pid": "P04", "k": 1, "extract": "OK", "entry_model": "count_char", "entry_used": "count_char", "entry_task": "count_primes_below", "n_cases": 7}
+{"task_id": 28143, "kind": "model", "model": "1.5b", "pid": "P04", "k": 2, "extract": "OK", "entry_model": "count_char", "entry_used": "count_char", "entry_task": "count_primes_below", "n_cases": 7}
+{"task_id": 28144, "kind": "model", "model": "1.5b", "pid": "P04", "k": 3, "extract": "OK", "entry_model": "f", "entry_used": "f", "entry_task": "count_primes_below", "n_cases": 7}
+{"task_id": null, "kind": "model", "model": "1.5b", "pid": "P05", "k": 0, "extract": "EXTRACT_FAIL", "entry_model": null, "entry_used": null}
+{"task_id": 28145, "kind": "model", "model": "1.5b", "pid": "P05", "k": 1, "extract": "OK", "entry_model": "count_char", "entry_used": "count_char", "entry_task": "lcm", "n_cases": 7}
+{"task_id": null, "kind": "model", "model": "1.5b", "pid": "P05", "k": 2, "extract": "EXTRACT_FAIL", "entry_model": null, "entry_used": null}
+{"task_id": 28146, "kind": "model", "model": "1.5b", "pid": "P05", "k": 3, "extract": "OK", "entry_model": "add", "entry_used": "add", "entry_task": "lcm", "n_cases": 7}
+{"task_id": null, "kind": "model", "model": "1.5b", "pid": "P06", "k": 0, "extract": "EXTRACT_FAIL", "entry_model": null, "entry_used": null}
+{"task_id": 28147, "kind": "model", "model": "1.5b", "pid": "P06", "k": 1, "extract": "OK", "entry_model": "count_char", "entry_used": "count_char", "entry_task": "second_largest", "n_cases": 6}
+{"task_id": null, "kind": "model", "model": "1.5b", "pid": "P06", "k": 2, "extract": "EXTRACT_FAIL", "entry_model": null, "entry_used": null}
+{"task_id": null, "kind": "model", "model": "1.5b", "pid": "P06", "k": 3, "extract": "EXTRACT_FAIL", "entry_model": null, "entry_used": null}
+{"task_id": null, "kind": "model", "model": "1.5b", "pid": "P07", "k": 0, "extract": "EXTRACT_FAIL", "entry_model": null, "entry_used": null}
+{"task_id": 28148, "kind": "model", "model": "1.5b", "pid": "P07", "k": 1, "extract": "OK", "entry_model": "count_char", "entry_used": "count_char", "entry_task": "digit_root", "n_cases": 6}
+{"task_id": null, "kind": "model", "model": "1.5b", "pid": "P07", "k": 2, "extract": "EXTRACT_FAIL", "entry_model": null, "entry_used": null}
+{"task_id": 28149, "kind": "model", "model": "1.5b", "pid": "P07", "k": 3, "extract": "OK", "entry_model": "sum_list", "entry_used": "sum_list", "entry_task": "digit_root", "n_cases": 6}
+{"task_id": null, "kind": "model", "model": "1.5b", "pid": "P08", "k": 0, "extract": "EXTRACT_FAIL", "entry_model": null, "entry_used": null}
+{"task_id": null, "kind": "model", "model": "1.5b", "pid": "P08", "k": 1, "extract": "EXTRACT_FAIL", "entry_model": null, "entry_used": null}
+{"task_id": 28150, "kind": "model", "model": "1.5b", "pid": "P08", "k": 2, "extract": "OK", "entry_model": "f", "entry_used": "f", "entry_task": "count_inversions", "n_cases": 7}
+{"task_id": 28151, "kind": "model", "model": "1.5b", "pid": "P08", "k": 3, "extract": "OK", "entry_model": "reverse_list", "entry_used": "reverse_list", "entry_task": "count_inversions", "n_cases": 7}
+{"task_id": 28152, "kind": "model", "model": "1.5b", "pid": "P09", "k": 0, "extract": "OK", "entry_model": "is_armstrong", "entry_used": "is_armstrong", "entry_task": "is_armstrong", "n_cases": 7}
+{"task_id": 28153, "kind": "model", "model": "1.5b", "pid": "P09", "k": 1, "extract": "OK", "entry_model": "count_char", "entry_used": "count_char", "entry_task": "is_armstrong", "n_cases": 7}
+{"task_id": 28154, "kind": "model", "model": "1.5b", "pid": "P09", "k": 2, "extract": "OK", "entry_model": "count_char", "entry_used": "count_char", "entry_task": "is_armstrong", "n_cases": 7}
+{"task_id": 28155, "kind": "model", "model": "1.5b", "pid": "P09", "k": 3, "extract": "OK", "entry_model": "f", "entry_used": "f", "entry_task": "is_armstrong", "n_cases": 7}
+{"task_id": null, "kind": "model", "model": "1.5b", "pid": "P10", "k": 0, "extract": "EXTRACT_FAIL", "entry_model": null, "entry_used": null}
+{"task_id": 28156, "kind": "model", "model": "1.5b", "pid": "P10", "k": 1, "extract": "OK", "entry_model": "count_char", "entry_used": "count_char", "entry_task": "clamp_list", "n_cases": 6}
+{"task_id": 28157, "kind": "model", "model": "1.5b", "pid": "P10", "k": 2, "extract": "OK", "entry_model": "count_char", "entry_used": "count_char", "entry_task": "clamp_list", "n_cases": 6}
+{"task_id": 28158, "kind": "model", "model": "1.5b", "pid": "P10", "k": 3, "extract": "OK", "entry_model": "f", "entry_used": "f", "entry_task": "clamp_list", "n_cases": 6}
+{"task_id": null, "kind": "model", "model": "1.5b", "pid": "P11", "k": 0, "extract": "EXTRACT_FAIL", "entry_model": null, "entry_used": null}
+{"task_id": null, "kind": "model", "model": "1.5b", "pid": "P11", "k": 1, "extract": "EXTRACT_FAIL", "entry_model": null, "entry_used": null}
+{"task_id": 28159, "kind": "model", "model": "1.5b", "pid": "P11", "k": 2, "extract": "OK", "entry_model": "count_char", "entry_used": "count_char", "entry_task": "binary_gap", "n_cases": 7}
+{"task_id": 28160, "kind": "model", "model": "1.5b", "pid": "P11", "k": 3, "extract": "OK", "entry_model": "count_char", "entry_used": "count_char", "entry_task": "binary_gap", "n_cases": 7}
+{"task_id": 28161, "kind": "model", "model": "1.5b", "pid": "P12", "k": 0, "extract": "OK", "entry_model": "count_divisors", "entry_used": "count_divisors", "entry_task": "count_divisors", "n_cases": 7}
+{"task_id": 28162, "kind": "model", "model": "1.5b", "pid": "P12", "k": 1, "extract": "OK", "entry_model": "count_char", "entry_used": "count_char", "entry_task": "count_divisors", "n_cases": 7}
+{"task_id": 28163, "kind": "model", "model": "1.5b", "pid": "P12", "k": 2, "extract": "OK", "entry_model": "count_char", "entry_used": "count_char", "entry_task": "count_divisors", "n_cases": 7}
+{"task_id": 28164, "kind": "model", "model": "1.5b", "pid": "P12", "k": 3, "extract": "OK", "entry_model": "f", "entry_used": "f", "entry_task": "count_divisors", "n_cases": 7}
+{"task_id": null, "kind": "model", "model": "1.5b", "pid": "P13", "k": 0, "extract": "EXTRACT_FAIL", "entry_model": null, "entry_used": null}
+{"task_id": null, "kind": "model", "model": "1.5b", "pid": "P13", "k": 1, "extract": "EXTRACT_FAIL", "entry_model": null, "entry_used": null}
+{"task_id": null, "kind": "model", "model": "1.5b", "pid": "P13", "k": 2, "extract": "EXTRACT_FAIL", "entry_model": null, "entry_used": null}
+{"task_id": 28165, "kind": "model", "model": "1.5b", "pid": "P13", "k": 3, "extract": "OK", "entry_model": "reverse_words", "entry_used": "reverse_words", "entry_task": "reverse_words", "n_cases": 6}
+{"task_id": 28166, "kind": "model", "model": "1.5b", "pid": "P14", "k": 0, "extract": "OK", "entry_model": "is_palindrome", "entry_used": "is_palindrome", "entry_task": "is_palindrome", "n_cases": 6}
+{"task_id": 28167, "kind": "model", "model": "1.5b", "pid": "P14", "k": 1, "extract": "OK", "entry_model": "count_char", "entry_used": "count_char", "entry_task": "is_palindrome", "n_cases": 6}
+{"task_id": 28168, "kind": "model", "model": "1.5b", "pid": "P14", "k": 2, "extract": "OK", "entry_model": "count_char", "entry_used": "count_char", "entry_task": "is_palindrome", "n_cases": 6}
+{"task_id": 28169, "kind": "model", "model": "1.5b", "pid": "P14", "k": 3, "extract": "OK", "entry_model": "is_palindrome", "entry_used": "is_palindrome", "entry_task": "is_palindrome", "n_cases": 6}
+{"task_id": null, "kind": "model", "model": "1.5b", "pid": "P15", "k": 0, "extract": "EXTRACT_FAIL", "entry_model": null, "entry_used": null}
+{"task_id": 28170, "kind": "model", "model": "1.5b", "pid": "P15", "k": 1, "extract": "OK", "entry_model": "count_vowels", "entry_used": "count_vowels", "entry_task": "count_vowels", "n_cases": 6}
+{"task_id": 28171, "kind": "model", "model": "1.5b", "pid": "P15", "k": 2, "extract": "OK", "entry_model": "count_char", "entry_used": "count_char", "entry_task": "count_vowels", "n_cases": 6}
+{"task_id": null, "kind": "model", "model": "1.5b", "pid": "P15", "k": 3, "extract": "EXTRACT_FAIL", "entry_model": null, "entry_used": null}
+{"task_id": null, "kind": "model", "model": "1.5b", "pid": "P16", "k": 0, "extract": "EXTRACT_FAIL", "entry_model": null, "entry_used": null}
+{"task_id": null, "kind": "model", "model": "1.5b", "pid": "P16", "k": 1, "extract": "EXTRACT_FAIL", "entry_model": null, "entry_used": null}
+{"task_id": 28172, "kind": "model", "model": "1.5b", "pid": "P16", "k": 2, "extract": "OK", "entry_model": "count_char", "entry_used": "count_char", "entry_task": "run_length_encode", "n_cases": 7}
+{"task_id": 28173, "kind": "model", "model": "1.5b", "pid": "P16", "k": 3, "extract": "OK", "entry_model": "count_char", "entry_used": "count_char", "entry_task": "run_length_encode", "n_cases": 7}
+{"task_id": null, "kind": "model", "model": "1.5b", "pid": "P17", "k": 0, "extract": "EXTRACT_FAIL", "entry_model": null, "entry_used": null}
+{"task_id": 28174, "kind": "model", "model": "1.5b", "pid": "P17", "k": 1, "extract": "OK", "entry_model": "remove_dups", "entry_used": "remove_dups", "entry_task": "remove_dups", "n_cases": 7}
+{"task_id": 28175, "kind": "model", "model": "1.5b", "pid": "P17", "k": 2, "extract": "OK", "entry_model": "f", "entry_used": "f", "entry_task": "remove_dups", "n_cases": 7}
+{"task_id": 28176, "kind": "model", "model": "1.5b", "pid": "P17", "k": 3, "extract": "OK", "entry_model": "count_char", "entry_used": "count_char", "entry_task": "remove_dups", "n_cases": 7}
+{"task_id": null, "kind": "model", "model": "1.5b", "pid": "P18", "k": 0, "extract": "EXTRACT_FAIL", "entry_model": null, "entry_used": null}
+{"task_id": null, "kind": "model", "model": "1.5b", "pid": "P18", "k": 1, "extract": "EXTRACT_FAIL", "entry_model": null, "entry_used": null}
+{"task_id": 28177, "kind": "model", "model": "1.5b", "pid": "P18", "k": 2, "extract": "OK", "entry_model": "count_char", "entry_used": "count_char", "entry_task": "caesar_shift", "n_cases": 7}
+{"task_id": 28178, "kind": "model", "model": "1.5b", "pid": "P18", "k": 3, "extract": "OK", "entry_model": "reverse_str", "entry_used": "reverse_str", "entry_task": "caesar_shift", "n_cases": 7}
+{"task_id": null, "kind": "model", "model": "1.5b", "pid": "P19", "k": 0, "extract": "EXTRACT_FAIL", "entry_model": null, "entry_used": null}
+{"task_id": null, "kind": "model", "model": "1.5b", "pid": "P19", "k": 1, "extract": "EXTRACT_FAIL", "entry_model": null, "entry_used": null}
+{"task_id": null, "kind": "model", "model": "1.5b", "pid": "P19", "k": 2, "extract": "EXTRACT_FAIL", "entry_model": null, "entry_used": null}
+{"task_id": 28179, "kind": "model", "model": "1.5b", "pid": "P19", "k": 3, "extract": "OK", "entry_model": "longest_word", "entry_used": "longest_word", "entry_task": "longest_word", "n_cases": 6}
+{"task_id": 28180, "kind": "model", "model": "1.5b", "pid": "P20", "k": 0, "extract": "OK", "entry_model": "title_words", "entry_used": "title_words", "entry_task": "title_words", "n_cases": 6}
+{"task_id": null, "kind": "model", "model": "1.5b", "pid": "P20", "k": 1, "extract": "EXTRACT_FAIL", "entry_model": null, "entry_used": null}
+{"task_id": 28181, "kind": "model", "model": "1.5b", "pid": "P20", "k": 2, "extract": "OK", "entry_model": "count_char", "entry_used": "count_char", "entry_task": "title_words", "n_cases": 6}
+{"task_id": 28182, "kind": "model", "model": "1.5b", "pid": "P20", "k": 3, "extract": "OK", "entry_model": "f", "entry_used": "f", "entry_task": "title_words", "n_cases": 6}
+{"task_id": null, "kind": "model", "model": "1.5b", "pid": "P21", "k": 0, "extract": "EXTRACT_FAIL", "entry_model": null, "entry_used": null}
+{"task_id": null, "kind": "model", "model": "1.5b", "pid": "P21", "k": 1, "extract": "EXTRACT_FAIL", "entry_model": null, "entry_used": null}
+{"task_id": 28183, "kind": "model", "model": "1.5b", "pid": "P21", "k": 2, "extract": "OK", "entry_model": "count_substr", "entry_used": "count_substr", "entry_task": "count_substr", "n_cases": 7}
+{"task_id": 28184, "kind": "model", "model": "1.5b", "pid": "P21", "k": 3, "extract": "OK", "entry_model": "count_substr", "entry_used": "count_substr", "entry_task": "count_substr", "n_cases": 7}
+{"task_id": 28185, "kind": "model", "model": "1.5b", "pid": "P22", "k": 0, "extract": "OK", "entry_model": "swap_case", "entry_used": "swap_case", "entry_task": "swap_case", "n_cases": 6}
+{"task_id": null, "kind": "model", "model": "1.5b", "pid": "P22", "k": 1, "extract": "EXTRACT_FAIL", "entry_model": null, "entry_used": null}
+{"task_id": 28186, "kind": "model", "model": "1.5b", "pid": "P22", "k": 2, "extract": "OK", "entry_model": "count_char", "entry_used": "count_char", "entry_task": "swap_case", "n_cases": 6}
+{"task_id": 28187, "kind": "model", "model": "1.5b", "pid": "P22", "k": 3, "extract": "OK", "entry_model": "swap_case", "entry_used": "swap_case", "entry_task": "swap_case", "n_cases": 6}
+{"task_id": null, "kind": "model", "model": "1.5b", "pid": "P23", "k": 0, "extract": "EXTRACT_FAIL", "entry_model": null, "entry_used": null}
+{"task_id": null, "kind": "model", "model": "1.5b", "pid": "P23", "k": 1, "extract": "EXTRACT_FAIL", "entry_model": null, "entry_used": null}
+{"task_id": 28188, "kind": "model", "model": "1.5b", "pid": "P23", "k": 2, "extract": "OK", "entry_model": "count_char", "entry_used": "count_char", "entry_task": "flatten_sum", "n_cases": 7}
+{"task_id": 28189, "kind": "model", "model": "1.5b", "pid": "P23", "k": 3, "extract": "OK", "entry_model": "f", "entry_used": "f", "entry_task": "flatten_sum", "n_cases": 7}
+{"task_id": null, "kind": "model", "model": "1.5b", "pid": "P24", "k": 0, "extract": "EXTRACT_FAIL", "entry_model": null, "entry_used": null}
+{"task_id": null, "kind": "model", "model": "1.5b", "pid": "P24", "k": 1, "extract": "EXTRACT_FAIL", "entry_model": null, "entry_used": null}
+{"task_id": 28190, "kind": "model", "model": "1.5b", "pid": "P24", "k": 2, "extract": "OK", "entry_model": "add_str", "entry_used": "add_str", "entry_task": "count_leaves", "n_cases": 6}
+{"task_id": null, "kind": "model", "model": "1.5b", "pid": "P24", "k": 3, "extract": "EXTRACT_FAIL", "entry_model": null, "entry_used": null}
+{"task_id": null, "kind": "model", "model": "1.5b", "pid": "P25", "k": 0, "extract": "EXTRACT_FAIL", "entry_model": null, "entry_used": null}
+{"task_id": null, "kind": "model", "model": "1.5b", "pid": "P25", "k": 1, "extract": "EXTRACT_FAIL", "entry_model": null, "entry_used": null}
+{"task_id": 28191, "kind": "model", "model": "1.5b", "pid": "P25", "k": 2, "extract": "OK", "entry_model": "count_char", "entry_used": "count_char", "entry_task": "max_depth", "n_cases": 7}
+{"task_id": 28192, "kind": "model", "model": "1.5b", "pid": "P25", "k": 3, "extract": "OK", "entry_model": "f", "entry_used": "f", "entry_task": "max_depth", "n_cases": 7}
+{"task_id": null, "kind": "model", "model": "1.5b", "pid": "P26", "k": 0, "extract": "EXTRACT_FAIL", "entry_model": null, "entry_used": null}
+{"task_id": null, "kind": "model", "model": "1.5b", "pid": "P26", "k": 1, "extract": "EXTRACT_FAIL", "entry_model": null, "entry_used": null}
+{"task_id": null, "kind": "model", "model": "1.5b", "pid": "P26", "k": 2, "extract": "EXTRACT_FAIL", "entry_model": null, "entry_used": null}
+{"task_id": null, "kind": "model", "model": "1.5b", "pid": "P26", "k": 3, "extract": "EXTRACT_FAIL", "entry_model": null, "entry_used": null}
+{"task_id": 28193, "kind": "model", "model": "1.5b", "pid": "P27", "k": 0, "extract": "OK", "entry_model": "edit_distance", "entry_used": "edit_distance", "entry_task": "edit_distance", "n_cases": 8}
+{"task_id": null, "kind": "model", "model": "1.5b", "pid": "P27", "k": 1, "extract": "EXTRACT_FAIL", "entry_model": null, "entry_used": null}
+{"task_id": 28194, "kind": "model", "model": "1.5b", "pid": "P27", "k": 2, "extract": "OK", "entry_model": "count_char", "entry_used": "count_char", "entry_task": "edit_distance", "n_cases": 8}
+{"task_id": 28195, "kind": "model", "model": "1.5b", "pid": "P27", "k": 3, "extract": "OK", "entry_model": "edit_distance", "entry_used": "edit_distance", "entry_task": "edit_distance", "n_cases": 8}
+{"task_id": 28196, "kind": "model", "model": "1.5b", "pid": "P28", "k": 0, "extract": "OK", "entry_model": "lcs_len", "entry_used": "lcs_len", "entry_task": "lcs_len", "n_cases": 7}
+{"task_id": null, "kind": "model", "model": "1.5b", "pid": "P28", "k": 1, "extract": "EXTRACT_FAIL", "entry_model": null, "entry_used": null}
+{"task_id": 28197, "kind": "model", "model": "1.5b", "pid": "P28", "k": 2, "extract": "OK", "entry_model": "lcs_len", "entry_used": "lcs_len", "entry_task": "lcs_len", "n_cases": 7}
+{"task_id": 28198, "kind": "model", "model": "1.5b", "pid": "P28", "k": 3, "extract": "OK", "entry_model": "lcs_len", "entry_used": "lcs_len", "entry_task": "lcs_len", "n_cases": 7}
+{"task_id": 28199, "kind": "model", "model": "1.5b", "pid": "P29", "k": 0, "extract": "OK", "entry_model": "count_char", "entry_used": "count_char", "entry_task": "coin_change_ways", "n_cases": 7}
+{"task_id": 28200, "kind": "model", "model": "1.5b", "pid": "P29", "k": 1, "extract": "OK", "entry_model": "count_char", "entry_used": "count_char", "entry_task": "coin_change_ways", "n_cases": 7}
+{"task_id": 28201, "kind": "model", "model": "1.5b", "pid": "P29", "k": 2, "extract": "OK", "entry_model": "coin_change_ways", "entry_used": "coin_change_ways", "entry_task": "coin_change_ways", "n_cases": 7}
+{"task_id": 28202, "kind": "model", "model": "1.5b", "pid": "P29", "k": 3, "extract": "OK", "entry_model": "sum_even", "entry_used": "sum_even", "entry_task": "coin_change_ways", "n_cases": 7}
+{"task_id": null, "kind": "model", "model": "1.5b", "pid": "P30", "k": 0, "extract": "EXTRACT_FAIL", "entry_model": null, "entry_used": null}
+{"task_id": 28203, "kind": "model", "model": "1.5b", "pid": "P30", "k": 1, "extract": "OK", "entry_model": "lis_len", "entry_used": "lis_len", "entry_task": "lis_len", "n_cases": 8}
+{"task_id": 28204, "kind": "model", "model": "1.5b", "pid": "P30", "k": 2, "extract": "OK", "entry_model": "lis_len", "entry_used": "lis_len", "entry_task": "lis_len", "n_cases": 8}
+{"task_id": 28205, "kind": "model", "model": "1.5b", "pid": "P30", "k": 3, "extract": "OK", "entry_model": "lis_len", "entry_used": "lis_len", "entry_task": "lis_len", "n_cases": 8}
+{"task_id": 28206, "kind": "model", "model": "1.5b", "pid": "P31", "k": 0, "extract": "OK", "entry_model": "max_subarray_sum", "entry_used": "max_subarray_sum", "entry_task": "max_subarray_sum", "n_cases": 7}
+{"task_id": null, "kind": "model", "model": "1.5b", "pid": "P31", "k": 1, "extract": "EXTRACT_FAIL", "entry_model": null, "entry_used": null}
+{"task_id": null, "kind": "model", "model": "1.5b", "pid": "P31", "k": 2, "extract": "EXTRACT_FAIL", "entry_model": null, "entry_used": null}
+{"task_id": 28207, "kind": "model", "model": "1.5b", "pid": "P31", "k": 3, "extract": "OK", "entry_model": "max_subarray_sum", "entry_used": "max_subarray_sum", "entry_task": "max_subarray_sum", "n_cases": 7}
+{"task_id": 28208, "kind": "model", "model": "1.5b", "pid": "P32", "k": 0, "extract": "OK", "entry_model": "count_char", "entry_used": "count_char", "entry_task": "eval_expr", "n_cases": 8}
+{"task_id": 28209, "kind": "model", "model": "1.5b", "pid": "P32", "k": 1, "extract": "OK", "entry_model": "count_char", "entry_used": "count_char", "entry_task": "eval_expr", "n_cases": 8}
+{"task_id": 28210, "kind": "model", "model": "1.5b", "pid": "P32", "k": 2, "extract": "OK", "entry_model": "count_char", "entry_used": "count_char", "entry_task": "eval_expr", "n_cases": 8}
+{"task_id": 28211, "kind": "model", "model": "1.5b", "pid": "P32", "k": 3, "extract": "OK", "entry_model": "sum_even", "entry_used": "sum_even", "entry_task": "eval_expr", "n_cases": 8}
+{"task_id": 28212, "kind": "model", "model": "1.5b", "pid": "P33", "k": 0, "extract": "OK", "entry_model": "roman_to_int", "entry_used": "roman_to_int", "entry_task": "roman_to_int", "n_cases": 8}
+{"task_id": null, "kind": "model", "model": "1.5b", "pid": "P33", "k": 1, "extract": "EXTRACT_FAIL", "entry_model": null, "entry_used": null}
+{"task_id": 28213, "kind": "model", "model": "1.5b", "pid": "P33", "k": 2, "extract": "OK", "entry_model": "count_char", "entry_used": "count_char", "entry_task": "roman_to_int", "n_cases": 8}
+{"task_id": 28214, "kind": "model", "model": "1.5b", "pid": "P33", "k": 3, "extract": "OK", "entry_model": "roman_to_int", "entry_used": "roman_to_int", "entry_task": "roman_to_int", "n_cases": 8}
+{"task_id": 28215, "kind": "model", "model": "1.5b", "pid": "P34", "k": 0, "extract": "OK", "entry_model": "count_char", "entry_used": "count_char", "entry_task": "int_to_roman", "n_cases": 8}
+{"task_id": null, "kind": "model", "model": "1.5b", "pid": "P34", "k": 1, "extract": "EXTRACT_FAIL", "entry_model": null, "entry_used": null}
+{"task_id": 28216, "kind": "model", "model": "1.5b", "pid": "P34", "k": 2, "extract": "OK", "entry_model": "int_to_roman", "entry_used": "int_to_roman", "entry_task": "int_to_roman", "n_cases": 8}
+{"task_id": 28217, "kind": "model", "model": "1.5b", "pid": "P34", "k": 3, "extract": "OK", "entry_model": "int_to_roman", "entry_used": "int_to_roman", "entry_task": "int_to_roman", "n_cases": 8}
+{"task_id": 28218, "kind": "model", "model": "1.5b", "pid": "P35", "k": 0, "extract": "OK", "entry_model": "int_to_base", "entry_used": "int_to_base", "entry_task": "int_to_base", "n_cases": 8}
+{"task_id": null, "kind": "model", "model": "1.5b", "pid": "P35", "k": 1, "extract": "EXTRACT_FAIL", "entry_model": null, "entry_used": null}
+{"task_id": 28219, "kind": "model", "model": "1.5b", "pid": "P35", "k": 2, "extract": "OK", "entry_model": "count_char", "entry_used": "count_char", "entry_task": "int_to_base", "n_cases": 8}
+{"task_id": 28220, "kind": "model", "model": "1.5b", "pid": "P35", "k": 3, "extract": "OK", "entry_model": "int_to_base", "entry_used": "int_to_base", "entry_task": "int_to_base", "n_cases": 8}
+{"task_id": 28221, "kind": "model", "model": "1.5b", "pid": "P36", "k": 0, "extract": "OK", "entry_model": "count_char", "entry_used": "count_char", "entry_task": "merge_intervals", "n_cases": 7}
+{"task_id": null, "kind": "model", "model": "1.5b", "pid": "P36", "k": 1, "extract": "EXTRACT_FAIL", "entry_model": null, "entry_used": null}
+{"task_id": 28222, "kind": "model", "model": "1.5b", "pid": "P36", "k": 2, "extract": "OK", "entry_model": "count_char", "entry_used": "count_char", "entry_task": "merge_intervals", "n_cases": 7}
+{"task_id": 28223, "kind": "model", "model": "1.5b", "pid": "P36", "k": 3, "extract": "OK", "entry_model": "sum_even", "entry_used": "sum_even", "entry_task": "merge_intervals", "n_cases": 7}
+{"task_id": 28224, "kind": "model", "model": "1.5b", "pid": "P37", "k": 0, "extract": "OK", "entry_model": "f", "entry_used": "f", "entry_task": "insert_interval", "n_cases": 7}
+{"task_id": null, "kind": "model", "model": "1.5b", "pid": "P37", "k": 1, "extract": "EXTRACT_FAIL", "entry_model": null, "entry_used": null}
+{"task_id": 28225, "kind": "model", "model": "1.5b", "pid": "P37", "k": 2, "extract": "OK", "entry_model": "count_char", "entry_used": "count_char", "entry_task": "insert_interval", "n_cases": 7}
+{"task_id": 28226, "kind": "model", "model": "1.5b", "pid": "P37", "k": 3, "extract": "OK", "entry_model": "sum_even", "entry_used": "sum_even", "entry_task": "insert_interval", "n_cases": 7}
+{"task_id": 28227, "kind": "model", "model": "1.5b", "pid": "P38", "k": 0, "extract": "OK", "entry_model": "interval_intersection", "entry_used": "interval_intersection", "entry_task": "interval_intersection", "n_cases": 6}
+{"task_id": 28228, "kind": "model", "model": "1.5b", "pid": "P38", "k": 1, "extract": "OK", "entry_model": "max_k", "entry_used": "max_k", "entry_task": "interval_intersection", "n_cases": 6}
+{"task_id": 28229, "kind": "model", "model": "1.5b", "pid": "P38", "k": 2, "extract": "OK", "entry_model": "count_char", "entry_used": "count_char", "entry_task": "interval_intersection", "n_cases": 6}
+{"task_id": 28230, "kind": "model", "model": "1.5b", "pid": "P38", "k": 3, "extract": "OK", "entry_model": "sum_even", "entry_used": "sum_even", "entry_task": "interval_intersection", "n_cases": 6}
+{"task_id": 28231, "kind": "model", "model": "1.5b", "pid": "P39", "k": 0, "extract": "OK", "entry_model": "total_covered", "entry_used": "total_covered", "entry_task": "total_covered", "n_cases": 8}
+{"task_id": null, "kind": "model", "model": "1.5b", "pid": "P39", "k": 1, "extract": "EXTRACT_FAIL", "entry_model": null, "entry_used": null}
+{"task_id": 28232, "kind": "model", "model": "1.5b", "pid": "P39", "k": 2, "extract": "OK", "entry_model": "total_covered", "entry_used": "total_covered", "entry_task": "total_covered", "n_cases": 8}
+{"task_id": 28233, "kind": "model", "model": "1.5b", "pid": "P39", "k": 3, "extract": "OK", "entry_model": "total_covered", "entry_used": "total_covered", "entry_task": "total_covered", "n_cases": 8}
+{"task_id": null, "kind": "model", "model": "1.5b", "pid": "P40", "k": 0, "extract": "EXTRACT_FAIL", "entry_model": null, "entry_used": null}
+{"task_id": 28234, "kind": "model", "model": "1.5b", "pid": "P40", "k": 1, "extract": "OK", "entry_model": "sum_even", "entry_used": "sum_even", "entry_task": "longest_valid_parens", "n_cases": 8}
+{"task_id": null, "kind": "model", "model": "1.5b", "pid": "P40", "k": 2, "extract": "EXTRACT_FAIL", "entry_model": null, "entry_used": null}
+{"task_id": 28235, "kind": "model", "model": "1.5b", "pid": "P40", "k": 3, "extract": "OK", "entry_model": "longest_valid_parens", "entry_used": "longest_valid_parens", "entry_task": "longest_valid_parens", "n_cases": 8}
+{"task_id": 28236, "kind": "model", "model": "1.5b", "pid": "P41", "k": 0, "extract": "OK", "entry_model": "simplify_path", "entry_used": "simplify_path", "entry_task": "simplify_path", "n_cases": 8}
+{"task_id": 28237, "kind": "model", "model": "1.5b", "pid": "P41", "k": 1, "extract": "OK", "entry_model": "f", "entry_used": "f", "entry_task": "simplify_path", "n_cases": 8}
+{"task_id": 28238, "kind": "model", "model": "1.5b", "pid": "P41", "k": 2, "extract": "OK", "entry_model": "count_char", "entry_used": "count_char", "entry_task": "simplify_path", "n_cases": 8}
+{"task_id": 28239, "kind": "model", "model": "1.5b", "pid": "P41", "k": 3, "extract": "OK", "entry_model": "simplify_path", "entry_used": "simplify_path", "entry_task": "simplify_path", "n_cases": 8}
+{"task_id": null, "kind": "model", "model": "1.5b", "pid": "P42", "k": 0, "extract": "EXTRACT_FAIL", "entry_model": null, "entry_used": null}
+{"task_id": null, "kind": "model", "model": "1.5b", "pid": "P42", "k": 1, "extract": "EXTRACT_FAIL", "entry_model": null, "entry_used": null}
+{"task_id": 28240, "kind": "model", "model": "1.5b", "pid": "P42", "k": 2, "extract": "OK", "entry_model": "min_add_to_valid", "entry_used": "min_add_to_valid", "entry_task": "min_add_to_valid", "n_cases": 8}
+{"task_id": 28241, "kind": "model", "model": "1.5b", "pid": "P42", "k": 3, "extract": "OK", "entry_model": "min_add_to_valid", "entry_used": "min_add_to_valid", "entry_task": "min_add_to_valid", "n_cases": 8}
+{"task_id": null, "kind": "model", "model": "1.5b", "pid": "P43", "k": 0, "extract": "EXTRACT_FAIL", "entry_model": null, "entry_used": null}
+{"task_id": null, "kind": "model", "model": "1.5b", "pid": "P43", "k": 1, "extract": "EXTRACT_FAIL", "entry_model": null, "entry_used": null}
+{"task_id": 28242, "kind": "model", "model": "1.5b", "pid": "P43", "k": 2, "extract": "OK", "entry_model": "remove_outer_parens", "entry_used": "remove_outer_parens", "entry_task": "remove_outer_parens", "n_cases": 8}
+{"task_id": 28243, "kind": "model", "model": "1.5b", "pid": "P43", "k": 3, "extract": "OK", "entry_model": "remove_outer_parens", "entry_used": "remove_outer_parens", "entry_task": "remove_outer_parens", "n_cases": 8}
+{"task_id": 28244, "kind": "model", "model": "1.5b", "pid": "P44", "k": 0, "extract": "OK", "entry_model": "f", "entry_used": "f", "entry_task": "spiral_order", "n_cases": 7}
+{"task_id": 28245, "kind": "model", "model": "1.5b", "pid": "P44", "k": 1, "extract": "OK", "entry_model": "count_char", "entry_used": "count_char", "entry_task": "spiral_order", "n_cases": 7}
+{"task_id": 28246, "kind": "model", "model": "1.5b", "pid": "P44", "k": 2, "extract": "OK", "entry_model": "spiral_order", "entry_used": "spiral_order", "entry_task": "spiral_order", "n_cases": 7}
+{"task_id": 28247, "kind": "model", "model": "1.5b", "pid": "P44", "k": 3, "extract": "OK", "entry_model": "reverse_string", "entry_used": "reverse_string", "entry_task": "spiral_order", "n_cases": 7}
+{"task_id": 28248, "kind": "model", "model": "1.5b", "pid": "P45", "k": 0, "extract": "OK", "entry_model": "rotate90", "entry_used": "rotate90", "entry_task": "rotate90", "n_cases": 7}
+{"task_id": null, "kind": "model", "model": "1.5b", "pid": "P45", "k": 1, "extract": "EXTRACT_FAIL", "entry_model": null, "entry_used": null}
+{"task_id": null, "kind": "model", "model": "1.5b", "pid": "P45", "k": 2, "extract": "EXTRACT_FAIL", "entry_model": null, "entry_used": null}
+{"task_id": 28249, "kind": "model", "model": "1.5b", "pid": "P45", "k": 3, "extract": "OK", "entry_model": "rotate90", "entry_used": "rotate90", "entry_task": "rotate90", "n_cases": 7}
+{"task_id": 28250, "kind": "model", "model": "1.5b", "pid": "P46", "k": 0, "extract": "OK", "entry_model": "count_char", "entry_used": "count_char", "entry_task": "count_islands", "n_cases": 7}
+{"task_id": 28251, "kind": "model", "model": "1.5b", "pid": "P46", "k": 1, "extract": "OK", "entry_model": "count_char", "entry_used": "count_char", "entry_task": "count_islands", "n_cases": 7}
+{"task_id": null, "kind": "model", "model": "1.5b", "pid": "P46", "k": 2, "extract": "EXTRACT_FAIL", "entry_model": null, "entry_used": null}
+{"task_id": 28252, "kind": "model", "model": "1.5b", "pid": "P46", "k": 3, "extract": "OK", "entry_model": "sum_even", "entry_used": "sum_even", "entry_task": "count_islands", "n_cases": 7}
+{"task_id": 28253, "kind": "model", "model": "1.5b", "pid": "P47", "k": 0, "extract": "OK", "entry_model": "transpose", "entry_used": "transpose", "entry_task": "transpose", "n_cases": 6}
+{"task_id": null, "kind": "model", "model": "1.5b", "pid": "P47", "k": 1, "extract": "EXTRACT_FAIL", "entry_model": null, "entry_used": null}
+{"task_id": null, "kind": "model", "model": "1.5b", "pid": "P47", "k": 2, "extract": "EXTRACT_FAIL", "entry_model": null, "entry_used": null}
+{"task_id": 28254, "kind": "model", "model": "1.5b", "pid": "P47", "k": 3, "extract": "OK", "entry_model": "transpose", "entry_used": "transpose", "entry_task": "transpose", "n_cases": 6}
+{"task_id": 28255, "kind": "model", "model": "1.5b", "pid": "P48", "k": 0, "extract": "OK", "entry_model": "longest_palindrome_len", "entry_used": "longest_palindrome_len", "entry_task": "longest_palindrome_len", "n_cases": 8}
+{"task_id": 28256, "kind": "model", "model": "1.5b", "pid": "P48", "k": 1, "extract": "OK", "entry_model": "count_char", "entry_used": "count_char", "entry_task": "longest_palindrome_len", "n_cases": 8}
+{"task_id": 28257, "kind": "model", "model": "1.5b", "pid": "P48", "k": 2, "extract": "OK", "entry_model": "longest_palindrome_len", "entry_used": "longest_palindrome_len", "entry_task": "longest_palindrome_len", "n_cases": 8}
+{"task_id": null, "kind": "model", "model": "1.5b", "pid": "P48", "k": 3, "extract": "EXTRACT_FAIL", "entry_model": null, "entry_used": null}
+{"task_id": 28258, "kind": "model", "model": "1.5b", "pid": "P49", "k": 0, "extract": "OK", "entry_model": "compress", "entry_used": "compress", "entry_task": "compress", "n_cases": 7}
+{"task_id": null, "kind": "model", "model": "1.5b", "pid": "P49", "k": 1, "extract": "EXTRACT_FAIL", "entry_model": null, "entry_used": null}
+{"task_id": 28259, "kind": "model", "model": "1.5b", "pid": "P49", "k": 2, "extract": "OK", "entry_model": "count_char", "entry_used": "count_char", "entry_task": "compress", "n_cases": 7}
+{"task_id": 28260, "kind": "model", "model": "1.5b", "pid": "P49", "k": 3, "extract": "OK", "entry_model": "compress", "entry_used": "compress", "entry_task": "compress", "n_cases": 7}
+{"task_id": 28261, "kind": "model", "model": "1.5b", "pid": "P50", "k": 0, "extract": "OK", "entry_model": "count_char", "entry_used": "count_char", "entry_task": "justify_lines", "n_cases": 7}
+{"task_id": 28262, "kind": "model", "model": "1.5b", "pid": "P50", "k": 1, "extract": "OK", "entry_model": "count_char", "entry_used": "count_char", "entry_task": "justify_lines", "n_cases": 7}
+{"task_id": 28263, "kind": "model", "model": "1.5b", "pid": "P50", "k": 2, "extract": "OK", "entry_model": "count_char", "entry_used": "count_char", "entry_task": "justify_lines", "n_cases": 7}
+{"task_id": 28264, "kind": "model", "model": "1.5b", "pid": "P50", "k": 3, "extract": "OK", "entry_model": "reverse_string", "entry_used": "reverse_string", "entry_task": "justify_lines", "n_cases": 7}
+{"task_id": null, "kind": "model", "model": "1.5b", "pid": "P51", "k": 0, "extract": "EXTRACT_FAIL", "entry_model": null, "entry_used": null}
+{"task_id": null, "kind": "model", "model": "1.5b", "pid": "P51", "k": 1, "extract": "EXTRACT_FAIL", "entry_model": null, "entry_used": null}
+{"task_id": 28265, "kind": "model", "model": "1.5b", "pid": "P51", "k": 2, "extract": "OK", "entry_model": "collapse_adjacent", "entry_used": "collapse_adjacent", "entry_task": "collapse_adjacent", "n_cases": 7}
+{"task_id": 28266, "kind": "model", "model": "1.5b", "pid": "P51", "k": 3, "extract": "OK", "entry_model": "collapse_adjacent", "entry_used": "collapse_adjacent", "entry_task": "collapse_adjacent", "n_cases": 7}
+{"task_id": null, "kind": "model", "model": "1.5b", "pid": "P52", "k": 0, "extract": "EXTRACT_FAIL", "entry_model": null, "entry_used": null}
+{"task_id": 28267, "kind": "model", "model": "1.5b", "pid": "P52", "k": 1, "extract": "OK", "entry_model": "count_char", "entry_used": "count_char", "entry_task": "longest_common_prefix", "n_cases": 7}
+{"task_id": 28268, "kind": "model", "model": "1.5b", "pid": "P52", "k": 2, "extract": "OK", "entry_model": "longest_common_prefix", "entry_used": "longest_common_prefix", "entry_task": "longest_common_prefix", "n_cases": 7}
+{"task_id": 28269, "kind": "model", "model": "1.5b", "pid": "P52", "k": 3, "extract": "OK", "entry_model": "longest_common_prefix", "entry_used": "longest_common_prefix", "entry_task": "longest_common_prefix", "n_cases": 7}
+{"task_id": 29001, "kind": "control", "model": null, "pid": "P01", "k": null, "extract": "control", "entry_model": null, "entry_used": "digit_sum", "entry_task": "digit_sum", "n_cases": 6}
+{"task_id": 29002, "kind": "control", "model": null, "pid": "P02", "k": null, "extract": "control", "entry_model": null, "entry_used": "max_gap", "entry_task": "max_gap", "n_cases": 6}
+{"task_id": 29003, "kind": "control", "model": null, "pid": "P03", "k": null, "extract": "control", "entry_model": null, "entry_used": "sum_multiples", "entry_task": "sum_multiples", "n_cases": 6}
+{"task_id": 29004, "kind": "control", "model": null, "pid": "P04", "k": null, "extract": "control", "entry_model": null, "entry_used": "count_primes_below", "entry_task": "count_primes_below", "n_cases": 7}
+{"task_id": 29005, "kind": "control", "model": null, "pid": "P05", "k": null, "extract": "control", "entry_model": null, "entry_used": "lcm", "entry_task": "lcm", "n_cases": 7}
+{"task_id": 29006, "kind": "control", "model": null, "pid": "P06", "k": null, "extract": "control", "entry_model": null, "entry_used": "second_largest", "entry_task": "second_largest", "n_cases": 6}
+{"task_id": 29007, "kind": "control", "model": null, "pid": "P07", "k": null, "extract": "control", "entry_model": null, "entry_used": "digit_root", "entry_task": "digit_root", "n_cases": 6}
+{"task_id": 29008, "kind": "control", "model": null, "pid": "P08", "k": null, "extract": "control", "entry_model": null, "entry_used": "count_inversions", "entry_task": "count_inversions", "n_cases": 7}
+{"task_id": 29009, "kind": "control", "model": null, "pid": "P09", "k": null, "extract": "control", "entry_model": null, "entry_used": "is_armstrong", "entry_task": "is_armstrong", "n_cases": 7}
+{"task_id": 29010, "kind": "control", "model": null, "pid": "P10", "k": null, "extract": "control", "entry_model": null, "entry_used": "clamp_list", "entry_task": "clamp_list", "n_cases": 6}
+{"task_id": 29011, "kind": "control", "model": null, "pid": "P11", "k": null, "extract": "control", "entry_model": null, "entry_used": "binary_gap", "entry_task": "binary_gap", "n_cases": 7}
+{"task_id": 29012, "kind": "control", "model": null, "pid": "P12", "k": null, "extract": "control", "entry_model": null, "entry_used": "count_divisors", "entry_task": "count_divisors", "n_cases": 7}
+{"task_id": 29013, "kind": "control", "model": null, "pid": "P13", "k": null, "extract": "control", "entry_model": null, "entry_used": "reverse_words", "entry_task": "reverse_words", "n_cases": 6}
+{"task_id": 29014, "kind": "control", "model": null, "pid": "P14", "k": null, "extract": "control", "entry_model": null, "entry_used": "is_palindrome", "entry_task": "is_palindrome", "n_cases": 6}
+{"task_id": 29015, "kind": "control", "model": null, "pid": "P15", "k": null, "extract": "control", "entry_model": null, "entry_used": "count_vowels", "entry_task": "count_vowels", "n_cases": 6}
+{"task_id": 29016, "kind": "control", "model": null, "pid": "P16", "k": null, "extract": "control", "entry_model": null, "entry_used": "run_length_encode", "entry_task": "run_length_encode", "n_cases": 7}
+{"task_id": 29017, "kind": "control", "model": null, "pid": "P17", "k": null, "extract": "control", "entry_model": null, "entry_used": "remove_dups", "entry_task": "remove_dups", "n_cases": 7}
+{"task_id": 29018, "kind": "control", "model": null, "pid": "P18", "k": null, "extract": "control", "entry_model": null, "entry_used": "caesar_shift", "entry_task": "caesar_shift", "n_cases": 7}
+{"task_id": 29019, "kind": "control", "model": null, "pid": "P19", "k": null, "extract": "control", "entry_model": null, "entry_used": "longest_word", "entry_task": "longest_word", "n_cases": 6}
+{"task_id": 29020, "kind": "control", "model": null, "pid": "P20", "k": null, "extract": "control", "entry_model": null, "entry_used": "title_words", "entry_task": "title_words", "n_cases": 6}
+{"task_id": 29021, "kind": "control", "model": null, "pid": "P21", "k": null, "extract": "control", "entry_model": null, "entry_used": "count_substr", "entry_task": "count_substr", "n_cases": 7}
+{"task_id": 29022, "kind": "control", "model": null, "pid": "P22", "k": null, "extract": "control", "entry_model": null, "entry_used": "swap_case", "entry_task": "swap_case", "n_cases": 6}
+{"task_id": 29023, "kind": "control", "model": null, "pid": "P23", "k": null, "extract": "control", "entry_model": null, "entry_used": "flatten_sum", "entry_task": "flatten_sum", "n_cases": 7}
+{"task_id": 29024, "kind": "control", "model": null, "pid": "P24", "k": null, "extract": "control", "entry_model": null, "entry_used": "count_leaves", "entry_task": "count_leaves", "n_cases": 6}
+{"task_id": 29025, "kind": "control", "model": null, "pid": "P25", "k": null, "extract": "control", "entry_model": null, "entry_used": "max_depth", "entry_task": "max_depth", "n_cases": 7}
+{"task_id": 29026, "kind": "control", "model": null, "pid": "P26", "k": null, "extract": "control", "entry_model": null, "entry_used": "sum_by_depth", "entry_task": "sum_by_depth", "n_cases": 6}
+{"task_id": 29027, "kind": "control", "model": null, "pid": "P27", "k": null, "extract": "control", "entry_model": null, "entry_used": "edit_distance", "entry_task": "edit_distance", "n_cases": 8}
+{"task_id": 29028, "kind": "control", "model": null, "pid": "P28", "k": null, "extract": "control", "entry_model": null, "entry_used": "lcs_len", "entry_task": "lcs_len", "n_cases": 7}
+{"task_id": 29029, "kind": "control", "model": null, "pid": "P29", "k": null, "extract": "control", "entry_model": null, "entry_used": "coin_change_ways", "entry_task": "coin_change_ways", "n_cases": 7}
+{"task_id": 29030, "kind": "control", "model": null, "pid": "P30", "k": null, "extract": "control", "entry_model": null, "entry_used": "lis_len", "entry_task": "lis_len", "n_cases": 8}
+{"task_id": 29031, "kind": "control", "model": null, "pid": "P31", "k": null, "extract": "control", "entry_model": null, "entry_used": "max_subarray_sum", "entry_task": "max_subarray_sum", "n_cases": 7}
+{"task_id": 29032, "kind": "control", "model": null, "pid": "P32", "k": null, "extract": "control", "entry_model": null, "entry_used": "eval_expr", "entry_task": "eval_expr", "n_cases": 8}
+{"task_id": 29033, "kind": "control", "model": null, "pid": "P33", "k": null, "extract": "control", "entry_model": null, "entry_used": "roman_to_int", "entry_task": "roman_to_int", "n_cases": 8}
+{"task_id": 29034, "kind": "control", "model": null, "pid": "P34", "k": null, "extract": "control", "entry_model": null, "entry_used": "int_to_roman", "entry_task": "int_to_roman", "n_cases": 8}
+{"task_id": 29035, "kind": "control", "model": null, "pid": "P35", "k": null, "extract": "control", "entry_model": null, "entry_used": "int_to_base", "entry_task": "int_to_base", "n_cases": 8}
+{"task_id": 29036, "kind": "control", "model": null, "pid": "P36", "k": null, "extract": "control", "entry_model": null, "entry_used": "merge_intervals", "entry_task": "merge_intervals", "n_cases": 7}
+{"task_id": 29037, "kind": "control", "model": null, "pid": "P37", "k": null, "extract": "control", "entry_model": null, "entry_used": "insert_interval", "entry_task": "insert_interval", "n_cases": 7}
+{"task_id": 29038, "kind": "control", "model": null, "pid": "P38", "k": null, "extract": "control", "entry_model": null, "entry_used": "interval_intersection", "entry_task": "interval_intersection", "n_cases": 6}
+{"task_id": 29039, "kind": "control", "model": null, "pid": "P39", "k": null, "extract": "control", "entry_model": null, "entry_used": "total_covered", "entry_task": "total_covered", "n_cases": 8}
+{"task_id": 29040, "kind": "control", "model": null, "pid": "P40", "k": null, "extract": "control", "entry_model": null, "entry_used": "longest_valid_parens", "entry_task": "longest_valid_parens", "n_cases": 8}
+{"task_id": 29041, "kind": "control", "model": null, "pid": "P41", "k": null, "extract": "control", "entry_model": null, "entry_used": "simplify_path", "entry_task": "simplify_path", "n_cases": 8}
+{"task_id": 29042, "kind": "control", "model": null, "pid": "P42", "k": null, "extract": "control", "entry_model": null, "entry_used": "min_add_to_valid", "entry_task": "min_add_to_valid", "n_cases": 8}
+{"task_id": 29043, "kind": "control", "model": null, "pid": "P43", "k": null, "extract": "control", "entry_model": null, "entry_used": "remove_outer_parens", "entry_task": "remove_outer_parens", "n_cases": 8}
+{"task_id": 29044, "kind": "control", "model": null, "pid": "P44", "k": null, "extract": "control", "entry_model": null, "entry_used": "spiral_order", "entry_task": "spiral_order", "n_cases": 7}
+{"task_id": 29045, "kind": "control", "model": null, "pid": "P45", "k": null, "extract": "control", "entry_model": null, "entry_used": "rotate90", "entry_task": "rotate90", "n_cases": 7}
+{"task_id": 29046, "kind": "control", "model": null, "pid": "P46", "k": null, "extract": "control", "entry_model": null, "entry_used": "count_islands", "entry_task": "count_islands", "n_cases": 7}
+{"task_id": 29047, "kind": "control", "model": null, "pid": "P47", "k": null, "extract": "control", "entry_model": null, "entry_used": "transpose", "entry_task": "transpose", "n_cases": 6}
+{"task_id": 29048, "kind": "control", "model": null, "pid": "P48", "k": null, "extract": "control", "entry_model": null, "entry_used": "longest_palindrome_len", "entry_task": "longest_palindrome_len", "n_cases": 8}
+{"task_id": 29049, "kind": "control", "model": null, "pid": "P49", "k": null, "extract": "control", "entry_model": null, "entry_used": "compress", "entry_task": "compress", "n_cases": 7}
+{"task_id": 29050, "kind": "control", "model": null, "pid": "P50", "k": null, "extract": "control", "entry_model": null, "entry_used": "justify_lines", "entry_task": "justify_lines", "n_cases": 7}
+{"task_id": 29051, "kind": "control", "model": null, "pid": "P51", "k": null, "extract": "control", "entry_model": null, "entry_used": "collapse_adjacent", "entry_task": "collapse_adjacent", "n_cases": 7}
+{"task_id": 29052, "kind": "control", "model": null, "pid": "P52", "k": null, "extract": "control", "entry_model": null, "entry_used": "longest_common_prefix", "entry_task": "longest_common_prefix", "n_cases": 7}

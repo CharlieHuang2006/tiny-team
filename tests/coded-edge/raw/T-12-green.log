@@ -1,0 +1,293 @@
+...........................................booting: draining 0s
+[00] seed=5 repeat=True t=0.0 copies=6
+[01] seed=6 repeat=True t=0.0 copies=6
+~/.cline/data/workspaces/chat/learning-loop/mini-team/测试/coded/tests/test_drivers.py:155: ResourceWarning: unclosed file <_io.TextIOWrapper name='/var/folders/x2/4lt__6_x023gbb3r2n93mhv00000gn/T/tmpoww857j0/crc-summary.json' mode='r' encoding='utf-8'>
+  s = json.load(open(summ, encoding="utf-8"))["summary"]
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+.{
+ "arrived": {
+  "max": 3,
+  "median": 3.0,
+  "min": 3,
+  "n": 2
+ },
+ "block_rows": 10,
+ "coded_attempts": 2,
+ "coded_ok": 2,
+ "coded_t_all_s": {
+  "n": 0
+ },
+ "coded_t_k_s": {
+  "n": 0
+ },
+ "decode_ms": {
+  "max": 0.0,
+  "median": 0.0,
+  "min": 0.0,
+  "n": 2
+ },
+ "encoding": "repeat",
+ "k": 1,
+ "line_bytes_here": 240,
+ "line_cap_bytes": 254,
+ "max_block_rows_here": 10,
+ "max_cells_per_shard": 64,
+ "n": 3,
+ "physical_copies": {
+  "max": 6,
+  "median": 6.0,
+  "min": 6,
+  "n": 2
+ },
+ "redundancy": 3.0,
+ "rejected": {
+  "max": 0,
+  "median": 0.0,
+  "min": 0,
+  "n": 2
+ },
+ "req_bytes": {
+  "max": 74,
+  "median": 74.0,
+  "min": 74,
+  "n": 2
+ },
+ "runs": 2,
+ "seed": 5,
+ "task": "crc",
+ "to_local": [],
+ "vec_len": 4
+}
+booting: draining 0s
+[00] seed=11 coded=True t_k=0.0 copies=5 direct=True t=0.0 local=0.011ms
+~/.cline/data/workspaces/chat/learning-loop/mini-team/测试/coded/tests/test_drivers.py:139: ResourceWarning: unclosed file <_io.TextIOWrapper name='/var/folders/x2/4lt__6_x023gbb3r2n93mhv00000gn/T/tmph3ao2ks9/local-summary.json' mode='r' encoding='utf-8'>
+  data = json.load(open(summ, encoding="utf-8"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+~/.cline/data/workspaces/chat/learning-loop/mini-team/测试/coded/tests/test_drivers.py:142: ResourceWarning: unclosed file <_io.TextIOWrapper name='/var/folders/x2/4lt__6_x023gbb3r2n93mhv00000gn/T/tmph3ao2ks9/local.jsonl' mode='r' encoding='utf-8'>
+  vias = [json.loads(x)["via"] for x in open(out, encoding="utf-8")]
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+.{
+ "arrived": {
+  "max": 3,
+  "median": 3,
+  "min": 3,
+  "n": 1
+ },
+ "block_rows": 9,
+ "coded_attempts": 1,
+ "coded_ok": 1,
+ "coded_t_all_s": {
+  "n": 0
+ },
+ "coded_t_k_s": {
+  "n": 0
+ },
+ "decode_ms": {
+  "max": 0.034,
+  "median": 0.034,
+  "min": 0.034,
+  "n": 1
+ },
+ "direct_bytes": {
+  "max": 223,
+  "median": 223,
+  "min": 223,
+  "n": 1
+ },
+ "direct_ok": 1,
+ "direct_t_s": {
+  "max": 0.0,
+  "median": 0.0,
+  "min": 0.0,
+  "n": 1
+ },
+ "encoding": "parity",
+ "k": 2,
+ "line_bytes_here": 223,
+ "line_cap_bytes": 254,
+ "local_ms": {
+  "max": 0.011,
+  "median": 0.011,
+  "min": 0.011,
+  "n": 1
+ },
+ "max_block_rows_here": 10,
+ "max_cells_per_shard": 64,
+ "n": 3,
+ "physical_copies": {
+  "max": 5,
+  "median": 5,
+  "min": 5,
+  "n": 1
+ },
+ "redundancy": 1.5,
+ "rejected": {
+  "max": 0,
+  "median": 0,
+  "min": 0,
+  "n": 1
+ },
+ "req_bytes": {
+  "max": 239,
+  "median": 239,
+  "min": 239,
+  "n": 1
+ },
+ "runs": 1,
+ "seed": 11,
+ "task": "mv",
+ "to_local": [
+  0
+ ],
+ "vec_len": 4
+}
+booting: draining 0s
+[00] seed=7 coded=True t_k=0.0 copies=6 direct=True t=0.0 local=0.010ms
+[01] seed=8 coded=True t_k=0.0 copies=6 direct=True t=0.0 local=0.010ms
+[02] seed=9 coded=True t_k=0.0 copies=6 direct=True t=0.0 local=0.012ms
+~/.cline/data/workspaces/chat/learning-loop/mini-team/测试/coded/tests/test_drivers.py:112: ResourceWarning: unclosed file <_io.TextIOWrapper name='/var/folders/x2/4lt__6_x023gbb3r2n93mhv00000gn/T/tmppu9nw8fy/mv-summary.json' mode='r' encoding='utf-8'>
+  data = json.load(open(summ, encoding="utf-8"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+..{
+ "arrived": {
+  "max": 3,
+  "median": 3,
+  "min": 3,
+  "n": 3
+ },
+ "block_rows": 10,
+ "coded_attempts": 3,
+ "coded_ok": 3,
+ "coded_t_all_s": {
+  "n": 0
+ },
+ "coded_t_k_s": {
+  "n": 0
+ },
+ "decode_ms": {
+  "max": 0.032,
+  "median": 0.031,
+  "min": 0.031,
+  "n": 3
+ },
+ "direct_bytes": {
+  "max": 240,
+  "median": 240,
+  "min": 240,
+  "n": 3
+ },
+ "direct_ok": 3,
+ "direct_t_s": {
+  "max": 0.0,
+  "median": 0.0,
+  "min": 0.0,
+  "n": 2
+ },
+ "encoding": "parity",
+ "k": 2,
+ "line_bytes_here": 240,
+ "line_cap_bytes": 254,
+ "local_ms": {
+  "max": 0.012,
+  "median": 0.01,
+  "min": 0.01,
+  "n": 3
+ },
+ "max_block_rows_here": 10,
+ "max_cells_per_shard": 64,
+ "n": 3,
+ "physical_copies": {
+  "max": 6,
+  "median": 6,
+  "min": 6,
+  "n": 3
+ },
+ "redundancy": 1.5,
+ "rejected": {
+  "max": 0,
+  "median": 0,
+  "min": 0,
+  "n": 3
+ },
+ "req_bytes": {
+  "max": 237,
+  "median": 237,
+  "min": 237,
+  "n": 3
+ },
+ "runs": 3,
+ "seed": 7,
+ "task": "mv",
+ "to_local": [],
+ "vec_len": 4
+}
+booting: draining 0s
+{"arrived": [0, 1], "case": "drop-one-of-parity", "expect": "decode", "observed": "decoded", "ok": true, "rejected": 0, "t_s": 0.0}
+{"arrived": [0, 3], "case": "drop-two-of-four", "expect": "decode", "observed": "decoded", "ok": true, "rejected": 0, "t_s": 0.0}
+{"arrived": [1], "case": "drop-too-many", "expect": "refuse", "observed": "refused: 1 of 4 shards arrived, need 2", "ok": true, "rejected": 0, "t_s": 0.0}
+{"arrived": [0, 1], "case": "silent-copies-d1", "expect": "decode", "observed": "decoded", "ok": true, "rejected": 0, "t_s": 0.0}
+{"arrived": [0, 1], "case": "bad-checksum-f1", "expect": "decode", "observed": "decoded", "ok": true, "rejected": 2, "t_s": 0.002}
+{"arrived": [0, 1, 2], "case": "self-consistent-wrong-f2-spare", "expect": "refuse", "observed": "refused: k-subsets (0, 1) and (0, 2) decode differently: at least one of shards [0, 1, 2] is wrong", "ok": true, "rejected": 0, "t_s": 0.003}
+{"arrived": [0, 2], "case": "self-consistent-wrong-f2-minimum", "expect": "false_accept", "observed": "decoded", "ok": true, "rejected": 0, "t_s": 0.002}
+{"arrived": [0, 1], "case": "straggler-y1500", "expect": "decode", "observed": "decoded", "ok": true, "rejected": 0, "t_s": 0.002}
+{"arrived": [0, 1, 2], "case": "repeat-agree", "expect": "ok", "observed": "decoded", "ok": true, "rejected": 0, "t_s": 0.001}
+{"arrived": [0, 1, 2], "case": "repeat-f2-disagree", "expect": "refuse", "observed": "refused: copies disagree: ['f36e92f2', 'f36e92f3']", "ok": true, "rejected": 0, "t_s": 0.0}
+{"arrived": [0], "case": "repeat-d1-silent", "expect": "ok", "observed": "decoded", "ok": true, "rejected": 0, "t_s": 0.0}
+~/.cline/data/workspaces/chat/learning-loop/mini-team/测试/coded/tests/test_drivers.py:169: ResourceWarning: unclosed file <_io.TextIOWrapper name='/var/folders/x2/4lt__6_x023gbb3r2n93mhv00000gn/T/tmprgfhn43s/faults-summary.json' mode='r' encoding='utf-8'>
+  data = json.load(open(summ, encoding="utf-8"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+...................................................
+----------------------------------------------------------------------
+Ran 98 tests in 4.408s
+
+OK
+{
+ "all_expected": true,
+ "cases": {
+  "bad-checksum-f1": {
+   "n": 1,
+   "ok": 1
+  },
+  "drop-one-of-parity": {
+   "n": 1,
+   "ok": 1
+  },
+  "drop-too-many": {
+   "n": 1,
+   "ok": 1
+  },
+  "drop-two-of-four": {
+   "n": 1,
+   "ok": 1
+  },
+  "repeat-agree": {
+   "n": 1,
+   "ok": 1
+  },
+  "repeat-d1-silent": {
+   "n": 1,
+   "ok": 1
+  },
+  "repeat-f2-disagree": {
+   "n": 1,
+   "ok": 1
+  },
+  "self-consistent-wrong-f2-minimum": {
+   "n": 1,
+   "ok": 1
+  },
+  "self-consistent-wrong-f2-spare": {
+   "n": 1,
+   "ok": 1
+  },
+  "silent-copies-d1": {
+   "n": 1,
+   "ok": 1
+  },
+  "straggler-y1500": {
+   "n": 1,
+   "ok": 1
+  }
+ },
+ "runs": 1
+}

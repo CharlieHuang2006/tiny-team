@@ -1,0 +1,14 @@
+{
+  "task_id": 2228,
+  "entry": "count_perfect_squares",
+  "src": "def count_perfect_squares(a, b):\n    count = 0\n    n = a\n    while n <= b:\n        if _is_square(n):\n            count += 1\n        n += 1\n    return count\n\n\ndef _is_square(n):\n    r = _int_sqrt(n)\n    if r * r == n:\n        return True\n    return False\n\n\ndef _int_sqrt(n):\n    low = 0\n    high = n\n    while low <= high:\n        mid = (low + high) // 2\n        if mid * mid <= n:\n            low = mid + 1\n        else:\n            high = mid - 1\n    return high\n",
+  "cases": [
+    {"case_id": 0, "args": [0, 0], "expect": 1},
+    {"case_id": 1, "args": [1, 1], "expect": 1},
+    {"case_id": 2, "args": [1, 10], "expect": 3},
+    {"case_id": 3, "args": [2, 3], "expect": 0},
+    {"case_id": 4, "args": [10, 20], "expect": 1},
+    {"case_id": 5, "args": [1, 100], "expect": 10},
+    {"case_id": 6, "args": [50, 50], "expect": 0}
+  ]
+}

@@ -1,0 +1,129 @@
+..............EEEE.........usage: python3.15 -m unittest [-h] [--runs RUNS] [--seed SEED] [--only ONLY]
+                              [--encodings ENCODINGS] [--profiles PROFILES]
+                              [--out-dir OUT_DIR] [--mutation]
+                              [--policy {accept_k,strict}] [--quiet]
+python3.15 -m unittest: error: unrecognized arguments: --suffix -v2
+EFF.............EEE..F.
+======================================================================
+ERROR: test_accept_k_switch_keeps_the_old_behaviour (coded.tests.test_dispatch.TestStrictDefault.test_accept_k_switch_keeps_the_old_behaviour)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "~/.cline/data/workspaces/chat/learning-loop/mini-team/测试/coded/tests/test_dispatch.py", line 176, in test_accept_k_switch_keeps_the_old_behaviour
+    res = dispatch.run_coded_mv(link, self.task, "parity", 3, 2, timeout=0.3,
+                                gap=0, policy="accept_k")
+TypeError: run_coded_mv() got an unexpected keyword argument 'policy'
+
+======================================================================
+ERROR: test_default_refuses_exactly_k_and_returns_no_ok_answer (coded.tests.test_dispatch.TestStrictDefault.test_default_refuses_exactly_k_and_returns_no_ok_answer)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "~/.cline/data/workspaces/chat/learning-loop/mini-team/测试/coded/tests/test_dispatch.py", line 165, in test_default_refuses_exactly_k_and_returns_no_ok_answer
+    with self.assertRaises(dispatch.Unverified) as ctx:
+                           ^^^^^^^^^^^^^^^^^^^
+AttributeError: module 'dispatch' has no attribute 'Unverified'
+
+======================================================================
+ERROR: test_k_plus_one_still_answers_under_the_default (coded.tests.test_dispatch.TestStrictDefault.test_k_plus_one_still_answers_under_the_default)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "~/.cline/data/workspaces/chat/learning-loop/mini-team/测试/coded/tests/test_dispatch.py", line 188, in test_k_plus_one_still_answers_under_the_default
+    self.assertEqual(res["status"], "verified")
+                     ~~~^^^^^^^^^^
+KeyError: 'status'
+
+======================================================================
+ERROR: test_unknown_policy_is_refused (coded.tests.test_dispatch.TestStrictDefault.test_unknown_policy_is_refused)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "~/.cline/data/workspaces/chat/learning-loop/mini-team/测试/coded/tests/test_dispatch.py", line 192, in test_unknown_policy_is_refused
+    dispatch.run_coded_mv(FakeLink([]), self.task, "parity", 3, 2,
+    ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                          timeout=0.3, gap=0, policy="yolo")
+                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: run_coded_mv() got an unexpected keyword argument 'policy'
+
+======================================================================
+ERROR: test_cli_default_is_strict_and_writes_v2_names_only_when_asked (coded.tests.test_matrix.TestStrictIsTheDefault.test_cli_default_is_strict_and_writes_v2_names_only_when_asked)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "~/.cline/data/workspaces/chat/learning-loop/mini-team/测试/coded/tests/test_matrix.py", line 109, in test_cli_default_is_strict_and_writes_v2_names_only_when_asked
+    code = matrix.main(["--runs", "1", "--only", "F1", "--out-dir", tmp,
+                        "--quiet", "--suffix", "-v2"])
+  File "~/.cline/data/workspaces/chat/learning-loop/mini-team/测试/coded/matrix.py", line 394, in main
+    args = ap.parse_args(argv)
+  File "/opt/homebrew/Cellar/python@3.15/3.15.2/Frameworks/Python.framework/Versions/3.15/lib/python3.15/argparse.py", line 2153, in parse_args
+    self.error(msg)
+    ~~~~~~~~~~^^^^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.2/Frameworks/Python.framework/Versions/3.15/lib/python3.15/argparse.py", line 2958, in error
+    self.exit(2, fmt % args)
+    ~~~~~~~~~^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.2/Frameworks/Python.framework/Versions/3.15/lib/python3.15/argparse.py", line 2940, in exit
+    _sys.exit(status)
+    ~~~~~~~~~^^^^^^^^
+SystemExit: 2
+
+======================================================================
+ERROR: test_a_late_reply_is_not_delivered_inside_the_window (coded.tests.test_simlink.TestMeasuredWindow.test_a_late_reply_is_not_delivered_inside_the_window)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "~/.cline/data/workspaces/chat/learning-loop/mini-team/测试/coded/tests/test_simlink.py", line 175, in test_a_late_reply_is_not_delivered_inside_the_window
+    self.assertTrue(link.n_late > 0, "this seed must produce some late replies")
+                    ^^^^^^^^^^^
+AttributeError: 'SimLink' object has no attribute 'n_late'
+
+======================================================================
+ERROR: test_fields_add_up_to_the_thirty_singles (coded.tests.test_simlink.TestMeasuredWindow.test_fields_add_up_to_the_thirty_singles)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "~/.cline/data/workspaces/chat/learning-loop/mini-team/测试/coded/tests/test_simlink.py", line 154, in test_fields_add_up_to_the_thirty_singles
+    self.assertEqual(m["land_landed"], 7)
+                     ~^^^^^^^^^^^^^^^
+KeyError: 'land_landed'
+
+======================================================================
+ERROR: test_note_and_source_quote_the_same_numbers (coded.tests.test_simlink.TestMeasuredWindow.test_note_and_source_quote_the_same_numbers)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "~/.cline/data/workspaces/chat/learning-loop/mini-team/测试/coded/tests/test_simlink.py", line 163, in test_note_and_source_quote_the_same_numbers
+    self.assertIn("%d of %d" % (m["land_landed"], m["land_sent"]), m["note"])
+                                ~^^^^^^^^^^^^^^^
+KeyError: 'land_landed'
+
+======================================================================
+FAIL: test_decide_defaults_to_strict (coded.tests.test_matrix.TestStrictIsTheDefault.test_decide_defaults_to_strict)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "~/.cline/data/workspaces/chat/learning-loop/mini-team/测试/coded/tests/test_matrix.py", line 99, in test_decide_defaults_to_strict
+    self.assertEqual(d["outcome"], "refused_unverified")
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: 'decoded' != 'refused_unverified'
+- decoded
++ refused_unverified
+
+
+======================================================================
+FAIL: test_run_mv_records_the_default_policy (coded.tests.test_matrix.TestStrictIsTheDefault.test_run_mv_records_the_default_policy)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "~/.cline/data/workspaces/chat/learning-loop/mini-team/测试/coded/tests/test_matrix.py", line 105, in test_run_mv_records_the_default_policy
+    self.assertEqual(row["policy"], "strict")
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: 'accept_k' != 'strict'
+- accept_k
++ strict
+
+
+======================================================================
+FAIL: test_measured_window_rate_is_seven_of_thirty (coded.tests.test_simlink.TestProfiles.test_measured_window_rate_is_seven_of_thirty)
+T-12 C: the 6 s window is the honest denominator - 7 paired, not 11.
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "~/.cline/data/workspaces/chat/learning-loop/mini-team/测试/coded/tests/test_simlink.py", line 101, in test_measured_window_rate_is_seven_of_thirty
+    self.assertLess(ratio, 0.28)
+    ~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+AssertionError: 0.37233333333333335 not less than 0.28
+
+----------------------------------------------------------------------
+Ran 50 tests in 1.295s
+
+FAILED (failures=3, errors=8)

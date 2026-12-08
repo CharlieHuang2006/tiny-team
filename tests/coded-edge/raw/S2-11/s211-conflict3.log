@@ -1,0 +1,55 @@
+round 1 id 539929 written
+round 1 id 539930 written
+round 1 id 539931 written
+round 1 id 539932 written
+round 1 id 539933 written
+round 1 id 539934 written
+round 1 id 539935 written
+round 1 id 539936 written
+round 1 id 539937 written
+round 1 id 539938 written
+round 1 id 539939 written
+round 1 id 539940 written
+round 1 id 539941 written
+round 1 id 539942 written
+round 1 id 539943 written
+round 2 id 539929 conflict
+round 2 id 539930 conflict
+round 2 id 539931 conflict
+round 2 id 539932 conflict
+round 2 id 539933 conflict
+round 2 id 539934 conflict
+round 2 id 539935 conflict
+round 2 id 539936 conflict
+round 2 id 539937 conflict
+round 2 id 539938 conflict
+round 2 id 539939 conflict
+round 2 id 539940 conflict
+round 2 id 539941 conflict
+round 2 id 539942 conflict
+round 2 id 539943 conflict
+{
+ "card": [],
+ "conflicts": 15,
+ "fetch": "records 0, missing 15, requests 8, fragments 0, first pass 15 holes, repaired 0",
+ "heartbeat_records": 0,
+ "id0": 539929,
+ "lost": 0,
+ "receipts": 15,
+ "receipts_equal_records": false,
+ "records_in_window": 0,
+ "round1": {
+  "conflict": 0,
+  "lost": 0,
+  "written": 15
+ },
+ "round2": {
+  "conflict": 15,
+  "lost": 0,
+  "written": 0
+ },
+ "seq_window": [
+  11306,
+  11321
+ ]
+}

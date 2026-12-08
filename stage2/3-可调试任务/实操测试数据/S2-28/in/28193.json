@@ -1,0 +1,71 @@
+{
+ "task_id": 28193,
+ "entry": "edit_distance",
+ "src": "def edit_distance(a, b):\n    n = 0\n    for i in range(len(a)):\n        for j in range(len(b)):\n            if a[i] == b[j]:\n                n += 1\n            else:\n                n += 1\n    return n\n",
+ "cases": [
+  {
+   "case_id": 0,
+   "args": [
+    "",
+    ""
+   ],
+   "expect": 0
+  },
+  {
+   "case_id": 1,
+   "args": [
+    "",
+    "abc"
+   ],
+   "expect": 3
+  },
+  {
+   "case_id": 2,
+   "args": [
+    "abc",
+    ""
+   ],
+   "expect": 3
+  },
+  {
+   "case_id": 3,
+   "args": [
+    "abc",
+    "abc"
+   ],
+   "expect": 0
+  },
+  {
+   "case_id": 4,
+   "args": [
+    "kitten",
+    "sitting"
+   ],
+   "expect": 3
+  },
+  {
+   "case_id": 5,
+   "args": [
+    "ab",
+    "ba"
+   ],
+   "expect": 2
+  },
+  {
+   "case_id": 6,
+   "args": [
+    "intention",
+    "execution"
+   ],
+   "expect": 5
+  },
+  {
+   "case_id": 7,
+   "args": [
+    "abc",
+    "abd"
+   ],
+   "expect": 1
+  }
+ ]
+}

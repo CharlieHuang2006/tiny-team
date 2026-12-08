@@ -1,0 +1,14 @@
+```json
+{
+  "task_id": 1422,
+  "entry": "longest_palindrome_len",
+  "src": "def longest_palindrome_len(s):\n    def is_palindrome(s):\n        return s == s[::-1]\n    def reverse(s):\n        return s[::-1]\n    def longest_palindrome(s):\n        ans = 0\n        for i in range(len(s) - 1):\n            if is_palindrome(s[:i + 1]) and is_palindrome(s[i + 1:]):\n                ans = max(ans, len(s) - 2 * (i + 1))\n        return ans\n",
+  "cases": [
+    {"case_id": 0, "args": ["a"], "expect": 1},
+    {"case_id": 1, "args": ["b"], "expect": 2},
+    {"case_id": 2, "args": ["c", "a", "b"], "expect": 3},
+    {"case_id": 3, "args": ["a", "b", "c", "a"], "expect": 4},
+    {"case_id": 4, "args": ["", "a", "b", "c", "d"], "expect": 6}
+  ]
+}
+```

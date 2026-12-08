@@ -1,0 +1,35 @@
+====================================================================
+long2_A.log
+  samples      : 222 over 3585 s (59.7 min)
+  !! capture hole: 3 gap(s) > 60 s, longest 1084 s (18.1 min)
+     samples cover 51.4% of the span (222 points, boards kept running)
+  g            : 0.50
+  resid min/med/max : 2.132e-06 / 1.206e-05 / 1.844e-05
+  locked       : 222/222 = 100.00%  (resid < 1e-03)
+  worst resid per quarter: 1.76e-05  1.84e-05  1.84e-05  1.64e-05  9.91e-06
+  last/first quarter ratio : 0.56x
+  frames       : sent=7977717 got=7865536 (98.59% delivered) rej=10 gap=1053 (0.013%)
+  delivery per quarter: 98.77%  98.69%  98.15%  98.42%  98.44%
+  age (reporter view, biased high): last=32911us max=160510us
+  engine-side lag : mean=455us median_bucket<0.8ms slow(>5ms)=2671/7867818
+  !! delivery 98.59% < 99% -- link is dropping frames
+     note: 2671 slow polls / 1053 seq skips = 2.5 per skip  -> reporter stalls, not wire loss
+====================================================================
+long2_B.log
+  samples      : 222 over 3585 s (59.7 min)
+  !! capture hole: 3 gap(s) > 60 s, longest 1084 s (18.1 min)
+     samples cover 51.4% of the span (222 points, boards kept running)
+  g            : 0.50
+  resid min/med/max : 2.132e-06 / 1.206e-05 / 1.844e-05
+  locked       : 222/222 = 100.00%  (resid < 1e-03)
+  worst resid per quarter: 1.76e-05  1.84e-05  1.84e-05  1.64e-05  9.91e-06
+  last/first quarter ratio : 0.56x
+  frames       : sent=7981009 got=7864471 (98.54% delivered) rej=4 gap=1047 (0.013%)
+  delivery per quarter: 98.72%  98.64%  98.09%  98.32%  98.34%
+  age (reporter view, biased high): last=54307us max=164875us
+  engine-side lag : mean=455us median_bucket<0.8ms slow(>5ms)=2787/7866778
+  !! delivery 98.54% < 99% -- link is dropping frames
+     note: 2787 slow polls / 1047 seq skips = 2.7 per skip  -> reporter stalls, not wire loss
+====================================================================
+VERDICT: locked for the whole run
+=== report written Wed Nov 11 21:05:51 JST 2026 ===

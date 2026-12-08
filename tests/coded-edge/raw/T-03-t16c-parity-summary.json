@@ -1,0 +1,375 @@
+{
+ "batches": 5,
+ "coded_ok": 10,
+ "jsonl": "raw/T-03-t16c-parity.jsonl",
+ "name": "t16c-parity",
+ "per_batch": [
+  {
+   "arrived": {
+    "max": 3,
+    "median": 3.0,
+    "min": 3,
+    "n": 2
+   },
+   "block_rows": 10,
+   "coded_attempts": 2,
+   "coded_ok": 2,
+   "coded_t_all_s": {
+    "n": 0
+   },
+   "coded_t_k_s": {
+    "n": 0
+   },
+   "decode_ms": {
+    "max": 0.237,
+    "median": 0.22,
+    "min": 0.203,
+    "n": 2
+   },
+   "direct_bytes": {
+    "max": 240,
+    "median": 240.0,
+    "min": 240,
+    "n": 2
+   },
+   "direct_ok": 2,
+   "direct_t_s": {
+    "max": 3.019,
+    "median": 3.013,
+    "min": 3.006,
+    "n": 2
+   },
+   "encoding": "parity",
+   "k": 2,
+   "line_bytes_here": 240,
+   "line_cap_bytes": 254,
+   "local_ms": {
+    "max": 0.067,
+    "median": 0.039,
+    "min": 0.01,
+    "n": 2
+   },
+   "max_block_rows_here": 10,
+   "max_cells_per_shard": 64,
+   "n": 3,
+   "physical_copies": {
+    "max": 6,
+    "median": 6.0,
+    "min": 6,
+    "n": 2
+   },
+   "redundancy": 1.5,
+   "rejected": {
+    "max": 0,
+    "median": 0.0,
+    "min": 0,
+    "n": 2
+   },
+   "req_bytes": {
+    "max": 237,
+    "median": 237.0,
+    "min": 237,
+    "n": 2
+   },
+   "runs": 2,
+   "seed": 20261128,
+   "task": "mv",
+   "to_local": [],
+   "vec_len": 4
+  },
+  {
+   "arrived": {
+    "max": 3,
+    "median": 3.0,
+    "min": 3,
+    "n": 2
+   },
+   "block_rows": 10,
+   "coded_attempts": 2,
+   "coded_ok": 2,
+   "coded_t_all_s": {
+    "n": 0
+   },
+   "coded_t_k_s": {
+    "n": 0
+   },
+   "decode_ms": {
+    "max": 0.258,
+    "median": 0.246,
+    "min": 0.235,
+    "n": 2
+   },
+   "direct_bytes": {
+    "max": 240,
+    "median": 240.0,
+    "min": 240,
+    "n": 2
+   },
+   "direct_ok": 2,
+   "direct_t_s": {
+    "max": 3.018,
+    "median": 3.014,
+    "min": 3.011,
+    "n": 2
+   },
+   "encoding": "parity",
+   "k": 2,
+   "line_bytes_here": 240,
+   "line_cap_bytes": 254,
+   "local_ms": {
+    "max": 0.067,
+    "median": 0.039,
+    "min": 0.011,
+    "n": 2
+   },
+   "max_block_rows_here": 10,
+   "max_cells_per_shard": 64,
+   "n": 3,
+   "physical_copies": {
+    "max": 6,
+    "median": 6.0,
+    "min": 6,
+    "n": 2
+   },
+   "redundancy": 1.5,
+   "rejected": {
+    "max": 0,
+    "median": 0.0,
+    "min": 0,
+    "n": 2
+   },
+   "req_bytes": {
+    "max": 237,
+    "median": 237.0,
+    "min": 237,
+    "n": 2
+   },
+   "runs": 2,
+   "seed": 20261128,
+   "task": "mv",
+   "to_local": [],
+   "vec_len": 4
+  },
+  {
+   "arrived": {
+    "max": 3,
+    "median": 3.0,
+    "min": 3,
+    "n": 2
+   },
+   "block_rows": 10,
+   "coded_attempts": 2,
+   "coded_ok": 2,
+   "coded_t_all_s": {
+    "n": 0
+   },
+   "coded_t_k_s": {
+    "n": 0
+   },
+   "decode_ms": {
+    "max": 0.302,
+    "median": 0.283,
+    "min": 0.265,
+    "n": 2
+   },
+   "direct_bytes": {
+    "max": 240,
+    "median": 240.0,
+    "min": 240,
+    "n": 2
+   },
+   "direct_ok": 2,
+   "direct_t_s": {
+    "max": 3.02,
+    "median": 3.019,
+    "min": 3.019,
+    "n": 2
+   },
+   "encoding": "parity",
+   "k": 2,
+   "line_bytes_here": 240,
+   "line_cap_bytes": 254,
+   "local_ms": {
+    "max": 0.037,
+    "median": 0.024,
+    "min": 0.011,
+    "n": 2
+   },
+   "max_block_rows_here": 10,
+   "max_cells_per_shard": 64,
+   "n": 3,
+   "physical_copies": {
+    "max": 6,
+    "median": 6.0,
+    "min": 6,
+    "n": 2
+   },
+   "redundancy": 1.5,
+   "rejected": {
+    "max": 0,
+    "median": 0.0,
+    "min": 0,
+    "n": 2
+   },
+   "req_bytes": {
+    "max": 237,
+    "median": 237.0,
+    "min": 237,
+    "n": 2
+   },
+   "runs": 2,
+   "seed": 20261128,
+   "task": "mv",
+   "to_local": [],
+   "vec_len": 4
+  },
+  {
+   "arrived": {
+    "max": 3,
+    "median": 3.0,
+    "min": 3,
+    "n": 2
+   },
+   "block_rows": 10,
+   "coded_attempts": 2,
+   "coded_ok": 2,
+   "coded_t_all_s": {
+    "n": 0
+   },
+   "coded_t_k_s": {
+    "n": 0
+   },
+   "decode_ms": {
+    "max": 0.336,
+    "median": 0.285,
+    "min": 0.234,
+    "n": 2
+   },
+   "direct_bytes": {
+    "max": 240,
+    "median": 240.0,
+    "min": 240,
+    "n": 2
+   },
+   "direct_ok": 2,
+   "direct_t_s": {
+    "max": 3.016,
+    "median": 3.015,
+    "min": 3.014,
+    "n": 2
+   },
+   "encoding": "parity",
+   "k": 2,
+   "line_bytes_here": 240,
+   "line_cap_bytes": 254,
+   "local_ms": {
+    "max": 0.071,
+    "median": 0.041,
+    "min": 0.011,
+    "n": 2
+   },
+   "max_block_rows_here": 10,
+   "max_cells_per_shard": 64,
+   "n": 3,
+   "physical_copies": {
+    "max": 6,
+    "median": 6.0,
+    "min": 6,
+    "n": 2
+   },
+   "redundancy": 1.5,
+   "rejected": {
+    "max": 0,
+    "median": 0.0,
+    "min": 0,
+    "n": 2
+   },
+   "req_bytes": {
+    "max": 237,
+    "median": 237.0,
+    "min": 237,
+    "n": 2
+   },
+   "runs": 2,
+   "seed": 20261128,
+   "task": "mv",
+   "to_local": [],
+   "vec_len": 4
+  },
+  {
+   "arrived": {
+    "max": 3,
+    "median": 3.0,
+    "min": 3,
+    "n": 2
+   },
+   "block_rows": 10,
+   "coded_attempts": 2,
+   "coded_ok": 2,
+   "coded_t_all_s": {
+    "n": 0
+   },
+   "coded_t_k_s": {
+    "n": 0
+   },
+   "decode_ms": {
+    "max": 0.243,
+    "median": 0.219,
+    "min": 0.195,
+    "n": 2
+   },
+   "direct_bytes": {
+    "max": 240,
+    "median": 240.0,
+    "min": 240,
+    "n": 2
+   },
+   "direct_ok": 2,
+   "direct_t_s": {
+    "max": 3.013,
+    "median": 3.008,
+    "min": 3.003,
+    "n": 2
+   },
+   "encoding": "parity",
+   "k": 2,
+   "line_bytes_here": 240,
+   "line_cap_bytes": 254,
+   "local_ms": {
+    "max": 0.068,
+    "median": 0.039,
+    "min": 0.011,
+    "n": 2
+   },
+   "max_block_rows_here": 10,
+   "max_cells_per_shard": 64,
+   "n": 3,
+   "physical_copies": {
+    "max": 6,
+    "median": 6.0,
+    "min": 6,
+    "n": 2
+   },
+   "redundancy": 1.5,
+   "rejected": {
+    "max": 0,
+    "median": 0.0,
+    "min": 0,
+    "n": 2
+   },
+   "req_bytes": {
+    "max": 237,
+    "median": 237.0,
+    "min": 237,
+    "n": 2
+   },
+   "runs": 2,
+   "seed": 20261128,
+   "task": "mv",
+   "to_local": [],
+   "vec_len": 4
+  }
+ ],
+ "runs": 10,
+ "runs_per_batch": 2
+}

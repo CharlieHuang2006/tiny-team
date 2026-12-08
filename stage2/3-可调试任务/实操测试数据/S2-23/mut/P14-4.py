@@ -1,0 +1,13 @@
+def is_palindrome(s):
+    clean = ''
+    for c in s:
+        if c != ' ':
+            clean += c.lower()
+    i = 0
+    j = len(clean) - 1
+    while i < j:
+        if clean[i] != clean[j]:
+            return 0
+        i += 1
+        j -= 1
+    return 1

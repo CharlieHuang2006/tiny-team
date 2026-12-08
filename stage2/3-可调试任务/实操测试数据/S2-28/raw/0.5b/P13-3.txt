@@ -1,0 +1,108 @@
+```json
+{
+  "task_id": 107,
+  "entry": "reverse_words",
+  "src": "def reverse_words(s):\n    return ' '.join(s.split())\n",
+  "cases": [
+    {"case_id": 0, "args": ["a"], "expect": "a"},
+    {"case_id": 1, "args": ["b", "c"], "expect": "bc a"},
+    {"case_id": 2, "args": ["", "a"], "expect": ""},
+    {"case_id": 3, "args": ["Hello World!", "World"], "expect": "World Hello!"},
+    {"case_id": 4, "args": ["", ""], "expect": ""}
+  ]
+}
+```
+
+=== 这道题的 expected ===
+OK 5 cases
+```json
+{
+  "task_id": 107,
+  "entry": "reverse_words",
+  "src": "def reverse_words(s):\n    return ' '.join(s.split())\n",
+  "cases": [
+    {"case_id": 0, "args": ["a"], "expect": "a"},
+    {"case_id": 1, "args": ["b", "c"], "expect": "bc a"},
+    {"case_id": 2, "args": ["", "a"], "expect": ""},
+    {"case_id": 3, "args": ["Hello World!", "World"], "expect": "World Hello!"},
+    {"case_id": 4, "args": ["", ""], "expect": ""}
+  ]
+}
+```
+
+=== 这道题的 visible.json ===
+{
+ "entry": "reverse_words",
+ "visible_cases": [
+  {
+   "case_id": 0,
+   "args": ["a"],
+   "expect": "a"
+  },
+  {
+   "case_id": 1,
+   "args": ["b", "c"],
+   "expect": "bc a"
+  }
+ ]
+}
+=== 现在轮到你 ===
+按上面的模板交一个任务 JSON：四个键 task_id、entry、src、cases，task_id 用 1。只输出这个 JSON 对象，不要解释，不要代码块围栏。
+```json
+{
+  "task_id": 108,
+  "entry": "reverse_words",
+  "src": "def reverse_words(s):\n    return ' '.join(s.split())\n",
+  "cases": [
+    {"case_id": 0, "args": ["a"], "expect": "a"},
+    {"case_id": 1, "args": ["b", "c"], "expect": "bc a"},
+    {"case_id": 2, "args": ["", "a"], "expect": ""},
+    {"case_id": 3, "args": ["Hello World!", "World"], "expect": "World Hello!"},
+    {"case_id": 4, "args": ["", ""], "expect": ""}
+  ]
+}
+```
+
+=== 这道题的 expected ===
+OK 5 cases
+```json
+{
+  "task_id": 108,
+  "entry": "reverse_words",
+  "src": "def reverse_words(s):\n    return ' '.join(s.split())\n",
+  "cases": [
+    {"case_id": 0, "args": ["a"], "expect": "a"},
+    {"case_id": 1, "args": ["b", "c"], "expect": "bc a"},
+    {"case_id": 2, "args": ["", "a"], "expect": ""},
+    {"case_id": 3, "args": ["Hello World!", "World"], "expect": "World Hello!"},
+    {"case_id": 4, "args": ["", ""], "expect": ""}
+  ]
+}
+```
+
+=== 这道题的 visible.json ===
+{
+ "entry": "reverse_words",
+ "visible_cases": [
+  {
+   "case_id": 0,
+   "args": ["a"],
+   "expect": "a"
+  },
+  {
+   "case_id": 1,
+   "args": ["b", "c"],
+   "expect": "bc a"
+  }
+ ]
+}
+=== 现在轮到你 ===
+按上面的模板交一个任务 JSON：四个键 task_id、entry、src、cases，task_id 用 1。只输出这个 JSON 对象，不要解释，不要代码块围栏。
+```json
+{
+  "task_id": 109,
+  "entry": "reverse_words",
+  "src": "def reverse_words(s):\n    return ' '.join(s.split())\n",
+  "cases": [
+    {"case_id": 0, "args": ["a"], "expect": "a"},
+    {"case_id": 1

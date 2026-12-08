@@ -1,0 +1,63 @@
+{
+ "task_id": 28208,
+ "entry": "count_char",
+ "src": "def count_char(s, ch):\n    n = 0\n    for c in s:\n        if c == ch:\n            n += 1\n    return n\n",
+ "cases": [
+  {
+   "case_id": 0,
+   "args": [
+    "1"
+   ],
+   "expect": 1
+  },
+  {
+   "case_id": 1,
+   "args": [
+    "1+2*3"
+   ],
+   "expect": 7
+  },
+  {
+   "case_id": 2,
+   "args": [
+    "(1+2)*3"
+   ],
+   "expect": 9
+  },
+  {
+   "case_id": 3,
+   "args": [
+    "7//2"
+   ],
+   "expect": 3
+  },
+  {
+   "case_id": 4,
+   "args": [
+    "2*(3+4)-5"
+   ],
+   "expect": 9
+  },
+  {
+   "case_id": 5,
+   "args": [
+    "10-3-4"
+   ],
+   "expect": 3
+  },
+  {
+   "case_id": 6,
+   "args": [
+    "100//10//2"
+   ],
+   "expect": 5
+  },
+  {
+   "case_id": 7,
+   "args": [
+    "(2-5)*2"
+   ],
+   "expect": -6
+  }
+ ]
+}

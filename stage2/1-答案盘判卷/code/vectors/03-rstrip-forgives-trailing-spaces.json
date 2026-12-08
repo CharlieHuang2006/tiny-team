@@ -1,0 +1,17 @@
+{
+ "name": "03-rstrip-forgives-trailing-spaces",
+ "note": "rstrip_lines: trailing spaces are forgiven",
+ "entries": [
+  [
+   2,
+   0,
+   "rstrip_lines",
+   "7e18f737311b2dc3b2f269dd78396b0351f14fb66efa879f768cb23181883c78"
+  ]
+ ],
+ "frames": [
+  "ASQ|3|2|0|8|dc6036985490bebded959eaf9f54f813666a41f4a867dd34042859bd0fc8f82c\n",
+  "AS1|3|0|1|YSAgIApiCQo=\n"
+ ],
+ "reply": "ASR|3|2|0|PASS|7e18f737311b2dc3b2f269dd78396b0351f14fb66efa879f768cb23181883c78|B"
+}

@@ -1,0 +1,12 @@
+{
+ "name": "18-long-t-host",
+ "note": "t_host beyond 2^32 ms (year 2100+) is not truncated",
+ "events": [
+  {
+   "at": 4300,
+   "frame": "BB1|21|4102444800000|0|0|0|1|Sw==\n"
+  }
+ ],
+ "records": 1,
+ "sha256": "f0283300a9b154e1e543cfb1ba717f8228ee0f7e0302c780a947b923bcbffe41"
+}

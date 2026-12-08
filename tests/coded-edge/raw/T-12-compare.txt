@@ -1,0 +1,49 @@
+old_acceptk T-04-summary.json ideal {"false_accept": 0, "located": 10, "refused_inconsistent": 10, "refused_short": 30, "refused_unverified": 0, "restored": 140, "runs": 200} policy=accept_k n_cells=40
+old_acceptk T-04-summary.json measured {"false_accept": 3, "located": 0, "refused_inconsistent": 1, "refused_short": 143, "refused_unverified": 0, "restored": 33, "runs": 200} policy=accept_k n_cells=40
+old_strict T-04-summary-strict.json ideal {"false_accept": 0, "located": 10, "refused_inconsistent": 10, "refused_short": 30, "refused_unverified": 60, "restored": 80, "runs": 200} policy=strict n_cells=40
+old_strict T-04-summary-strict.json measured {"false_accept": 0, "located": 0, "refused_inconsistent": 1, "refused_short": 143, "refused_unverified": 29, "restored": 7, "runs": 200} policy=strict n_cells=40
+new_strict_v2 T-04-summary-strict-v2.json ideal {"false_accept": 0, "located": 10, "refused_inconsistent": 10, "refused_short": 30, "refused_unverified": 60, "restored": 80, "runs": 200} policy=strict n_cells=40
+new_strict_v2 T-04-summary-strict-v2.json measured {"false_accept": 0, "located": 0, "refused_inconsistent": 1, "refused_short": 155, "refused_unverified": 21, "restored": 3, "runs": 200} policy=strict n_cells=40
+new_acceptk_v2 T-04-summary-v2.json ideal {"false_accept": 0, "located": 10, "refused_inconsistent": 10, "refused_short": 30, "refused_unverified": 0, "restored": 140, "runs": 200} policy=accept_k n_cells=40
+new_acceptk_v2 T-04-summary-v2.json measured {"false_accept": 3, "located": 0, "refused_inconsistent": 1, "refused_short": 155, "refused_unverified": 0, "restored": 21, "runs": 200} policy=accept_k n_cells=40
+
+| F1   | parity      | ideal    | 10/10 fa=0 ru=0 | 10/10 fa=0 ru=0 | 10/10 fa=0 ru=0 | 10/10 fa=0 ru=0 |
+| F1   | parity      | measured | 3/10 fa=0 ru=0 | 2/10 fa=0 ru=0 | 0/10 fa=0 ru=3 | 0/10 fa=0 ru=2 |
+| F1   | vandermonde | ideal    | 10/10 fa=0 ru=0 | 10/10 fa=0 ru=0 | 10/10 fa=0 ru=0 | 10/10 fa=0 ru=0 |
+| F1   | vandermonde | measured | 4/10 fa=0 ru=0 | 3/10 fa=0 ru=0 | 2/10 fa=0 ru=2 | 1/10 fa=0 ru=2 |
+| F2   | parity      | ideal    | 10/10 fa=0 ru=0 | 10/10 fa=0 ru=0 | 0/10 fa=0 ru=10 | 0/10 fa=0 ru=10 |
+| F2   | parity      | measured | 0/10 fa=0 ru=0 | 0/10 fa=0 ru=0 | 0/10 fa=0 ru=0 | 0/10 fa=0 ru=0 |
+| F2   | vandermonde | ideal    | 10/10 fa=0 ru=0 | 10/10 fa=0 ru=0 | 0/10 fa=0 ru=10 | 0/10 fa=0 ru=10 |
+| F2   | vandermonde | measured | 0/10 fa=0 ru=0 | 0/10 fa=0 ru=0 | 0/10 fa=0 ru=0 | 0/10 fa=0 ru=0 |
+| F3   | parity      | ideal    | 10/10 fa=0 ru=0 | 10/10 fa=0 ru=0 | 0/10 fa=0 ru=10 | 0/10 fa=0 ru=10 |
+| F3   | parity      | measured | 0/10 fa=0 ru=0 | 0/10 fa=0 ru=0 | 0/10 fa=0 ru=0 | 0/10 fa=0 ru=0 |
+| F3   | vandermonde | ideal    | 10/10 fa=0 ru=0 | 10/10 fa=0 ru=0 | 10/10 fa=0 ru=0 | 10/10 fa=0 ru=0 |
+| F3   | vandermonde | measured | 3/10 fa=0 ru=0 | 2/10 fa=0 ru=0 | 0/10 fa=0 ru=3 | 0/10 fa=0 ru=2 |
+| F4   | parity      | ideal    | 10/10 fa=0 ru=0 | 10/10 fa=0 ru=0 | 0/10 fa=0 ru=10 | 0/10 fa=0 ru=10 |
+| F4   | parity      | measured | 3/10 fa=0 ru=0 | 2/10 fa=0 ru=0 | 0/10 fa=0 ru=3 | 0/10 fa=0 ru=2 |
+| F4   | vandermonde | ideal    | 10/10 fa=0 ru=0 | 10/10 fa=0 ru=0 | 10/10 fa=0 ru=0 | 10/10 fa=0 ru=0 |
+| F4   | vandermonde | measured | 4/10 fa=0 ru=0 | 3/10 fa=0 ru=0 | 1/10 fa=0 ru=3 | 1/10 fa=0 ru=2 |
+| F5   | parity      | ideal    | 10/10 fa=0 ru=0 | 10/10 fa=0 ru=0 | 0/10 fa=0 ru=10 | 0/10 fa=0 ru=10 |
+| F5   | parity      | measured | 1/10 fa=0 ru=0 | 0/10 fa=0 ru=0 | 0/10 fa=0 ru=1 | 0/10 fa=0 ru=0 |
+| F5   | vandermonde | ideal    | 10/10 fa=0 ru=0 | 10/10 fa=0 ru=0 | 10/10 fa=0 ru=0 | 10/10 fa=0 ru=0 |
+| F5   | vandermonde | measured | 3/10 fa=0 ru=0 | 2/10 fa=0 ru=0 | 1/10 fa=0 ru=2 | 0/10 fa=0 ru=2 |
+| F6   | parity      | ideal    | 0/10 fa=0 ru=0 | 0/10 fa=0 ru=0 | 0/10 fa=0 ru=0 | 0/10 fa=0 ru=0 |
+| F6   | parity      | measured | 1/10 fa=2 ru=0 | 0/10 fa=2 ru=0 | 0/10 fa=0 ru=3 | 0/10 fa=0 ru=2 |
+| F6   | vandermonde | ideal    | 10/10 fa=0 ru=0 | 10/10 fa=0 ru=0 | 10/10 fa=0 ru=0 | 10/10 fa=0 ru=0 |
+| F6   | vandermonde | measured | 2/10 fa=1 ru=0 | 1/10 fa=1 ru=0 | 1/10 fa=0 ru=2 | 0/10 fa=0 ru=2 |
+| F7   | parity      | ideal    | 0/10 fa=0 ru=0 | 0/10 fa=0 ru=0 | 0/10 fa=0 ru=0 | 0/10 fa=0 ru=0 |
+| F7   | parity      | measured | 0/10 fa=0 ru=0 | 0/10 fa=0 ru=0 | 0/10 fa=0 ru=0 | 0/10 fa=0 ru=0 |
+| F7   | vandermonde | ideal    | 10/10 fa=0 ru=0 | 10/10 fa=0 ru=0 | 0/10 fa=0 ru=10 | 0/10 fa=0 ru=10 |
+| F7   | vandermonde | measured | 2/10 fa=0 ru=0 | 1/10 fa=0 ru=0 | 0/10 fa=0 ru=2 | 0/10 fa=0 ru=1 |
+| F8   | parity      | ideal    | 0/10 fa=0 ru=0 | 0/10 fa=0 ru=0 | 0/10 fa=0 ru=0 | 0/10 fa=0 ru=0 |
+| F8   | parity      | measured | 0/10 fa=0 ru=0 | 0/10 fa=0 ru=0 | 0/10 fa=0 ru=0 | 0/10 fa=0 ru=0 |
+| F8   | vandermonde | ideal    | 0/10 fa=0 ru=0 | 0/10 fa=0 ru=0 | 0/10 fa=0 ru=0 | 0/10 fa=0 ru=0 |
+| F8   | vandermonde | measured | 0/10 fa=0 ru=0 | 0/10 fa=0 ru=0 | 0/10 fa=0 ru=0 | 0/10 fa=0 ru=0 |
+| F9   | parity      | ideal    | 0/10 fa=0 ru=0 | 0/10 fa=0 ru=0 | 0/10 fa=0 ru=0 | 0/10 fa=0 ru=0 |
+| F9   | parity      | measured | 0/10 fa=0 ru=0 | 0/10 fa=0 ru=0 | 0/10 fa=0 ru=0 | 0/10 fa=0 ru=0 |
+| F9   | vandermonde | ideal    | 0/10 fa=0 ru=0 | 0/10 fa=0 ru=0 | 0/10 fa=0 ru=0 | 0/10 fa=0 ru=0 |
+| F9   | vandermonde | measured | 0/10 fa=0 ru=0 | 0/10 fa=0 ru=0 | 0/10 fa=0 ru=0 | 0/10 fa=0 ru=0 |
+| F9a  | parity      | ideal    | 10/10 fa=0 ru=0 | 10/10 fa=0 ru=0 | 10/10 fa=0 ru=0 | 10/10 fa=0 ru=0 |
+| F9a  | parity      | measured | 3/10 fa=0 ru=0 | 2/10 fa=0 ru=0 | 0/10 fa=0 ru=3 | 0/10 fa=0 ru=2 |
+| F9a  | vandermonde | ideal    | 10/10 fa=0 ru=0 | 10/10 fa=0 ru=0 | 10/10 fa=0 ru=0 | 10/10 fa=0 ru=0 |
+| F9a  | vandermonde | measured | 4/10 fa=0 ru=0 | 3/10 fa=0 ru=0 | 2/10 fa=0 ru=2 | 1/10 fa=0 ru=2 |

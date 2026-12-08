@@ -1,0 +1,1 @@
+{"aid": "M28020", "entry": "digit_root", "verdict": "DIFF", "witness": [-123], "ref_out": "int:6", "cand_out": "int:-123", "n_tried": 2013, "note": "\u7b2c 9 \u4e2a\u8f93\u5165\u7ed3\u679c\u4e0d\u540c"}

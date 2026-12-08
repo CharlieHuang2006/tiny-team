@@ -1,0 +1,16 @@
+{
+ "name": "10-empty-pass",
+ "note": "the empty answer can be the right answer",
+ "entries": [
+  [
+   3,
+   0,
+   "exact",
+   "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  ]
+ ],
+ "frames": [
+  "ASQ|10|3|0|0|e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855\n"
+ ],
+ "reply": "ASR|10|3|0|PASS|e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855|B"
+}

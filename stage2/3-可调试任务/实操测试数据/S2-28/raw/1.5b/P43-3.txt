@@ -1,0 +1,82 @@
+```json
+{
+  "task_id": 1417,
+  "entry": "remove_outer_parens",
+  "src": "def remove_outer_parens(s):\n    if len(s) <= 2:\n        return s\n    i = 1\n    while i < len(s) - 1 and s[i] == '(' and s[i + 1] == ')':\n        i += 2\n    return s[i:1:-1] + s[1:-1]\n",
+  "cases": [
+    {"case_id": 0, "args": ["()()()"], "expect": "()()"},
+    {"case_id": 1, "args": ["((()))()((()))"), "expect": "((()))()((()))"}
+  ]
+}
+```json
+```
+OK 2 cases
+```
+```json
+{
+  "task_id": 1417,
+  "entry": "remove_outer_parens",
+  "src": "def remove_outer_parens(s):\n    if len(s) <= 2:\n        return s\n    i = 1\n    while i < len(s) - 1 and s[i] == '(' and s[i + 1] == ')':\n        i += 2\n    return s[i:1:-1] + s[1:-1]\n",
+  "cases": [
+    {"case_id": 0, "args": ["()", "()"], "expect": "()"}
+  ]
+}
+```json
+```
+REJECT cases[0].args[0]: the board calls the first def in src ('remove_outer_parens'); entry='remove_outer_parens' would never run.  Rename or reorder.
+```
+```json
+{
+  "task_id": 1417,
+  "entry": "remove_outer_parens",
+  "src": "def remove_outer_parens(s):\n    if len(s) <= 2:\n        return s\n    i = 1\n    while i < len(s) - 1 and s[i] == '(' and s[i + 1] == ')':\n        i += 2\n    return s[i:1:-1] + s[1:-1]\n",
+  "cases": [
+    {"case_id": 0, "args": ["(())", "()"], "expect": "()"}
+  ]
+}
+```json
+```
+OK 2 cases
+```json
+```json
+{
+  "task_id": 1417,
+  "entry": "remove_outer_parens",
+  "src": "def remove_outer_parens(s):\n    if len(s) <= 2:\n        return s\n    i = 1\n    while i < len(s) - 1 and s[i] == '(' and s[i + 1] == ')':\n        i += 2\n    return s[i:1:-1] + s[1:-1]\n",
+  "cases": [
+    {"case_id": 0, "args": ["())", "())"], "expect": "())"}
+  ]
+}
+```json
+```
+OK 2 cases
+```json
+```json
+{
+  "task_id": 1417,
+  "entry": "remove_outer_parens",
+  "src": "def remove_outer_parens(s):\n    if len(s) <= 2:\n        return s\n    i = 1\n    while i < len(s) - 1 and s[i] == '(' and s[i + 1] == ')':\n        i += 2\n    return s[i:1:-1] + s[1:-1]\n",
+  "cases": [
+    {"case_id": 0, "args": ["((((()))))", "((((()))))"], "expect": "((((()))))"}
+  ]
+}
+```json
+```
+OK 2 cases
+```json
+```json
+{
+  "task_id": 1417,
+  "entry": "remove_outer_parens",
+  "src": "def remove_outer_parens(s):\n    if len(s) <= 2:\n        return s\n    i = 1\n    while i < len(s) - 1 and s[i] == '(' and s[i + 1] == ')':\n        i += 2\n    return s[i:1:-1] + s[1:-1]\n",
+  "cases": [
+    {"case_id": 0, "args": ["((((()))))", "((((()))))"], "expect": "((((()))))"}
+  ]
+}
+```json
+```
+OK 2 cases
+```json
+```json
+{
+  "task_id": 1417

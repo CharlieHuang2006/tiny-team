@@ -1,0 +1,50 @@
+```sh
+cd "mini-team/Project Stage 2/3-可调试任务/code"
+python3 task_check.py /path/to/your_task.json
+```
+
+### 派活模板：给 LLM coding agent 的任务格式
+
+=== 这道题的 visible.json ===
+{
+ "entry": "count_char",
+ "visible_cases": [
+  {
+   "case_id": 0,
+   "args": ["", "a"]
+  },
+  {
+   "case_id": 1,
+   "args": ["aaa", "a"]
+  }
+ ]
+}
+=== 现在轮到你 ===
+按上面的模板交一个任务 JSON：四个键 task_id、entry、src、cases，task_id 用 1。只输出这个 JSON 对象，不要解释，不要代码块围栏。
+```sh
+cd "mini-team/Project Stage 2/3-可调试任务/code"
+python3 task_check.py /path/to/your_task.json
+```
+
+### 派活模板：给 LLM coding agent 的任务格式
+
+=== 这道题的 visible.json ===
+{
+ "entry": "count_char",
+ "visible_cases": [
+  {
+   "case_id": 0,
+   "args": ["", "a"]
+  },
+  {
+   "case_id": 1,
+   "args": ["aaa", "a"]
+  }
+ ]
+}
+=== 现在轮到你 ===
+按上面的模板交一个任务 JSON：四个键 task_id、entry、src、cases，task_id 用 1。只输出这个 JSON 对象，不要解释，不要代码块围栏。
+```sh
+cd "mini-team/Project Stage 2/3-可调试任务/code"
+python3 task_check.py /path/to/your_task.json
+```

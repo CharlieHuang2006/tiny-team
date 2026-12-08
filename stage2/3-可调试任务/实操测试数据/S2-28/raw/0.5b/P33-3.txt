@@ -1,0 +1,66 @@
+```json
+{
+  "task_id": 1407,
+  "entry": "roman_to_int",
+  "src": "def roman_to_int(s):\n    roman = {'I': 1, 'V': 5, 'X': 10, 'L': 50, 'C': 100, 'D': 500, 'M': 1000}\n    result = 0\n    for c in s:\n        if c in roman:\n            result += roman[c]\n        else:\n            raise ValueError(\"Invalid Roman numeral: %s\" % c)\n    return result\n",
+    "cases": [
+      {"case_id": 0, "args": ["I"], "expect": 1},
+      {"case_id": 1, "args": ["IV"], "expect": 4},
+      {"case_id": 2, "args": ["IX"], "expect": 9},
+      {"case_id": 3, "args": ["XL"], "expect": 40},
+      {"case_id": 4, "args": ["CM"], "expect": 900}
+    ]
+  ]
+}
+```
+
+## 7. 具体用例
+
+### 用例 1：传入字符串
+
+```json
+{
+  "entry": "roman_to_int",
+  "src": "def roman_to_int(s):\n    roman = {'I': 1, 'V': 5, 'X': 10, 'L': 50, 'C': 100, 'D': 500, 'M': 1000}\n    result = 0\n    for c in s:\n        if c in roman:\n            result += roman[c]\n        else:\n            raise ValueError(\"Invalid Roman numeral: %s\" % c)\n    return result\n",
+  "cases": [
+    {"case_id": 0, "args": ["I"], "expect": 1},
+    {"case_id": 1, "args": ["IV"], "expect": 4},
+    {"case_id": 2, "args": ["IX"], "expect": 9},
+    {"case_id": 3, "args": ["XL"], "expect": 40},
+    {"case_id": 4, "args": ["CM"], "expect": 900}
+  ]
+}
+```
+
+- 输入：I IV IX XL CM
+- 输出：1407
+- 说明：I 是 1， IV 是 4， IX 是 9， XL 是 40， CM 是 900。所有都算对。
+
+### 用例 2：传入空字符串
+
+```json
+{
+  "entry": "roman_to_int",
+  "src": "def roman_to_int(s):\n    roman = {'I': 1, 'V': 5, 'X': 10, 'L': 50, 'C': 100, 'D': 500, 'M': 1000}\n    result = 0\n    for c in s:\n        if c in roman:\n            result += roman[c]\n        else:\n            raise ValueError(\"Invalid Roman numeral: %s\" % c)\n    return result\n",
+  "cases": [
+    {"case_id": 0, "args": []}, // 空字符串
+    {"case_id": 1, "args": ["II"], "expect": 2}
+  ]
+}
+```
+
+- 输入：II
+- 输出：1407
+- 说明：II 是 2，只算对。
+
+### 用例 3：传入负数
+
+```json
+{
+  "entry": "roman_to_int",
+  "src": "def roman_to_int(s):\n    roman = {'I': 1, 'V': 5, 'X': 10, 'L': 50, 'C': 100, 'D': 500, 'M': 1000}\n    result = 0\n    for c in s:\n        if c in roman:\n            result += roman[c]\n        else:\n            raise ValueError(\"Invalid Roman numeral: %s\" % c)\n    return result\n",
+  "cases": [
+    {"case_id": 0, "args": ["III"], "expect": 3},
+    {"case_id": 1, "args": ["IX"], "expect": 9},
+    {"case_id": 2, "args": ["XL"], "expect": 40},
+    {"case_id": 3, "args": ["CM"], "expect": 900

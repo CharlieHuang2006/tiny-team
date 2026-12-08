@@ -1,0 +1,60 @@
+[0;32mI (287955) mesh: mesh event id=8[0m
+root, vote(,)<><>
+mesh: [TXQ]<max:128>up(0, be:0), down(0, be:0), mgmt:0, xon(req:I (289185) wifi:station: 02:00:00:00:00:03 join, AID=2, bgn, 40U
+[0;32mI (289195) mesh: mesh event id=25[0m
+I (290815) mesh: [wifi]disconnected reason:201(), continuous:3/max:12, root, vote(,)<><>
+[0;32mI (290815) mesh: mesh event id=8[0m
+I (293265) wifi:station: 02:00:00:00:00:03 leave, AID = 2, reason = 15, bss_flags is 756834, bss:0x3ffff8e0
+[0;32mI (293265) mesh: mesh event id=4[0m
+I (293685) mesh: [wifi]disconnected reason:201(), continuous:4/max:12, root, vote(,)<><>
+[0;32mI (293685) mesh: mesh event id=8[0m
+I (293685) wifi:station: 02:00:00:00:00:03 join, AID=2, bgn, 40U
+[0;32mI (293695) mesh: mesh event id=25[0m
+I (296555) mesh: [wifi]disconnected reason:201(), continuous:5/max:12, root, vote(,)<><>
+[0;32mI (296555) mesh: mesh event id=8[0m
+I (296865) wifi:station: 02:00:00:00:00:03 join, AID=2, bgn, 40U
+[0;32mI (296875) mesh: mesh event id=25[0m
+I (299425) mesh: [wifi]disconnected reason:201(), continuous:6/max:12, root, vote(,)<><>
+[0;32mI (299425) mesh: mesh event id=8[0m
+I (299435) wifi:station: 02:00:00:00:00:03 join, AID=2, bgn, 40U
+[0;32mI (299445) mesh: mesh event id=25[0m
+I (302295) mesh: [wifi]disconnected reason:201(), continuous:0/max:12, root, vote(,)<><>
+[0;32mI (302295) mesh: mesh event id=8[0m
+I (302465) wifi:station: 02:00:00:00:00:03 leave, AID = 2, reason = 15, bss_flags is 34311266, bss:0x3ffff8e0
+[0;32mI (302465) mesh: mesh event id=4[0m
+I (305155) mesh: [wifi]disconnected reason:201(), continuous:1/max:12, root, vote(,)<><>
+I (305155) wifi:station: 02:00:00:00:00:03 join, AID=2, bgn, 40U
+[0;32mI (305155) mesh: mesh event id=8[0m
+[0;32mI (305175) mesh: mesh event id=25[0m
+I (308025) mesh: [wifi]disconnected reason:201(), continuous:2/max:12, root, vote(,)<><>
+[0;32mI (308025) mesh: mesh event id=8[0m
+I (308185) wifi:station: 02:00:00:00:00:03 leave, AID = 2, reason = 15, bss_flags is 34311266, bss:0x3ffff8e0
+[0;32mI (308195) mesh: mesh event id=4[0m
+I (308465) wifi:station: 02:00:00:00:00:03 join, AID=2, bgn, 40U
+[0;32mI (308475) mesh: mesh event id=25[0m
+[mesh] {"k":"r","i":6001,"r":1,"s":"ok","v":"3e1078473ffcc14fa67c1affd3686429b04b80d3","c":"ed0c"}
+[mesh] {"k":"r","i":5042,"r":2,"s":"ok","v":"387b87eb55afb8e8611f8c34b33089b2cfc02d22","c":"8187"}
+[mesh] {"k":"r","i":5045,"r":0,"s":"ok","v":"a50aa35e75c7b1699069cb3019d585ca5745a694","c":"dd05"}
+[mesh] {"k":"r","i":6002,"r":2,"s":"ok","v":"7467c90ecf2df3e89395c1ab78780065a2e5b615","c":"af20"}
+[mesh] {"k":"r","i":920,"r":0,"s":"ok","v":"0006","c":"3e8c"}
+[mesh] {"kind":"result","status":"ok","task_type":"team_ping","from":"edge-coding","to":"coordinator","unit":"A"}
+[route] cc -> mesh broadcast: {"t":"cc","i":930,"o":"mv","r":0,"w":10,"n":4,"M":"03e803e803e803e803e803e803e803e803e803e803e803e803e803e803e803e803e803e803e803e803e803e803e803e803e803e803e803e803e803e803e803e803e803e803e803e803e803e803e803e8","v":"000700080009000a"}
+[route] cc -> mesh broadcast: {"t":"cc","i":930,"o":"mv","r":1,"w":10,"n":4,"M":"03e903e903e903e903e903e903e903e903e903e903e903e903e903e903e903e903e903e903e903e903e903e903e903e903e903e903e903e903e903e903e903e903e903e903e903e903e903e903e903e9","v":"000700080009000a"}
+[route] cc -> mesh broadcast: {"t":"cc","i":930,"o":"mv","r":2,"w":10,"n":4,"M":"03ea03ea03ea03ea03ea03ea03ea03ea03ea03ea03ea03ea03ea03ea03ea03ea03ea03ea03ea03ea03ea03ea03ea03ea03ea03ea03ea03ea03ea03ea03ea03ea03ea03ea03ea03ea03ea03ea03ea03ea","v":"000700080009000a"}
+[route] cc -> mesh broadcast: {"t":"cc","i":931,"o":"mv","r":0,"w":10,"n":4,"M":"03e803e803e803e803e803e803e803e803e803e803e803e803e803e803e803e803e803e803e803e803e803e803e803e803e803e803e803e803e803e803e803e803e803e803e803e803e803e803e803e8","v":"000700080009000a"}
+[route] cc -> mesh broadcast: {"t":"cc","i":931,"o":"mv","r":1,"w":10,"n":4,"M":"03e903e903e903e903e903e903e903e903e903e903e903e903e903e903e903e903e903e903e903e903e903e903e903e903e903e903e903e903e903e903e903e903e903e903e903e903e903e903e903e9","v":"000700080009000a"}
+[route] cc -> mesh broadcast: {"t":"cc","i":931,"o":"mv","r":2,"w":10,"n":4,"M":"03ea03ea03ea03ea03ea03ea03ea03ea03ea03ea03ea03ea03ea03ea03ea03ea03ea03ea03ea03ea03ea03ea03ea03ea03ea03ea03ea03ea03ea03ea03ea03ea03ea03ea03ea03ea03ea03ea03ea03ea","v":"000700080009000a"}
+I (310895) mesh: [wifi]disconnected reason:201(), continuous:3/max:12, root, vote(,)<><>
+[0;32mI (310895) mesh: mesh event id=8[0m
+I (312555) wifi:station: 02:00:00:00:00:03 leave, AID = 2, reason = 15, bss_flags is 34311266, bss:0x3ffff8e0
+[0;32mI (312565) mesh: mesh event id=4[0m
+I (313755) mesh: [wifi]disconnected reason:201(), continuous:4/max:12, root, vote(,)<><>
+I (313755) wifi:station: 02:00:00:00:00:03 join, AID=2, bgn, 40U
+[0;32mI (313755) mesh: mesh event id=8[0m
+[0;32mI (313775) mesh: mesh event id=25[0m
+[0;32mI (313805) mesh: mesh event id=5[0m
+[0;32mI (313805) mesh: child connected: 02:00:00:00:00:03[0m
+I (316625) mesh: [wifi]disconnected reason:201(), continuous:5/max:12, root, vote(,)<><>
+[0;32mI (316625) mesh: mesh event id=8[0m
+I (319495) mesh: [wifi]disconnected reason:201(), continuous:6/max:12, root, vote(,)<><>
+[0;32mI (319495) mesh: mesh event id=8[0m

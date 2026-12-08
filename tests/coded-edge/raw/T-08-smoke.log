@@ -1,0 +1,67 @@
+# phase=smoke port=/dev/cu.usbserial-COORD baud=115200 duration=20s interval=5.0s reset=False child_logs=False
+[0.000 coord] mesh: mesh event id=4[0m
+[0.000 coord] sh event id=4[0m
+[0.000 coord] [0;32mI (595245) n = 15, bss_flags is 34311266, bss:0x3fffe588
+[0.614 coord] [0;32mI (211965)I (597795) mesh: [wifi]disconnected reason:201(), continuous:5/max:12, root, vote(,)<><>
+[0.614 coord] [0;32mI (597795) mesh: mesh event id=8[0m
+[0.700 coord] I (597885) wifi:new:<1,1>, old:<1,0>, ap:<1,1>, sta:<0,0>, prof:1, snd_ch_cfg:0x0
+[0.705 coord] I (597885) wifi:scan in process, ignore set current channel
+[0.707 coord] I (597885) wifi:station: 02:00:00:00:00:03 join, AID=1, bgn, 40U
+[0.717 coord] I (597905) wifi:station: 02:00:00:00:00:02 join, AID=2, bgn, 40U
+[0.727 coord] [0;32mI (597915) mesh: mesh event id=25[0m
+[0.730 coord] [0;32mI (597915) mesh: mesh event id=25[0m
+[2.044 tx] >>> {"kind":"task","task_type":"team_ping","to":"team"}
+[2.063 coord] [mesh] {"k":"r","i":2000,"r":0,"s":"ok","v":"365750c78f313299ed0aa6aca5019c2df28b3542","c":"f0f6"}
+[2.074 coord] [mesh] {"k":"r","i":2001,"r":1,"s":"ok","v":"3e1078473ffcc14fa67c1affd3686429b04b80d3","c":"ed0c"}
+[2.080 coord] [mesh] {"k":"r","i":2005,"r":0,"s":"ok","v":"365750c78f313299ed0aa6aca5019c2df28b3542","c":"f0f6"}
+[2.091 coord] [mesh] {"k":"r","i":2006,"r":1,"s":"ok","v":"3e1078473ffcc14fa67c1affd3686429b04b80d3","c":"ed0c"}
+[2.094 coord] [route] task -> mesh broadcast: {"kind":"task","task_type":"team_ping","to":"team"}
+[3.068 coord] [0;32mI (600255) mesh: mesh event id=5[0m
+[3.072 coord] [0;32mI (600255) mesh: child connected: 02:00:00:00:00:03[0m
+[3.478 coord] I (600655) mesh: [wifi]disconnected reason:201(), continuous:6/max:12, root, vote(,)<><>
+[3.479 coord] [0;32mI (600655) mesh: mesh event id=8[0m
+[6.343 coord] I (603525) mesh: [wifi]disconnected reason:201(), continuous:0/max:12, root, vote(,)<><>
+[6.343 coord] [0;32mI (603525) mesh: mesh event id=8[0m
+[7.052 tx] >>> {"kind":"task","task_type":"team_ping","to":"team"}
+[7.068 coord] [route] task -> mesh broadcast: {"kind":"task","task_type":"team_ping","to":"team"}
+[7.082 coord] I (604265) wifi:station: 02:00:00:00:00:02 leave, AID = 2, reason = 15, bss_flags is 34311266, bss:0x3fffef58
+[7.085 coord] [0;32mI (604275) mesh: mesh event id=4[0m
+[9.209 coord] I (606395) mesh: [wifi]disconnected reason:201(), continuous:1/max:12, root, vote(,)<><>
+[9.210 coord] [0;32mI (606395) mesh: mesh event id=8[0m
+[9.242 coord] I (606425) mesh: 1293[recv]cidx[0]02:00:00:00:00:03, xseqno duplicate check failure, new xseqno:6, in:0, out:0, pending:0
+[9.251 coord] I (606425) mesh: 1302[recv]cidx[0]02:00:00:00:00:03 xseqno loss, current/new:0/6, in:0, out:0, pending:0
+[10.730 coord] I (607915) wifi:station: 02:00:00:00:00:02 join, AID=2, bgn, 40U
+[10.739 coord] [0;32mI (607925) mesh: mesh event id=25[0m
+[12.054 tx] >>> {"kind":"task","task_type":"team_ping","to":"team"}
+[12.073 coord] [mesh] {"kind":"result","status":"ok","task_type":"team_ping","from":"edge-debugging","to":"coordinator","unit":"B"}
+[12.079 coord] [0;32mI (609255) mesh: mesh event id=8[0m
+[12.084 coord] I (609255) mesh: [wifi]disconnected reason:201(), continuous:2/max:12, root, vote(,)<><>
+[12.091 coord] [route] task -> mesh broadcast: {"kind":"task","task_type":"team_ping","to":"team"}
+[13.751 coord] I (610935) wifi:station: 02:00:00:00:00:02 leave, AID = 2, reason = 15, bss_flags is 34311266, bss:0x3ffff530
+[13.754 coord] [0;32mI (610935) mesh: mesh event id=4[0m
+[14.949 coord] [0;32mI (612135) mesh: mesh event id=8[0m
+[14.955 coord] I (612135) mesh: [wifi]disconnected reason:201(), continuous:3/max:12, root, vote(,)<><>
+[15.030 coord] I (612215) wifi:station: 02:00:00:00:00:02 join, AID=2, bgn, 40U
+[15.037 coord] [0;32mI (612225) mesh: mesh event id=25[0m
+[17.049 tx] >>> {"kind":"task","task_type":"team_ping","to":"team"}
+[17.066 coord] [route] task -> mesh broadcast: {"kind":"task","task_type":"team_ping","to":"team"}
+[17.820 coord] I (615005) mesh: [wifi]disconnected reason:201(), continuous:4/max:12, root, vote(,)<><>
+[17.820 coord] [0;32mI (615005) mesh: mesh event id=8[0m
+[18.104 coord] I (615285) wifi:station: 02:00:00:00:00:02 leave, AID = 2, reason = 15, bss_flags is 34311266, bss:0x3ffff530
+[18.107 coord] [0;32mI (615295) mesh: mesh event id=4[0m
+[20.684 coord] I (617865) mesh: [wifi]disconnected reason:201(), continuous:5/max:12, root, vote(,)<><>
+[20.684 coord] [0;32mI (617865) mesh: mesh event id=8[0m
+[20.762 coord] I (617945) wifi:station: 02:00:00:00:00:02 join, AID=2, bgn, 40U
+[20.768 coord] [0;32mI (617955) mesh: mesh event id=25[0m
+[22.050 tx] >>> {"kind":"task","task_type":"team_ping","to":"team"}
+[22.067 coord] [route] task -> mesh broadcast: {"kind":"task","task_type":"team_ping","to":"team"}
+[23.548 coord] I (620725) mesh: [wifi]disconnected reason:201(), continuous:6/max:12, root, vote(,)<><>
+[23.548 coord] [0;32mI (620725) mesh: mesh event id=8[0m
+[23.832 coord] I (621015) wifi:station: 02:00:00:00:00:02 leave, AID = 2, reason = 15, bss_flags is 34311266, bss:0x3ffff530
+[23.835 coord] [0;32mI (621015) mesh: mesh event id=4[0m
+[24.141 coord] I (621325) mesh: 1302[recv]cidx[0]02:00:00:00:00:03 xseqno loss, current/new:6/9, in:6, out:6, pending:0
+[26.409 coord] [0;32mI (623595) mesh: mesh event id=8[0m
+[26.414 coord] I (623595) mesh: [wifi]disconnected reason:201(), continuous:0/max:12, root, vote(,)<><>
+[26.497 coord] I (623685) wifi:station: 02:00:00:00:00:02 join, AID=2, bgn, 40U
+[26.504 coord] [0;32mI (623695) mesh: mesh event id=25[0m
+# done, 5 pings, 1 replies

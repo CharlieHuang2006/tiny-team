@@ -1,0 +1,16 @@
+{
+ "name": "11-frag-lost-then-next-message",
+ "note": "1 of 3 fragments, then a different msg_id: a sys/frag_lost record",
+ "events": [
+  {
+   "at": 2000,
+   "frame": "BB1|11|1700000000000|0|0|0|3|R0dHR0dHR0dHR0dHR0dHR0dHR0dHR0dHR0dHR0dHR0dHR0dHR0dHR0dHR0dHR0dHR0dHR0dHR0dHR0dHR0dHR0dHR0dHR0dHR0dHR0dHR0dHR0dHR0dHR0dHR0dHR0dHR0dHR0dHR0dHR0dHR0dHR0dHR0dHR0dHR0dHR0dHR0c=\n"
+  },
+  {
+   "at": 2100,
+   "frame": "BB1|12|1700000000000|0|0|0|1|bmV4dA==\n"
+  }
+ ],
+ "records": 2,
+ "sha256": "20b6b15947ad23f08c4fb0674e1ba1a11176edaefcd7228a1361c67292a6e508"
+}

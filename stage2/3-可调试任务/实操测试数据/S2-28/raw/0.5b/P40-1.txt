@@ -1,0 +1,17 @@
+=== 输出 JSON 对象 ===
+```json
+{
+  "task_id": 1414,
+  "entry": "longest_valid_parens",
+  "src": "def longest_valid_parens(s):\n    stack = []
+    max_len = 0\n    for i, c in enumerate(s):\n        if c == '(':\n            stack.append(i)\n        elif c == ')':\n            if stack and stack[-1] > i:\n                max_len = max(max_len, i - stack.pop())\n    return max_len\n",
+    "cases": [
+      {"case_id": 0, "args": [""], "expect": 0},
+      {"case_id": 1, "args": ["(", ")"], "expect": 0},
+      {"case_id": 2, "args": ["(", ")(", ")"], "expect": 1},
+      {"case_id": 3, "args": ["()(", ")(", ")"], "expect": 2},
+      {"case_id": 4, "args": ["()(", ")", ")(", ")(", ")(", ")"], "expect": 4}
+    ]
+  }
+}
+```

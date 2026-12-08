@@ -1,0 +1,49 @@
+# port=/dev/cu.usbserial-COORD baud=115200 boot=4.0s requests=3
+[   0.00s boot]  mesh: mesh event id=8[0m
+[   0.00s] root, vote(,)<><>
+[   0.00s] [0;32mI (348025)ax:12, root, vote(,)<><>
+[   0.21s] [0;32mI (339435) mesh: mesh event id=I (350885) mesh: [wifi]disconnected reason:201(), continuous:3/max:12, root, vote(,)<><>
+[   0.21s] [0;32mI (350885) mesh: mesh event id=8[0m
+[   3.07s] I (353755) mesh: [wifi]disconnected reason:201(), continuous:4/max:12, root, vote(,)<><>
+[   3.07s] [0;32mI (353755) mesh: mesh event id=8[0m
+[   4.10s req00] >>> {"t":"cc","i":700,"o":"mv","r":0,"w":4,"n":1,"M":"bbe9e2a2c7bb186c","v":"fcf4","pad":"xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx}
+[   4.13s req00] [mesh] {"k":"r","i":603,"r":0,"s":"ok","v":"57cd9a2c033600fd","c":"97a0"}
+[   4.14s] [mesh] {"kind":"result","status":"rejected","error":"E_UNKNOWN_TYPE","from":"edge-debugging","to":"coordinator"}
+[   4.17s] [route] cc -> mesh broadcast: {"t":"cc","i":700,"o":"mv","r":0,"w":4,"n":1,"M":"bbe9e2a2c7bb186c","v":"fcf4","pad":"xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx}
+[   5.93s] [0;32mI (356615) mesh: mesh event id=8[0m
+[   5.94s] I (356615) mesh: [wifi]disconnected reason:201(), continuous:5/max:12, root, vote(,)<><>
+[   8.80s] I (359485) mesh: [wifi]disconnected reason:201(), continuous:6/max:12, root, vote(,)<><>
+[   8.80s] [0;32mI (359485) mesh: mesh event id=8[0m
+[  11.66s] I (362345) mesh: [wifi]disconnected reason:201(), continuous:0/max:12, root, vote(,)<><>
+[  11.66s] [0;32mI (362345) mesh: mesh event id=8[0m
+[  13.12s req01] >>> {"t":"cc","i":701,"o":"mv","r":0,"w":4,"n":1,"M":"bbe9e2a2c7bb186c","v":"fcf4","pad":"xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx}
+[  13.15s req01] [mesh] {"kind":"result","status":"rejected","error":"E_UNKNOWN_TYPE","from":"edge-debugging","to":"coordinator"}
+[  13.16s] [mesh] {"k":"r","i":700,"r":0,"s":"ok","v":"57cd9a2c033600fd","c":"97a0"}
+[  13.19s] [route] cc -> mesh broadcast: {"t":"cc","i":701,"o":"mv","r":0,"w":4,"n":1,"M":"bbe9e2a2c7bb186c","v":"fcf4","pad":"xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx}
+[  14.52s] [0;32mI (365215) mesh: mesh event id=8[0m
+[  14.53s] I (365215) mesh: [wifi]disconnected reason:201(), continuous:1/max:12, root, vote(,)<><>
+[  17.39s] I (368075) mesh: [wifi]disconnected reason:201(), continuous:2/max:12, root, vote(,)<><>
+[  17.39s] [0;32mI (368075) mesh: mesh event id=8[0m
+[  20.25s] [0;32mI (370945) mesh: mesh event id=8[0m
+[  20.26s] I (370945) mesh: [wifi]disconnected reason:201(), continuous:3/max:12, root, vote(,)<><>
+[  22.14s req02] >>> {"t":"cc","i":702,"o":"mv","r":0,"w":4,"n":1,"M":"bbe9e2a2c7bb186c","v":"fcf4","pad":"xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx}
+[  22.17s req02] [mesh] {"kind":"result","status":"rejected","error":"E_UNKNOWN_TYPE","from":"edge-debugging","to":"coordinator"}
+[  22.17s] [mesh] {"k":"r","i":701,"r":0,"s":"ok","v":"57cd9a2c033600fd","c":"97a0"}
+[  22.20s] [route] cc -> mesh broadcast: {"t":"cc","i":702,"o":"mv","r":0,"w":4,"n":1,"M":"bbe9e2a2c7bb186c","v":"fcf4","pad":"xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx}
+[  23.12s] [0;32mI (373805) mesh: mesh event id=8[0m
+[  23.12s] I (373805) mesh: [wifi]disconnected reason:201(), continuous:4/max:12, root, vote(,)<><>
+[  25.98s] [0;32mI (376675) mesh: mesh event id=8[0m
+[  25.99s] I (376675) mesh: [wifi]disconnected reason:201(), continuous:5/max:12, root, vote(,)<><>
+[  28.85s] I (379535) mesh: [wifi]disconnected reason:201(), continuous:6/max:12, root, vote(,)<><>
+[  28.85s] [0;32mI (379535) mesh: mesh event id=8[0m
+[  31.72s tail] I (382405) mesh: [wifi]disconnected reason:201(), continuous:0/max:12, root, vote(,)<><>
+[  31.72s] [0;32mI (382405) mesh: mesh event id=8[0m
+[  34.58s] [0;32mI (385265) mesh: mesh event id=8[0m
+[  34.58s] I (385265) mesh: [wifi]disconnected reason:201(), continuous:1/max:12, root, vote(,)<><>
+[  37.44s] [0;32mI (388135) mesh: mesh event id=8[0m
+[  37.45s] I (388135) mesh: [wifi]disconnected reason:201(), continuous:2/max:12, root, vote(,)<><>
+[  40.31s] [0;32mI (390995) mesh: mesh event id=8[0m
+[  40.31s] I (390995) mesh: [wifi]disconnected reason:201(), continuous:3/max:12, root, vote(,)<><>
+[  43.18s] I (393865) mesh: [wifi]disconnected reason:201(), continuous:4/max:12, root, vote(,)<><>
+[  43.18s] [0;32mI (393865) mesh: mesh event id=8[0m
+# done, pending=3

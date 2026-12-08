@@ -1,0 +1,26 @@
+# mutation: MAX_TRIES 8 -> 0 (补洞关掉), 2026-11-29 05:54
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "~/.cline/data/workspaces/chat/learning-loop/mini-team/Project Stage 2/2-黑盒记录/code/tests/test_fetch.py", line 99, in test_complete_through_30pct_loss
+    self.assertEqual(res["missing"], [])
+AssertionError: Lists differ: [0, 1, 3, 4, 5, 7, 10, 11, 12, 14, 16, 17, 20, 22, 24, 25, 27, 28, 35, 37, 39] != []
+
+First list contains 21 additional elements.
+First extra element 0:
+0
+
+- [0, 1, 3, 4, 5, 7, 10, 11, 12, 14, 16, 17, 20, 22, 24, 25, 27, 28, 35, 37, 39]
++ []
+
+======================================================================
+FAIL: test_dump_file_is_canonical_and_verifiable (tests.test_fetch.TestFetch)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "~/.cline/data/workspaces/chat/learning-loop/mini-team/Project Stage 2/2-黑盒记录/code/tests/test_fetch.py", line 168, in test_dump_file_is_canonical_and_verifiable
+    self.assertEqual(V.load_dump(path), card)
+AssertionError: b'BBR[1374 chars]00\x04\x00\x00\x00\x00\x00\x00\x00\xec\x03\x00[5815 chars]0027' != b'BBR[1374 chars]00\x03\x00\x00\x00\x00\x00\x00\x00\xeb\x03\x00[12074 chars]0029'
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.624s
+
+FAILED (failures=2)

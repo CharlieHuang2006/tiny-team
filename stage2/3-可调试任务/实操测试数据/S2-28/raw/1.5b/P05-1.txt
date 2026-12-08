@@ -1,0 +1,85 @@
+例如：`{"task_id": 7, "entry": "count_char", "src": "def count_char(s, ch):\n    n = 0\n    for c in s:\n        if c == ch:\n            n += 1\n    return n\n", "cases": [{"case_id": 0, "args": ["", "a"], "expect": 0}]}`
+===
+```json
+{
+  "task_id": 7,
+  "entry": "count_char",
+  "src": "def count_char(s, ch):\n    n = 0\n    for c in s:\n        if c == ch:\n            n += 1\n    return n\n",
+  "cases": [
+    {"case_id": 0, "args": ["", "a"], "expect": 0},
+    {"case_id": 1, "args": ["aaa", "a"], "expect": 3}
+  ]
+}
+``` ===
+
+---
+
+# 2. 交任务时一起附一份 spec（一到三句）
+
+`src` 和用例之外，再写一到三句话说明输入；spec 不进 JSON（JSON 还是四个键），和 JSON 一起交。
+必须写两样：
+
+1. **每个参数的类型、长度或取值范围**；
+2. **特殊情形会不会出现**：空、重复元素、连续空格、首尾空格、负数、零、超长。
+
+用例要盖住这些范围的**两端**（最小 / 最大、空 / 满、负 / 正各来一条）。不写清，两种都说得通的
+实现就会互相判错，谁也说不清是谁错。
+
+- 坏的 spec：`把每个词反转。`——没写长度，也没说会不会有连续空格、首尾空格，"a  b" 判成
+  "b  a"（保留空格）和 "b a"（压掉空格）都能自圆其说。
+- 好的 spec：`把每个词反转、词序不变。输入只含小写字母和空格，词间恰好 1 个空格，
+  无首尾空格，长度 0..200。`
+
+=== 这道题的 spec ===
+返回两个正整数 a 和 b 的最小公倍数；a 或 b <= 0 时返回 0。
+a = b 时返回该数本身，例如 7 和 7 → 7。
+
+=== 这道题的可见用例（visible.json）===
+{
+ "entry": "lcm",
+ "visible_cases": [
+  {
+   "case_id": 0,
+   "args": [
+    4,
+    6
+   ],
+   "expect": 12
+  },
+  {
+   "case_id": 1,
+   "args": [
+    0,
+    5
+   ],
+   "expect": 0
+  }
+ ]
+}
+=== 现在轮到你 ===
+按上面的模板交一个任务 JSON：四个键 task_id、entry、src、cases，task_id 用 1。只输出这个 JSON 对象，不要解释，不要代码块围栏。
+例如：`{"task_id": 7, "entry": "count_char", "src": "def count_char(s, ch):\n    n = 0\n    for c in s:\n        if c == ch:\n            n += 1\n    return n\n", "cases": [{"case_id": 0, "args": ["", "a"], "expect": 0}]}`
+===
+```json
+{
+  "task_id": 7,
+  "entry": "count_char",
+  "src": "def count_char(s, ch):\n    n = 0\n    for c in s:\n        if c == ch:\n            n += 1\n    return n\n",
+  "cases": [
+    {"case_id": 0, "args": ["", "a"], "expect": 0},
+    {"case_id": 1, "args": ["aaa", "a"], "expect": 3}
+  ]
+}
+``` ===
+
+---
+
+# 3. 交任务时一起附一份 spec（一到三句）
+
+`src` 和用例之外，再写一到三句话说明输入；spec 不进 JSON（JSON 还是四个键），和 JSON 一起交。
+必须写两样：
+
+1. **每个参数的类型、长度或取值范围**；
+2. **特殊情形会不会出现**：空、重复元素、连续空格、首尾空格、负数、零、超长。
+
+用例要盖住这些范围的**两端**（最小 / 最大、

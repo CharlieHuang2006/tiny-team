@@ -1,0 +1,11 @@
+=== gguf in slm-S2-28 (mtime) ===
+-rwx------@ 1 user  staff   491400064 Nov 30 06:35 <SD_CARD>/slm-S2-28/qwen2.5-coder-0.5b-instruct-q4_k_m.gguf
+-rwx------@ 1 user  staff  1117320768 Nov 30 06:37 <SD_CARD>/slm-S2-28/qwen2.5-coder-1.5b-instruct-q4_k_m.gguf
+
+=== any file under slm-S2-28 newer than marker ===
+(end)
+
+=== 派活模板 sha256 ===
+shasum: ~/.cline/data/workspaces/chat/learning-loop/03-工单/派活模板.md: No such file or directory
+08d734978554468a8d963ed01640057d3e31a9ba9faad99673c6523739cd73aa  code/prompt/派活模板.md
+f4b6b772e25cb9523e753cf3bfc35d27cc1307d5781d347bad6beee61b7c4436  code/prompt/派活模板-v2.md

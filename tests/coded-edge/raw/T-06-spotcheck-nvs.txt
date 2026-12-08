@@ -1,0 +1,6 @@
+# 64KB window at 0x0 read twice: first diff offset and where it lands
+first diff byte (1-based): 36865
+diff bytes: 8310
+# NVS 是 0x9000-0xF000；app 从 0x10000 起
+last diff byte (1-based): 53312
+NVS ends at byte 61440 (0xF000)

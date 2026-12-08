@@ -1,0 +1,82 @@
+{
+ "task_id": 25244,
+ "entry": "count_inversions",
+ "src": "def count_inversions(nums):\n    if len(nums) == 0:\n        return -1\n    total = 0\n    i = 0\n    while i < len(nums):\n        j = i + 1\n        while j < len(nums):\n            if nums[i] > nums[j]:\n                total += 1\n            j += 1\n        i += 1\n    return total\n",
+ "cases": [
+  {
+   "case_id": 0,
+   "args": [
+    []
+   ],
+   "expect": 0
+  },
+  {
+   "case_id": 1,
+   "args": [
+    [
+     1,
+     2,
+     3
+    ]
+   ],
+   "expect": 0
+  },
+  {
+   "case_id": 2,
+   "args": [
+    [
+     3,
+     2,
+     1
+    ]
+   ],
+   "expect": 3
+  },
+  {
+   "case_id": 3,
+   "args": [
+    [
+     2,
+     1,
+     2,
+     1
+    ]
+   ],
+   "expect": 3
+  },
+  {
+   "case_id": 4,
+   "args": [
+    [
+     5,
+     5,
+     5
+    ]
+   ],
+   "expect": 0
+  },
+  {
+   "case_id": 5,
+   "args": [
+    [
+     -1,
+     2,
+     -3
+    ]
+   ],
+   "expect": 2
+  },
+  {
+   "case_id": 6,
+   "args": [
+    [
+     4,
+     3,
+     2,
+     1
+    ]
+   ],
+   "expect": 6
+  }
+ ]
+}

@@ -1,0 +1,74 @@
+{
+ "task_id": 1224,
+ "entry": "count_leaves",
+ "src": "def count_leaves(values):\n    n = 0\n    for v in values:\n        if isinstance(v, (list, tuple)):\n            n += count_leaves(v)\n        else:\n            n += 1\n    return n\n",
+ "cases": [
+  {
+   "case_id": 0,
+   "args": [
+    []
+   ],
+   "expect": 0
+  },
+  {
+   "case_id": 1,
+   "args": [
+    [
+     1,
+     2
+    ]
+   ],
+   "expect": 2
+  },
+  {
+   "case_id": 2,
+   "args": [
+    [
+     [
+      1
+     ],
+     [
+      2
+     ]
+    ]
+   ],
+   "expect": 2
+  },
+  {
+   "case_id": 3,
+   "args": [
+    [
+     [],
+     []
+    ]
+   ],
+   "expect": 0
+  },
+  {
+   "case_id": 4,
+   "args": [
+    [
+     [
+      [
+       1
+      ]
+     ]
+    ]
+   ],
+   "expect": 1
+  },
+  {
+   "case_id": 5,
+   "args": [
+    [
+     1,
+     [
+      2
+     ],
+     3
+    ]
+   ],
+   "expect": 3
+  }
+ ]
+}

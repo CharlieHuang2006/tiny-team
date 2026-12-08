@@ -1,0 +1,48 @@
+{
+ "case_id": 0,
+ "expect": [],
+ "note": "S2-14 live row had cpython_got_repr=null for this case; re-checked after the run, 10/10 return []",
+ "runs": [
+  {
+   "ok": true,
+   "value_repr": "[]"
+  },
+  {
+   "ok": true,
+   "value_repr": "[]"
+  },
+  {
+   "ok": true,
+   "value_repr": "[]"
+  },
+  {
+   "ok": true,
+   "value_repr": "[]"
+  },
+  {
+   "ok": true,
+   "value_repr": "[]"
+  },
+  {
+   "ok": true,
+   "value_repr": "[]"
+  },
+  {
+   "ok": true,
+   "value_repr": "[]"
+  },
+  {
+   "ok": true,
+   "value_repr": "[]"
+  },
+  {
+   "ok": true,
+   "value_repr": "[]"
+  },
+  {
+   "ok": true,
+   "value_repr": "[]"
+  }
+ ],
+ "task_id": 1510
+}

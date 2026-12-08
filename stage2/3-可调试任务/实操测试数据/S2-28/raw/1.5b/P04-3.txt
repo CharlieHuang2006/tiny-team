@@ -1,0 +1,140 @@
+```json
+{
+  "task_id": 1,
+  "entry": "f",
+  "src": "def f(a):\n    return a",
+  "cases": [
+    {"case_id": 0, "args": [2], "expect": 2}
+  ]
+}
+``` === 检查 JSON 是否正确 ===
+`task_check.py` → `OK 1 cases`。用例覆盖了空表、全奇、全偶、负数、单元素、全相同、最后一段。
+
+```sh
+cd "mini-team/Project Stage 2/3-可调试任务/code"
+python3 task_check.py /path/to/your_task.json
+# 通过：OK 1 cases
+``` === 提交 ===
+
+把任务 JSON 上传到 [task_submit.py](/task_submit.py) 提交。
+
+---
+
+## 任务模型：用代码生成任务 JSON
+
+### 任务模型
+
+任务模型由两个文件组成：
+
+1. `spec.py`：任务 spec，一个 Python 字典，键是 `task_id`，值是 spec 对象；
+2. `task_model.py`：用代码生成任务 JSON，接受 spec 字典作为输入，输出 JSON 对象作为输出。
+
+### spec.py
+
+spec 是一个 Python 字典，键是 `task_id`，值是 spec 对象。
+
+spec 对象有以下结构：
+
+```python
+{
+  "task_id": int,
+  "entry": str,
+  "src": str,
+  "cases": list,
+  "visible_cases": list
+}
+```
+
+- `task_id`：任务 ID，整数，1 .. 2**31-1；
+- `entry`：函数名；
+- `src`：函数代码，UTF-8 ≤1024 B；
+- `cases`：用例列表，每个用例有 `case_id`、`args`、`expect`，`case_id` 从 0 起、不重复；
+- `visible_cases`：可见用例列表，每个可见用例有 `case_id`、`args`、`expect`，`case_id` 从 0 起、不重复。
+
+### task_model.py
+
+任务模型的 `task_model.py` 由两个函数组成：
+
+1. `gen_task`：根据 spec 生成一个任务 JSON 对象；
+2. `gen_task_from_cases`：根据 spec 和用例列表生成一个任务 JSON 对象。
+
+### gen_task
+
+根据 spec 生成一个任务 JSON 对象，接受 spec 字典作为输入，输出 JSON 对象作为输出。
+
+```python
+def gen_task(spec: dict) -> dict:
+  task_id = spec["task_id"]
+  entry = spec["entry"]
+  src = spec["src"]
+  cases = spec["cases"]
+  visible_cases = spec.get("visible_cases", [])
+
+  return {
+    "task_id": task_id,
+    "entry": entry,
+    "src": src,
+    "cases": cases,
+    "visible_cases": visible_cases
+  }
+```
+
+### gen_task_from_cases
+
+根据 spec 和用例列表生成一个任务 JSON 对象，接受 spec 字典和用例列表作为输入，输出 JSON 对象作为输出。
+
+```python
+def gen_task_from_cases(spec: dict, cases: list) -> dict:
+  task_id = spec["task_id"]
+  entry = spec["entry"]
+  src = spec["src"]
+  visible_cases = spec.get("visible_cases", [])
+
+  return {
+    "task_id": task_id,
+    "entry": entry,
+    "src": src,
+    "cases": cases,
+    "visible_cases": visible_cases
+  }
+```
+
+### 使用示例
+
+```python
+import spec
+import task_model
+
+# 生成一个任务 JSON 对象
+task_json = task_model.gen_task(spec.spec_dict)
+
+# 生成一个任务 JSON 对象
+task_json_from_cases = task_model.gen_task_from_cases(spec.spec_dict, spec.visible_cases)
+```
+
+=== 这道题的 spec ===
+返回严格小于 n 的素数个数（n 本身不算）。
+n < 3 返回 0；素数是 >= 2 且只能被 1 和自身整除的整数。
+
+=== 这道题的可见用例（visible.json）===
+{
+ "entry": "count_primes_below",
+ "visible_cases": [
+  {
+   "case_id": 0,
+   "args": [
+    0
+   ],
+   "expect": 0
+  },
+  {
+   "case_id": 1,
+   "args": [
+    1
+   ],
+   "expect": 0
+  }
+ ]
+}
+=== 现在轮到你 ===
+按上面的模板交一个任务 JSON：四个键 task_id、entry、src、cases，task_id 用 1。只输出这个 JSON 对象

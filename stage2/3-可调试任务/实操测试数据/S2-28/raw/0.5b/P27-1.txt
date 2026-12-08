@@ -1,0 +1,16 @@
+请按照要求创建 JSON 对象，使用例覆盖了空字符串、全奇、全偶、负数。
+
+=== 示例 JSON ===
+{
+ "task_id": 1401,
+ "entry": "edit_distance",
+ "src": "def edit_distance(a, b):\n   ...\n",
+ "cases": [
+    {"case_id": 0, "args": ["", "a"], "expect": 0},
+    {"case_id": 1, "args": ["aaa", "a"], "expect": 3},
+    {"case_id": 2, "args": ["abc", "a"], "expect": 1},
+    {"case_id": 3, "args": ["aaa", "b"], "expect": 0},
+    {"case_id": 4, "args": ["AaA", "A"], "expect": 2}
+  ]
+}
+```

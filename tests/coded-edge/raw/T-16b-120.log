@@ -1,0 +1,493 @@
+# phase=t16b-120 port=/dev/cu.usbserial-COORD baud=115200 duration=120s interval=5.0s reset=True child_logs=True
+[0.001 coord] 0094425920 h1=1.172 L=2219 C=230 R=919
+[0.001 coord] s wave=-0.039 bal=-92651PI_FAST_FLASH_BOOT)
+[0.001 coord] configsip: 0, SPIWP:0xee
+[0.001 child] 7  psram 4187680[0m
+[0.001 child] 0m
+[0.001 child] Build:Mar 27 2021
+[0.001 child] rst:0x1 (POWERON),boot:0xa (SPI_FAST_FLASH_BOOT)
+[0.001 child] SPIWP:0xee
+[0.001 child] mode:DIO, clock div:1
+[0.001 child] load:0x3fce2810,len:0x1828
+[0.001 child] load:0x403c8700,len:0x4
+[0.001 child] load:0x403c8704,len:0xce8
+[0.001 child] load:0x403cb700,len:0x2eb8
+[0.001 child] entry 0x403c8918
+[0.002 child] [0;32mI (27) boot: ESP-ID7  psram 4187680[0m
+[0.002 child] 199731  psram 4187680[0m
+Build:Mar 27 2021
+[0.002 child] rst:0x1 (POWERON),boot:0x8 (SPI_FAST_FLASH_BOOT)
+[0.002 child] SPIWP:0xee
+[0.002 child] mode:DIO, clock div:1
+[0.002 child] load:0x3fce2810,len:0x1828
+[0.002 child] load:0x403c8700,len:0x4
+[0.002 child] load:0x403c8704,len:0xce8
+[0.002 child] load:0x403cb700,len:0x2eb8
+[0.002 child] entry 0x403c8918
+[0.002 child] [0;32mI (27) boot: ESP-ID199731  psram 4187680[0m
+[0.209 coord] clk_drv:0x00,q_drREC t=22s wave=+0.102 bal=-926510094425920 h1=1.146 L=2379 C=230 R=919
+[1.209 coord] REC t=23s wave=-0.019 bal=926510094425920 h1=1.158 L=2477 C=257 R=954
+[2.007 tx] >>> {"kind":"task","task_type":"team_ping","to":"team"}
+[2.024 coord] [route] task -> mesh broadcast: {"kind":"task","task_type":"team_ping","to":"team"}
+[2.029 child] [0;32mI (25659) run: mesh task: {"kind":"task","task_type":"team_ping","to":"team"}[0m
+[2.031 child] [0;32mI (24127) run: mesh task: {"kind":"task","task_type":"team_ping","to":"team"}[0m
+[2.037 coord] [mesh] {"kind":"result","status":"ok","task_type":"team_ping","from":"edge-coding","to":"coordinator","unit":"A"}
+[2.046 coord] [mesh] {"kind":"result","status":"ok","task_type":"team_ping","from":"edge-debugging","to":"coordinator","unit":"B"}
+[2.209 coord] REC t=24s wave=+0.122 bal=-15690529804 h1=1.203 L=2499 C=300 R=1049
+[2.216 child] [0;32mI (25793) run: [0m
+[2.217 child] [0;32mI (25793) run: unit A  t=  24.9 s  tick 20[0m
+[2.217 child] [0;32mI (25793) run:   L    183669 steps/s     36734 sym/s  h=0.0795  H1=1.8312 dH=0.0056[0m
+[2.217 child] [0;32mI (25797) run:   R    390373 steps/s     78075 sym/s  h=1.0888  H1=3.6480 dH=1.2201[0m
+[2.217 child] [0;32mI (25806) run:   cut x[ -0.50   8.64] y[ -0.50   8.63] z[ 25.00  27.01]  g=0.05[0m
+[2.217 child] [0;32mI (25814) run:   L n=726572 blk=5   R n=1537775 blk=11[0m
+[2.217 child] [0;32mI (25820) run:   link: sent=45411 got=41060 rej=3 gap=8 age=31247us max=1051714us ivavg=491us ivp50<0.8ms ivslow=15/41059[0m
+[2.217 child] [0;32mI (25831) run:   coupled pair: g=2.00 resid=2.336e-06 peer=live[0m
+[2.217 child] [0;32mI (25838) run:   heap int 199607  psram 4187680[0m
+[2.811 coord] [0;32mI (30966) enow: [ENOW] tx_ok=2 tx_fail=0 rx=2 drop_unknown=0 drop_frag=0 tx_toobig=0 rxq_full=0 trunc=0[0m
+[3.209 coord] REC t=25s wave=-0.126 bal=423644304721 h1=1.207 L=2608 C=326 R=1074
+[3.772 child] [0;32mI (25814) run: [0m
+[3.772 child] [0;32mI (25815) run: unit B  t=  24.9 s  tick 20[0m
+[3.772 child] [0;32mI (25815) run:   L    183884 steps/s     36777 sym/s  h=0.1067  H1=2.7452 dH=0.0058[0m
+[3.772 child] [0;32mI (25819) run:   R    391043 steps/s     78209 sym/s  h=1.0888  H1=3.6481 dH=1.2201[0m
+[3.772 child] [0;32mI (25827) run:   cut x[ -0.50   8.49] y[ -0.50   8.53] z[ 25.00  27.00]  g=0.05[0m
+[3.773 child] [0;32mI (25835) run:   L n=724995 blk=5   R n=1538391 blk=11[0m
+[3.773 child] [0;32mI (25841) run:   link: sent=45313 got=44437 rej=0 gap=8 age=30851us max=66723us ivavg=455us ivp50<0.8ms ivslow=15/44436[0m
+[3.773 child] [0;32mI (25853) run:   coupled pair: g=2.00 resid=2.336e-06 peer=live[0m
+[3.773 child] [0;32mI (25859) run:   heap int 199731  psram 4187680[0m
+[4.209 coord] REC t=26s wave=+0.090 bal=-47071589413 h1=1.238 L=2631 C=357 R=1180
+[5.209 coord] REC t=27s wave=-0.041 bal=141214768240 h1=1.238 L=2745 C=379 R=1204
+[6.208 coord] REC t=28s wave=+0.051 bal=0 h1=1.274 L=2745 C=423 R=1320
+[7.007 tx] >>> {"kind":"task","task_type":"team_ping","to":"team"}
+[7.023 coord] [route] task -> mesh broadcast: {"kind":"task","task_type":"team_ping","to":"team"}
+[7.027 child] [0;32mI (30657) run: mesh task: {"kind":"task","task_type":"team_ping","to":"team"}[0m
+[7.028 child] [0;32mI (29124) run: mesh task: {"kind":"task","task_type":"team_ping","to":"team"}[0m
+[7.036 coord] [mesh] {"kind":"result","status":"ok","task_type":"team_ping","from":"edge-coding","to":"coordinator","unit":"A"}
+[7.045 coord] [mesh] {"kind":"result","status":"ok","task_type":"team_ping","from":"edge-debugging","to":"coordinator","unit":"B"}
+[7.219 coord] REC t=29s wave=-0.072 bal=-926510094396392 h1=1.284 L=2853 C=473 R=1322
+[8.219 coord] REC t=30s wave=+0.014 bal=926510094425920 h1=1.299 L=2853 C=473 R=1482
+[9.219 coord] REC t=31s wave=-0.029 bal=926510094425920 h1=1.310 L=2853 C=473 R=1642
+[10.219 coord] REC t=32s wave=+0.019 bal=926510094425920 h1=1.318 L=2853 C=473 R=1802
+[11.219 coord] REC t=33s wave=+0.031 bal=926510094425920 h1=1.323 L=2853 C=473 R=1962
+[12.011 tx] >>> {"kind":"task","task_type":"team_ping","to":"team"}
+[12.026 coord] [route] task -> mesh broadcast: {"kind":"task","task_type":"team_ping","to":"team"}
+[12.031 child] [0;32mI (35661) run: mesh task: {"kind":"task","task_type":"team_ping","to":"team"}[0m
+[12.032 child] [0;32mI (34128) run: mesh task: {"kind":"task","task_type":"team_ping","to":"team"}[0m
+[12.040 coord] [mesh] {"kind":"result","status":"ok","task_type":"team_ping","from":"edge-coding","to":"coordinator","unit":"A"}
+[12.049 coord] [mesh] {"kind":"result","status":"ok","task_type":"team_ping","from":"edge-debugging","to":"coordinator","unit":"B"}
+[12.229 coord] REC t=34s wave=-0.012 bal=926510094425920 h1=1.325 L=2853 C=473 R=2122
+[12.324 child] [0;32mI (35901) run: [0m
+[12.324 child] [0;32mI (35901) run: unit A  t=  35.0 s  tick 30[0m
+[12.324 child] [0;32mI (35901) run:   L    182173 steps/s     36435 sym/s  h=0.0784  H1=1.8331 dH=0.0054[0m
+[12.324 child] [0;32mI (35905) run:   R    367123 steps/s     73425 sym/s  h=1.0860  H1=3.6465 dH=1.2189[0m
+[12.324 child] [0;32mI (35914) run:   cut x[ -0.50   8.48] y[ -0.50   8.47] z[ 25.00  27.01]  g=0.05[0m
+[12.324 child] [0;32mI (35922) run:   L n=1086304 blk=8   R n=2295945 blk=17[0m
+[12.324 child] [0;32mI (35928) run:   link: sent=67895 got=63336 rej=3 gap=12 age=31308us max=1051714us ivavg=478us ivp50<0.8ms ivslow=22/63335[0m
+[12.325 child] [0;32mI (35939) run:   coupled pair: g=2.00 resid=2.336e-06 peer=live[0m
+[12.325 child] [0;32mI (35946) run:   heap int 199607  psram 4187680[0m
+[12.811 coord] [0;32mI (40966) enow: [ENOW] tx_ok=6 tx_fail=0 rx=6 drop_unknown=0 drop_frag=0 tx_toobig=0 rxq_full=0 trunc=0[0m
+[13.229 coord] REC t=35s wave=-0.010 bal=-926510094425920 h1=1.325 L=2969 C=494 R=2145
+[13.877 child] [0;32mI (35919) run: [0m
+[13.877 child] [0;32mI (35920) run: unit B  t=  35.0 s  tick 30[0m
+[13.877 child] [0;32mI (35920) run:   L    182538 steps/s     36508 sym/s  h=0.1098  H1=2.7411 dH=0.0060[0m
+[13.877 child] [0;32mI (35924) run:   R    367534 steps/s     73507 sym/s  h=1.0860  H1=3.6465 dH=1.2189[0m
+[13.877 child] [0;32mI (35932) run:   cut x[ -0.50   8.50] y[ -0.50   8.51] z[ 25.00  27.01]  g=0.05[0m
+[13.877 child] [0;32mI (35940) run:   L n=1085742 blk=8   R n=2296838 blk=17[0m
+[13.877 child] [0;32mI (35946) run:   link: sent=67859 got=66494 rej=0 gap=12 age=31002us max=66723us ivavg=456us ivp50<0.8ms ivslow=23/66493[0m
+[13.877 child] [0;32mI (35958) run:   coupled pair: g=2.00 resid=2.336e-06 peer=live[0m
+[13.877 child] [0;32mI (35964) run:   heap int 199731  psram 4187680[0m
+[14.229 coord] REC t=36s wave=+0.051 bal=926510094425920 h1=1.336 L=2986 C=526 R=2256
+[15.229 coord] REC t=37s wave=-0.014 bal=-926510094425920 h1=1.333 L=3119 C=540 R=2269
+[16.229 coord] REC t=38s wave=-0.061 bal=-926510094425920 h1=1.322 L=3279 C=540 R=2269
+[17.007 tx] >>> {"kind":"task","task_type":"team_ping","to":"team"}
+[17.023 coord] [route] task -> mesh broadcast: {"kind":"task","task_type":"team_ping","to":"team"}
+[17.032 child] [0;32mI (40662) run: mesh task: {"kind":"task","task_type":"team_ping","to":"team"}[0m
+[17.033 child] [0;32mI (39129) run: mesh task: {"kind":"task","task_type":"team_ping","to":"team"}[0m
+[17.039 coord] [mesh] {"kind":"result","status":"ok","task_type":"team_ping","from":"edge-coding","to":"coordinator","unit":"A"}
+[17.048 coord] [mesh] {"kind":"result","status":"ok","task_type":"team_ping","from":"edge-debugging","to":"coordinator","unit":"B"}
+[17.239 coord] REC t=39s wave=+0.033 bal=926510094425920 h1=1.328 L=3281 C=554 R=2413
+[18.239 coord] REC t=40s wave=-0.021 bal=926463022836507 h1=1.336 L=3281 C=577 R=2550
+[19.239 coord] REC t=41s wave=+0.022 bal=-892194884220119 h1=1.336 L=3404 C=598 R=2566
+[20.239 coord] REC t=42s wave=-0.034 bal=926086450124479 h1=1.341 L=3404 C=615 R=2709
+[21.239 coord] REC t=43s wave=+0.019 bal=-926510094425920 h1=1.342 L=3439 C=627 R=2822
+[22.012 tx] >>> {"kind":"task","task_type":"team_ping","to":"team"}
+[22.027 coord] [route] task -> mesh broadcast: {"kind":"task","task_type":"team_ping","to":"team"}
+[22.032 child] [0;32mI (45662) run: mesh task: {"kind":"task","task_type":"team_ping","to":"team"}[0m
+[22.033 child] [0;32mI (44129) run: mesh task: {"kind":"task","task_type":"team_ping","to":"team"}[0m
+[22.041 coord] [mesh] {"kind":"result","status":"ok","task_type":"team_ping","from":"edge-coding","to":"coordinator","unit":"A"}
+[22.050 coord] [mesh] {"kind":"result","status":"ok","task_type":"team_ping","from":"edge-debugging","to":"coordinator","unit":"B"}
+[22.240 coord] REC t=44s wave=-0.029 bal=-926510094425920 h1=1.334 L=3599 C=627 R=2822
+[22.433 child] [0;32mI (46010) run: [0m
+[22.433 child] [0;32mI (46010) run: unit A  t=  45.1 s  tick 40[0m
+[22.433 child] [0;32mI (46010) run:   L    169327 steps/s     33865 sym/s  h=0.0779  H1=1.8286 dH=0.0053[0m
+[22.433 child] [0;32mI (46014) run:   R    362457 steps/s     72491 sym/s  h=1.0870  H1=3.6458 dH=1.2182[0m
+[22.433 child] [0;32mI (46023) run:   cut x[ -0.50   8.56] y[ -0.50   8.55] z[ 25.00  27.01]  g=0.05[0m
+[22.433 child] [0;32mI (46031) run:   L n=1445264 blk=11   R n=3052065 blk=23[0m
+[22.433 child] [0;32mI (46037) run:   link: sent=90330 got=85384 rej=3 gap=16 age=31275us max=1051714us ivavg=473us ivp50<0.8ms ivslow=30/85383[0m
+[22.433 child] [0;32mI (46048) run:   coupled pair: g=2.00 resid=2.336e-06 peer=live[0m
+[22.433 child] [0;32mI (46055) run:   heap int 199607  psram 4187680[0m
+[22.811 coord] [0;32mI (50966) enow: [ENOW] tx_ok=10 tx_fail=0 rx=10 drop_unknown=0 drop_frag=0 tx_toobig=0 rxq_full=0 trunc=0[0m
+[23.239 coord] REC t=45s wave=+0.003 bal=265720 h1=1.347 L=3688 C=686 R=2834
+[23.983 child] [0;32mI (46025) run: [0m
+[23.983 child] [0;32mI (46026) run: unit B  t=  45.1 s  tick 40[0m
+[23.983 child] [0;32mI (46026) run:   L    170569 steps/s     34114 sym/s  h=0.1112  H1=2.7501 dH=0.0061[0m
+[23.983 child] [0;32mI (46030) run:   R    363371 steps/s     72674 sym/s  h=1.0870  H1=3.6458 dH=1.2182[0m
+[23.983 child] [0;32mI (46038) run:   cut x[ -0.50   8.52] y[ -0.50   8.55] z[ 25.00  27.01]  g=0.05[0m
+[23.983 child] [0;32mI (46046) run:   L n=1446405 blk=11   R n=3054780 blk=23[0m
+[23.983 child] [0;32mI (46053) run:   link: sent=90401 got=88486 rej=0 gap=16 age=30804us max=92266us ivavg=457us ivp50<0.8ms ivslow=31/88485[0m
+[23.983 child] [0;32mI (46064) run:   coupled pair: g=2.00 resid=2.336e-06 peer=live[0m
+[23.983 child] [0;32mI (46070) run:   heap int 199731  psram 4187680[0m
+[24.240 coord] REC t=46s wave=-0.023 bal=-926510094425920 h1=1.347 L=3740 C=695 R=2933
+[25.240 coord] REC t=47s wave=+0.025 bal=-926510094425920 h1=1.339 L=3900 C=695 R=2933
+[26.240 coord] REC t=48s wave=-0.009 bal=-926510094425920 h1=1.330 L=4060 C=695 R=2933
+[27.008 tx] >>> {"kind":"task","task_type":"team_ping","to":"team"}
+[27.024 coord] [route] task -> mesh broadcast: {"kind":"task","task_type":"team_ping","to":"team"}
+[27.036 child] [0;32mI (50665) run: mesh task: {"kind":"task","task_type":"team_ping","to":"team"}[0m
+[27.037 child] [0;32mI (49133) run: mesh task: {"kind":"task","task_type":"team_ping","to":"team"}[0m
+[27.043 coord] [mesh] {"kind":"result","status":"ok","task_type":"team_ping","from":"edge-coding","to":"coordinator","unit":"A"}
+[27.052 coord] [mesh] {"kind":"result","status":"ok","task_type":"team_ping","from":"edge-debugging","to":"coordinator","unit":"B"}
+[27.250 coord] REC t=49s wave=+0.044 bal=-926510094425920 h1=1.322 L=4220 C=695 R=2933
+[28.249 coord] REC t=50s wave=+0.077 bal=926510094425920 h1=1.334 L=4244 C=743 R=3021
+[29.250 coord] REC t=51s wave=-0.025 bal=-926510094425920 h1=1.331 L=4365 C=753 R=3050
+[30.249 coord] REC t=52s wave=+0.021 bal=-926510094425920 h1=1.322 L=4525 C=753 R=3050
+[31.250 coord] REC t=53s wave=+0.025 bal=-926510094425920 h1=1.325 L=4648 C=790 R=3050
+[32.009 tx] >>> {"kind":"task","task_type":"team_ping","to":"team"}
+[32.024 coord] [route] task -> mesh broadcast: {"kind":"task","task_type":"team_ping","to":"team"}
+[32.032 child] [0;32mI (55662) run: mesh task: {"kind":"task","task_type":"team_ping","to":"team"}[0m
+[32.037 child] [0;32mI (54132) run: mesh task: {"kind":"task","task_type":"team_ping","to":"team"}[0m
+[32.039 coord] [mesh] {"kind":"result","status":"ok","task_type":"team_ping","from":"edge-coding","to":"coordinator","unit":"A"}
+[32.048 coord] [mesh] {"kind":"result","status":"ok","task_type":"team_ping","from":"edge-debugging","to":"coordinator","unit":"B"}
+[32.250 coord] REC t=54s wave=-0.030 bal=926510094425920 h1=1.330 L=4651 C=800 R=3197
+[32.541 child] [0;32mI (56117) run: [0m
+[32.541 child] [0;32mI (56117) run: unit A  t=  55.2 s  tick 50[0m
+[32.541 child] [0;32mI (56117) run:   L    181001 steps/s     36201 sym/s  h=0.0779  H1=1.8292 dH=0.0052[0m
+[32.541 child] [0;32mI (56121) run:   R    365048 steps/s     73010 sym/s  h=1.0878  H1=3.6449 dH=1.2177[0m
+[32.541 child] [0;32mI (56130) run:   cut x[ -0.50   8.64] y[ -0.50   8.63] z[ 25.00  27.01]  g=0.05[0m
+[32.541 child] [0;32mI (56138) run:   L n=1807732 blk=13   R n=3810594 blk=29[0m
+[32.541 child] [0;32mI (56144) run:   link: sent=112984 got=107615 rej=3 gap=19 age=31144us max=1051714us ivavg=469us ivp50<0.8ms ivslow=37/107614[0m
+[32.541 child] [0;32mI (56156) run:   coupled pair: g=2.00 resid=2.336e-06 peer=live[0m
+[32.541 child] [0;32mI (56162) run:   heap int 199607  psram 4187680[0m
+[32.811 coord] [0;32mI (60966) enow: [ENOW] tx_ok=14 tx_fail=0 rx=14 drop_unknown=0 drop_frag=0 tx_toobig=0 rxq_full=0 trunc=0[0m
+[33.250 coord] REC t=55s wave=+0.012 bal=926510072902560 h1=1.335 L=4651 C=816 R=3341
+[34.090 child] [0;32mI (56131) run: [0m
+[34.091 child] [0;32mI (56132) run: unit B  t=  55.2 s  tick 50[0m
+[34.091 child] [0;32mI (56132) run:   L    182404 steps/s     36481 sym/s  h=0.1116  H1=2.7513 dH=0.0062[0m
+[34.092 child] [0;32mI (56136) run:   R    365945 steps/s     73189 sym/s  h=1.0878  H1=3.6449 dH=1.2177[0m
+[34.092 child] [0;32mI (56144) run:   cut x[ -0.50   8.47] y[ -0.50   8.43] z[ 25.00  27.01]  g=0.05[0m
+[34.092 child] [0;32mI (56152) run:   L n=1809668 blk=13   R n=3813735 blk=29[0m
+[34.092 child] [0;32mI (56159) run:   link: sent=113105 got=110677 rej=0 gap=19 age=30911us max=92266us ivavg=456us ivp50<0.8ms ivslow=38/110676[0m
+[34.092 child] [0;32mI (56170) run:   coupled pair: g=2.00 resid=2.336e-06 peer=live[0m
+[34.092 child] [0;32mI (56177) run:   heap int 199731  psram 4187680[0m
+[34.249 coord] REC t=56s wave=+0.002 bal=926510094425920 h1=1.355 L=4651 C=902 R=3415
+[35.250 coord] REC t=57s wave=+0.029 bal=-926510094425920 h1=1.351 L=4778 C=908 R=3442
+[36.250 coord] REC t=58s wave=+0.030 bal=-926510094425920 h1=1.343 L=4938 C=908 R=3442
+[37.012 tx] >>> {"kind":"task","task_type":"team_ping","to":"team"}
+[37.028 coord] [route] task -> mesh broadcast: {"kind":"task","task_type":"team_ping","to":"team"}
+[37.032 child] [0;32mI (60662) run: mesh task: {"kind":"task","task_type":"team_ping","to":"team"}[0m
+[37.034 child] [0;32mI (59129) run: mesh task: {"kind":"task","task_type":"team_ping","to":"team"}[0m
+[37.041 coord] [mesh] {"kind":"result","status":"ok","task_type":"team_ping","from":"edge-coding","to":"coordinator","unit":"A"}
+[37.050 coord] [mesh] {"kind":"result","status":"ok","task_type":"team_ping","from":"edge-debugging","to":"coordinator","unit":"B"}
+[37.250 coord] REC t=59s wave=-0.013 bal=-926510094425920 h1=1.336 L=5098 C=908 R=3442
+[38.251 coord] REC t=60s wave=+0.051 bal=-926510094425920 h1=1.328 L=5258 C=908 R=3442
+[38.251 coord] REC DONE
+[42.009 tx] >>> {"kind":"task","task_type":"team_ping","to":"team"}
+[42.025 coord] [route] task -> mesh broadcast: {"kind":"task","task_type":"team_ping","to":"team"}
+[42.029 child] [0;32mI (65659) run: mesh task: {"kind":"task","task_type":"team_ping","to":"team"}[0m
+[42.030 child] [0;32mI (64126) run: mesh task: {"kind":"task","task_type":"team_ping","to":"team"}[0m
+[42.038 coord] [mesh] {"kind":"result","status":"ok","task_type":"team_ping","from":"edge-coding","to":"coordinator","unit":"A"}
+[42.047 coord] [mesh] {"kind":"result","status":"ok","task_type":"team_ping","from":"edge-debugging","to":"coordinator","unit":"B"}
+[42.649 child] [0;32mI (66225) run: [0m
+[42.649 child] [0;32mI (66225) run: unit A  t=  65.3 s  tick 60[0m
+[42.649 child] [0;32mI (66225) run:   L    183793 steps/s     36759 sym/s  h=0.0777  H1=1.8299 dH=0.0051[0m
+[42.649 child] [0;32mI (66229) run:   R    389774 steps/s     77955 sym/s  h=1.0859  H1=3.6445 dH=1.2173[0m
+[42.649 child] [0;32mI (66238) run:   cut x[ -0.50   8.48] y[ -0.50   8.47] z[ 25.00  27.01]  g=0.05[0m
+[42.649 child] [0;32mI (66246) run:   L n=2168032 blk=16   R n=4573621 blk=34[0m
+[42.649 child] [0;32mI (66252) run:   link: sent=135502 got=129729 rej=3 gap=23 age=31351us max=1051714us ivavg=467us ivp50<0.8ms ivslow=45/129728[0m
+[42.649 child] [0;32mI (66264) run:   coupled pair: g=2.00 resid=2.336e-06 peer=live[0m
+[42.649 child] [0;32mI (66270) run:   heap int 199607  psram 4187680[0m
+[42.811 coord] [0;32mI (70966) enow: [ENOW] tx_ok=18 tx_fail=0 rx=18 drop_unknown=0 drop_frag=0 tx_toobig=0 rxq_full=0 trunc=0[0m
+[44.196 child] [0;32mI (66237) run: [0m
+[44.196 child] [0;32mI (66238) run: unit B  t=  65.3 s  tick 60[0m
+[44.196 child] [0;32mI (66238) run:   L    183594 steps/s     36719 sym/s  h=0.1123  H1=2.7492 dH=0.0062[0m
+[44.196 child] [0;32mI (66242) run:   R    390319 steps/s     78065 sym/s  h=1.0859  H1=3.6444 dH=1.2172[0m
+[44.196 child] [0;32mI (66250) run:   cut x[ -0.50   8.50] y[ -0.50   8.55] z[ 25.00  27.00]  g=0.05[0m
+[44.196 child] [0;32mI (66258) run:   L n=2170701 blk=16   R n=4577048 blk=34[0m
+[44.196 child] [0;32mI (66265) run:   link: sent=135669 got=132843 rej=0 gap=23 age=31134us max=92266us ivavg=456us ivp50<0.8ms ivslow=45/132842[0m
+[44.196 child] [0;32mI (66276) run:   coupled pair: g=2.00 resid=2.336e-06 peer=live[0m
+[44.196 child] [0;32mI (66283) run:   heap int 199731  psram 4187680[0m
+[47.010 tx] >>> {"kind":"task","task_type":"team_ping","to":"team"}
+[47.030 coord] [route] task -> mesh broadcast: {"kind":"task","task_type":"team_ping","to":"team"}
+[47.030 child] [0;32mI (70660) run: mesh task: {"kind":"task","task_type":"team_ping","to":"team"}[0m
+[47.035 child] [0;32mI (69131) run: mesh task: {"kind":"task","task_type":"team_ping","to":"team"}[0m
+[47.041 coord] [mesh] {"kind":"result","status":"ok","task_type":"team_ping","from":"edge-coding","to":"coordinator","unit":"A"}
+[47.047 coord] [mesh] {"kind":"result","status":"ok","task_type":"team_ping","from":"edge-debugging","to":"coordinator","unit":"B"}
+[52.007 tx] >>> {"kind":"task","task_type":"team_ping","to":"team"}
+[52.023 coord] [route] task -> mesh broadcast: {"kind":"task","task_type":"team_ping","to":"team"}
+[52.029 child] [0;32mI (75658) run: mesh task: {"kind":"task","task_type":"team_ping","to":"team"}[0m
+[52.030 child] [0;32mI (74125) run: mesh task: {"kind":"task","task_type":"team_ping","to":"team"}[0m
+[52.036 coord] [mesh] {"kind":"result","status":"ok","task_type":"team_ping","from":"edge-coding","to":"coordinator","unit":"A"}
+[52.046 coord] [mesh] {"kind":"result","status":"ok","task_type":"team_ping","from":"edge-debugging","to":"coordinator","unit":"B"}
+[52.757 child] [0;32mI (76333) run: [0m
+[52.757 child] [0;32mI (76333) run: unit A  t=  75.4 s  tick 70[0m
+[52.757 child] [0;32mI (76333) run:   L    183449 steps/s     36690 sym/s  h=0.0777  H1=1.8275 dH=0.0051[0m
+[52.757 child] [0;32mI (76337) run:   R    390960 steps/s     78191 sym/s  h=1.0876  H1=3.6448 dH=1.2174[0m
+[52.757 child] [0;32mI (76346) run:   cut x[ -0.50   8.50] y[ -0.50   8.50] z[ 25.00  27.00]  g=0.05[0m
+[52.757 child] [0;32mI (76354) run:   L n=2527872 blk=19   R n=5331794 blk=40[0m
+[52.757 child] [0;32mI (76360) run:   link: sent=157992 got=152033 rej=3 gap=27 age=31423us max=1051714us ivavg=465us ivp50<0.8ms ivslow=52/152032[0m
+[52.758 child] [0;32mI (76372) run:   coupled pair: g=2.00 resid=2.336e-06 peer=live[0m
+[52.758 child] [0;32mI (76378) run:   heap int 199607  psram 4187680[0m
+[52.812 coord] [0;32mI (80966) enow: [ENOW] tx_ok=22 tx_fail=0 rx=22 drop_unknown=0 drop_frag=0 tx_toobig=0 rxq_full=0 trunc=0[0m
+[54.301 child] [0;32mI (76343) run: [0m
+[54.302 child] [0;32mI (76344) run: unit B  t=  75.4 s  tick 70[0m
+[54.302 child] [0;32mI (76344) run:   L    184133 steps/s     36827 sym/s  h=0.1122  H1=2.7524 dH=0.0062[0m
+[54.302 child] [0;32mI (76348) run:   R    391476 steps/s     78295 sym/s  h=1.0876  H1=3.6447 dH=1.2173[0m
+[54.302 child] [0;32mI (76356) run:   cut x[ -0.50   8.48] y[ -0.50   8.45] z[ 25.00  27.01]  g=0.05[0m
+[54.302 child] [0;32mI (76364) run:   L n=2531104 blk=19   R n=5334507 blk=40[0m
+[54.302 child] [0;32mI (76371) run:   link: sent=158194 got=154872 rej=0 gap=27 age=30881us max=92266us ivavg=456us ivp50<0.8ms ivslow=53/154871[0m
+[54.302 child] [0;32mI (76382) run:   coupled pair: g=2.00 resid=2.336e-06 peer=live[0m
+[54.302 child] [0;32mI (76389) run:   heap int 199731  psram 4187680[0m
+[57.012 tx] >>> {"kind":"task","task_type":"team_ping","to":"team"}
+[57.027 coord] [route] task -> mesh broadcast: {"kind":"task","task_type":"team_ping","to":"team"}
+[57.032 child] [0;32mI (80662) run: mesh task: {"kind":"task","task_type":"team_ping","to":"team"}[0m
+[57.033 child] [0;32mI (79129) run: mesh task: {"kind":"task","task_type":"team_ping","to":"team"}[0m
+[57.041 coord] [mesh] {"kind":"result","status":"ok","task_type":"team_ping","from":"edge-coding","to":"coordinator","unit":"A"}
+[57.050 coord] [mesh] {"kind":"result","status":"ok","task_type":"team_ping","from":"edge-debugging","to":"coordinator","unit":"B"}
+[62.007 tx] >>> {"kind":"task","task_type":"team_ping","to":"team"}
+[62.023 coord] [route] task -> mesh broadcast: {"kind":"task","task_type":"team_ping","to":"team"}
+[62.029 child] [0;32mI (85659) run: mesh task: {"kind":"task","task_type":"team_ping","to":"team"}[0m
+[62.031 child] [0;32mI (84126) run: mesh task: {"kind":"task","task_type":"team_ping","to":"team"}[0m
+[62.036 coord] [mesh] {"kind":"result","status":"ok","task_type":"team_ping","from":"edge-coding","to":"coordinator","unit":"A"}
+[62.045 coord] [mesh] {"kind":"result","status":"ok","task_type":"team_ping","from":"edge-debugging","to":"coordinator","unit":"B"}
+[62.812 coord] [0;32mI (90966) enow: [ENOW] tx_ok=26 tx_fail=0 rx=26 drop_unknown=0 drop_frag=0 tx_toobig=0 rxq_full=0 trunc=0[0m
+[62.864 child] [0;32mI (86441) run: [0m
+[62.864 child] [0;32mI (86441) run: unit A  t=  85.5 s  tick 80[0m
+[62.864 child] [0;32mI (86441) run:   L    169291 steps/s     33859 sym/s  h=0.0777  H1=1.8283 dH=0.0051[0m
+[62.865 child] [0;32mI (86445) run:   R    362671 steps/s     72534 sym/s  h=1.0892  H1=3.6450 dH=1.2175[0m
+[62.865 child] [0;32mI (86454) run:   cut x[ -0.50   8.63] y[ -0.50   8.62] z[ 25.00  27.01]  g=0.05[0m
+[62.865 child] [0;32mI (86462) run:   L n=2887664 blk=22   R n=6089904 blk=46[0m
+[62.865 child] [0;32mI (86468) run:   link: sent=180479 got=174136 rej=3 gap=31 age=31378us max=1051714us ivavg=464us ivp50<0.8ms ivslow=60/174135[0m
+[62.865 child] [0;32mI (86480) run:   coupled pair: g=2.00 resid=2.336e-06 peer=live[0m
+[62.865 child] [0;32mI (86486) run:   heap int 199607  psram 4187680[0m
+[64.408 child] [0;32mI (86449) run: [0m
+[64.408 child] [0;32mI (86450) run: unit B  t=  85.6 s  tick 80[0m
+[64.408 child] [0;32mI (86450) run:   L    170583 steps/s     34117 sym/s  h=0.1120  H1=2.7506 dH=0.0062[0m
+[64.408 child] [0;32mI (86454) run:   R    363799 steps/s     72760 sym/s  h=1.0892  H1=3.6450 dH=1.2175[0m
+[64.408 child] [0;32mI (86462) run:   cut x[ -0.50   8.49] y[ -0.50   8.48] z[ 25.00  27.01]  g=0.05[0m
+[64.408 child] [0;32mI (86470) run:   L n=2891963 blk=22   R n=6092984 blk=46[0m
+[64.408 child] [0;32mI (86477) run:   link: sent=180748 got=176939 rej=1 gap=32 age=30848us max=92266us ivavg=457us ivp50<0.8ms ivslow=61/176938[0m
+[64.408 child] [0;32mI (86488) run:   coupled pair: g=2.00 resid=2.336e-06 peer=live[0m
+[64.408 child] [0;32mI (86495) run:   heap int 199731  psram 4187680[0m
+[67.007 tx] >>> {"kind":"task","task_type":"team_ping","to":"team"}
+[67.023 coord] [route] task -> mesh broadcast: {"kind":"task","task_type":"team_ping","to":"team"}
+[67.027 child] [0;32mI (90657) run: mesh task: {"kind":"task","task_type":"team_ping","to":"team"}[0m
+[67.029 child] [0;32mI (89124) run: mesh task: {"kind":"task","task_type":"team_ping","to":"team"}[0m
+[67.036 coord] [mesh] {"kind":"result","status":"ok","task_type":"team_ping","from":"edge-coding","to":"coordinator","unit":"A"}
+[67.045 coord] [mesh] {"kind":"result","status":"ok","task_type":"team_ping","from":"edge-debugging","to":"coordinator","unit":"B"}
+[72.008 tx] >>> {"kind":"task","task_type":"team_ping","to":"team"}
+[72.024 coord] [route] task -> mesh broadcast: {"kind":"task","task_type":"team_ping","to":"team"}
+[72.030 child] [0;32mI (95660) run: mesh task: {"kind":"task","task_type":"team_ping","to":"team"}[0m
+[72.031 child] [0;32mI (94127) run: mesh task: {"kind":"task","task_type":"team_ping","to":"team"}[0m
+[72.039 coord] [mesh] {"kind":"result","status":"ok","task_type":"team_ping","from":"edge-debugging","to":"coordinator","unit":"B"}
+[72.048 coord] [mesh] {"kind":"result","status":"ok","task_type":"team_ping","from":"edge-coding","to":"coordinator","unit":"A"}
+[72.812 coord] [0;32mI (100966) enow: [ENOW] tx_ok=30 tx_fail=0 rx=30 drop_unknown=0 drop_frag=0 tx_toobig=0 rxq_full=0 trunc=0[0m
+[72.974 child] [0;32mI (96550) run: [0m
+[72.974 child] [0;32mI (96550) run: unit A  t=  95.7 s  tick 90[0m
+[72.974 child] [0;32mI (96550) run:   L    181230 steps/s     36246 sym/s  h=0.0776  H1=1.8285 dH=0.0051[0m
+[72.974 child] [0;32mI (96554) run:   R    365915 steps/s     73182 sym/s  h=1.0875  H1=3.6449 dH=1.2173[0m
+[72.974 child] [0;32mI (96563) run:   cut x[ -0.50   8.56] y[ -0.50   8.55] z[ 25.00  27.01]  g=0.05[0m
+[72.974 child] [0;32mI (96571) run:   L n=3250207 blk=24   R n=6848858 blk=52[0m
+[72.974 child] [0;32mI (96577) run:   link: sent=203138 got=196389 rej=3 gap=34 age=31217us max=1051714us ivavg=463us ivp50<0.8ms ivslow=67/196388[0m
+[72.974 child] [0;32mI (96589) run:   coupled pair: g=2.00 resid=2.336e-06 peer=live[0m
+[72.974 child] [0;32mI (96595) run:   heap int 199607  psram 4187680[0m
+[74.514 child] [0;32mI (96555) run: [0m
+[74.514 child] [0;32mI (96556) run: unit B  t=  95.7 s  tick 90[0m
+[74.514 child] [0;32mI (96556) run:   L    182660 steps/s     36532 sym/s  h=0.1116  H1=2.7519 dH=0.0062[0m
+[74.514 child] [0;32mI (96560) run:   R    366721 steps/s     73344 sym/s  h=1.0875  H1=3.6450 dH=1.2173[0m
+[74.514 child] [0;32mI (96568) run:   cut x[ -0.50   8.49] y[ -0.50   8.54] z[ 25.00  27.01]  g=0.05[0m
+[74.514 child] [0;32mI (96576) run:   L n=3255536 blk=24   R n=6852135 blk=52[0m
+[74.514 child] [0;32mI (96583) run:   link: sent=203471 got=199091 rej=1 gap=35 age=31135us max=92266us ivavg=456us ivp50<0.8ms ivslow=68/199090[0m
+[74.514 child] [0;32mI (96594) run:   coupled pair: g=2.00 resid=2.336e-06 peer=live[0m
+[74.514 child] [0;32mI (96601) run:   heap int 199731  psram 4187680[0m
+[77.010 tx] >>> {"kind":"task","task_type":"team_ping","to":"team"}
+[77.026 coord] [route] task -> mesh broadcast: {"kind":"task","task_type":"team_ping","to":"team"}
+[77.030 child] [0;32mI (100660) run: mesh task: {"kind":"task","task_type":"team_ping","to":"team"}[0m
+[77.031 child] [0;32mI (99127) run: mesh task: {"kind":"task","task_type":"team_ping","to":"team"}[0m
+[77.039 coord] [mesh] {"kind":"result","status":"ok","task_type":"team_ping","from":"edge-coding","to":"coordinator","unit":"A"}
+[77.048 coord] [mesh] {"kind":"result","status":"ok","task_type":"team_ping","from":"edge-debugging","to":"coordinator","unit":"B"}
+[82.012 tx] >>> {"kind":"task","task_type":"team_ping","to":"team"}
+[82.028 coord] [route] task -> mesh broadcast: {"kind":"task","task_type":"team_ping","to":"team"}
+[82.039 child] [0;32mI (104134) run: mesh task: {"kind":"task","task_type":"team_ping","to":"team"}[0m
+[82.045 coord] [mesh] {"kind":"result","status":"ok","task_type":"team_ping","from":"edge-debugging","to":"coordinator","unit":"B"}
+[82.054 coord] [mesh] {"kind":"result","status":"ok","task_type":"team_ping","from":"edge-coding","to":"coordinator","unit":"A"}
+[82.132 child] [0;33mW (105665) run: ===== phase 1  g=0.05  T=8  1745 control steps =====[0m
+[82.132 child] [0;33mW (105665) run:   settled  x[ -0.50   8.54]  y[ -0.50   8.53]  z[ 25.00  27.01][0m
+[82.132 child] [0;32mI (105666) run: mesh task: {"kind":"task","task_type":"team_ping","to":"team"}[0m
+[82.132 child] [0;33mW (105669) run:   diam   0.2143  drift   0.0521  errf 0.2016  err 0.3892  CLAMPED[0m
+[82.132 child] [0;33mW (105685) run:   h  closed 0.0776   open(R) 1.0883[0m
+[82.133 child] [0;33mW (105695) run: --- phase 2: g=0.05 T=64 for 100 s ---[0m
+[82.133 child] [0;32mI (105697) run: [0m
+[82.133 child] [0;32mI (105699) run: unit A  t= 104.8 s  tick 99[0m
+[82.133 child] [0;32mI (105704) run:   L    173923 steps/s     34786 sym/s  h=0.0776  H1=1.8280 dH=0.0051[0m
+[82.133 child] [0;32mI (105712) run:   R    365289 steps/s     73058 sym/s  h=1.0883  H1=3.6451 dH=1.2175[0m
+[82.133 child] [0;32mI (105721) run:   cut x[ -5.00   5.00] y[ -5.00   5.00] z[ 20.00  30.00]  g=0.05[0m
+[82.133 child] [0;32mI (105729) run:   L n=3574101 blk=27   R n=7536847 blk=57[0m
+[82.133 child] [0;32mI (105735) run:   link: sent=223382 got=216451 rej=3 gap=39 age=42456us max=1051714us ivavg=462us ivp50<0.8ms ivslow=76/216450[0m
+[82.133 child] [0;32mI (105747) run:   coupled pair: g=2.00 resid=2.336e-06 peer=live[0m
+[82.133 child] [0;32mI (105754) run:   heap int 199607  psram 4187680[0m
+[82.812 coord] [0;32mI (110966) enow: [ENOW] tx_ok=34 tx_fail=0 rx=34 drop_unknown=0 drop_frag=0 tx_toobig=0 rxq_full=0 trunc=0[0m
+[83.211 child] [0;32mI (106787) run: [0m
+[83.211 child] [0;32mI (106787) run: unit A  t= 105.9 s  tick 100[0m
+[83.211 child] [0;32mI (106787) run:   L    166842 steps/s     33368 sym/s  h=0.0776  H1=0.7925 dH=0.0023[0m
+[83.212 child] [0;32mI (106792) run:   R    363211 steps/s     72642 sym/s  h=1.0891  H1=3.6503 dH=1.2254[0m
+[83.212 child] [0;32mI (106800) run:   cut x[ -2.60   9.72] y[ -2.60   9.72] z[ 21.79  28.21]  g=0.05[0m
+[83.212 child] [0;32mI (106808) run:   L n=3611606 blk=27   R n=7616030 blk=58[0m
+[83.212 child] [0;32mI (106814) run:   link: sent=225726 got=218677 rej=3 gap=40 age=30964us max=1051714us ivavg=462us ivp50<0.8ms ivslow=78/218676[0m
+[83.212 child] [0;32mI (106826) run:   coupled pair: g=2.00 resid=9.344e-06 peer=live[0m
+[83.212 child] [0;32mI (106833) run:   heap int 199607  psram 4187680[0m
+[83.661 child] [0;33mW (105667) run: ===== phase 1  g=0.05  T=8  1748 control steps =====[0m
+[83.662 child] [0;33mW (105668) run:   settled  x[ -0.50   8.50]  y[ -0.50   8.51]  z[ 25.00  27.01][0m
+[83.662 child] [0;33mW (105672) run:   diam   0.1692  drift   0.0341  errf 0.1889  err 0.3889  CLAMPED[0m
+[83.662 child] [0;33mW (105680) run:   h  closed 0.1128   open(R) 1.0883[0m
+[83.662 child] [0;33mW (105690) run: --- phase 2: g=0.05 T=64 for 100 s ---[0m
+[83.662 child] [0;32mI (105692) run: [0m
+[83.662 child] [0;32mI (105694) run: unit B  t= 104.8 s  tick 99[0m
+[83.662 child] [0;32mI (105699) run:   L    183231 steps/s     36646 sym/s  h=0.1128  H1=2.7521 dH=0.0064[0m
+[83.662 child] [0;32mI (105707) run:   R    367563 steps/s     73513 sym/s  h=1.0883  H1=3.6452 dH=1.2175[0m
+[83.662 child] [0;32mI (105716) run:   cut x[ -5.00   5.00] y[ -5.00   5.00] z[ 20.00  30.00]  g=0.05[0m
+[83.662 child] [0;32mI (105724) run:   L n=3580133 blk=27   R n=7540260 blk=57[0m
+[83.662 child] [0;32mI (105730) run:   link: sent=223759 got=218841 rej=1 gap=40 age=42398us max=92266us ivavg=457us ivp50<0.8ms ivslow=78/218840[0m
+[83.662 child] [0;32mI (105742) run:   coupled pair: g=2.00 resid=9.344e-06 peer=live[0m
+[83.662 child] [0;32mI (105748) run:   heap int 199731  psram 4187680[0m
+[84.741 child] [0;32mI (106782) run: [0m
+[84.741 child] [0;32mI (106782) run: unit B  t= 105.9 s  tick 100[0m
+[84.741 child] [0;32mI (106782) run:   L    166187 steps/s     33237 sym/s  h=0.1128  H1=0.7872 dH=0.0023[0m
+[84.741 child] [0;32mI (106787) run:   R    366426 steps/s     73285 sym/s  h=1.0890  H1=3.6511 dH=1.2240[0m
+[84.741 child] [0;32mI (106795) run:   cut x[ -2.60   9.72] y[ -2.60   9.72] z[ 21.79  28.21]  g=0.05[0m
+[84.741 child] [0;32mI (106803) run:   L n=3617488 blk=27   R n=7619481 blk=58[0m
+[84.741 child] [0;32mI (106809) run:   link: sent=226093 got=221215 rej=1 gap=41 age=31029us max=92266us ivavg=457us ivp50<0.8ms ivslow=79/221214[0m
+[84.741 child] [0;32mI (106821) run:   coupled pair: g=2.00 resid=0.000e+00 peer=live[0m
+[84.741 child] [0;32mI (106828) run:   heap int 199731  psram 4187680[0m
+[87.008 tx] >>> {"kind":"task","task_type":"team_ping","to":"team"}
+[87.023 coord] [route] task -> mesh broadcast: {"kind":"task","task_type":"team_ping","to":"team"}
+[87.028 child] [0;32mI (110658) run: mesh task: {"kind":"task","task_type":"team_ping","to":"team"}[0m
+[87.029 child] [0;32mI (109125) run: mesh task: {"kind":"task","task_type":"team_ping","to":"team"}[0m
+[87.037 coord] [mesh] {"kind":"result","status":"ok","task_type":"team_ping","from":"edge-coding","to":"coordinator","unit":"A"}
+[87.046 coord] [mesh] {"kind":"result","status":"ok","task_type":"team_ping","from":"edge-debugging","to":"coordinator","unit":"B"}
+[92.012 tx] >>> {"kind":"task","task_type":"team_ping","to":"team"}
+[92.028 coord] [route] task -> mesh broadcast: {"kind":"task","task_type":"team_ping","to":"team"}
+[92.032 child] [0;32mI (115662) run: mesh task: {"kind":"task","task_type":"team_ping","to":"team"}[0m
+[92.034 child] [0;32mI (114129) run: mesh task: {"kind":"task","task_type":"team_ping","to":"team"}[0m
+[92.041 coord] [mesh] {"kind":"result","status":"ok","task_type":"team_ping","from":"edge-coding","to":"coordinator","unit":"A"}
+[92.050 coord] [mesh] {"kind":"result","status":"ok","task_type":"team_ping","from":"edge-debugging","to":"coordinator","unit":"B"}
+[92.812 coord] [0;32mI (120966) enow: [ENOW] tx_ok=38 tx_fail=0 rx=38 drop_unknown=0 drop_frag=0 tx_toobig=0 rxq_full=0 trunc=0[0m
+[93.318 child] [0;32mI (116893) run: [0m
+[93.318 child] [0;32mI (116893) run: unit A  t= 116.0 s  tick 110[0m
+[93.318 child] [0;32mI (116893) run:   L    183500 steps/s     36700 sym/s  h=0.0606  H1=1.2986 dH=0.0005[0m
+[93.318 child] [0;32mI (116898) run:   R    389987 steps/s     77996 sym/s  h=1.0895  H1=3.6494 dH=1.2208[0m
+[93.318 child] [0;32mI (116906) run:   cut x[ -0.50   8.50] y[ -0.50   8.49] z[ 25.00  28.96]  g=0.05[0m
+[93.318 child] [0;32mI (116914) run:   L n=3970810 blk=30   R n=8377676 blk=63[0m
+[93.318 child] [0;32mI (116920) run:   link: sent=248176 got=240495 rej=3 gap=44 age=30866us max=1051714us ivavg=462us ivp50<0.8ms ivslow=86/240494[0m
+[93.318 child] [0;32mI (116932) run:   coupled pair: g=2.00 resid=0.000e+00 peer=live[0m
+[93.319 child] [0;32mI (116939) run:   heap int 199607  psram 4187680[0m
+[94.847 child] [0;32mI (116888) run: [0m
+[94.847 child] [0;32mI (116888) run: unit B  t= 116.0 s  tick 110[0m
+[94.847 child] [0;32mI (116888) run:   L    183340 steps/s     36669 sym/s  h=0.0761  H1=1.3000 dH=0.0003[0m
+[94.847 child] [0;32mI (116893) run:   R    389800 steps/s     77960 sym/s  h=1.0892  H1=3.6492 dH=1.2208[0m
+[94.848 child] [0;32mI (116901) run:   cut x[ -0.50   8.61] y[ -0.50   8.60] z[ 25.00  29.00]  g=0.05[0m
+[94.848 child] [0;32mI (116909) run:   L n=3974984 blk=30   R n=8377782 blk=63[0m
+[94.848 child] [0;32mI (116916) run:   link: sent=248437 got=243131 rej=1 gap=45 age=31150us max=115452us ivavg=457us ivp50<0.8ms ivslow=87/243130[0m
+[94.848 child] [0;32mI (116927) run:   coupled pair: g=2.00 resid=0.000e+00 peer=live[0m
+[94.848 child] [0;32mI (116934) run:   heap int 199731  psram 4187680[0m
+[97.007 tx] >>> {"kind":"task","task_type":"team_ping","to":"team"}
+[97.023 coord] [route] task -> mesh broadcast: {"kind":"task","task_type":"team_ping","to":"team"}
+[97.027 child] [0;32mI (120657) run: mesh task: {"kind":"task","task_type":"team_ping","to":"team"}[0m
+[97.029 child] [0;32mI (119124) run: mesh task: {"kind":"task","task_type":"team_ping","to":"team"}[0m
+[97.036 coord] [mesh] {"kind":"result","status":"ok","task_type":"team_ping","from":"edge-coding","to":"coordinator","unit":"A"}
+[97.045 coord] [mesh] {"kind":"result","status":"ok","task_type":"team_ping","from":"edge-debugging","to":"coordinator","unit":"B"}
+[102.007 tx] >>> {"kind":"task","task_type":"team_ping","to":"team"}
+[102.023 coord] [route] task -> mesh broadcast: {"kind":"task","task_type":"team_ping","to":"team"}
+[102.027 child] [0;32mI (125657) run: mesh task: {"kind":"task","task_type":"team_ping","to":"team"}[0m
+[102.029 child] [0;32mI (124124) run: mesh task: {"kind":"task","task_type":"team_ping","to":"team"}[0m
+[102.036 coord] [mesh] {"kind":"result","status":"ok","task_type":"team_ping","from":"edge-coding","to":"coordinator","unit":"A"}
+[102.045 coord] [mesh] {"kind":"result","status":"ok","task_type":"team_ping","from":"edge-debugging","to":"coordinator","unit":"B"}
+[102.812 coord] [0;32mI (130966) enow: [ENOW] tx_ok=42 tx_fail=0 rx=42 drop_unknown=0 drop_frag=0 tx_toobig=0 rxq_full=0 trunc=0[0m
+[103.424 child] [0;32mI (126999) run: [0m
+[103.424 child] [0;32mI (126999) run: unit A  t= 126.1 s  tick 120[0m
+[103.424 child] [0;32mI (126999) run:   L    171636 steps/s     34327 sym/s  h=0.0648  H1=1.7267 dH=0.0005[0m
+[103.424 child] [0;32mI (127004) run:   R    387374 steps/s     77475 sym/s  h=1.0893  H1=3.6478 dH=1.2200[0m
+[103.424 child] [0;32mI (127012) run:   cut x[ -0.50   8.93] y[ -0.50   8.92] z[ 25.00  27.30]  g=0.05[0m
+[103.424 child] [0;32mI (127020) run:   L n=4331659 blk=33   R n=9135933 blk=69[0m
+[103.424 child] [0;32mI (127027) run:   link: sent=270729 got=262629 rej=3 gap=48 age=30788us max=1051714us ivavg=462us ivp50<0.8ms ivslow=94/262628[0m
+[103.424 child] [0;32mI (127038) run:   coupled pair: g=2.00 resid=0.000e+00 peer=live[0m
+[103.424 child] [0;32mI (127045) run:   heap int 199607  psram 4187680[0m
+[104.953 child] [0;32mI (126994) run: [0m
+[104.953 child] [0;32mI (126994) run: unit B  t= 126.1 s  tick 120[0m
+[104.953 child] [0;32mI (126994) run:   L    171909 steps/s     34382 sym/s  h=0.0717  H1=1.7285 dH=0.0004[0m
+[104.953 child] [0;32mI (126999) run:   R    387473 steps/s     77495 sym/s  h=1.0881  H1=3.6478 dH=1.2200[0m
+[104.953 child] [0;32mI (127007) run:   cut x[ -0.50   8.93] y[ -0.50   8.92] z[ 25.00  27.37]  g=0.05[0m
+[104.954 child] [0;32mI (127015) run:   L n=4336096 blk=33   R n=9136050 blk=69[0m
+[104.954 child] [0;32mI (127022) run:   link: sent=271007 got=265230 rej=1 gap=49 age=31194us max=115452us ivavg=457us ivp50<0.8ms ivslow=95/265229[0m
+[104.954 child] [0;32mI (127033) run:   coupled pair: g=2.00 resid=0.000e+00 peer=live[0m
+[104.954 child] [0;32mI (127040) run:   heap int 199731  psram 4187680[0m
+[107.008 tx] >>> {"kind":"task","task_type":"team_ping","to":"team"}
+[107.024 coord] [route] task -> mesh broadcast: {"kind":"task","task_type":"team_ping","to":"team"}
+[107.029 child] [0;32mI (130658) run: mesh task: {"kind":"task","task_type":"team_ping","to":"team"}[0m
+[107.033 child] [0;32mI (129128) run: mesh task: {"kind":"task","task_type":"team_ping","to":"team"}[0m
+[107.039 coord] [mesh] {"kind":"result","status":"ok","task_type":"team_ping","from":"edge-coding","to":"coordinator","unit":"A"}
+[107.048 coord] [mesh] {"kind":"result","status":"ok","task_type":"team_ping","from":"edge-debugging","to":"coordinator","unit":"B"}
+[112.009 tx] >>> {"kind":"task","task_type":"team_ping","to":"team"}
+[112.025 coord] [route] task -> mesh broadcast: {"kind":"task","task_type":"team_ping","to":"team"}
+[112.029 child] [0;32mI (135659) run: mesh task: {"kind":"task","task_type":"team_ping","to":"team"}[0m
+[112.031 child] [0;32mI (134126) run: mesh task: {"kind":"task","task_type":"team_ping","to":"team"}[0m
+[112.038 coord] [mesh] {"kind":"result","status":"ok","task_type":"team_ping","from":"edge-debugging","to":"coordinator","unit":"B"}
+[112.047 coord] [mesh] {"kind":"result","status":"ok","task_type":"team_ping","from":"edge-coding","to":"coordinator","unit":"A"}
+[112.812 coord] [0;32mI (140966) enow: [ENOW] tx_ok=46 tx_fail=0 rx=46 drop_unknown=0 drop_frag=0 tx_toobig=0 rxq_full=0 trunc=0[0m
+[113.530 child] [0;32mI (137105) run: [0m
+[113.530 child] [0;32mI (137105) run: unit A  t= 136.2 s  tick 130[0m
+[113.530 child] [0;32mI (137106) run:   L    181566 steps/s     36313 sym/s  h=0.0784  H1=2.0691 dH=0.0007[0m
+[113.530 child] [0;32mI (137110) run:   R    366696 steps/s     73339 sym/s  h=1.0876  H1=3.6464 dH=1.2189[0m
+[113.530 child] [0;32mI (137118) run:   cut x[ -0.50   8.55] y[ -0.50   8.47] z[ 25.00  27.04]  g=0.05[0m
+[113.530 child] [0;32mI (137126) run:   L n=4694915 blk=35   R n=9894831 blk=75[0m
+[113.530 child] [0;32mI (137133) run:   link: sent=293433 got=284861 rej=3 gap=51 age=30898us max=1051714us ivavg=461us ivp50<0.8ms ivslow=101/284860[0m
+[113.530 child] [0;32mI (137145) run:   coupled pair: g=2.00 resid=0.000e+00 peer=live[0m
+[113.530 child] [0;32mI (137151) run:   heap int 199607  psram 4187680[0m
+[115.059 child] [0;32mI (137100) run: [0m
+[115.060 child] [0;32mI (137100) run: unit B  t= 136.2 s  tick 130[0m
+[115.060 child] [0;32mI (137101) run:   L    182483 steps/s     36497 sym/s  h=0.0789  H1=1.9951 dH=0.0006[0m
+[115.060 child] [0;32mI (137105) run:   R    366795 steps/s     73359 sym/s  h=1.0869  H1=3.6464 dH=1.2189[0m
+[115.060 child] [0;32mI (137113) run:   cut x[ -0.50   8.56] y[ -0.50   8.49] z[ 25.00  27.04]  g=0.05[0m
+[115.060 child] [0;32mI (137121) run:   L n=4699626 blk=35   R n=9895030 blk=75[0m
+[115.060 child] [0;32mI (137128) run:   link: sent=293727 got=287441 rej=1 gap=52 age=30930us max=115452us ivavg=457us ivp50<0.8ms ivslow=102/287440[0m
+[115.060 child] [0;32mI (137139) run:   coupled pair: g=2.00 resid=0.000e+00 peer=live[0m
+[115.060 child] [0;32mI (137146) run:   heap int 199731  psram 4187680[0m
+[117.011 tx] >>> {"kind":"task","task_type":"team_ping","to":"team"}
+[117.027 coord] [route] task -> mesh broadcast: {"kind":"task","task_type":"team_ping","to":"team"}
+[117.031 child] [0;32mI (140661) run: mesh task: {"kind":"task","task_type":"team_ping","to":"team"}[0m
+[117.033 child] [0;32mI (139128) run: mesh task: {"kind":"task","task_type":"team_ping","to":"team"}[0m
+[117.041 coord] [mesh] {"kind":"result","status":"ok","task_type":"team_ping","from":"edge-coding","to":"coordinator","unit":"A"}
+[117.050 coord] [mesh] {"kind":"result","status":"ok","task_type":"team_ping","from":"edge-debugging","to":"coordinator","unit":"B"}
+[122.009 tx] >>> {"kind":"task","task_type":"team_ping","to":"team"}
+[122.025 coord] [route] task -> mesh broadcast: {"kind":"task","task_type":"team_ping","to":"team"}
+[122.029 child] [0;32mI (145659) run: mesh task: {"kind":"task","task_type":"team_ping","to":"team"}[0m
+[122.031 child] [0;32mI (144126) run: mesh task: {"kind":"task","task_type":"team_ping","to":"team"}[0m
+[122.038 coord] [mesh] {"kind":"result","status":"ok","task_type":"team_ping","from":"edge-coding","to":"coordinator","unit":"A"}
+[122.047 coord] [mesh] {"kind":"result","status":"ok","task_type":"team_ping","from":"edge-debugging","to":"coordinator","unit":"B"}
+[122.813 coord] [0;32mI (150966) enow: [ENOW] tx_ok=50 tx_fail=0 rx=50 drop_unknown=0 drop_frag=0 tx_toobig=0 rxq_full=0 trunc=0[0m
+[123.637 child] [0;32mI (147212) run: [0m
+[123.637 child] [0;32mI (147212) run: unit A  t= 146.3 s  tick 140[0m
+[123.638 child] [0;32mI (147213) run:   L    183620 steps/s     36724 sym/s  h=0.0926  H1=2.4113 dH=0.0013[0m
+[123.638 child] [0;32mI (147217) run:   R    366931 steps/s     73386 sym/s  h=1.0862  H1=3.6457 dH=1.2181[0m
+[123.638 child] [0;32mI (147226) run:   cut x[ -0.50   8.49] y[ -0.50   8.50] z[ 25.00  26.99]  g=0.05[0m
+[123.638 child] [0;32mI (147234) run:   L n=5055888 blk=38   R n=10652070 blk=81[0m
+[123.638 child] [0;32mI (147240) run:   link: sent=315993 got=306835 rej=3 gap=55 age=31376us max=1051714us ivavg=461us ivp50<0.8ms ivslow=109/306834[0m
+[123.638 child] [0;32mI (147252) run:   coupled pair: g=2.00 resid=0.000e+00 peer=live[0m
+[123.638 child] [0;32mI (147259) run:   heap int 199607  psram 4187680[0m
+[125.166 child] [0;32mI (147206) run: [0m
+[125.166 child] [0;32mI (147206) run: unit B  t= 146.3 s  tick 140[0m
+[125.166 child] [0;32mI (147207) run:   L    182448 steps/s     36490 sym/s  h=0.0945  H1=2.4026 dH=0.0012[0m
+[125.166 child] [0;32mI (147211) run:   R    366805 steps/s     73361 sym/s  h=1.0853  H1=3.6458 dH=1.2181[0m
+[125.166 child] [0;32mI (147220) run:   cut x[ -0.50   8.49] y[ -0.50   8.50] z[ 25.00  27.02]  g=0.05[0m
+[125.166 child] [0;32mI (147228) run:   L n=5059179 blk=38   R n=10650101 blk=81[0m
+[125.166 child] [0;32mI (147234) run:   link: sent=316199 got=309550 rej=1 gap=56 age=31521us max=118571us ivavg=457us ivp50<0.8ms ivslow=109/309549[0m
+[125.166 child] [0;32mI (147246) run:   coupled pair: g=2.00 resid=0.000e+00 peer=live[0m
+[125.166 child] [0;32mI (147253) run:   heap int 199731  psram 4187680[0m
+# done, 25 pings, 50 replies

@@ -1,0 +1,2 @@
+# S2-30-range-17500-18767-run1.dump vs S2-30-range-17500-18767.dump over seq 17500..18767
+# identical 1268, differ 0, missing on one side 0, total 1268

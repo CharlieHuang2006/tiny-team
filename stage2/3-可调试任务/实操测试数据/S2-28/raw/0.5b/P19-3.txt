@@ -1,0 +1,127 @@
+```sh
+cd "mini-team/Project Stage 2/3-可调试任务/code"
+python3 task_check.py /path/to/your_task.json
+# 通过：OK 1 cases
+# 不通过：REJECT src line 2: '/' is float division; use '//' for ints
+```
+
+## 7. 交完后附一串代码块
+
+```python
+# 你的代码块
+```
+
+=== 这道题的 visible.json ===
+{
+ "entry": "longest_word",
+ "visible_cases": [
+  {
+   "case_id": 0,
+   "args": [
+    ""
+   ],
+   "expect": ""
+  },
+  {
+   "case_id": 1,
+   "args": [
+    "a bb ccc"
+   ],
+   "expect": "ccc"
+  }
+ ]
+}
+```
+
+
+## 8. 继续任务
+
+### 正例 A：整数
+
+```json
+{
+  "task_id": 111,
+  "entry": "sum_even",
+  "src": "def sum_even(nums):\n    total = 0\n    for x in nums:\n        if x % 2 == 0:\n            total += x\n    return total\n",
+  "cases": [
+    {"case_id": 0, "args": [[]], "expect": 0},
+    {"case_id": 1, "args": [[1, 3]], "expect": 0},
+    {"case_id": 2, "args": [[2, 4]], "expect": 6},
+    {"case_id": 3, "args": [[-2, 3, 6]], "expect": 4}
+  ]
+}
+```
+
+`task_check.py` → `OK 4 cases`。用例覆盖了空表、全奇、全偶、负数。
+
+### 正例 B：字符串
+
+```json
+{
+  "task_id": 112,
+  "entry": "count_char",
+  "src": "def count_char(s, ch):\n    n = 0\n    for c in s:\n        if c == ch:\n            n += 1\n    return n\n",
+  "cases": [
+    {"case_id": 0, "args": ["", "a"], "expect": 0},
+    {"case_id": 1, "args": ["aaa", "a"], "expect": 3},
+    {"case_id": 2, "args": ["abc", "a"], "expect": 1},
+    {"case_id": 3, "args": ["aaa", "b"], "expect": 0},
+    {"case_id": 4, "args": ["AaA", "A"], "expect": 2}
+  ]
+}
+```
+
+`task_check.py` → `OK 5 cases`。空串、命中、不命中、大小写都覆盖。
+
+### 反例 1：偷用 import
+
+```json
+{
+  "task_id": 113,
+  "entry": "f",
+  "src": "import os\n\n\ndef f(a):\n    return a\n",
+  "cases": [{"case_id": 0, "args": [2], "expect": 2}]
+}
+```
+
+```
+REJECT src line 1: 'import' is banned (no import, no IO, no introspection, no class)
+```
+
+### 反例 2：用 `/` 做除法
+
+```json
+{
+  "task_id": 114,
+  "entry": "f",
+  "src": "def f(a):\n    return a / 2\n",
+  "cases": [{"case_id": 0, "args": [2], "expect": 1}]
+}
+```
+
+```
+REJECT src line 2: '/' is float division; use '//' for ints
+```
+
+### 反例 3：偷用 open（文件和内省同罪）
+
+```json
+{
+  "task_id": 115,
+  "entry": "f",
+  "src": "def _helper(x):\n    return x + 1\n\n\ndef f(a):\n    return _helper(a)\n",
+  "cases": [{"case_id": 0, "args": [1], "expect": 2}]
+}
+```
+
+```
+REJECT entry: the board calls the first def in src ('_helper'); entry='f' would never run.  Rename or reorder.
+```
+
+浮点字面量同理：`return 1.5` → `REJECT src line 2: float literal '1.5'`。
+
+### 反例 4：辅助函数写在入口前面（格式全对也会被拒）
+
+```json
+{
+  "task_id

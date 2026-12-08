@@ -1,0 +1,15 @@
+test_a_fast_card_pays_nothing (tests.test_fetch_latency.TestLateReplies.test_a_fast_card_pays_nothing)
+0.1 s answers: still one request, still prompt (no new floor). ... ok
+test_a_late_reply_is_kept_when_the_assembler_is_shared (tests.test_fetch_latency.TestLateReplies.test_a_late_reply_is_kept_when_the_assembler_is_shared)
+The previous chunk's reply lands during this fetch: keep it. ... ok
+test_a_reply_that_misses_its_chunk_is_picked_up (tests.test_fetch_latency.TestLateReplies.test_a_reply_that_misses_its_chunk_is_picked_up)
+bb_dump: one assembler for the whole dump, and a last listen. ... ok
+test_the_reply_of_a_slow_card_is_waited_for (tests.test_fetch_latency.TestLateReplies.test_the_reply_of_a_slow_card_is_waited_for)
+One request, one answer: asking twice is what piles up the queue. ... ok
+test_without_the_shared_assembler_that_reply_never_reaches_the_dump (tests.test_fetch_latency.TestLateReplies.test_without_the_shared_assembler_that_reply_never_reaches_the_dump)
+The control for the test above. ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 10.511s
+
+OK

@@ -1,0 +1,21 @@
+# S2-01 host test: cc + run, 2026-11-29 01:44
+== s2_probe self-check ==
+  ok   payload: two fills identical
+  ok   payload: not a constant byte
+  ok   payload: does not depend on prior contents
+  ok   length: a short write is not equal to the full one
+  ok   length: the short write is caught at its last byte
+  ok   length: probe length is 4096
+  ok   sha256: 64 hex chars
+       got 5d9a1bd89ca0bcf1a0053b7f1a1b39185020a448ec00435bc3ed35783a4bc7f5
+  ok   sha256: matches python hashlib
+  ok   sha256: one flipped byte changes it
+  ok   compare: equal buffers are equal
+  ok   compare: equal leaves the offset alone
+  ok   compare: flip at 0 is caught
+  ok   compare: flip at 0 reports 0
+  ok   compare: flip at the last byte is caught
+  ok   compare: flip at the last byte reports n-1
+  ok   compare: NULL offset pointer is allowed
+== all checks passed (0 failed) ==
+EXIT=0

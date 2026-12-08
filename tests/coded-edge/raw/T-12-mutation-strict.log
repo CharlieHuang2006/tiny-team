@@ -1,0 +1,14 @@
+...............F..
+======================================================================
+FAIL: test_default_refuses_exactly_k_and_returns_no_ok_answer (coded.tests.test_dispatch.TestStrictDefault.test_default_refuses_exactly_k_and_returns_no_ok_answer)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "~/.cline/data/workspaces/chat/learning-loop/mini-team/测试/coded/tests/test_dispatch.py", line 171, in test_default_refuses_exactly_k_and_returns_no_ok_answer
+    with self.assertRaises(dispatch.Unverified) as ctx:
+         ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^
+AssertionError: Unverified not raised
+
+----------------------------------------------------------------------
+Ran 18 tests in 1.204s
+
+FAILED (failures=1)

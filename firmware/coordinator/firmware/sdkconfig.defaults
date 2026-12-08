@@ -1,0 +1,20 @@
+# 目标：经典 ESP32（不是 S3）
+CONFIG_IDF_TARGET="esp32"
+
+# 16MB Flash（esptool 实测）
+CONFIG_ESPTOOLPY_FLASHSIZE_16MB=y
+CONFIG_ESPTOOLPY_FLASHSIZE="16MB"
+
+# 自定义分区表（factory 3MB，容纳 WiFi+mesh 固件）
+CONFIG_PARTITION_TABLE_CUSTOM=y
+CONFIG_PARTITION_TABLE_CUSTOM_FILENAME="partitions.csv"
+
+# 日志级别
+CONFIG_LOG_DEFAULT_LEVEL_INFO=y
+
+# T-16: the Wi-Fi/event task that runs the connect callbacks needs more than the
+# 2304 B default.  Measured in T-15a: with diagnostics on that stack overflowed
+# and the board rebooted every 10.8 s (03-工单/T-15.md §4).  Promoted to the
+# defaults here so every later build carries it.
+CONFIG_ESP_SYSTEM_EVENT_TASK_STACK_SIZE=6144
+

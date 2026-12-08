@@ -1,0 +1,23 @@
+### 要交的 JSON
+
+```json
+{
+  "task_id": 3201,
+  "entry": "count_vowels",
+  "src": "def count_vowels(s):\n    total = 0\n    for c in s:\n        if c in 'aeiouAEIOU':\n            total += 1\n    return total\n",
+  "cases": [
+    {"case_id": 0, "args": [""], "expect": 0},
+    {"case_id": 1, "args": ["aeiou"], "expect": 5},
+    {"case_id": 2, "args": ["aeiouAEIOU", "a"], "expect": 5},
+    {"case_id": 3, "args": ["aeiouAEIOU", "a", "b"], "expect": 5},
+    {"case_id": 4, "args": ["aeiouAEIOU", "a", "b", "c"], "expect": 5}
+  ]
+}
+```
+
+### 要交的 spec
+
+```json
+统计字符串里元音字母 a e i o u（含大写 A E I O U）出现的总次数。
+空串返回 0；其他字符一律不算，不区分大小写也各自计数。
+```

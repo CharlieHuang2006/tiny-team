@@ -1,0 +1,9 @@
+{"task_id": 1325, "entry": "max_depth", "src": "def max_depth(container):\n    best = 0\n    for item in container:\n        if isinstance(item, list):\n            d = max_depth(item)\n        else:\n            d = 0\n        if d > best:\n            best = d\n    return best + 1\n", "cases": [
+{"case_id": 0, "args": [[]], "expect": 1},
+{"case_id": 1, "args": [[1]], "expect": 1},
+{"case_id": 2, "args": [[1, 2]], "expect": 1},
+{"case_id": 3, "args": [[[1]]], "expect": 2},
+{"case_id": 4, "args": [[1, [2]]], "expect": 2},
+{"case_id": 5, "args": [[[[]]]], "expect": 3},
+{"case_id": 6, "args": [[1, [2, [3]]]], "expect": 3}
+]}

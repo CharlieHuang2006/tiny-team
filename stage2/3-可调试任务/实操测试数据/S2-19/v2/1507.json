@@ -1,0 +1,63 @@
+{
+ "task_id": 1507,
+ "entry": "roman_to_int",
+ "src": "def roman_to_int(s):\n    val = {'I': 1, 'V': 5, 'X': 10, 'L': 50, 'C': 100, 'D': 500, 'M': 1000}\n    total = 0\n    i = 0\n    n = len(s)\n    while i < n:\n        cur = val[s[i]]\n        if i + 1 < n and val[s[i + 1]] > cur:\n            total -= cur\n        else:\n            total += cur\n        i += 1\n    return total\n",
+ "cases": [
+  {
+   "case_id": 0,
+   "args": [
+    "I"
+   ],
+   "expect": 1
+  },
+  {
+   "case_id": 1,
+   "args": [
+    "IV"
+   ],
+   "expect": 4
+  },
+  {
+   "case_id": 2,
+   "args": [
+    "IX"
+   ],
+   "expect": 9
+  },
+  {
+   "case_id": 3,
+   "args": [
+    "XL"
+   ],
+   "expect": 40
+  },
+  {
+   "case_id": 4,
+   "args": [
+    "LVIII"
+   ],
+   "expect": 58
+  },
+  {
+   "case_id": 5,
+   "args": [
+    "MCMXCIV"
+   ],
+   "expect": 1994
+  },
+  {
+   "case_id": 6,
+   "args": [
+    "MMMCMXCIX"
+   ],
+   "expect": 3999
+  },
+  {
+   "case_id": 7,
+   "args": [
+    "CDXLIV"
+   ],
+   "expect": 444
+  }
+ ]
+}

@@ -1,0 +1,88 @@
+```sh
+cd "mini-team/Project Stage 2/3-可调试任务/code"
+python3 task_check.py /path/to/your_task.json
+```
+
+### 标准用例
+
+在提交之前，先写一个标准用例 `visible.json`，定义标准用例的输入格式，然后用这个标准用例提交。
+
+```sh
+cd "mini-team/Project Stage 2/3-可调试任务/code"
+python3 task_check.py /path/to/your_task.json
+```
+
+## 7. 最终要求
+
+在最终提交之前，先写一个标准用例 `visible.json`，定义标准用例的输入格式，然后用这个标准用例提交。
+
+```sh
+cd "mini-team/Project Stage 2/3-可调试任务/code"
+python3 task_check.py /path/to/your_task.json
+```
+
+## 示例
+
+```json
+{
+  "task_id": 7,
+  "entry": "clamp_list",
+  "src": "def clamp_list(a, lo, hi):\n    if lo > hi:\n        return lo\n    if a < lo:\n        return lo\n    if a > hi:\n        return hi\n    return a\n",
+  "cases": [
+    {"case_id": 0, "args": [
+      [],
+      0,
+      10
+    ],
+    "expect": []
+  },
+  {
+    "case_id": 1,
+    "args": [
+      [
+       5
+      ],
+      0,
+      10
+    ],
+    "expect": [
+      5
+    ]
+  }
+]
+```
+
+通过这些规则，你可以创建一个 JSON 对象，用于提交一个纯函数 + 一组用例，不是一整份程序。板子（ESP32-S3 上的 MicroPython 沙箱）会自己跑、自己判，回 `PASS / FAIL / ERROR / TIMEOUT / MEMORY / REJECTED`。
+
+## 8. 派活任务
+
+```json
+{
+  "task_id": 7,
+  "entry": "clamp_list",
+  "src": "def clamp_list(a, lo, hi):\n    if lo > hi:\n        return lo\n    if a < lo:\n        return lo\n    if a > hi:\n        return hi\n    return a\n",
+  "cases": [
+    {"case_id": 0, "args": [
+      [],
+      0,
+      10
+    ],
+    "expect": []
+  },
+  {
+    "case_id": 1,
+    "args": [
+      [
+       5
+      ],
+      0,
+      10
+    ],
+    "expect": [
+      5
+    ]
+  }
+]
+```
+
+通过这些规则，你可以创建一个 JSON 对象，用于提交一个纯函数 + 一组用例，不是一整份程序。板子（ESP32-S3 上的 MicroPython 沙箱）会自己跑、自己判，回 `PASS / FAIL / ERROR / TIMEOUT / MEMORY / REJECTED`。

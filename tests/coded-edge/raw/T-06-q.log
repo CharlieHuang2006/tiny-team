@@ -1,0 +1,9 @@
+# port=/dev/cu.usbserial-COORD baud=115200 boot=6.0s requests=4
+[   1.19s req00] >>> {"kind":"task","task_type":"query","from":"deepseek","to":"coordinator"}
+[   1.20s req01] >>> {"kind":"task","task_type":"query","from":"deepseek","to":"coordinator"}
+[   1.22s req02] >>> {"kind":"task","task_type":"query","from":"deepseek","to":"coordinator"}
+[   1.22s req02] y","from":"deepseek","to":"coordinator"}
+[   1.59s req03] >>> {"kind":"task","task_type":"query","from":"deepseek","to":"coordinator"}
+[   1.61s tail] [route] task -> mesh broadcast: {"kind":"task","task_type":"query","from":"deepseek","to":"coordinator"}
+[   1.99s tail] [route] task -> mesh broadcast: {"kind":"task","task_type":"quer
+# done, pending=4

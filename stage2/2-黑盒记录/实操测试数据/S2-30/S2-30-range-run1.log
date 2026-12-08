@@ -1,0 +1,16 @@
+# from 17500, 1268 records, chunk 100, tries 8
+#   29.8 s  seq 17500..17599: 100/100, first pass 100 holes, repaired 100, requests 6
+#   60.0 s  seq 17600..17699: 100/100, first pass 100 holes, repaired 100, requests 9
+#   91.0 s  seq 17700..17799: 100/100, first pass 100 holes, repaired 100, requests 9
+#  123.1 s  seq 17800..17899: 100/100, first pass 100 holes, repaired 100, requests 9
+#  156.5 s  seq 17900..17999: 100/100, first pass 100 holes, repaired 100, requests 9
+#  191.1 s  seq 18000..18099: 100/100, first pass 100 holes, repaired 100, requests 9
+#  226.6 s  seq 18100..18199: 100/100, first pass 100 holes, repaired 100, requests 9
+#  263.5 s  seq 18200..18299: 100/100, first pass 100 holes, repaired 100, requests 9
+#  301.5 s  seq 18300..18399: 100/100, first pass 100 holes, repaired 100, requests 9
+#  340.6 s  seq 18400..18499: 100/100, first pass 100 holes, repaired 100, requests 9
+#  381.3 s  seq 18500..18599: 100/100, first pass 100 holes, repaired 100, requests 9
+#  423.2 s  seq 18600..18699: 100/100, first pass 100 holes, repaired 100, requests 9
+#  455.0 s  seq 18700..18767: 68/68, first pass 68 holes, repaired 68, requests 7
+# wrote ../实操测试数据/S2-30/S2-30-range-17500-18767.dump: 1268 records, 283718 bytes of record data, 455.0 s, 2.8 records/s
+# requests 112, missing 0

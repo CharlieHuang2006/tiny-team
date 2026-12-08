@@ -1,0 +1,73 @@
+9
+ms timeout, seqno:0, xsBuild:Mar 27 2021
+rst:0x1 (POWERON),boot:0x18 (SPI_FAST_FLASH_BOOT)
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2810,len:0x1828
+load:0x403c8700,len:0x4
+load:0x403c8704,len:0xce8
+load:0xW (35116) mesh: [mesh_schedule.c,3127] [WND-RX]max_wnd:9, 1200 ms timeout, seqno:0, xseqno:1, no_wnd_count:0, timeout_count:10
+I (35703) wifi:state: run -> init (0x4a0)
+I (35705) wifi:pm stop, total sleep time: 0 us / 15186128 us
+
+I (35706) wifi:<ba-del>idx:0, tid:5
+I (35707) mesh: [wifi]disconnected reason:4(disassoc due to inactivity), continuous:1/max:12, non-root, vote(,stopped)<><>
+[0;32mI (35707) mesh: mesh event id=8[0m
+I (36119) wifi:state: init -> auth (0xb0)
+W (36316) mesh: [mesh_schedule.c,3127] [WND-RX]max_wnd:9, 1200 ms timeout, seqno:0, xseqno:1, no_wnd_count:0, timeout_count:11
+[0;32mI (37320) run: mesh task: {"t":"cc","i":403,"o":"mv","r":0,"w":1,"n":1,"M":"0002","v":"0003","f":0}[0m
+I (37322) wifi:state: auth -> init (0x200)
+[0;32mI (37325) mesh: mesh event id=8[0m
+I (37325) mesh: [wifi]disconnected reason:2(auth expire), continuous:2/max:12, non-root, vote(,stopped)<><>
+[0;32mI (38324) run: mesh task: {"t":"cc","i":404,"o":"crc","r":0,"v":"00112233","d":1}[0m
+I (38576) wifi:state: init -> auth (0xb0)
+I (38588) wifi:state: auth -> assoc (0x0)
+[0;32mI (39328) run: mesh task: {"t":"cc","i":405,"o":"crc","r":0,"v":"00112233","y":1500}[0m
+I (39590) wifi:state: assoc -> init (0x400)
+[0;32mI (39593) mesh: mesh event id=8[0m
+I (39593) mesh: [wifi]disconnected reason:4(disassoc due to inactivity), continuous:3/max:12, non-root, vote(,stopped)<><>
+I (41100) mesh: [wifi]disconnected reason:201(), continuous:4/max:12, non-root, vote(,stopped)<><>
+[0;32mI (41100) mesh: mesh event id=8[0m
+I (41444) wifi:state: init -> auth (0xb0)
+I (41451) wifi:state: auth -> assoc (0x0)
+I (41464) wifi:state: assoc -> run (0x10)
+I (41465) mesh: <MESH_NWK_MIE_CHANGE><><><><ROOT ADDR><><><>
+I (41466) mesh: <MESH_NWK_ROOT_ADDR>from assoc, layer:2, root_addr:38:18:2b:db:67:19, root_cap:2
+I (41471) mesh: <MESH_NWK_ROOT_ADDR>idle, layer:2, root_addr:38:18:2b:db:67:19, conflict_roots.num:0<>
+[0;32mI (41480) mesh: root address: 02:00:00:00:00:06[0m
+[0;32mI (41833) run: [0m
+[0;32mI (41833) run: unit B  t=  40.9 s  tick 20[0m
+[0;32mI (41834) run:   L    174050 steps/s     34810 sym/s  h=0.1100  H1=2.7495 dH=0.0054[0m
+[0;32mI (41838) run:   R    374727 steps/s     74945 sym/s  h=1.0866  H1=3.6460 dH=1.2185[0m
+[0;32mI (41846) run:   cut x[ -8.49   0.50] y[ -8.55   0.50] z[ 25.00  27.01]  g=0.05[0m
+[0;32mI (41854) run:   L n=1265734 blk=9   R n=2711779 blk=20[0m
+[0;32mI (41860) run:   link: sent=79109 got=77669 rej=0 gap=18 age=32406us max=108856us ivavg=466us ivp50<0.8ms ivslow=81/77668[0m
+[0;32mI (41871) run:   coupled pair: g=2.00 resid=7.922e-06 peer=live[0m
+[0;32mI (41878) run:   heap int 182891  psram 4159676[0m
+I (42545) wifi:connected with ESPM_DB6718, aid = 2, channel 1, 40U, bssid = 02:00:00:00:00:06
+I (42545) wifi:security: WPA2-PSK, phy: bgn, rssi: -27, cipher(pairwise:0x3, group:0x3), pmf:1
+I (42553) wifi:pm start, type: 0
+
+I (42554) wifi:dp: 1, bi: 102400, li: 3, scale listen interval from 307200 us to 307200 us
+I (42562) wifi:set rx beacon pti, rx_bcn_pti: 0, bcn_timeout: 25000, mt_pti: 0, mt_time: 10000
+I (42572) mesh: 2004<arm>parent monitor, my layer:2(cap:3)(node), interval:8555ms, retries:1<normal connected>
+[0;32mI (42580) mesh: mesh event id=7[0m
+[0;32mI (42584) mesh: mesh event id=11[0m
+[0;32mI (42588) mesh: root address: 02:00:00:00:00:06[0m
+I (44308) wifi:AP's beacon interval = 102400 us, DTIM period = 1
+I (47585) wifi:dp: 1, bi: 307200, li: 1, scale listen interval from 307200 us to 307200 us
+I (48302) wifi:dp: 1, bi: 102400, li: 3, scale listen interval from 307200 us to 307200 us
+I (51341) mesh: 5161<active>parent layer:0(node), channel:1, rssi:-25, assoc:0(cnx rssi threshold:-120)my_assoc:1
+[0;32mI (51943) run: [0m
+[0;32mI (51944) run: unit B  t=  51.0 s  tick 30[0m
+[0;32mI (51944) run:   L    178185 steps/s     35637 sym/s  h=0.1115  H1=2.7475 dH=0.0054[0m
+[0;32mI (51948) run:   R    364974 steps/s     72995 sym/s  h=1.0863  H1=3.6452 dH=1.2178[0m
+[0;32mI (51957) run:   cut x[ -8.49   0.50] y[ -8.48   0.50] z[ 25.00  26.98]  g=0.05[0m
+[0;32mI (51965) run:   L n=1618832 blk=12   R n=3467621 blk=26[0m
+[0;32mI (51971) run:   link: sent=101177 got=99505 rej=0 gap=23 age=34015us max=108856us ivavg=465us ivp50<0.8ms ivslow=97/99504[0m
+[0;32mI (51982) run:   coupled pair: g=2.00 resid=7.922e-06 peer=live[0m
+[0;32mI (51989) run:   heap int 182399  psram 4159676[0m
+I (52843) mesh: [SCAN][ch:1]AP:1, other(ID:0, RD:1), MAP:0, idle:0, candidate:0, root:0, topMAP:0[c:2,i:2][02:00:00:00:00:05][FIXED-ROOT]<weak>
+I (52845) mesh: [FAIL][1]root:0, fail:1, normal:0[weak]
+
+I (52850) mesh: 2004<arm>parent monitor, my layer:2(cap:3)(node), interval:10420ms, retries:2<>

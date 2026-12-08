@@ -1,0 +1,60 @@
+```sh
+cd "mini-team/Project Stage 2/3-可调试任务/code"
+python3 task_check.py /path/to/your_task.json
+```
+
+### 标准任务格式
+
+在提交时附一个 `spec` 文件。
+
+`src` 和用例之外，再写一到三句话说明输入；spec 不进 JSON（JSON 还是四个键），和 JSON 一起交。
+必须写两样：
+
+1. **每个参数的类型、长度或取值范围**；
+2. **特殊情形会不会出现**：空、重复元素、连续空格、首尾空格、负数、零、超长。
+
+用例要盖住这些范围的**两端**（最小 / 最大、空 / 满、负 / 正各来一条）。不写清，两种都说得通的
+实现就会互相判错，谁也说不清是谁错。
+
+- 坏的 spec：`把每个词反转。`——没写长度，也没说会不会有连续空格、首尾空格、"a  b" 判成
+  "b  a"（保留空格）和 "b a"（压掉空格）都能自圆其说。
+- 好的 spec：`把每个词反转、词序不变。输入只含小写字母和空格，词间恰好 1 个空格，
+  无首尾空格，长度 0..200。
+
+=== 这道题的 spec ===
+把字符串里的小写字母 a-z 循环右移 k 位（k 先对 26 取模，可为负），其他字符不变。
+空串返回空串；k = 0 原样返回；"xyz" 移 3 位 → "abc"；大写字母不移动。
+
+=== 这道题的可见用例（visible.json）===
+{
+ "entry": "caesar_shift",
+ "visible_cases": [
+  {
+   "case_id": 0,
+   "args": [
+    "abc",
+    1
+   ],
+   "expect": "bcd"
+  },
+  {
+   "case_id": 1,
+   "args": [
+    "xyz",
+    3
+   ],
+   "expect": "abc"
+  }
+ ]
+}
+=== 现在轮到你 ===
+按上面的模板交一个任务 JSON：四个键 task_id、entry、src、cases，task_id 用 1。只输出这个 JSON 对象，不要解释，不要代码块围栏。
+```sh
+cd "mini-team/Project Stage 2/3-可调试任务/code"
+python3 task_check.py /path/to/your_task.json
+```
+
+## 7. 其他建议
+
+- **不要硬编码值**：模板里用 `a`、`b` 等关键字，直接使用；模板中用 `None`，表示不存在；模板中用 `True`，表示是真；模板中用 `False`，表示是假；模板中用 `1`，表示是真；模板中用 `2`，表示是真。
+- **不要使用内置函数**：模板中用 `print`、`return`、`if` 等内置函数；模板中用 `range`、`len`、`max`、`min` 等内置函数；模板中用 `float`、`int` 等内置函数；模板中用 `sum`、`min`、`max` 等内置函数；模板中用 `abs`、`pow` 等内置函数；模板中用 `list`、`set`、`dict` 等内置函数；模板中用 `str`、`int`、`float` 等内置函数；模板中用 `list`、`set`、`dict` 等内置函数；模板中用 `str`、`int`、`float` 等内置函数；模板中用 `list`、`set`、`dict` 等内置函数；模板中用 `str`、`int`、`float` 等内置函数；模板中用 `list`、`set`、`dict` 等内置函数；模板中用 `str`、`int`、`float` 等内置函数；模板中用 `list`、`set`、`dict` 等内置函数；模板中用 `str`、`int`、`float` 等内置函数；模板中用 `list`、`set`、`dict` 等内置函数；模板中用 `str`、`int`、`float` 等内置函数；模板中用 `list`、`set`

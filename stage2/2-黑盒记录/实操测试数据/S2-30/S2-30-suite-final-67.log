@@ -1,0 +1,8 @@
+...................live mode is not part of this ticket; pass --dry-run
+.REFUSING: file is 48 bytes, state says 96: truncated or replaced
+...............................................
+----------------------------------------------------------------------
+Ran 67 tests in 10.412s
+
+OK
+{"bytes_pending": 0, "frames": 2, "lines": 2, "messages": 2, "next_msg_id": 3, "offset": 96, "skipped": 0}

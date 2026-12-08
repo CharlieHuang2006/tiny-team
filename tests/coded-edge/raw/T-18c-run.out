@@ -1,0 +1,21 @@
+# T-18c real drop on /dev/cu.usbserial-COORD
+18c A parity      run=0 boot=0.187s dispatch@0.19s arrived=3 copies={'0': 1, '1': 1, '2': 1} outcome=decoded rec=5.72s match=True
+18c A parity      run=1 boot=0.186s dispatch@0.19s arrived=3 copies={'0': 1, '1': 1, '2': 1} outcome=decoded rec=5.73s match=True
+18c A parity      run=2 boot=0.182s dispatch@0.18s arrived=3 copies={'0': 1, '1': 1, '2': 1} outcome=decoded rec=5.74s match=True
+18c A parity      run=3 boot=0.181s dispatch@0.18s arrived=3 copies={'0': 1, '1': 1, '2': 1} outcome=decoded rec=5.57s match=True
+18c A parity      run=4 boot=0.187s dispatch@0.19s arrived=3 copies={'0': 1, '1': 1, '2': 1} outcome=decoded rec=5.7s match=True
+18c A vandermonde run=0 boot=0.188s dispatch@0.19s arrived=4 copies={'0': 1, '1': 1, '2': 1, '3': 1} outcome=decoded rec=5.67s match=True
+18c A vandermonde run=1 boot=0.189s dispatch@0.19s arrived=4 copies={'0': 1, '1': 1, '2': 1, '3': 1} outcome=decoded rec=5.73s match=True
+18c A vandermonde run=2 boot=0.179s dispatch@0.18s arrived=4 copies={'0': 1, '1': 1, '2': 1, '3': 1} outcome=decoded rec=5.66s match=True
+18c A vandermonde run=3 boot=0.181s dispatch@0.18s arrived=4 copies={'0': 1, '1': 1, '2': 1, '3': 1} outcome=decoded rec=5.7s match=True
+18c A vandermonde run=4 boot=0.185s dispatch@0.19s arrived=4 copies={'0': 1, '1': 1, '2': 1, '3': 1} outcome=decoded rec=5.7s match=True
+18c B parity      run=0 boot=0.173s dispatch@0.17s arrived=3 copies={'0': 1, '1': 1, '2': 1} outcome=decoded rec=5.58s match=True
+18c B parity      run=1 boot=0.179s dispatch@0.18s arrived=3 copies={'0': 1, '1': 1, '2': 1} outcome=decoded rec=5.71s match=True
+18c B parity      run=2 boot=0.188s dispatch@0.19s arrived=3 copies={'0': 1, '1': 1, '2': 1} outcome=decoded rec=5.56s match=True
+18c B parity      run=3 boot=0.174s dispatch@0.17s arrived=3 copies={'0': 1, '1': 1, '2': 1} outcome=decoded rec=5.52s match=True
+18c B parity      run=4 boot=0.181s dispatch@0.18s arrived=3 copies={'0': 1, '1': 1, '2': 1} outcome=decoded rec=5.56s match=True
+18c B vandermonde run=0 boot=0.183s dispatch@0.18s arrived=4 copies={'0': 1, '1': 1, '2': 1, '3': 1} outcome=decoded rec=5.69s match=True
+18c B vandermonde run=1 boot=0.181s dispatch@0.18s arrived=4 copies={'0': 1, '1': 1, '2': 1, '3': 1} outcome=decoded rec=5.65s match=True
+18c B vandermonde run=2 boot=0.187s dispatch@0.19s arrived=4 copies={'0': 1, '1': 1, '2': 1, '3': 1} outcome=decoded rec=5.71s match=True
+18c B vandermonde run=3 boot=0.18s dispatch@0.18s arrived=4 copies={'0': 1, '1': 1, '2': 1, '3': 1} outcome=decoded rec=5.71s match=True
+18c B vandermonde run=4 boot=0.177s dispatch@0.18s arrived=4 copies={'0': 1, '1': 1, '2': 1, '3': 1} outcome=decoded rec=5.69s match=True

@@ -1,0 +1,60 @@
+```json
+{
+  "task_id": 1420,
+  "entry": "count_islands",
+  "src": "def count_islands(grid):\n    if not grid:\n        return 0\n    rows = len(grid)\n    cols = len(grid[0])\n    islands = 0\n    for i in range(rows):\n        for j in range(cols):\n            if grid[i][j] == 1:\n                islands += 1\n                dfs(i, j, grid)\n    return islands\n\ndef dfs(i, j, grid):\n    if i < 0 or i >= rows or j < 0 or j >= cols or grid[i][j] == 0:\n        return\n    grid[i][j] = 0\n    dfs(i + 1, j, grid)\n    dfs(i - 1, j, grid)\n    dfs(i, j + 1, grid)\n    dfs(i, j - 1, grid)\n",
+    "cases": [
+      {"case_id": 0, "args": [[[]]], "expect": 0},
+      {"case_id": 1, "args": [[[
+        [
+          0
+        ]
+      ]]], "expect": 0}
+    ]
+}
+```
+
+## 7. 交之前自检
+
+```sh
+cd "mini-team/Project Stage 2/3-可调试任务/code"
+python3 task_check.py /path/to/your_task.json
+# 通过：OK 5 cases
+# 不通过：REJECT src line 2: '/' is float division; use '//' for ints
+```
+
+再跑一遍参考模型（不碰板子）：
+
+```sh
+python3 task_model.py /path/to/your_task.json
+```
+
+## 8. 两个正例
+
+### 正例 A：整数
+
+```json
+{
+  "task_id": 1421,
+  "entry": "count_islands",
+  "src": "def count_islands(grid):\n    if not grid:\n        return 0\n    rows = len(grid)\n    cols = len(grid[0])\n    islands = 0\n    for i in range(rows):\n        for j in range(cols):\n            if grid[i][j] == 1:\n                islands += 1\n                dfs(i, j, grid)\n    return islands\n\ndef dfs(i, j, grid):\n    if i < 0 or i >= rows or j < 0 or j >= cols or grid[i][j] == 0:\n        return\n    grid[i][j] = 0\n    dfs(i + 1, j, grid)\n    dfs(i - 1, j, grid)\n    dfs(i, j + 1, grid)\n    dfs(i, j - 1, grid)\n",
+    "cases": [
+      {"case_id": 0, "args": [[2], "1"], "expect": 2},
+      {"case_id": 1, "args": [[2, 3], "1"], "expect": 3},
+      {"case_id": 2, "args": [[2, 3, 4], "1"], "expect": 4},
+      {"case_id": 3, "args": [[2, 3, 4, 5], "1"], "expect": 5}
+    ]
+}
+```
+
+`task_check.py` → `OK 4 cases`。用例覆盖了空输入、0、负数、单元素、全相同、最后一段。
+
+### 正例 B：字符串
+
+```json
+{
+  "task_id": 1422,
+  "entry": "count_islands",
+  "src": "def count_islands(grid):\n    if not grid:\n        return 0\n    rows = len(grid)\n    cols = len(grid[0])\n    islands = 0\n    for i in range(rows):\n        for j in range(cols):\n            if grid[i][j] == 1:\n                islands += 1\n                dfs(i, j, grid)\n    return islands\n\ndef dfs(i, j, grid):\n    if i < 0 or i >= rows or j < 0 or j >= cols or grid[i][j] == 0:\n        return\n    grid[i][j] = 0\n    dfs(i + 1, j, grid)\n    dfs(i - 1, j, grid)\n    dfs(i, j + 1, grid)\n    dfs(i, j - 1, grid)\n",
+    "cases": [
+      {"case_id": 0, "args": [[[]]], "expect

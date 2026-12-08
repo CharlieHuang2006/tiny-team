@@ -1,0 +1,87 @@
+```json
+{
+  "task_id": 1424,
+  "entry": "justify_lines",
+  "src": "def justify_lines(words, width):\n    def _helper(x):\n        return x + 1\n\n    def _justify_line(line, pos, gap):\n        if len(line) <= gap:\n            return line\n        else:\n            mid = (pos + gap) // 2\n            left = line[:mid]\n            right = line[mid:]\n            return _justify_line(left, pos, gap) + ' ' + _justify_line(right, mid, gap)\n    line = words[pos]\n    if pos == len(words) - 1:\n        return line\n    elif len(line) <= width:\n        return line\n    else:\n        return _justify_line(line, pos, width - len(line))
+    return line\n",
+  "cases": [
+    {"case_id": 0, "args": [[], 5], "expect": []},
+    {
+      "case_id": 1,
+      "args": [
+        [
+          "a"
+        ],
+        4
+      ],
+      "expect": [
+        "a"
+      ]
+    }
+  ]
+}
+```
+
+## 7. 脚本提交规则
+
+**1. 所有任务必须用 JSON 文件提交，而不是 shell 脚本。**
+
+**2. 脚本文件名必须以 `.json` 结尾，如 `task.json`。**
+
+**3. 你可以提交一个完整的 JSON 文件，或者一个 JSON 对象。**
+
+**4. 脚本文件中的字段名称必须与 JSON 格式匹配，例如：
+```json
+{
+  "task_id": 1424,
+  "entry": "justify_lines",
+  "src": "def justify_lines(words, width):\n    def _helper(x):\n        return x + 1\n\n    def _justify_line(line, pos, gap):\n        if len(line) <= gap:\n            return line\n        else:\n            mid = (pos + gap) // 2\n            left = line[:mid]\n            right = line[mid:]\n            return _justify_line(left, pos, gap) + ' ' + _justify_line(right, mid, gap)\n    line = words[pos]\n    if pos == len(words) - 1:\n        return line\n    elif len(line) <= width:\n        return line\n    else:\n        return _justify_line(line, pos, width - len(line))
+    return line\n"
+}
+```
+
+**5. 如果 JSON 文件中包含其他字段，可以写在 `visible.json` 文件中，以供后续分析。**
+
+**6. 如果任务提交后需要更改 JSON 文件，可以重新提交，但请使用 `.json` 格式。**
+
+**7. 请使用 MicroPython 语言和 MicroPython 标准库进行代码提交。**
+
+**8. 请确保你的代码在运行时不会因内存问题而崩溃。**
+
+**9. 请确保你的代码在运行时不会因为时间问题而崩溃。**
+
+**10. 请确保你的代码在运行时不会因硬件问题而崩溃。**
+
+**11. 请确保你的代码在运行时不会因运行时错误而崩溃。**
+
+**12. 请确保你的代码在运行时不会因为代码格式错误而崩溃。**
+
+**13. 请确保你的代码在运行时不会因为其他原因而崩溃。**
+
+**14. 请确保你的代码在运行时不会因内存问题而崩溃。**
+
+**15. 请确保你的代码在运行时不会因时间问题而崩溃。**
+
+**16. 请确保你的代码在运行时不会因硬件问题而崩溃。**
+
+**17. 请确保你的代码在运行时不会因运行时错误而崩溃。**
+
+**18. 请确保你的代码在运行时不会因代码格式错误而崩溃。**
+
+**19. 请确保你的代码在运行时不会因其他原因而崩溃。**
+
+**20. 请确保你的代码在运行时不会因内存问题而崩溃。**
+
+**21. 请确保你的代码在运行时不会因时间问题而崩溃。**
+
+**22. 请确保你的代码在运行时不会因硬件问题而崩溃。**
+
+**23. 请确保你的代码在运行时不会因运行时错误而崩溃。**
+
+**24. 请确保你的代码在运行时不会因代码格式错误而崩溃。**
+
+**25. 请确保你的代码在运行时不会因其他原因而崩溃。**
+
+**26. 请确保你的代码在运行时不会因内存问题而崩溃。**
+
+**27. 请确保你的代码

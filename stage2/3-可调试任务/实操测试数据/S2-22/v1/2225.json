@@ -1,0 +1,13 @@
+{
+  "task_id": 2225,
+  "entry": "diag_sums",
+  "src": "def diag_sums(matrix):\n    rows = len(matrix)\n    if rows == 0:\n        return [0, 0]\n    main = 0\n    anti = 0\n    for i in range(rows):\n        main += matrix[i][i]\n        anti += matrix[i][rows - 1 - i]\n    return [main, anti]\n",
+  "cases": [
+    {"case_id": 0, "args": [[]], "expect": [0, 0]},
+    {"case_id": 1, "args": [[[5]]], "expect": [5, 5]},
+    {"case_id": 2, "args": [[[1, 2], [3, 4]]], "expect": [5, 5]},
+    {"case_id": 3, "args": [[[0, -1], [2, 3]]], "expect": [3, 1]},
+    {"case_id": 4, "args": [[[1, 2, 3], [4, 5, 6], [7, 8, 9]]], "expect": [15, 15]},
+    {"case_id": 5, "args": [[[2, 0, 0], [0, 3, 0], [0, 0, 4]]], "expect": [9, 9]}
+  ]
+}

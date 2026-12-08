@@ -1,0 +1,31 @@
+====================================================================
+long_A.log
+  samples      : 101 over 3372 s (56.2 min)
+  g            : 0.50
+  resid min/med/max : 0.000e+00 / 1.210e-05 / 1.799e-05
+  locked       : 101/101 = 100.00%  (resid < 1e-03)
+  worst resid per quarter: 1.25e-05  1.64e-05  1.64e-05  1.80e-05  1.24e-05
+  last/first quarter ratio : 0.99x
+  frames       : sent=7504209 got=7386956 (98.44% delivered) rej=3 gap=1115 (0.015%)
+  delivery per quarter: 99.55%  98.58%  98.53%  98.55%
+  age (reporter view, biased high): last=33106us max=201432us
+  engine-side lag : mean=456us median_bucket<0.8ms slow(>5ms)=2597/7389237
+  !! delivery 98.44% < 99% -- link is dropping frames
+     note: 2597 slow polls / 1115 seq skips = 2.3 per skip  -> reporter stalls, not wire loss
+====================================================================
+long_B.log
+  samples      : 102 over 3373 s (56.2 min)
+  g            : 0.50
+  resid min/med/max : 0.000e+00 / 1.210e-05 / 1.799e-05
+  locked       : 102/102 = 100.00%  (resid < 1e-03)
+  worst resid per quarter: 1.25e-05  1.64e-05  1.64e-05  1.80e-05  1.24e-05
+  last/first quarter ratio : 0.99x
+  frames       : sent=7506812 got=7388184 (98.42% delivered) rej=13 gap=1122 (0.015%)
+  delivery per quarter: 99.33%  98.44%  98.45%  98.57%  98.26%
+  age (reporter view, biased high): last=33097us max=184698us
+  engine-side lag : mean=456us median_bucket<0.8ms slow(>5ms)=2661/7390489
+  !! delivery 98.42% < 99% -- link is dropping frames
+     note: 2661 slow polls / 1122 seq skips = 2.4 per skip  -> reporter stalls, not wire loss
+====================================================================
+VERDICT: locked for the whole run
+=== report written Wed Nov 11 19:43:33 JST 2026 ===

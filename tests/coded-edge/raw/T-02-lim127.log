@@ -1,0 +1,23 @@
+# port=/dev/cu.usbserial-COORD baud=115200 boot=4.0s requests=3
+[   0.00s boot] vent id=8[0m
+[   0.00s] root, vote(,)<><>
+[   0.00s] [0;32mI (533896) mesh: mesh e8[0m
+[   2.56s] I (510996) mesh: [wifi]disconnected reason:201(), continuI (536756) mesh: [wifi]disconnected reason:201(), continuous:5/max:12, root, vote(,)<><>
+[   2.56s] [0;32mI (536756) mesh: mesh event id=8[0m
+[   4.02s req00] >>> {"ai":1,"pad":"xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"}
+[   4.05s req00] Q: {"ai":1,"pad":"xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"}
+[   4.05s] A: {"class":"voice","confidence":0.449999988079071,"decision":"attend"}
+[   4.05s] 
+[   5.41s] [0;32mI (539616) mesh: mesh event id=8[0m
+[   5.42s] I (539616) mesh: [wifi]disconnected reason:201(), continuous:6/max:12, root, vote(,)<><>
+[   5.62s req01] >>> {"ai":1,"pad":"xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"}
+[   5.66s req01] Q: {"ai":1,"pad":"xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"}
+[   5.66s] A: {"class":"voice","confidence":0.449999988079071,"decision":"attend"}
+[   5.66s] 
+[   7.33s req02] >>> {"ai":1,"pad":"xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"}
+[   7.37s req02] Q: {"ai":1,"pad":"xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"}
+[   7.37s] A: {"class":"voice","confidence":0.449999988079071,"decision":"attend"}
+[   7.37s] 
+[   8.28s] I (542486) mesh: [wifi]disconnected reason:201(), continuous:0/max:12, root, vote(,)<><>
+[   8.28s] [0;32mI (542486) mesh: mesh event id=8[0m
+# done, pending=3

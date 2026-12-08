@@ -1,0 +1,121 @@
+```sh
+cd "mini-team/Project Stage 2/3-可调试任务/code"
+python3 task_check.py /path/to/your_task.json
+# 通过：OK 1 cases
+# 不通过：REJECT src line 2: '/' is float division; use '//' for ints
+```
+
+## 7. 其他用例（附真实拒收理由）
+
+### 反例 1：字符串开头为负号（非负）或结束为负号（非负）
+
+```json
+{
+  "task_id": 108,
+  "entry": "f",
+  "src": "def _helper(x):\n    return x + 1\n\n\ndef f(a):\n    return _helper(x)\n",
+  "cases": [{"case_id": 0, "args": [2], "expect": 1}]
+}
+```
+
+```
+REJECT src line 2: string literal '-2' is invalid
+```
+
+### 反例 2：字符串开头为负号（非负）或结尾为负号（非负）
+
+```json
+{
+  "task_id": 109,
+  "entry": "f",
+  "src": "def _helper(x):\n    return x + 1\n\n\ndef f(a):\n    return _helper(x)\n",
+  "cases": [{"case_id": 0, "args": [2], "expect": 1}]
+}
+```
+
+```
+REJECT src line 2: string literal '-2' is invalid
+```
+
+### 反例 3：字符串开头为负号（非负）或结尾为负号（非负）
+
+```json
+{
+  "task_id": 110,
+  "entry": "f",
+  "src": "def _helper(x):\n    return x + 1\n\n\ndef f(a):\n    return _helper(x)\n",
+  "cases": [{"case_id": 0, "args": [2], "expect": 1}]
+}
+```
+
+```
+REJECT src line 2: string literal '-2' is invalid
+```
+
+### 反例 4：字符串开头为负号（非负）或结尾为负号（非负）
+
+```json
+{
+  "task_id": 111,
+  "entry": "f",
+  "src": "def _helper(x):\n    return x + 1\n\n\ndef f(a):\n    return _helper(x)\n",
+  "cases": [{"case_id": 0, "args": [2], "expect": 1}]
+}
+```
+
+```
+REJECT src line 2: string literal '-2' is invalid
+```
+
+### 反例 5：字符串开头为负号（非负）或结尾为负号（非负）
+
+```json
+{
+  "task_id": 112,
+  "entry": "f",
+  "src": "def _helper(x):\n    return x + 1\n\n\ndef f(a):\n    return _helper(x)\n",
+  "cases": [{"case_id": 0, "args": [2], "expect": 1}]
+}
+```
+
+```
+REJECT src line 2: string literal '-2' is invalid
+```
+
+### 反例 6：字符串开头为负号（非负）或结尾为负号（非负）
+
+```json
+{
+  "task_id": 113,
+  "entry": "f",
+  "src": "def _helper(x):\n    return x + 1\n\n\ndef f(a):\n    return _helper(x)\n",
+  "cases": [{"case_id": 0, "args": [2], "expect": 1}]
+}
+```
+
+```
+REJECT src line 2: string literal '-2' is invalid
+```
+
+### 反例 7：字符串开头为负号（非负）或结尾为负号（非负）
+
+```json
+{
+  "task_id": 114,
+  "entry": "f",
+  "src": "def _helper(x):\n    return x + 1\n\n\ndef f(a):\n    return _helper(x)\n",
+  "cases": [{"case_id": 0, "args": [2], "expect": 1}]
+}
+```
+
+```
+REJECT src line 2: string literal '-2' is invalid
+```
+
+### 反例 8：字符串开头为负号（非负）或结尾为负号（非负）
+
+```json
+{
+  "task_id": 115,
+  "entry": "f",
+  "src": "def _helper(x):\n    return x + 1\n\n\ndef f(a):\n    return _

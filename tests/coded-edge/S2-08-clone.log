@@ -1,0 +1,9 @@
+
+Turn off this advice by setting config variable advice.detachedHead to false
+
+CLONE_EXIT=0
+0fd6c57 all: Bump version to 1.29.0.
+ESP-IDF v5.3.6-23-gc54ee794c20
+22:   IDF_OLDEST_VER: &oldest "v5.3"
+23:   IDF_NEWEST_VER: &newest "v5.5.2"
+52:      if: ${{ matrix.idf_ver != env.IDF_NEWEST_VER }}

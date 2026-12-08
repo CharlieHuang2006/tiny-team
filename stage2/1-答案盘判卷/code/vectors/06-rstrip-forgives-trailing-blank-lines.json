@@ -1,0 +1,17 @@
+{
+ "name": "06-rstrip-forgives-trailing-blank-lines",
+ "note": "rstrip_lines: trailing empty lines are forgiven",
+ "entries": [
+  [
+   2,
+   3,
+   "rstrip_lines",
+   "594e519ae499312b29433b7dd8a97ff068defcba9755b6d5d00e84c524d67b06"
+  ]
+ ],
+ "frames": [
+  "ASQ|6|2|3|4|eb6f21b24f78c5e25e6214d446cdb67c5723929dea371e9b8e74c6fcfd3dbb3e\n",
+  "AS1|6|0|1|egoKCg==\n"
+ ],
+ "reply": "ASR|6|2|3|PASS|594e519ae499312b29433b7dd8a97ff068defcba9755b6d5d00e84c524d67b06|B"
+}

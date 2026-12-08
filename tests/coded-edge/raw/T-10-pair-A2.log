@@ -1,0 +1,2 @@
+# pair probe root=/dev/cu.usbserial-COORD child=/dev/cu.usbmodem-A id=4500
+>>> t=0.000 id=4500 237B

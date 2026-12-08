@@ -1,0 +1,28 @@
+# S2-30 上卡：同一区间（seq 17500..18767）的请求数 vs S2-29 末段
+# 默认参数（不在进程里改 IDLE_S），2026-11-30
+
+## S2-30（本单，干净复跑 17:36–17:38，S2-30-range.log）
+# from 17500, 1268 records, chunk 100, tries 8
+#    8.3 s  seq 17500..17599: 100/100, first pass 1 holes, repaired 1, requests 2
+#   15.1 s  seq 17600..17699: 100/100, ... requests 1        （以下 11 个 chunk 同）
+#   97.4 s  seq 18700..18767: 68/68,  ... requests 1
+# requests 14, missing 0
+# → 13 个 chunk × 1 请求 + 1 次补抓 = 14
+
+## S2-30 首趟（17:29–17:36，S2-30-range-run1 同期 /tmp/s230_range.log）
+# 每个 chunk 首轮 100 洞（开工前探针在同一串口，卡上请求积压）
+# requests 112, missing 0
+# 两趟 dump 逐字节相同：identical 1268, differ 0（S2-30-range-run1-vs-run2.txt）
+# → 积压只影响请求数，不影响数据；验收用干净那趟的 14
+
+## S2-29 末段（--from 16000 --all，/tmp/s229_dump.log）
+# :197   128.2 s  seq 17400..17499: 100/100, first pass 100 holes, repaired 100, requests 17
+# :198   162.0 s  seq 17500..17599:  64/100, first pass 100 holes, repaired  64, requests 25
+# ...     17900..18500 多个 chunk 只回来 32/100
+# :210   601.0 s  seq 18700..18767:   0/68,  first pass  68 holes, repaired   0, requests 22
+# :212   # requests 386, missing 516
+# → 区间内请求数 = 386 − 17（进入 17500 之前的累计）= 369；缺条 36+0+36+0+36+68+68+68+0+68+68+0+68 = 516
+#   （S2-29 那 516 条是后来用 s229_refetch.py 抬 IDLE_S=8 s 另抓补上的，见 03-工单/S2-29.md §8.1）
+
+## 结论
+# 请求数 369 → 14（少 355，−96.2%）；缺条 516 → 0；耗时 601.0 s（16000..18767 整段）→ 97.4 s（17500..18767）

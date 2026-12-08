@@ -1,0 +1,18 @@
+```json
+{
+  "task_id": 1417,
+  "entry": "remove_outer_parens",
+  "src": "def remove_outer_parens(s):\n    s = s.replace('(', ')').replace(')', '(')\n    return s\n",
+  "cases": [
+    {"case_id": 0, "args": ["(()())(())"], "expect": "()()()"},
+    {"case_id": 1, "args": ["()"], "expect": ""},
+    {"case_id": 2, "args": ["()a"], "expect": ""},
+    {"case_id": 3, "args": ["a  b"], "expect": "b  a"},
+    {"case_id": 4, "args": ["(()())", "()"], "expect": "()()()"},
+    {"case_id": 5, "args": ["()a", "a"], "expect": ""},
+    {"case_id": 6, "args": ["()a", "a", "a"], "expect": ""},
+    {"case_id": 7, "args": ["()a", "a", "a", "a"], "expect": ""},
+    {"case_id": 8, "args": ["()a", "a", "a", "a", "a"], "expect": ""},
+    {"case_id": 9, "args": ["()a", "a", "a", "a", "a", "a", "a"], "expect": ""},
+    {"case_id": 10, "args": ["()a", "a", "a", "a", "a", "a", "a", "a", "a"], "expect": ""},
+    {"case_id": 11, "args": ["()a", "a", "a", "a", "a", "a", "a", "a", "a", "a", "a", "a", "a", "a", "a", "a", "a", "a", "a", "a", "a", "a", "a", "a", "a", "a", "a", "a", "a", "a", "a", "a", "a", "a", "a", "a", "a", "a", "a", "a", "a", "a", "a", "a", "a", "a", "a", "a", "a", "a", "a", "a", "a", "a", "a", "a", "a", "a", "a", "a", "a", "a", "a", "a", "a", "a", "a", "a", "a", "a", "a", "a", "a", "a", "a", "a", "a", "a", "a", "a", "a", "a", "a", "a", "a", "a", "a", "a", "a", "a", "a", "a", "a", "a", "a", "a", "a", "a", "a", "a", "a", "a", "a", "a", "a", "a", "a", "a", "a", "a", "a", "a", "a", "a", "a", "a", "a", "a", "a", "a", "a", "a", "a", "a", "a", "a", "a", "a", "a", "a", "a", "a", "a", "a", "a", "a", "a", "a", "a", "a", "a", "a", "a", "a", "a", "a", "a", "a", "a", "a", "a", "a", "a", "a", "a", "a", "a", "a", "a", "a", "a", "a", "a", "a", "a", "a", "a", "a", "a", "a", "a", "a", "a", "a", "a", "a", "a", "a", "a", "a", "a", "a", "a", "a", "a", "a", "a", "a", "a", "a", "a", "a", "a", "a", "a", "a", "a", "a", "a", "a", "a", "a", "a", "a", "a", "a", "a", "a", "a", "a", "a", "a", "a", "a", "a", "a", "

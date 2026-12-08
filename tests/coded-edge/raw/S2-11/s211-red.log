@@ -1,0 +1,11 @@
+2^62-1     model=REJECTED  A=None      B=None      stage=returned         alive=NO
+lane is dead after 2^62-1; stopping
+{
+ "crashed_at": [
+  "2^62-1"
+ ],
+ "jsonl": "~/.cline/data/workspaces/chat/learning-loop/mini-team/Project Stage 2/3-\u53ef\u8c03\u8bd5\u4efb\u52a1/\u5b9e\u64cd\u6d4b\u8bd5\u6570\u636e/S2-11-probes-red.jsonl",
+ "lane_alive": 0,
+ "probes": 1,
+ "rejected_and_agreed": 0
+}

@@ -1,0 +1,261 @@
+# boot capture port=/dev/cu.usbmodem-B seconds=30 mac=02:00:00:00:00:03 (no bytes sent)
+  0.503 ESP-ROM:esp32s3-20210327
+  0.503 Build:Mar 27 2021
+  0.503 rst:0x1 (POWERON),boot:0x2b (SPI_FAST_FLASH_BOOT)
+  0.503 SPIWP:0xee
+  0.503 mode:DIO, clock div:1
+  0.503 load:0x3fce2810,len:0x1:0x403c8704,len:0xce8
+  0.503 load:0x403cb700,len:0x2eb8
+  0.503 entry 0x403c8918
+  0.503 [0;32mI (27) boot: ESP-IDF v5.3.6-23-gc54ee794c20 2nd stage bootloader[0m
+  0.503 [0;32mI (27) boot: compile time Nov 27 2026 09:43:04[0m
+  0.503 [0;32mI (27) boot: Multicore bootloader[0m
+  0.503 [0;32mI (31) boot: chip revision: v0.2[0m
+  0.503 [0;32mI (35) boot: efuse block revision: v1.4[0m
+  0.503 [0;32mI (40) boot.esp32s3: Boot SPI Speed : 80MHz[0m
+  0.503 [0;32mI (44) boot.esp32s3: SPI Mode       : DIO[0m
+  0.503 [0;32mI (49) boot.esp32s3: SPI Flash Size : 16MB[0m
+  0.503 [0;32mI (54) boot: Enabling RNG early entropy source...[0m
+  0.503 [0;32mI (59) boot: Partition Table:[0m
+  0.503 [0;32mI (63) boot: ## Label            Usage          Type ST Offset   Length[0m
+  0.503 [0;32mI (70) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+  0.503 [0;32mI (78) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+  0.503 [0;32mI (85) boot:  2 factory          factory app      00 00 00010000 00100000[0m
+  0.503 [0;32mI (93) boot: End of partition table[0m
+  0.503 [0;32mI (97) esp_image: segment 0: paddr=00010020 vaddr=3c0c0020 size=26678h (157304) map[0m
+  0.503 [0;32mI (134) esp_image: segment 1: paddr=000366a0 vaddr=3fc9cf00 size=057c8h ( 22472) load[0m
+  0.503 [0;32mI (139) esp_image: segment 2: paddr=0003be70 vaddr=40374000 size=041a8h ( 16808) load[0m
+  0.503 [0;32mI (144) esp_image: segment 3: paddr=00040020 vaddr=42000020 size=b3750h (735056) map[0m
+  0.503 [0;32mI (282) esp_image: segment 4: paddr=000f3778 vaddr=403781a8 size=14c50h ( 85072) load[0m
+  0.503 [0;32mI (312) boot: Loaded app from partition at offset 0x10000[0m
+  0.503 [0;32mI (312) boot: Disabling RNG early entropy source...[0m
+  0.503 [0;32mI (324) octal_psram: vendor id    : 0x0d (AP)[0m
+  0.503 [0;32mI (324) octal_psram: dev id       : 0x02 (generation 3)[0m
+  0.503 [0;32mI (324) octal_psram: density      : 0x03 (64 Mbit)[0m
+  0.503 [0;32mI (329) octal_psram: good-die     : 0x01 (Pass)[0m
+  0.503 [0;32mI (334) octal_psram: Latency      : 0x01 (Fixed)[0m
+  0.503 [0;32mI (340) octal_psram: VCC          : 0x01 (3V)[0m
+  0.503 [0;32mI (345) octal_psram: SRF          : 0x01 (Fast Refresh)[0m
+  0.503 [0;32mI (351) octal_psram: BurstType    : 0x01 (Hybrid Wrap)[0m
+  0.503 [0;32mI (357) octal_psram: BurstLen     : 0x01 (32 Byte)[0m
+  0.503 [0;32mI (362) octal_psram: Readlatency  : 0x02 (10 cycles@Fixed)[0m
+  0.503 [0;32mI (368) octal_psram: DriveStrength: 0x00 (1/1)[0m
+  0.503 [0;32mI (374) MSPI Timing: PSRAM timing tuning index: 4[0m
+  0.503 [0;32mI (379) esp_psram: Found 8MB PSRAM device[0m
+  0.503 [0;32mI (383) esp_psram: Speed: 80MHz[0m
+  0.503 [0;32mI (387) cpu_start: Multicore app[0m
+  1.022 [0;32mI (837) esp_psram: SPI SRAM memory test OK[0m
+  1.022 [0;32mI (846) cpu_start: Pro cpu start user code[0m
+  1.022 [0;32mI (846) cpu_start: cpu freq: 240000000 Hz[0m
+  1.022 [0;32mI (846) app_init: Application information:[0m
+  1.022 [0;32mI (849) app_init: Project name:     chaos_bench[0m
+  1.022 [0;32mI (854) app_init: App version:      dcf00ba-dirty[0m
+  1.022 [0;32mI (859) app_init: Compile time:     Nov 28 2026 16:43:20[0m
+  1.022 [0;32mI (865) app_init: ELF file SHA256:  d7b05116e...[0m
+  1.022 [0;32mI (871) app_init: ESP-IDF:          v5.3.6-23-gc54ee794c20[0m
+  1.022 [0;32mI (877) efuse_init: Min chip rev:     v0.0[0m
+  1.022 [0;32mI (882) efuse_init: Max chip rev:     v0.99 [0m
+  1.022 [0;32mI (886) efuse_init: Chip rev:         v0.2[0m
+  1.022 [0;32mI (891) heap_init: Initializing. RAM available for dynamic allocation:[0m
+  1.022 [0;32mI (899) heap_init: At 3FCB18C0 len 00037E50 (223 KiB): RAM[0m
+  1.022 [0;32mI (905) heap_init: At 3FCE9710 len 00005724 (21 KiB): RAM[0m
+  1.022 [0;32mI (911) heap_init: At 3FCF0000 len 00008000 (32 KiB): DRAM[0m
+  1.022 [0;32mI (917) heap_init: At 600FE000 len 00001FE8 (7 KiB): RTCRAM[0m
+  1.022 [0;32mI (923) esp_psram: Adding pool of 8192K of PSRAM memory to heap allocator[0m
+  1.022 [0;32mI (932) spi_flash: detected chip: generic[0m
+  1.022 [0;32mI (935) spi_flash: flash io: dio[0m
+  1.022 [0;32mI (939) sleep: Configure to isolate all GPIO pins in sleep state[0m
+  1.022 [0;32mI (946) sleep: Enable automatic switching of GPIO sleep configuration[0m
+  1.022 [0;32mI (953) main_task: Started on CPU0[0m
+  1.022 [0;32mI (957) esp_psram: Reserving pool of 32K of internal memory for DMA/internal allocations[0m
+  1.022 [0;32mI (966) main_task: Calling app_main()[0m
+  5.223 [0;32mI (4970) run: ===== chaos-run  unit B =====[0m
+  5.223 [0;32mI (4970) run: ESP32-S3  2 core(s)  240 MHz[0m
+  5.223 [0;32mI (4970) run: MAC 02:00:00:00:00:03[0m
+  5.223 [0;33mW (4993) run: --- record from the last power cycle: complete runs 4125, boots 196, stopped at phase 2/4 ---[0m
+  5.223 [0;33mW (4993) run:   ph0  g=0.05 T=1   diam  0.2960 drift  0.2904 err 0.3887 errf 0.3887 CLAMPED[0m
+  5.223 [0;33mW (5001) run:        x[ -0.50   8.60] y[ -0.50   8.59] z[ 25.00  27.07]  h 0.0656/1.0868[0m
+  5.223 [0;33mW (5010) run:   ph1  g=0.05 T=8   diam  0.1076 drift  0.0330 err 0.3890 errf 0.1894 CLAMPED[0m
+  5.223 [0;33mW (5019) run:        x[ -0.50   8.49] y[ -0.50   8.50] z[ 25.00  27.01]  h 0.1117/1.0884[0m
+  5.223 [0;33mW (5028) run: --- resuming run 4126 at phase 2, phases 0..1 are in the record ---[0m
+  5.223 [0;32mI (5036) gpio: GPIO[17]| InputEn: 1| OutputEn: 1| OpenDrain: 1| Pullup: 1| Pulldown: 0| Intr:0 [0m
+  5.223 [0;32mI (5045) gpio: GPIO[18]| InputEn: 1| OutputEn: 1| OpenDrain: 1| Pullup: 1| Pulldown: 0| Intr:0 [0m
+  5.726 [0;32mI (5258) oled: 400000 Hz: 24/24 transfers ok[0m
+  5.726 [0;32mI (5283) oled: ssd1306 at 0x3c  scl=18 sda=17  400000 Hz[0m
+  5.726 [0;32mI (5428) run: couple link up: uart1 tx=8 rx=9 2000000 baud g=2.00 every 16 sym[0m
+  5.726 [0;32mI (5429) run: engine L on core 0, engine R on core 1, block 131072[0m
+  5.726 [0;32mI (5434) pp: pp rom version: e7ae62f[0m
+  5.726 [0;32mI (5437) net80211: net80211 rom version: e7ae62f[0m
+  5.726 I (5443) wifi:wifi driver task: 3fcc6b90, prio:23, stack:6656, core=0
+  5.726 I (5458) wifi:wifi firmware version: d7c8292
+  5.726 I (5458) wifi:wifi certification version: v7.0
+  5.726 I (5459) wifi:config NVS flash: enabled
+  5.726 I (5460) wifi:config nano formating: disabled
+  5.726 I (5464) wifi:Init data frame dynamic rx buffer num: 32
+  5.726 I (5469) wifi:Init static rx mgmt buffer num: 5
+  5.726 I (5473) wifi:Init management short buffer num: 32
+  5.726 I (5478) wifi:Init dynamic tx buffer num: 32
+  5.726 I (5482) wifi:Init static tx FG buffer num: 2
+  5.726 I (5486) wifi:Init static rx buffer size: 1600
+  5.726 I (5490) wifi:Init static rx buffer num: 10
+  5.726 I (5494) wifi:Init dynamic rx buffer num: 32
+  5.726 [0;32mI (5498) wifi_init: rx ba win: 6[0m
+  5.726 [0;32mI (5502) wifi_init: accept mbox: 6[0m
+  5.726 [0;32mI (5506) wifi_init: tcpip mbox: 32[0m
+  5.726 [0;32mI (5510) wifi_init: udp mbox: 6[0m
+  5.726 [0;32mI (5514) wifi_init: tcp mbox: 6[0m
+  5.726 [0;32mI (5517) wifi_init: tcp tx win: 5760[0m
+  5.726 [0;32mI (5522) wifi_init: tcp rx win: 5760[0m
+  5.726 [0;32mI (5526) wifi_init: tcp mss: 1440[0m
+  5.726 [0;32mI (5530) wifi_init: WiFi IRAM OP enabled[0m
+  5.726 [0;32mI (5534) wifi_init: WiFi RX IRAM OP enabled[0m
+  5.726 I (5539) wifi:Set ps type: 0, coexist: 0
+  5.726 
+  5.726 [0;32mI (5544) phy_init: phy_version 712,87e8c20e,Apr 13 2026,18:51:10[0m
+  5.726 I (5590) wifi:mode : sta (02:00:00:00:00:03) + softAP (02:00:00:00:00:08)
+  5.726 I (5591) wifi:enable tsf
+  5.726 I (5595) wifi:Total power save buffer number: 16
+  5.726 I (5595) wifi:Init max length of beacon: 752/752
+  5.726 I (5597) wifi:Init max length of beacon: 752/752
+  5.726 I (5605) mesh: <nvs>read layer:0, err:0x1102
+  5.726 I (5606) mesh: <nvs>read assoc:0, err:0x1102
+  5.726 I (5610) wifi:Set ps type: 0, coexist: 0
+  5.726 
+  5.726 I (5621) wifi:Total power save buffer number: 16
+  6.274 [0;32mI (5680) mesh: esp_mesh_set_config 返回: ESP_OK (0x0)[0m
+  6.274 I (5686) wifi:mode : sta (02:00:00:00:00:03)
+  6.274 I (5688) mesh: <MESH_NWK_LOOK_FOR_NETWORK>need_scan:0x1, need_scan_router:0x0, look_for_nwk_count:1
+  6.274 [0;32mI (5690) mesh: mesh started[0m
+  6.274 [0;32mI (5692) mesh: esp_mesh_start 返回: ESP_OK (0x0)[0m
+  6.274 I (5692) mesh: [IO]disable self-organizing<stop reconnect>
+  6.274 [0;33mW (5703) mesh: T-14b self_organized=0[0m
+  6.274 [0;32mI (5708) mesh: T-14b scan_start -> ESP_OK[0m
+  6.274 I (5712) mesh: <WIFI_EVENT_SCAN_DONE>status:fail, num:0, id:129
+  6.274 [0;32mI (5717) mesh: ESP-MESH 启动，角色=child(S3)，mesh_id=TMNTEA，assoc_expire=10 s，fix_root=1[0m
+  6.274 [0;33mW (5728) mesh: T-15a[start] mesh_auth=3 mesh_id=02:00:00:00:00:04 ch=1/1 pass=m..m(8)[0m
+  6.274 [0;33mW (5736) mesh: T-15a[start] STA cfg=ESP_OK ssid=ESPM_DB6718 sta_ch=1 pwlen=8 thr=3 pmf_req=0 pmf_cap=1 bssid_set=1 bssid=02:00:00:00:00:06[0m
+  6.274 [0;32mI (5749) run: mesh child up (unit B), TinyML ready[0m
+  6.274 [0;33mW (5759) run: --- phase 2: g=0.05 T=64 for 100 s ---[0m
+  6.803 [0;32mI (6763) run: [0m
+  6.803 [0;32mI (6763) run: unit B  t=   5.8 s  tick 1[0m
+  6.803 [0;32mI (6763) run:   L    180015 steps/s     36003 sym/s  h=0.0000  H1=0.7436 dH=0.0017[0m
+  6.803 [0;32mI (6767) run:   R    503350 steps/s    100670 sym/s  h=0.0000  H1=3.6572 dH=1.2268[0m
+  6.803 [0;32mI (6775) run:   cut x[ -9.48   2.73] y[ -9.47   2.73] z[ 21.68  28.31]  g=0.05[0m
+  6.803 [0;32mI (6783) run:   L n=36199 blk=0   R n=102921 blk=0[0m
+  6.803 [0;32mI (6789) run:   link: sent=2263 got=2261 rej=0 gap=2 age=29122us max=67523us ivavg=474us ivp50<0.8ms ivslow=2/2260[0m
+  6.803 [0;32mI (6800) run:   coupled pair: g=2.00 resid=8.583e-06 peer=live[0m
+  6.803 [0;32mI (6806) run:   heap int 181659  psram 4159676[0m
+ 10.965 I (10758) mesh: 4025<scan>self-organized is disabled, users shall read out scan results by themselves.
+ 10.965 [0;32mI (10758) mesh: T-14b mesh_scan_done number=23[0m
+ 10.965 [0;32mI (10761) mesh: T-14b ap[0] ssid=ESPM_A79B14 bssid=02:00:00:00:00:07 ch=1 rssi=-11 auth=3 ie=58/58 mtype=0 layer=2[0m
+ 10.965 [0;32mI (10772) mesh: T-14b ap[1] ssid= bssid=02:00:00:00:00:0e ch=1 rssi=-86 auth=0 ie=0/58 mtype=0 layer=0[0m
+ 10.965 [0;32mI (10782) mesh: T-14b ap[2] ssid=ntcm1-4bb326-g bssid=02:00:00:00:00:0a ch=1 rssi=-83 auth=4 ie=0/58 mtype=0 layer=0[0m
+ 10.965 [0;32mI (10793) mesh: T-14b ap[3] ssid=IODATA-83a2ea-2G bssid=02:00:00:00:00:0f ch=1 rssi=-80 auth=4 ie=0/58 mtype=0 layer=0[0m
+ 10.965 [0;32mI (10805) mesh: T-14b ap[4] ssid=Buffalo-G-A820 bssid=02:00:00:00:00:09 ch=1 rssi=-82 auth=3 ie=0/58 mtype=0 layer=0[0m
+ 10.965 [0;32mI (10816) mesh: T-14b ap[5] ssid=HUMAX-32994 bssid=02:00:00:00:00:0d ch=1 rssi=-68 auth=4 ie=0/58 mtype=0 layer=0[0m
+ 11.515 [0;32mI (10827) mesh: T-14b ap[6] ssid=F660A-E5KH-G bssid=02:00:00:00:00:0c ch=1 rssi=-68 auth=4 ie=0/58 mtype=0 layer=0[0m
+ 11.515 [0;32mI (10838) mesh: T-14b ap[7] ssid=ESPM_DB6718 bssid=02:00:00:00:00:06 ch=1 rssi=-46 auth=3 ie=58/58 mtype=1 layer=1[0m
+ 11.515 [0;33mW (10849) mesh: T-15a[pre-parent] mesh_auth=3 mesh_id=02:00:00:00:00:04 ch=1/1 pass=m..m(8)[0m
+ 11.515 [0;33mW (10858) mesh: T-15a[pre-parent] STA cfg=ESP_OK ssid=ESPM_DB6718 sta_ch=1 pwlen=8 thr=3 pmf_req=0 pmf_cap=1 bssid_set=1 bssid=02:00:00:00:00:06[0m
+ 11.515 I (10872) mesh: [IO]disable self-organizing<reconnect>
+ 11.515 [0;33mW (10877) mesh: T-14b set_parent(MESH_LEAF, 2) -> ERROR (0x1)[0m
+ 11.515 I (10883) wifi:mode : sta (02:00:00:00:00:03) + softAP (02:00:00:00:00:08)
+ 11.515 W (10890) wifi:<MESH AP>adjust channel:1, secondary channel offset:1(40U)
+ 11.515 I (10899) wifi:Total power save buffer number: 16
+ 11.515 I (10901) wifi:Init max length of beacon: 752/752
+ 11.515 I (10906) wifi:Init max length of beacon: 752/752
+ 11.515 I (10911) mesh: [IO]disable self-organizing<reconnect>
+ 11.515 W (10918) wifi:<MESH AP>adjust channel:1, secondary channel offset:1(40U)
+ 11.515 I (10924) wifi:Total power save buffer number: 16
+ 11.515 W (10926) wifi:Password length matches WPA2 standards, authmode threshold changes from OPEN to WPA2
+ 11.515 I (10934) mesh: [MANUAL]connect to parent:ESPM_DB6718, 02:00:00:00:00:06[layer:1], ID:54:4d:4e:54:45:41<connect>
+ 11.515 [0;33mW (10945) mesh: T-14b set_parent(MESH_NODE, 2) -> ESP_OK (0x0)[0m
+ 11.515 [0;33mW (10951) mesh: T-15a[post-parent] mesh_auth=3 mesh_id=02:00:00:00:00:04 ch=1/1 pass=m..m(8)[0m
+ 11.515 [0;33mW (10959) mesh: T-15a[post-parent] STA cfg=ESP_OK ssid=ESPM_DB6718 sta_ch=1 pwlen=8 thr=3 pmf_req=0 pmf_cap=1 bssid_set=1 bssid=02:00:00:00:00:06[0m
+ 11.515 I (11038) wifi:state: init -> auth (0xb0)
+ 11.515 I (11045) wifi:state: auth -> assoc (0x0)
+ 11.515 I (11124) wifi:Association refused temporarily time 1500, comeback time 1600 (TUs)
+ 13.094 I (12763) wifi:state: assoc -> assoc (0x0)
+ 13.094 I (12911) wifi:state: assoc -> run (0x10)
+ 13.094 I (12912) mesh: <MESH_NWK_MIE_CHANGE><><><><ROOT ADDR><><><>
+ 13.094 I (12913) mesh: <MESH_NWK_ROOT_ADDR>from assoc, layer:2, root_addr:38:18:2b:db:67:19, root_cap:1
+ 13.094 I (12918) mesh: <MESH_NWK_ROOT_ADDR>idle, layer:2, root_addr:38:18:2b:db:67:19, conflict_roots.num:0<>
+ 13.094 [0;32mI (12927) mesh: root address: 02:00:00:00:00:06[0m
+ 16.193 [0;32mI (15890) run: [0m
+ 16.193 [0;32mI (15890) run: unit B  t=  15.0 s  tick 10[0m
+ 16.193 [0;32mI (15891) run:   L    173355 steps/s     34671 sym/s  h=0.0617  H1=1.3264 dH=0.0003[0m
+ 16.193 [0;32mI (15894) run:   R    386052 steps/s     77210 sym/s  h=1.0900  H1=3.6506 dH=1.2215[0m
+ 16.193 [0;32mI (15903) run:   cut x[-11.01   0.50] y[-10.98   0.50] z[ 25.00  29.53]  g=0.05[0m
+ 16.193 [0;32mI (15911) run:   L n=346831 blk=2   R n=782510 blk=5[0m
+ 16.193 [0;32mI (15917) run:   link: sent=21677 got=21099 rej=0 gap=8 age=30142us max=117547us ivavg=483us ivp50<0.8ms ivslow=22/21098[0m
+ 16.193 [0;32mI (15928) run:   coupled pair: g=2.00 resid=8.583e-06 peer=live[0m
+ 16.193 [0;32mI (15935) run:   heap int 176795  psram 4159676[0m
+ 16.193 I (15975) wifi:state: run -> init (0xf00)
+ 16.193 I (15978) wifi:new:<1,0>, old:<1,1>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+ 16.193 I (15980) mesh: [wifi]disconnected reason:15(4-way handshake timeout), continuous:1/max:12, non-root, vote(,)<><>
+ 16.193 [0;32mI (15980) mesh: mesh event id=8[0m
+ 16.193 I (16056) wifi:new:<1,1>, old:<1,0>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+ 16.193 I (16057) wifi:state: init -> auth (0xb0)
+ 16.194 I (16064) wifi:state: auth -> assoc (0x0)
+ 16.194 I (16180) wifi:state: assoc -> run (0x10)
+ 16.194 I (16182) mesh: <MESH_NWK_MIE_CHANGE><><><><ROOT ADDR><><><>
+ 16.194 I (16182) mesh: <MESH_NWK_ROOT_ADDR>from assoc, layer:2, root_addr:38:18:2b:db:67:19, root_cap:1
+ 16.194 I (16188) mesh: <MESH_NWK_ROOT_ADDR>idle, layer:2, root_addr:38:18:2b:db:67:19, conflict_roots.num:0<>
+ 16.194 [0;32mI (16196) mesh: root address: 02:00:00:00:00:06[0m
+ 19.328 I (19270) wifi:state: run -> init (0xf00)
+ 19.328 I (19273) wifi:new:<1,0>, old:<1,1>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+ 19.328 [0;32mI (19275) mesh: mesh event id=8[0m
+ 19.328 I (19275) mesh: [wifi]disconnected reason:15(4-way handshake timeout), continuous:2/max:12, non-root, vote(,)<><>
+ 19.328 I (19333) wifi:new:<1,1>, old:<1,0>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+ 19.328 I (19334) wifi:state: init -> auth (0xb0)
+ 19.328 I (19341) wifi:state: auth -> assoc (0x0)
+ 19.874 I (19457) wifi:state: assoc -> run (0x10)
+ 19.874 I (19459) mesh: <MESH_NWK_MIE_CHANGE><><><><ROOT ADDR><><><>
+ 19.874 I (19459) mesh: <MESH_NWK_ROOT_ADDR>from assoc, layer:2, root_addr:38:18:2b:db:67:19, root_cap:1
+ 19.874 I (19465) mesh: <MESH_NWK_ROOT_ADDR>idle, layer:2, root_addr:38:18:2b:db:67:19, conflict_roots.num:0<>
+ 19.874 [0;32mI (19474) mesh: root address: 02:00:00:00:00:06[0m
+ 22.966 I (22550) wifi:state: run -> init (0xf00)
+ 22.966 I (22554) wifi:new:<1,0>, old:<1,1>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+ 22.966 [0;32mI (22558) mesh: mesh event id=8[0m
+ 22.966 I (22558) mesh: [wifi]disconnected reason:15(4-way handshake timeout), continuous:3/max:12, non-root, vote(,)<><>
+ 22.966 I (22609) wifi:new:<1,1>, old:<1,0>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+ 22.966 I (22610) wifi:state: init -> auth (0xb0)
+ 22.966 I (22616) wifi:state: auth -> assoc (0x0)
+ 22.966 I (22733) wifi:state: assoc -> run (0x10)
+ 22.966 I (22734) mesh: <MESH_NWK_MIE_CHANGE><><><><ROOT ADDR><><><>
+ 22.966 I (22735) mesh: <MESH_NWK_ROOT_ADDR>from assoc, layer:2, root_addr:38:18:2b:db:67:19, root_cap:1
+ 22.966 I (22740) mesh: <MESH_NWK_ROOT_ADDR>idle, layer:2, root_addr:38:18:2b:db:67:19, conflict_roots.num:0<>
+ 22.966 [0;32mI (22749) mesh: root address: 02:00:00:00:00:06[0m
+ 26.062 I (25823) wifi:state: run -> init (0xf00)
+ 26.062 I (25826) wifi:new:<1,0>, old:<1,1>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+ 26.062 I (25828) mesh: [wifi]disconnected reason:15(4-way handshake timeout), continuous:4/max:12, non-root, vote(,)<><>
+ 26.062 [0;32mI (25828) mesh: mesh event id=8[0m
+ 26.062 I (25886) wifi:new:<1,1>, old:<1,0>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+ 26.062 I (25887) wifi:state: init -> auth (0xb0)
+ 26.062 I (25893) wifi:state: auth -> assoc (0x0)
+ 26.607 [0;32mI (25995) run: [0m
+ 26.607 [0;32mI (25995) run: unit B  t=  25.1 s  tick 20[0m
+ 26.607 [0;32mI (25996) run:   L    161491 steps/s     32298 sym/s  h=0.0636  H1=1.8648 dH=0.0004[0m
+ 26.607 [0;32mI (25999) run:   R    381795 steps/s     76359 sym/s  h=1.0888  H1=3.6477 dH=1.2200[0m
+ 26.607 [0;32mI (26008) run:   cut x[ -8.34   0.50] y[ -8.56   0.50] z[ 25.00  26.82]  g=0.05[0m
+ 26.607 I (26009) wifi:state: assoc -> run (0x10)
+ 26.607 I (26020) mesh: <MESH_NWK_MIE_CHANGE><><><><ROOT ADDR><><><>
+ 26.607 I (26025) mesh: <MESH_NWK_ROOT_ADDR>from assoc, layer:2, root_addr:38:18:2b:db:67:19, root_cap:1
+ 26.607 [0;32mI (26020) run:   L n=685992 blk=5   R n=1526395 blk=11[0m
+ 26.607 I (26034) mesh: <MESH_NWK_ROOT_ADDR>idle, layer:2, root_addr:38:18:2b:db:67:19, conflict_roots.num:0<>
+ 26.607 [0;32mI (26047) run:   link: sent=42889 got=42128 rej=0 gap=13 age=13539us max=117547us ivavg=482us ivp50<0.8ms ivslow=46/42127[0m
+ 26.607 [0;32mI (26049) mesh: root address: 02:00:00:00:00:06[0m
+ 26.607 [0;32mI (26065) run:   coupled pair: g=2.00 resid=8.583e-06 peer=live[0m
+ 26.607 [0;32mI (26072) run:   heap int 176795  psram 4159676[0m
+ 29.174 I (29123) wifi:state: run -> init (0xf00)
+ 29.174 I (29126) wifi:new:<1,0>, old:<1,1>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+ 29.174 [0;32mI (29128) mesh: mesh event id=8[0m
+ 29.174 I (29128) mesh: [wifi]disconnected reason:15(4-way handshake timeout), continuous:5/max:12, non-root, vote(,)<><>
+ 29.174 I (29178) wifi:new:<1,1>, old:<1,0>, ap:<1,1>, sta:<1,1>, prof:1, snd_ch_cfg:0x0
+ 29.174 I (29179) wifi:state: init -> auth (0xb0)
+ 29.174 I (29186) wifi:state: auth -> assoc (0x0)
+ 29.691 I (29445) wifi:state: assoc -> run (0x10)
+ 29.691 I (29449) mesh: <MESH_NWK_MIE_CHANGE><><><><ROOT ADDR><><><>
+ 29.691 I (29449) mesh: <MESH_NWK_ROOT_ADDR>from assoc, layer:2, root_addr:38:18:2b:db:67:19, root_cap:1
+ 29.691 I (29453) mesh: <MESH_NWK_ROOT_ADDR>idle, layer:2, root_addr:38:18:2b:db:67:19, conflict_roots.num:0<>
+ 29.691 [0;32mI (29462) mesh: root address: 02:00:00:00:00:06[0m

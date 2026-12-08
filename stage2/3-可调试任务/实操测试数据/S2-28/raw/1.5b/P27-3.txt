@@ -1,0 +1,14 @@
+```json
+{
+  "task_id": 1401,
+  "entry": "edit_distance",
+  "src": "def edit_distance(a, b):\n    ...\n",
+  "cases": [
+    {"case_id": 0, "args": ["", ""], "expect": 0},
+    {"case_id": 1, "args": ["abc", "abc"], "expect": 0},
+    {"case_id": 2, "args": ["abc", "abd"], "expect": 1},
+    {"case_id": 3, "args": ["abc", "ab"], "expect": 1}
+  ]
+}
+``` ===
+提交完成，等待批处理。 ===

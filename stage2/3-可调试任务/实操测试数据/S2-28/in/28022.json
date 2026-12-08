@@ -1,0 +1,49 @@
+{
+ "task_id": 28022,
+ "entry": "count_char",
+ "src": "def count_char(s, ch):\n    n = 0\n    ...\n",
+ "cases": [
+  {
+   "case_id": 0,
+   "args": [
+    0
+   ],
+   "expect": 0
+  },
+  {
+   "case_id": 1,
+   "args": [
+    9
+   ],
+   "expect": 9
+  },
+  {
+   "case_id": 2,
+   "args": [
+    10
+   ],
+   "expect": 1
+  },
+  {
+   "case_id": 3,
+   "args": [
+    99999
+   ],
+   "expect": 9
+  },
+  {
+   "case_id": 4,
+   "args": [
+    -123
+   ],
+   "expect": 6
+  },
+  {
+   "case_id": 5,
+   "args": [
+    123456789
+   ],
+   "expect": 9
+  }
+ ]
+}

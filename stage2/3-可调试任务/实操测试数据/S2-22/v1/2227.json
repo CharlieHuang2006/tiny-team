@@ -1,0 +1,13 @@
+{
+  "task_id": 2227,
+  "entry": "first_negative",
+  "src": "def first_negative(nums):\n    for x in nums:\n        if x < 0:\n            return x\n    return None\n",
+  "cases": [
+    {"case_id": 0, "args": [[]], "expect": null},
+    {"case_id": 1, "args": [[1, 2]], "expect": null},
+    {"case_id": 2, "args": [[-3, 5]], "expect": -3},
+    {"case_id": 3, "args": [[5, -1, -2]], "expect": -1},
+    {"case_id": 4, "args": [[0, -1]], "expect": -1},
+    {"case_id": 5, "args": [[-7]], "expect": -7}
+  ]
+}

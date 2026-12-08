@@ -1,0 +1,322 @@
+{"aid": "A001", "verdict": "DIFF", "witness": [""], "ref_out": "bool:True", "cand_out": "int:1", "n_tried": 2014, "note": "第 1 个输入结果不同"}
+{"aid": "A002", "verdict": "DIFF", "witness": [""], "ref_out": "str:''", "cand_out": "EXC:IndexError", "n_tried": 2014, "note": "第 1 个输入结果不同"}
+{"aid": "A003", "verdict": "SAME", "witness": null, "ref_out": null, "cand_out": null, "n_tried": 2020, "note": "全部 2020 个输入结果一致"}
+{"aid": "A004", "verdict": "DIFF", "witness": [1, 1], "ref_out": "int:1", "cand_out": "str:'1'", "n_tried": 2017, "note": "第 6 个输入结果不同"}
+{"aid": "A005", "verdict": "DIFF", "witness": [3], "ref_out": "int:1", "cand_out": "int:0", "n_tried": 2014, "note": "第 5 个输入结果不同"}
+{"aid": "A006", "verdict": "DIFF", "witness": [""], "ref_out": "int:0", "cand_out": "int:1", "n_tried": 2012, "note": "第 1 个输入结果不同"}
+{"aid": "A007", "verdict": "DIFF", "witness": [-1, 5], "ref_out": "int:0", "cand_out": "int:-5", "n_tried": 2014, "note": "第 3 个输入结果不同"}
+{"aid": "A008", "verdict": "DIFF", "witness": [")"], "ref_out": "int:1", "cand_out": "int:0", "n_tried": 2014, "note": "第 3 个输入结果不同"}
+{"aid": "A009", "verdict": "DIFF", "witness": [[[1]]], "ref_out": "list:[[1]]", "cand_out": "list:[(1,)]", "n_tried": 2011, "note": "第 3 个输入结果不同"}
+{"aid": "A010", "verdict": "DIFF", "witness": [["a"], 5], "ref_out": "list:['a']", "cand_out": "list:['a    ']", "n_tried": 2012, "note": "第 2 个输入结果不同"}
+{"aid": "A011", "verdict": "DIFF", "witness": ["/"], "ref_out": "str:'/'", "cand_out": "NoneType:None", "n_tried": 2015, "note": "第 1 个输入结果不同"}
+{"aid": "A012", "verdict": "DIFF", "witness": [[[1, 5], [2, 6]]], "ref_out": "int:5", "cand_out": "int:8", "n_tried": 2012, "note": "第 3 个输入结果不同"}
+{"aid": "A013", "verdict": "DIFF", "witness": [99], "ref_out": "int:9", "cand_out": "int:18", "n_tried": 2013, "note": "第 6 个输入结果不同"}
+{"aid": "A014", "verdict": "DIFF", "witness": ["A"], "ref_out": "str:'a'", "cand_out": "str:''", "n_tried": 2013, "note": "第 3 个输入结果不同"}
+{"aid": "A015", "verdict": "DIFF", "witness": ["ABC", 3], "ref_out": "str:'ABC'", "cand_out": "str:''", "n_tried": 2012, "note": "第 5 个输入结果不同"}
+{"aid": "A016", "verdict": "DIFF", "witness": [["abc", "de", "f"], 5], "ref_out": "list:['abc', 'de f']", "cand_out": "EXC:ZeroDivisionError", "n_tried": 2012, "note": "第 7 个输入结果不同"}
+{"aid": "A017", "verdict": "DIFF", "witness": ["a"], "ref_out": "str:'a'", "cand_out": "NoneType:None", "n_tried": 2011, "note": "第 2 个输入结果不同"}
+{"aid": "A018", "verdict": "DIFF", "witness": ["a"], "ref_out": "str:'A'", "cand_out": "str:'a'", "n_tried": 2013, "note": "第 2 个输入结果不同"}
+{"aid": "A019", "verdict": "DIFF", "witness": [1, 1], "ref_out": "int:1", "cand_out": "NoneType:None", "n_tried": 2017, "note": "第 6 个输入结果不同"}
+{"aid": "A020", "verdict": "DIFF", "witness": ["aa bb"], "ref_out": "str:'aa'", "cand_out": "str:'bb'", "n_tried": 2013, "note": "第 5 个输入结果不同"}
+{"aid": "A021", "verdict": "DIFF", "witness": [[5, 5]], "ref_out": "int:0", "cand_out": "int:1", "n_tried": 2013, "note": "第 5 个输入结果不同"}
+{"aid": "A022", "verdict": "DIFF", "witness": [[1]], "ref_out": "int:0", "cand_out": "EXC:IndexError", "n_tried": 2012, "note": "第 2 个输入结果不同"}
+{"aid": "A023", "verdict": "DIFF", "witness": ["(())"], "ref_out": "str:'()'", "cand_out": "str:''", "n_tried": 2010, "note": "第 3 个输入结果不同"}
+{"aid": "A024", "verdict": "DIFF", "witness": [1], "ref_out": "bool:True", "cand_out": "bool:False", "n_tried": 2018, "note": "第 2 个输入结果不同"}
+{"aid": "A025", "verdict": "DIFF", "witness": [[5, 5]], "ref_out": "int:0", "cand_out": "int:1", "n_tried": 2013, "note": "第 5 个输入结果不同"}
+{"aid": "A026", "verdict": "DIFF", "witness": [[[1, 2], [4, 5]], [2, 4]], "ref_out": "list:[[1, 5]]", "cand_out": "list:[[1, 2], [2, 4], [4, 5]]", "n_tried": 2012, "note": "第 7 个输入结果不同"}
+{"aid": "A027", "verdict": "DIFF", "witness": [[], 0], "ref_out": "int:1", "cand_out": "EXC:IndexError", "n_tried": 2012, "note": "第 1 个输入结果不同"}
+{"aid": "A028", "verdict": "DIFF", "witness": [[[1, 2]], [[3, 4]]], "ref_out": "list:[]", "cand_out": "list:[[3, 2]]", "n_tried": 2012, "note": "第 4 个输入结果不同"}
+{"aid": "A029", "verdict": "DIFF", "witness": ["()(()"], "ref_out": "int:2", "cand_out": "int:4", "n_tried": 2015, "note": "第 15 个输入结果不同"}
+{"aid": "A030", "verdict": "DIFF", "witness": [0], "ref_out": "int:0", "cand_out": "str:'0'", "n_tried": 2012, "note": "第 1 个输入结果不同"}
+{"aid": "A031", "verdict": "DIFF", "witness": ["hELLo wORLD"], "ref_out": "str:'Hello World'", "cand_out": "str:'Hllo Wrld'", "n_tried": 2013, "note": "第 4 个输入结果不同"}
+{"aid": "A032", "verdict": "DIFF", "witness": [[1], 0, 10], "ref_out": "list:[1]", "cand_out": "list:[0]", "n_tried": 2008, "note": "第 2 个输入结果不同"}
+{"aid": "A033", "verdict": "DIFF", "witness": ["aa"], "ref_out": "str:'a'", "cand_out": "str:'aa'", "n_tried": 2010, "note": "第 3 个输入结果不同"}
+{"aid": "A034", "verdict": "DIFF", "witness": [[[1, 2]]], "ref_out": "list:[[1], [2]]", "cand_out": "EXC:IndexError", "n_tried": 2012, "note": "第 4 个输入结果不同"}
+{"aid": "A035", "verdict": "DIFF", "witness": [[[1, 5]], [2, 3]], "ref_out": "list:[[1, 5]]", "cand_out": "list:[[1, 1]]", "n_tried": 2012, "note": "第 6 个输入结果不同"}
+{"aid": "A036", "verdict": "DIFF", "witness": [[[1]]], "ref_out": "list:[[1]]", "cand_out": "list:[]", "n_tried": 2012, "note": "第 3 个输入结果不同"}
+{"aid": "A037", "verdict": "DIFF", "witness": [[], [1, 2]], "ref_out": "list:[[1, 2]]", "cand_out": "NoneType:None", "n_tried": 2012, "note": "第 1 个输入结果不同"}
+{"aid": "A038", "verdict": "SAME", "witness": null, "ref_out": null, "cand_out": null, "n_tried": 2014, "note": "全部 2014 个输入结果一致"}
+{"aid": "A039", "verdict": "DIFF", "witness": [[[]]], "ref_out": "list:[]", "cand_out": "NoneType:None", "n_tried": 2012, "note": "第 2 个输入结果不同"}
+{"aid": "A040", "verdict": "DIFF", "witness": [1, 2], "ref_out": "str:'1'", "cand_out": "list:['1']", "n_tried": 2018, "note": "第 4 个输入结果不同"}
+{"aid": "A041", "verdict": "DIFF", "witness": [[-5, -2, -9]], "ref_out": "int:-2", "cand_out": "int:-5", "n_tried": 2013, "note": "第 4 个输入结果不同"}
+{"aid": "A042", "verdict": "SUBSET", "witness": null, "ref_out": null, "cand_out": null, "n_tried": 2011, "note": "第 1 行：import；能在 CPython 跑（跑了 2011 个输入，不计入判定）"}
+{"aid": "A043", "verdict": "DIFF", "witness": [0], "ref_out": "bool:True", "cand_out": "int:1", "n_tried": 2018, "note": "第 1 个输入结果不同"}
+{"aid": "A044", "verdict": "DIFF", "witness": ["abacdfgdcaba"], "ref_out": "int:3", "cand_out": "int:11", "n_tried": 2012, "note": "第 12 个输入结果不同"}
+{"aid": "A045", "verdict": "DIFF", "witness": ["A"], "ref_out": "int:1", "cand_out": "int:0", "n_tried": 2012, "note": "第 3 个输入结果不同"}
+{"aid": "A046", "verdict": "DIFF", "witness": [[-1]], "ref_out": "int:-1", "cand_out": "int:0", "n_tried": 2011, "note": "第 5 个输入结果不同"}
+{"aid": "A047", "verdict": "DIFF", "witness": [3], "ref_out": "int:1", "cand_out": "int:0", "n_tried": 2014, "note": "第 5 个输入结果不同"}
+{"aid": "A048", "verdict": "DIFF", "witness": [[0]], "ref_out": "int:0", "cand_out": "EXC:TypeError", "n_tried": 2011, "note": "第 4 个输入结果不同"}
+{"aid": "A049", "verdict": "DIFF", "witness": ["xyz", 3], "ref_out": "str:'abc'", "cand_out": "str:'xyz'", "n_tried": 2012, "note": "第 2 个输入结果不同"}
+{"aid": "A050", "verdict": "SAME", "witness": null, "ref_out": null, "cand_out": null, "n_tried": 2013, "note": "全部 2013 个输入结果一致"}
+{"aid": "A051", "verdict": "DIFF", "witness": [[1]], "ref_out": "int:1", "cand_out": "int:0", "n_tried": 2012, "note": "第 2 个输入结果不同"}
+{"aid": "A052", "verdict": "SAME", "witness": null, "ref_out": null, "cand_out": null, "n_tried": 2011, "note": "全部 2011 个输入结果一致"}
+{"aid": "A053", "verdict": "DIFF", "witness": ["(2+3)*4"], "ref_out": "int:20", "cand_out": "EXC:ValueError", "n_tried": 2017, "note": "第 9 个输入结果不同"}
+{"aid": "A054", "verdict": "DIFF", "witness": [[]], "ref_out": "str:''", "cand_out": "EXC:IndexError", "n_tried": 2013, "note": "第 1 个输入结果不同"}
+{"aid": "A055", "verdict": "DIFF", "witness": ["aaaa", "aa"], "ref_out": "int:2", "cand_out": "int:3", "n_tried": 2013, "note": "第 4 个输入结果不同"}
+{"aid": "A056", "verdict": "DIFF", "witness": [[], []], "ref_out": "list:[]", "cand_out": "NoneType:None", "n_tried": 2012, "note": "第 1 个输入结果不同"}
+{"aid": "A057", "verdict": "DIFF", "witness": [[]], "ref_out": "int:0", "cand_out": "EXC:IndexError", "n_tried": 2011, "note": "第 1 个输入结果不同"}
+{"aid": "A058", "verdict": "DIFF", "witness": ["", "a"], "ref_out": "int:1", "cand_out": "int:0", "n_tried": 2014, "note": "第 2 个输入结果不同"}
+{"aid": "A059", "verdict": "DIFF", "witness": [[[]]], "ref_out": "list:[]", "cand_out": "NoneType:None", "n_tried": 2011, "note": "第 2 个输入结果不同"}
+{"aid": "A060", "verdict": "DIFF", "witness": ["aa"], "ref_out": "str:''", "cand_out": "str:'aa'", "n_tried": 2014, "note": "第 3 个输入结果不同"}
+{"aid": "A061", "verdict": "DIFF", "witness": [10, 1], "ref_out": "int:55", "cand_out": "int:10", "n_tried": 2017, "note": "第 8 个输入结果不同"}
+{"aid": "A062", "verdict": "DIFF", "witness": ["aaaa", "aa"], "ref_out": "int:2", "cand_out": "int:0", "n_tried": 2013, "note": "第 4 个输入结果不同"}
+{"aid": "A063", "verdict": "DIFF", "witness": [[""]], "ref_out": "str:''", "cand_out": "NoneType:None", "n_tried": 2013, "note": "第 2 个输入结果不同"}
+{"aid": "A064", "verdict": "DIFF", "witness": [""], "ref_out": "str:''", "cand_out": "list:[]", "n_tried": 2010, "note": "第 1 个输入结果不同"}
+{"aid": "A065", "verdict": "DIFF", "witness": [[4, -1, -2, 1, -1, 3, -2, 5, 2, 0, 1, 3, 4, -2, -1, 3, 0, 3, -4, -2, 2, 5, -3, 3, -2, 1, -5, 0, 5, 1, 2, -4, -3, 0, 1, 0, 0, -2, 0, 1, 1, 0, 4, -2, 1, -2, -2, -5, -2, -5, -1, 3, 0, 4, 1, 4, -4, 0, 5, 4]], "ref_out": "int:8", "cand_out": "int:5", "n_tried": 2012, "note": "第 13 个输入结果不同"}
+{"aid": "A066", "verdict": "DIFF", "witness": [1, 2], "ref_out": "str:'1'", "cand_out": "str:''", "n_tried": 2018, "note": "第 4 个输入结果不同"}
+{"aid": "A067", "verdict": "SUBSET", "witness": null, "ref_out": null, "cand_out": null, "n_tried": 2013, "note": "第 4 行：用了 .title()（MicroPython 子集没有）；能在 CPython 跑（跑了 2013 个输入，不计入判定）"}
+{"aid": "A068", "verdict": "DIFF", "witness": [[]], "ref_out": "int:0", "cand_out": "NoneType:None", "n_tried": 2012, "note": "第 1 个输入结果不同"}
+{"aid": "A069", "verdict": "DIFF", "witness": [[]], "ref_out": "int:0", "cand_out": "EXC:IndexError", "n_tried": 2012, "note": "第 1 个输入结果不同"}
+{"aid": "A070", "verdict": "DIFF", "witness": [[1], 10], "ref_out": "int:1", "cand_out": "int:0", "n_tried": 2012, "note": "第 4 个输入结果不同"}
+{"aid": "A071", "verdict": "DIFF", "witness": [0], "ref_out": "int:0", "cand_out": "str:''", "n_tried": 2012, "note": "第 1 个输入结果不同"}
+{"aid": "A072", "verdict": "DIFF", "witness": [[5, 5]], "ref_out": "NoneType:None", "cand_out": "int:5", "n_tried": 2017, "note": "第 3 个输入结果不同"}
+{"aid": "A073", "verdict": "DIFF", "witness": ["aa"], "ref_out": "str:'a'", "cand_out": "str:'aa'", "n_tried": 2010, "note": "第 3 个输入结果不同"}
+{"aid": "A074", "verdict": "DIFF", "witness": ["IV"], "ref_out": "int:4", "cand_out": "int:6", "n_tried": 2018, "note": "第 8 个输入结果不同"}
+{"aid": "A075", "verdict": "DIFF", "witness": [[], [1, 2]], "ref_out": "list:[[1, 2]]", "cand_out": "list:[]", "n_tried": 2012, "note": "第 1 个输入结果不同"}
+{"aid": "A076", "verdict": "DIFF", "witness": [""], "ref_out": "str:''", "cand_out": "list:['']", "n_tried": 2011, "note": "第 1 个输入结果不同"}
+{"aid": "A077", "verdict": "DIFF", "witness": [[[1, 2]]], "ref_out": "list:[[1], [2]]", "cand_out": "list:[[2], [1]]", "n_tried": 2011, "note": "第 4 个输入结果不同"}
+{"aid": "A078", "verdict": "DIFF", "witness": [["abc", "de", "f"], 5], "ref_out": "list:['abc', 'de f']", "cand_out": "list:['abcde', 'f']", "n_tried": 2012, "note": "第 7 个输入结果不同"}
+{"aid": "A079", "verdict": "DIFF", "witness": ["a"], "ref_out": "int:1", "cand_out": "int:0", "n_tried": 2012, "note": "第 2 个输入结果不同"}
+{"aid": "A080", "verdict": "DIFF", "witness": [""], "ref_out": "int:0", "cand_out": "NoneType:None", "n_tried": 2015, "note": "第 1 个输入结果不同"}
+{"aid": "A081", "verdict": "DIFF", "witness": ["a"], "ref_out": "str:'a'", "cand_out": "NoneType:None", "n_tried": 2013, "note": "第 2 个输入结果不同"}
+{"aid": "A082", "verdict": "DIFF", "witness": [1], "ref_out": "int:0", "cand_out": "NoneType:None", "n_tried": 2020, "note": "第 4 个输入结果不同"}
+{"aid": "A083", "verdict": "DIFF", "witness": ["0"], "ref_out": "int:0", "cand_out": "str:'0'", "n_tried": 2017, "note": "第 1 个输入结果不同"}
+{"aid": "A084", "verdict": "DIFF", "witness": [""], "ref_out": "str:''", "cand_out": "EXC:IndexError", "n_tried": 2010, "note": "第 1 个输入结果不同"}
+{"aid": "A085", "verdict": "DIFF", "witness": ["jgxnywyirhuxplnqxtgjrwkqcxygwy", "xowuergnbyl"], "ref_out": "int:6", "cand_out": "int:2", "n_tried": 2012, "note": "第 13 个输入结果不同"}
+{"aid": "A086", "verdict": "DIFF", "witness": [1], "ref_out": "str:'I'", "cand_out": "NoneType:None", "n_tried": 2018, "note": "第 1 个输入结果不同"}
+{"aid": "A087", "verdict": "DIFF", "witness": [2], "ref_out": "int:0", "cand_out": "int:1", "n_tried": 2014, "note": "第 4 个输入结果不同"}
+{"aid": "A088", "verdict": "DIFF", "witness": [["abc", "abd"]], "ref_out": "str:'ab'", "cand_out": "str:'abc'", "n_tried": 2013, "note": "第 6 个输入结果不同"}
+{"aid": "A089", "verdict": "SAME", "witness": null, "ref_out": null, "cand_out": null, "n_tried": 2015, "note": "全部 2015 个输入结果一致"}
+{"aid": "A090", "verdict": "DIFF", "witness": ["", ""], "ref_out": "int:0", "cand_out": "NoneType:None", "n_tried": 2014, "note": "第 1 个输入结果不同"}
+{"aid": "A091", "verdict": "DIFF", "witness": ["0"], "ref_out": "int:0", "cand_out": "NoneType:None", "n_tried": 2017, "note": "第 1 个输入结果不同"}
+{"aid": "A092", "verdict": "DIFF", "witness": [[]], "ref_out": "int:0", "cand_out": "NoneType:None", "n_tried": 2011, "note": "第 1 个输入结果不同"}
+{"aid": "A093", "verdict": "DIFF", "witness": ["abc", "abd"], "ref_out": "int:1", "cand_out": "int:6", "n_tried": 2014, "note": "第 6 个输入结果不同"}
+{"aid": "A094", "verdict": "DIFF", "witness": [0], "ref_out": "bool:True", "cand_out": "bool:False", "n_tried": 2018, "note": "第 1 个输入结果不同"}
+{"aid": "A095", "verdict": "DIFF", "witness": [[], 5], "ref_out": "list:[]", "cand_out": "NoneType:None", "n_tried": 2012, "note": "第 1 个输入结果不同"}
+{"aid": "A096", "verdict": "DIFF", "witness": [[[1, 2]], [[2, 3]]], "ref_out": "list:[[2, 2]]", "cand_out": "list:[]", "n_tried": 2012, "note": "第 5 个输入结果不同"}
+{"aid": "A097", "verdict": "DIFF", "witness": [[-5, -2, -9]], "ref_out": "int:-2", "cand_out": "int:-5", "n_tried": 2013, "note": "第 4 个输入结果不同"}
+{"aid": "A098", "verdict": "DIFF", "witness": ["ab c"], "ref_out": "str:'ab'", "cand_out": "str:'c'", "n_tried": 2013, "note": "第 3 个输入结果不同"}
+{"aid": "A099", "verdict": "DIFF", "witness": [[1, 2, 3, 4, 5]], "ref_out": "int:5", "cand_out": "int:4", "n_tried": 2014, "note": "第 5 个输入结果不同"}
+{"aid": "A100", "verdict": "DIFF", "witness": [5], "ref_out": "int:1", "cand_out": "int:0", "n_tried": 2020, "note": "第 6 个输入结果不同"}
+{"aid": "A101", "verdict": "DIFF", "witness": [[[1, 0], [0, 1]]], "ref_out": "int:2", "cand_out": "int:1", "n_tried": 2011, "note": "第 5 个输入结果不同"}
+{"aid": "A102", "verdict": "DIFF", "witness": [""], "ref_out": "str:''", "cand_out": "list:[]", "n_tried": 2013, "note": "第 1 个输入结果不同"}
+{"aid": "A103", "verdict": "DIFF", "witness": [[], [1, 2]], "ref_out": "list:[[1, 2]]", "cand_out": "list:[(1, 2)]", "n_tried": 2012, "note": "第 1 个输入结果不同"}
+{"aid": "A104", "verdict": "SAME", "witness": null, "ref_out": null, "cand_out": null, "n_tried": 2013, "note": "全部 2013 个输入结果一致"}
+{"aid": "A105", "verdict": "DIFF", "witness": [0], "ref_out": "int:0", "cand_out": "NoneType:None", "n_tried": 2013, "note": "第 1 个输入结果不同"}
+{"aid": "A106", "verdict": "SAME", "witness": null, "ref_out": null, "cand_out": null, "n_tried": 2012, "note": "全部 2012 个输入结果一致"}
+{"aid": "A107", "verdict": "DIFF", "witness": ["a"], "ref_out": "str:'1a'", "cand_out": "NoneType:None", "n_tried": 2011, "note": "第 2 个输入结果不同"}
+{"aid": "A108", "verdict": "DIFF", "witness": ["aa"], "ref_out": "str:'a2'", "cand_out": "str:'aa'", "n_tried": 2013, "note": "第 3 个输入结果不同"}
+{"aid": "A109", "verdict": "SUBSET", "witness": null, "ref_out": null, "cand_out": null, "n_tried": 2011, "note": "第 2 行：带步长切片 s[::step]（子集没有）；能在 CPython 跑（跑了 2011 个输入，不计入判定）"}
+{"aid": "A110", "verdict": "DIFF", "witness": [1], "ref_out": "str:'I'", "cand_out": "str:''", "n_tried": 2018, "note": "第 1 个输入结果不同"}
+{"aid": "A111", "verdict": "DIFF", "witness": [[]], "ref_out": "int:1", "cand_out": "int:0", "n_tried": 2012, "note": "第 1 个输入结果不同"}
+{"aid": "A112", "verdict": "DIFF", "witness": ["L"], "ref_out": "int:50", "cand_out": "EXC:KeyError", "n_tried": 2018, "note": "第 4 个输入结果不同"}
+{"aid": "A113", "verdict": "DIFF", "witness": ["hELLo wORLD"], "ref_out": "str:'Hello World'", "cand_out": "str:'HELLo WORLD'", "n_tried": 2013, "note": "第 4 个输入结果不同"}
+{"aid": "A114", "verdict": "DIFF", "witness": [")("], "ref_out": "int:0", "cand_out": "int:2", "n_tried": 2015, "note": "第 7 个输入结果不同"}
+{"aid": "A115", "verdict": "SAME", "witness": null, "ref_out": null, "cand_out": null, "n_tried": 2012, "note": "全部 2012 个输入结果一致"}
+{"aid": "A116", "verdict": "DIFF", "witness": [[[1]]], "ref_out": "list:[1]", "cand_out": "list:[]", "n_tried": 2012, "note": "第 3 个输入结果不同"}
+{"aid": "A117", "verdict": "DIFF", "witness": [[[1, 2], [2, 3]]], "ref_out": "list:[[1, 3]]", "cand_out": "list:[[1, 2], [2, 3]]", "n_tried": 2013, "note": "第 3 个输入结果不同"}
+{"aid": "A118", "verdict": "DIFF", "witness": ["ab c"], "ref_out": "str:'ab'", "cand_out": "str:'c'", "n_tried": 2013, "note": "第 3 个输入结果不同"}
+{"aid": "A119", "verdict": "SAME", "witness": null, "ref_out": null, "cand_out": null, "n_tried": 2013, "note": "全部 2013 个输入结果一致"}
+{"aid": "A120", "verdict": "DIFF", "witness": [[[1]]], "ref_out": "int:1", "cand_out": "int:0", "n_tried": 2011, "note": "第 4 个输入结果不同"}
+{"aid": "A121", "verdict": "DIFF", "witness": ["", ""], "ref_out": "int:0", "cand_out": "EXC:IndexError", "n_tried": 2014, "note": "第 1 个输入结果不同"}
+{"aid": "A122", "verdict": "DIFF", "witness": ["aaaa", "aa"], "ref_out": "int:2", "cand_out": "int:0", "n_tried": 2013, "note": "第 4 个输入结果不同"}
+{"aid": "A123", "verdict": "SUBSET", "witness": null, "ref_out": null, "cand_out": null, "n_tried": 2012, "note": "第 1 行：import；能在 CPython 跑（跑了 2012 个输入，不计入判定）"}
+{"aid": "A124", "verdict": "DIFF", "witness": [""], "ref_out": "str:''", "cand_out": "EXC:IndexError", "n_tried": 2010, "note": "第 1 个输入结果不同"}
+{"aid": "A125", "verdict": "DIFF", "witness": [0], "ref_out": "int:0", "cand_out": "NoneType:None", "n_tried": 2012, "note": "第 1 个输入结果不同"}
+{"aid": "A126", "verdict": "DIFF", "witness": [[]], "ref_out": "list:[]", "cand_out": "EXC:IndexError", "n_tried": 2012, "note": "第 1 个输入结果不同"}
+{"aid": "A127", "verdict": "DIFF", "witness": [0, 2], "ref_out": "str:'0'", "cand_out": "str:''", "n_tried": 2018, "note": "第 1 个输入结果不同"}
+{"aid": "A128", "verdict": "DIFF", "witness": [[]], "ref_out": "int:0", "cand_out": "NoneType:None", "n_tried": 2013, "note": "第 1 个输入结果不同"}
+{"aid": "A129", "verdict": "DIFF", "witness": [[]], "ref_out": "list:[]", "cand_out": "EXC:IndexError", "n_tried": 2013, "note": "第 1 个输入结果不同"}
+{"aid": "A130", "verdict": "DIFF", "witness": [[1, 2, 3, 4, 5]], "ref_out": "int:5", "cand_out": "int:1", "n_tried": 2014, "note": "第 5 个输入结果不同"}
+{"aid": "A131", "verdict": "DIFF", "witness": [""], "ref_out": "bool:True", "cand_out": "bool:False", "n_tried": 2014, "note": "第 1 个输入结果不同"}
+{"aid": "A132", "verdict": "DIFF", "witness": ["/"], "ref_out": "str:'/'", "cand_out": "str:'//'", "n_tried": 2015, "note": "第 1 个输入结果不同"}
+{"aid": "A133", "verdict": "DIFF", "witness": [[1, 2]], "ref_out": "int:1", "cand_out": "NoneType:None", "n_tried": 2017, "note": "第 5 个输入结果不同"}
+{"aid": "A134", "verdict": "SAME", "witness": null, "ref_out": null, "cand_out": null, "n_tried": 2010, "note": "全部 2010 个输入结果一致"}
+{"aid": "A135", "verdict": "DIFF", "witness": [[1, 2]], "ref_out": "int:1", "cand_out": "int:0", "n_tried": 2012, "note": "第 5 个输入结果不同"}
+{"aid": "A136", "verdict": "DIFF", "witness": [[[]]], "ref_out": "list:[0, 0]", "cand_out": "EXC:TypeError", "n_tried": 2012, "note": "第 2 个输入结果不同"}
+{"aid": "A137", "verdict": "DIFF", "witness": [[[]]], "ref_out": "list:[]", "cand_out": "NoneType:None", "n_tried": 2012, "note": "第 2 个输入结果不同"}
+{"aid": "A138", "verdict": "DIFF", "witness": ["a"], "ref_out": "str:'a'", "cand_out": "NoneType:None", "n_tried": 2010, "note": "第 2 个输入结果不同"}
+{"aid": "A139", "verdict": "DIFF", "witness": [-1, 2], "ref_out": "str:'-1'", "cand_out": "str:''", "n_tried": 2018, "note": "第 5 个输入结果不同"}
+{"aid": "A140", "verdict": "DIFF", "witness": [")("], "ref_out": "int:2", "cand_out": "int:0", "n_tried": 2014, "note": "第 7 个输入结果不同"}
+{"aid": "A141", "verdict": "DIFF", "witness": [1, 1], "ref_out": "int:1", "cand_out": "NoneType:None", "n_tried": 2014, "note": "第 6 个输入结果不同"}
+{"aid": "A142", "verdict": "DIFF", "witness": [5], "ref_out": "str:'V'", "cand_out": "str:'IIIII'", "n_tried": 2018, "note": "第 3 个输入结果不同"}
+{"aid": "A143", "verdict": "DIFF", "witness": [""], "ref_out": "int:0", "cand_out": "NoneType:None", "n_tried": 2014, "note": "第 1 个输入结果不同"}
+{"aid": "A144", "verdict": "DIFF", "witness": ["IV"], "ref_out": "int:4", "cand_out": "int:6", "n_tried": 2018, "note": "第 8 个输入结果不同"}
+{"aid": "A145", "verdict": "DIFF", "witness": [[[1, 1, 1]]], "ref_out": "int:1", "cand_out": "int:3", "n_tried": 2011, "note": "第 8 个输入结果不同"}
+{"aid": "A146", "verdict": "DIFF", "witness": [-1, 2], "ref_out": "str:'-1'", "cand_out": "str:''", "n_tried": 2018, "note": "第 5 个输入结果不同"}
+{"aid": "A147", "verdict": "DIFF", "witness": [["gxnywyirhuxplnqxtgjrwkqcxygwyxowuergnby", "unodxxeykmklzgknnksgnhgbxhyaiqkyszwntdkutyhho", "eglptueimtkkwwofvwyekgsvcdfaeowhlhcgzjhwotipqnv", "gcjjiesvxiqdpggzmfqhklywzbsvrmxxucdhbqegutcqfhpszxffce", "ztrztuatdrfrwk", "d", "afbdutvtxgsgugofpkixouowzgmsontwegfj", "gyflovadkvayhyqnvbgtorprzbnkaqkrivxfhtdzncefakjipfl", "nptkfbyddlnufqwdbvnazihdkrsegssdndtwwinrfyhaqdgmrsnoszfuhryj", "sloudmmyjkqqhhyzlhnzosjjvvgourbimugi", "qeukjwrzeycqhotijhuqmxjfpzlatumwcyxedntkgycysibzuyivq"], 65], "ref_out": "list:['gxnywyirhuxplnqxtgjrwkqcxygwyxowuergnby', 'unodxxeykmklzgknnksgnhgbxhyaiqkyszwntdkutyhho', 'eglptueimtkkwwofvwyekgsvcdfaeowhlhcgzjhwotipqnv', 'gcjjiesvxiqdpggzmfqhklywzbsvrmxxucdhbqegutcqfhpszxffce', 'ztrztuatdrfrwk       d       afbdutvtxgsgugofpkixouowzgmsontwegfj', 'gyflovadkvayhyqnvbgtorprzbnkaqkrivxfhtdzncefakjipfl', 'nptkfbyddlnufqwdbvnazihdkrsegssdndtwwinrfyhaqdgmrsnoszfuhryj', 'sloudmmyjkqqhhyzlhnzosjjvvgourbimugi', 'qeukjwrzeycqhotijhuqmxjfpzlatumwcyxedntkgycysibzuyivq']", "cand_out": "list:['gxnywyirhuxplnqxtgjrwkqcxygwyxowuergnby', 'unodxxeykmklzgknnksgnhgbxhyaiqkyszwntdkutyhho', 'eglptueimtkkwwofvwyekgsvcdfaeowhlhcgzjhwotipqnv', 'gcjjiesvxiqdpggzmfqhklywzbsvrmxxucdhbqegutcqfhpszxffce', 'ztrztuatdrfrwk     d     afbdutvtxgsgugofpkixouowzgmsontwegfj', 'gyflovadkvayhyqnvbgtorprzbnkaqkrivxfhtdzncefakjipfl', 'nptkfbyddlnufqwdbvnazihdkrsegssdndtwwinrfyhaqdgmrsnoszfuhryj', 'sloudmmyjkqqhhyzlhnzosjjvvgourbimugi', 'qeukjwrzeycqhotijhuqmxjfpzlatumwcyxedntkgycysibzuyivq']", "n_tried": 2012, "note": "第 13 个输入结果不同"}
+{"aid": "A148", "verdict": "DIFF", "witness": [[[1]]], "ref_out": "list:[[1]]", "cand_out": "list:[(1,)]", "n_tried": 2012, "note": "第 3 个输入结果不同"}
+{"aid": "A149", "verdict": "DIFF", "witness": ["/../"], "ref_out": "str:'/'", "cand_out": "str:'/..'", "n_tried": 2015, "note": "第 3 个输入结果不同"}
+{"aid": "A150", "verdict": "DIFF", "witness": ["ab c"], "ref_out": "str:'c ab'", "cand_out": "str:'ab c'", "n_tried": 2011, "note": "第 3 个输入结果不同"}
+{"aid": "A151", "verdict": "SAME", "witness": null, "ref_out": null, "cand_out": null, "n_tried": 2009, "note": "全部 2009 个输入结果一致"}
+{"aid": "A152", "verdict": "SAME", "witness": null, "ref_out": null, "cand_out": null, "n_tried": 2012, "note": "全部 2012 个输入结果一致"}
+{"aid": "A153", "verdict": "DIFF", "witness": [[], 0, 10], "ref_out": "list:[]", "cand_out": "EXC:IndexError", "n_tried": 2008, "note": "第 1 个输入结果不同"}
+{"aid": "A154", "verdict": "DIFF", "witness": ["I"], "ref_out": "int:1", "cand_out": "str:'1'", "n_tried": 2018, "note": "第 1 个输入结果不同"}
+{"aid": "A155", "verdict": "DIFF", "witness": [[[1, 1], [1, 1]]], "ref_out": "int:1", "cand_out": "int:4", "n_tried": 2011, "note": "第 6 个输入结果不同"}
+{"aid": "A156", "verdict": "DIFF", "witness": [[100], 0, 10], "ref_out": "list:[10]", "cand_out": "list:[100]", "n_tried": 2008, "note": "第 5 个输入结果不同"}
+{"aid": "A157", "verdict": "DIFF", "witness": [100], "ref_out": "int:25", "cand_out": "int:6", "n_tried": 2014, "note": "第 9 个输入结果不同"}
+{"aid": "A158", "verdict": "DIFF", "witness": [[[1, 2]]], "ref_out": "list:[[1, 2]]", "cand_out": "list:[(1, 2)]", "n_tried": 2013, "note": "第 2 个输入结果不同"}
+{"aid": "A159", "verdict": "DIFF", "witness": [[[1, 2], [3, 4]]], "ref_out": "list:[1, 2, 4, 3]", "cand_out": "list:[1, 2, 3, 3]", "n_tried": 2012, "note": "第 6 个输入结果不同"}
+{"aid": "A160", "verdict": "DIFF", "witness": [-123], "ref_out": "int:6", "cand_out": "int:-123", "n_tried": 2013, "note": "第 9 个输入结果不同"}
+{"aid": "A161", "verdict": "DIFF", "witness": ["("], "ref_out": "int:1", "cand_out": "int:0", "n_tried": 2014, "note": "第 2 个输入结果不同"}
+{"aid": "A162", "verdict": "DIFF", "witness": [1], "ref_out": "int:1", "cand_out": "int:0", "n_tried": 2015, "note": "第 4 个输入结果不同"}
+{"aid": "A163", "verdict": "DIFF", "witness": ["aa"], "ref_out": "str:'2a'", "cand_out": "str:'1a'", "n_tried": 2011, "note": "第 3 个输入结果不同"}
+{"aid": "A164", "verdict": "DIFF", "witness": [[1]], "ref_out": "int:1", "cand_out": "NoneType:None", "n_tried": 2013, "note": "第 2 个输入结果不同"}
+{"aid": "A165", "verdict": "SAME", "witness": null, "ref_out": null, "cand_out": null, "n_tried": 2013, "note": "全部 2013 个输入结果一致"}
+{"aid": "A166", "verdict": "DIFF", "witness": [[100], 0, 10], "ref_out": "list:[10]", "cand_out": "list:[100]", "n_tried": 2008, "note": "第 5 个输入结果不同"}
+{"aid": "A167", "verdict": "DIFF", "witness": [[2, 2]], "ref_out": "int:1", "cand_out": "int:2", "n_tried": 2014, "note": "第 3 个输入结果不同"}
+{"aid": "A168", "verdict": "SAME", "witness": null, "ref_out": null, "cand_out": null, "n_tried": 2012, "note": "全部 2012 个输入结果一致"}
+{"aid": "A169", "verdict": "DIFF", "witness": [[]], "ref_out": "int:0", "cand_out": "EXC:IndexError", "n_tried": 2011, "note": "第 1 个输入结果不同"}
+{"aid": "A170", "verdict": "DIFF", "witness": [[], 0], "ref_out": "int:1", "cand_out": "int:0", "n_tried": 2012, "note": "第 1 个输入结果不同"}
+{"aid": "A171", "verdict": "DIFF", "witness": [""], "ref_out": "str:''", "cand_out": "NoneType:None", "n_tried": 2013, "note": "第 1 个输入结果不同"}
+{"aid": "A172", "verdict": "DIFF", "witness": [[1]], "ref_out": "int:1", "cand_out": "int:2", "n_tried": 2012, "note": "第 2 个输入结果不同"}
+{"aid": "A173", "verdict": "SUBSET", "witness": null, "ref_out": null, "cand_out": null, "n_tried": 2015, "note": "第 1 行：import；能在 CPython 跑（跑了 2015 个输入，不计入判定）"}
+{"aid": "A174", "verdict": "DIFF", "witness": [1, 1], "ref_out": "int:1", "cand_out": "str:'1'", "n_tried": 2014, "note": "第 6 个输入结果不同"}
+{"aid": "A175", "verdict": "DIFF", "witness": ["100//10//2"], "ref_out": "int:5", "cand_out": "EXC:ValueError", "n_tried": 2017, "note": "第 6 个输入结果不同"}
+{"aid": "A176", "verdict": "DIFF", "witness": [[[1, 2]], [[2, 3]]], "ref_out": "list:[[2, 2]]", "cand_out": "list:[(2, 2)]", "n_tried": 2012, "note": "第 5 个输入结果不同"}
+{"aid": "A177", "verdict": "DIFF", "witness": ["A b a"], "ref_out": "bool:True", "cand_out": "bool:False", "n_tried": 2014, "note": "第 5 个输入结果不同"}
+{"aid": "A178", "verdict": "DIFF", "witness": [[[1]]], "ref_out": "int:2", "cand_out": "int:1", "n_tried": 2012, "note": "第 3 个输入结果不同"}
+{"aid": "A179", "verdict": "DIFF", "witness": ["I"], "ref_out": "int:1", "cand_out": "NoneType:None", "n_tried": 2018, "note": "第 1 个输入结果不同"}
+{"aid": "A180", "verdict": "DIFF", "witness": [""], "ref_out": "str:''", "cand_out": "EXC:IndexError", "n_tried": 2013, "note": "第 1 个输入结果不同"}
+{"aid": "A181", "verdict": "DIFF", "witness": ["a"], "ref_out": "str:'1a'", "cand_out": "str:''", "n_tried": 2011, "note": "第 2 个输入结果不同"}
+{"aid": "A182", "verdict": "DIFF", "witness": ["a"], "ref_out": "str:'1a'", "cand_out": "str:'a1'", "n_tried": 2011, "note": "第 2 个输入结果不同"}
+{"aid": "A183", "verdict": "DIFF", "witness": [1, 1], "ref_out": "int:1", "cand_out": "int:0", "n_tried": 2017, "note": "第 6 个输入结果不同"}
+{"aid": "A184", "verdict": "DIFF", "witness": ["a"], "ref_out": "str:'a'", "cand_out": "str:''", "n_tried": 2011, "note": "第 2 个输入结果不同"}
+{"aid": "A185", "verdict": "DIFF", "witness": [[]], "ref_out": "int:0", "cand_out": "NoneType:None", "n_tried": 2012, "note": "第 1 个输入结果不同"}
+{"aid": "A186", "verdict": "DIFF", "witness": ["aa"], "ref_out": "int:2", "cand_out": "int:1", "n_tried": 2012, "note": "第 4 个输入结果不同"}
+{"aid": "A187", "verdict": "DIFF", "witness": [[]], "ref_out": "list:[]", "cand_out": "list:[0]", "n_tried": 2012, "note": "第 1 个输入结果不同"}
+{"aid": "A188", "verdict": "DIFF", "witness": [[1]], "ref_out": "int:1", "cand_out": "NoneType:None", "n_tried": 2014, "note": "第 2 个输入结果不同"}
+{"aid": "A189", "verdict": "DIFF", "witness": [0], "ref_out": "bool:True", "cand_out": "NoneType:None", "n_tried": 2018, "note": "第 1 个输入结果不同"}
+{"aid": "A190", "verdict": "DIFF", "witness": ["()"], "ref_out": "int:2", "cand_out": "int:1", "n_tried": 2015, "note": "第 4 个输入结果不同"}
+{"aid": "A191", "verdict": "DIFF", "witness": [[]], "ref_out": "list:[]", "cand_out": "EXC:IndexError", "n_tried": 2012, "note": "第 1 个输入结果不同"}
+{"aid": "A192", "verdict": "DIFF", "witness": [1], "ref_out": "int:1", "cand_out": "int:0", "n_tried": 2015, "note": "第 4 个输入结果不同"}
+{"aid": "A193", "verdict": "DIFF", "witness": ["", ""], "ref_out": "int:0", "cand_out": "NoneType:None", "n_tried": 2012, "note": "第 1 个输入结果不同"}
+{"aid": "A194", "verdict": "DIFF", "witness": [1], "ref_out": "str:'I'", "cand_out": "str:''", "n_tried": 2018, "note": "第 1 个输入结果不同"}
+{"aid": "A195", "verdict": "DIFF", "witness": [-1, 5], "ref_out": "int:0", "cand_out": "int:-5", "n_tried": 2014, "note": "第 3 个输入结果不同"}
+{"aid": "A196", "verdict": "DIFF", "witness": [[2, 1]], "ref_out": "int:1", "cand_out": "int:0", "n_tried": 2013, "note": "第 4 个输入结果不同"}
+{"aid": "A197", "verdict": "DIFF", "witness": [["a"], 5], "ref_out": "list:['a']", "cand_out": "list:[['a']]", "n_tried": 2012, "note": "第 2 个输入结果不同"}
+{"aid": "A198", "verdict": "DIFF", "witness": ["xyz"], "ref_out": "int:0", "cand_out": "int:3", "n_tried": 2012, "note": "第 6 个输入结果不同"}
+{"aid": "A199", "verdict": "DIFF", "witness": [[[1, 5]], [[2, 3]]], "ref_out": "list:[[2, 3]]", "cand_out": "list:[[2, 2]]", "n_tried": 2012, "note": "第 6 个输入结果不同"}
+{"aid": "A200", "verdict": "DIFF", "witness": ["a", "a"], "ref_out": "int:1", "cand_out": "int:0", "n_tried": 2012, "note": "第 4 个输入结果不同"}
+{"aid": "A201", "verdict": "DIFF", "witness": ["(())"], "ref_out": "str:'()'", "cand_out": "str:''", "n_tried": 2010, "note": "第 3 个输入结果不同"}
+{"aid": "A202", "verdict": "DIFF", "witness": [[1]], "ref_out": "list:[1]", "cand_out": "EXC:IndexError", "n_tried": 2012, "note": "第 3 个输入结果不同"}
+{"aid": "A203", "verdict": "DIFF", "witness": [[[5, 6], [1, 2]]], "ref_out": "list:[[1, 2], [5, 6]]", "cand_out": "list:[[5, 6]]", "n_tried": 2013, "note": "第 6 个输入结果不同"}
+{"aid": "A204", "verdict": "DIFF", "witness": [[1, 2]], "ref_out": "int:1", "cand_out": "int:0", "n_tried": 2012, "note": "第 5 个输入结果不同"}
+{"aid": "A205", "verdict": "DIFF", "witness": [""], "ref_out": "str:''", "cand_out": "NoneType:None", "n_tried": 2014, "note": "第 1 个输入结果不同"}
+{"aid": "A206", "verdict": "DIFF", "witness": ["abc"], "ref_out": "str:'abc'", "cand_out": "str:'ac'", "n_tried": 2010, "note": "第 5 个输入结果不同"}
+{"aid": "A207", "verdict": "DIFF", "witness": [[[1]]], "ref_out": "list:[[1]]", "cand_out": "list:[]", "n_tried": 2011, "note": "第 3 个输入结果不同"}
+{"aid": "A208", "verdict": "DIFF", "witness": [[[]]], "ref_out": "int:0", "cand_out": "int:1", "n_tried": 2009, "note": "第 2 个输入结果不同"}
+{"aid": "A209", "verdict": "DIFF", "witness": ["aa"], "ref_out": "str:'a2'", "cand_out": "EXC:TypeError", "n_tried": 2013, "note": "第 3 个输入结果不同"}
+{"aid": "A210", "verdict": "DIFF", "witness": [[[1, 2], [2, 3]]], "ref_out": "list:[[1, 3]]", "cand_out": "list:[[1, 2]]", "n_tried": 2013, "note": "第 3 个输入结果不同"}
+{"aid": "A211", "verdict": "DIFF", "witness": ["aaaa", "aa"], "ref_out": "int:2", "cand_out": "int:1", "n_tried": 2013, "note": "第 4 个输入结果不同"}
+{"aid": "A212", "verdict": "DIFF", "witness": ["aaaa", "aa"], "ref_out": "int:2", "cand_out": "int:3", "n_tried": 2013, "note": "第 4 个输入结果不同"}
+{"aid": "A213", "verdict": "DIFF", "witness": [10, 1], "ref_out": "int:55", "cand_out": "int:10", "n_tried": 2017, "note": "第 8 个输入结果不同"}
+{"aid": "A214", "verdict": "DIFF", "witness": [2, 3], "ref_out": "int:6", "cand_out": "int:3", "n_tried": 2014, "note": "第 8 个输入结果不同"}
+{"aid": "A215", "verdict": "DIFF", "witness": [""], "ref_out": "bool:True", "cand_out": "NoneType:None", "n_tried": 2014, "note": "第 1 个输入结果不同"}
+{"aid": "A216", "verdict": "SUBSET", "witness": null, "ref_out": null, "cand_out": null, "n_tried": 2017, "note": "第 2 行：用了 eval；能在 CPython 跑（跑了 2017 个输入，不计入判定）"}
+{"aid": "A217", "verdict": "DIFF", "witness": ["A man a plan a canal Panama"], "ref_out": "bool:True", "cand_out": "bool:False", "n_tried": 2014, "note": "第 12 个输入结果不同"}
+{"aid": "A218", "verdict": "DIFF", "witness": [1, 2], "ref_out": "str:'1'", "cand_out": "NoneType:None", "n_tried": 2018, "note": "第 4 个输入结果不同"}
+{"aid": "A219", "verdict": "DIFF", "witness": [-1, 2], "ref_out": "str:'-1'", "cand_out": "str:'b1'", "n_tried": 2018, "note": "第 5 个输入结果不同"}
+{"aid": "A220", "verdict": "DIFF", "witness": ["abc", "ac"], "ref_out": "int:2", "cand_out": "int:1", "n_tried": 2012, "note": "第 6 个输入结果不同"}
+{"aid": "A221", "verdict": "DIFF", "witness": [[]], "ref_out": "int:0", "cand_out": "EXC:IndexError", "n_tried": 2013, "note": "第 1 个输入结果不同"}
+{"aid": "A222", "verdict": "SAME", "witness": null, "ref_out": null, "cand_out": null, "n_tried": 2018, "note": "全部 2018 个输入结果一致"}
+{"aid": "A223", "verdict": "SUBSET", "witness": null, "ref_out": null, "cand_out": null, "n_tried": 2014, "note": "第 14 行：浮点字面量 0.5；能在 CPython 跑（跑了 2014 个输入，不计入判定）"}
+{"aid": "A224", "verdict": "DIFF", "witness": ["xyz", 3], "ref_out": "str:'abc'", "cand_out": "str:'uvw'", "n_tried": 2012, "note": "第 2 个输入结果不同"}
+{"aid": "A225", "verdict": "DIFF", "witness": [[[4, 4]]], "ref_out": "int:0", "cand_out": "int:1", "n_tried": 2012, "note": "第 2 个输入结果不同"}
+{"aid": "A226", "verdict": "DIFF", "witness": ["", "a"], "ref_out": "int:0", "cand_out": "NoneType:None", "n_tried": 2013, "note": "第 1 个输入结果不同"}
+{"aid": "A227", "verdict": "DIFF", "witness": ["aa"], "ref_out": "str:'a2'", "cand_out": "str:'2a'", "n_tried": 2013, "note": "第 3 个输入结果不同"}
+{"aid": "A228", "verdict": "DIFF", "witness": [["a"]], "ref_out": "str:'a'", "cand_out": "str:''", "n_tried": 2013, "note": "第 4 个输入结果不同"}
+{"aid": "A229", "verdict": "SAME", "witness": null, "ref_out": null, "cand_out": null, "n_tried": 2012, "note": "全部 2012 个输入结果一致"}
+{"aid": "A230", "verdict": "DIFF", "witness": [5], "ref_out": "int:2", "cand_out": "int:3", "n_tried": 2014, "note": "第 7 个输入结果不同"}
+{"aid": "A231", "verdict": "DIFF", "witness": [[]], "ref_out": "int:0", "cand_out": "int:1", "n_tried": 2014, "note": "第 1 个输入结果不同"}
+{"aid": "A232", "verdict": "DIFF", "witness": ["/../"], "ref_out": "str:'/'", "cand_out": "EXC:IndexError", "n_tried": 2015, "note": "第 3 个输入结果不同"}
+{"aid": "A233", "verdict": "DIFF", "witness": ["a bc"], "ref_out": "str:'bc'", "cand_out": "str:'a'", "n_tried": 2013, "note": "第 4 个输入结果不同"}
+{"aid": "A234", "verdict": "DIFF", "witness": ["a"], "ref_out": "str:'a'", "cand_out": "str:'a1'", "n_tried": 2013, "note": "第 2 个输入结果不同"}
+{"aid": "A235", "verdict": "DIFF", "witness": ["()()"], "ref_out": "str:''", "cand_out": "str:')('", "n_tried": 2010, "note": "第 4 个输入结果不同"}
+{"aid": "A236", "verdict": "DIFF", "witness": ["a", "a"], "ref_out": "int:0", "cand_out": "int:1", "n_tried": 2014, "note": "第 4 个输入结果不同"}
+{"aid": "A237", "verdict": "SAME", "witness": null, "ref_out": null, "cand_out": null, "n_tried": 2013, "note": "全部 2013 个输入结果一致"}
+{"aid": "A238", "verdict": "DIFF", "witness": ["aa"], "ref_out": "str:''", "cand_out": "str:'a'", "n_tried": 2014, "note": "第 3 个输入结果不同"}
+{"aid": "A239", "verdict": "DIFF", "witness": [[5, 2], 11], "ref_out": "int:1", "cand_out": "int:4", "n_tried": 2012, "note": "第 6 个输入结果不同"}
+{"aid": "A240", "verdict": "DIFF", "witness": [[1, 2]], "ref_out": "int:1", "cand_out": "NoneType:None", "n_tried": 2017, "note": "第 5 个输入结果不同"}
+{"aid": "A241", "verdict": "SUBSET", "witness": null, "ref_out": null, "cand_out": null, "n_tried": 2015, "note": "第 5 行：浮点字面量 0.5；能在 CPython 跑（跑了 2015 个输入，不计入判定）"}
+{"aid": "A242", "verdict": "DIFF", "witness": [-1], "ref_out": "int:1", "cand_out": "int:-1", "n_tried": 2012, "note": "第 4 个输入结果不同"}
+{"aid": "A243", "verdict": "SAME", "witness": null, "ref_out": null, "cand_out": null, "n_tried": 2018, "note": "全部 2018 个输入结果一致"}
+{"aid": "A244", "verdict": "DIFF", "witness": [[]], "ref_out": "int:0", "cand_out": "int:-1", "n_tried": 2013, "note": "第 1 个输入结果不同"}
+{"aid": "A245", "verdict": "DIFF", "witness": [1], "ref_out": "int:1", "cand_out": "int:2", "n_tried": 2015, "note": "第 4 个输入结果不同"}
+{"aid": "A246", "verdict": "DIFF", "witness": [1], "ref_out": "int:1", "cand_out": "int:0", "n_tried": 2012, "note": "第 3 个输入结果不同"}
+{"aid": "A247", "verdict": "DIFF", "witness": [2, 3], "ref_out": "int:6", "cand_out": "int:1", "n_tried": 2014, "note": "第 8 个输入结果不同"}
+{"aid": "A248", "verdict": "DIFF", "witness": ["", ""], "ref_out": "int:0", "cand_out": "EXC:IndexError", "n_tried": 2012, "note": "第 1 个输入结果不同"}
+{"aid": "A249", "verdict": "DIFF", "witness": [[1]], "ref_out": "int:1", "cand_out": "int:0", "n_tried": 2009, "note": "第 3 个输入结果不同"}
+{"aid": "A250", "verdict": "DIFF", "witness": [""], "ref_out": "int:0", "cand_out": "NoneType:None", "n_tried": 2012, "note": "第 1 个输入结果不同"}
+{"aid": "A251", "verdict": "DIFF", "witness": ["a"], "ref_out": "str:'A'", "cand_out": "str:'B'", "n_tried": 2013, "note": "第 2 个输入结果不同"}
+{"aid": "A252", "verdict": "DIFF", "witness": [[[]]], "ref_out": "int:0", "cand_out": "NoneType:None", "n_tried": 2011, "note": "第 2 个输入结果不同"}
+{"aid": "A253", "verdict": "DIFF", "witness": [[], 0, 10], "ref_out": "list:[]", "cand_out": "tuple:()", "n_tried": 2008, "note": "第 1 个输入结果不同"}
+{"aid": "A254", "verdict": "DIFF", "witness": [4], "ref_out": "str:'IV'", "cand_out": "str:'IIII'", "n_tried": 2018, "note": "第 2 个输入结果不同"}
+{"aid": "A255", "verdict": "DIFF", "witness": [[]], "ref_out": "int:0", "cand_out": "NoneType:None", "n_tried": 2009, "note": "第 1 个输入结果不同"}
+{"aid": "A256", "verdict": "DIFF", "witness": [[2, 2]], "ref_out": "int:1", "cand_out": "int:2", "n_tried": 2014, "note": "第 3 个输入结果不同"}
+{"aid": "A257", "verdict": "DIFF", "witness": [0], "ref_out": "int:0", "cand_out": "str:''", "n_tried": 2013, "note": "第 1 个输入结果不同"}
+{"aid": "A258", "verdict": "DIFF", "witness": [[]], "ref_out": "list:[]", "cand_out": "NoneType:None", "n_tried": 2013, "note": "第 1 个输入结果不同"}
+{"aid": "A259", "verdict": "DIFF", "witness": ["ab"], "ref_out": "bool:False", "cand_out": "bool:True", "n_tried": 2014, "note": "第 3 个输入结果不同"}
+{"aid": "A260", "verdict": "DIFF", "witness": [0], "ref_out": "int:0", "cand_out": "int:1", "n_tried": 2015, "note": "第 1 个输入结果不同"}
+{"aid": "A261", "verdict": "DIFF", "witness": [[1, [2, [3, [4]]]]], "ref_out": "int:4", "cand_out": "int:7", "n_tried": 2009, "note": "第 6 个输入结果不同"}
+{"aid": "A262", "verdict": "DIFF", "witness": [["abc", "ab"]], "ref_out": "str:'ab'", "cand_out": "EXC:IndexError", "n_tried": 2013, "note": "第 7 个输入结果不同"}
+{"aid": "A263", "verdict": "DIFF", "witness": [[]], "ref_out": "int:0", "cand_out": "int:1", "n_tried": 2009, "note": "第 1 个输入结果不同"}
+{"aid": "A264", "verdict": "DIFF", "witness": ["", ""], "ref_out": "int:0", "cand_out": "str:'0'", "n_tried": 2014, "note": "第 1 个输入结果不同"}
+{"aid": "A265", "verdict": "DIFF", "witness": [1], "ref_out": "str:'I'", "cand_out": "list:['I']", "n_tried": 2018, "note": "第 1 个输入结果不同"}
+{"aid": "A266", "verdict": "DIFF", "witness": [")"], "ref_out": "int:1", "cand_out": "int:0", "n_tried": 2014, "note": "第 3 个输入结果不同"}
+{"aid": "A267", "verdict": "DIFF", "witness": [[2, 1]], "ref_out": "int:1", "cand_out": "int:0", "n_tried": 2013, "note": "第 4 个输入结果不同"}
+{"aid": "A268", "verdict": "DIFF", "witness": [[1]], "ref_out": "int:1", "cand_out": "NoneType:None", "n_tried": 2012, "note": "第 2 个输入结果不同"}
+{"aid": "A269", "verdict": "SAME", "witness": null, "ref_out": null, "cand_out": null, "n_tried": 2011, "note": "全部 2011 个输入结果一致"}
+{"aid": "A270", "verdict": "DIFF", "witness": [[[1, 5], [2, 6]]], "ref_out": "int:5", "cand_out": "int:-5", "n_tried": 2012, "note": "第 3 个输入结果不同"}
+{"aid": "A271", "verdict": "DIFF", "witness": [[-5, -2, -9]], "ref_out": "int:-2", "cand_out": "int:-5", "n_tried": 2013, "note": "第 4 个输入结果不同"}
+{"aid": "A272", "verdict": "SAME", "witness": null, "ref_out": null, "cand_out": null, "n_tried": 2014, "note": "全部 2014 个输入结果一致"}
+{"aid": "A273", "verdict": "DIFF", "witness": [[], 0, 10], "ref_out": "list:[]", "cand_out": "NoneType:None", "n_tried": 2008, "note": "第 1 个输入结果不同"}
+{"aid": "A274", "verdict": "DIFF", "witness": [[[]]], "ref_out": "int:0", "cand_out": "EXC:TypeError", "n_tried": 2011, "note": "第 2 个输入结果不同"}
+{"aid": "A275", "verdict": "SAME", "witness": null, "ref_out": null, "cand_out": null, "n_tried": 2012, "note": "全部 2012 个输入结果一致"}
+{"aid": "A276", "verdict": "SAME", "witness": null, "ref_out": null, "cand_out": null, "n_tried": 2012, "note": "全部 2012 个输入结果一致"}
+{"aid": "A277", "verdict": "DIFF", "witness": ["a"], "ref_out": "int:1", "cand_out": "NoneType:None", "n_tried": 2012, "note": "第 2 个输入结果不同"}
+{"aid": "A278", "verdict": "DIFF", "witness": [""], "ref_out": "str:''", "cand_out": "EXC:IndexError", "n_tried": 2011, "note": "第 1 个输入结果不同"}
+{"aid": "A279", "verdict": "DIFF", "witness": ["abc", -1], "ref_out": "str:'zab'", "cand_out": "str:'yza'", "n_tried": 2012, "note": "第 3 个输入结果不同"}
+{"aid": "A280", "verdict": "SUBSET", "witness": null, "ref_out": null, "cand_out": null, "n_tried": 2012, "note": "第 6 行：带步长切片 s[::step]（子集没有）；能在 CPython 跑（跑了 2012 个输入，不计入判定）"}
+{"aid": "A281", "verdict": "DIFF", "witness": ["100//10//2"], "ref_out": "int:5", "cand_out": "int:100", "n_tried": 2017, "note": "第 6 个输入结果不同"}
+{"aid": "A282", "verdict": "DIFF", "witness": [1], "ref_out": "int:1", "cand_out": "NoneType:None", "n_tried": 2015, "note": "第 4 个输入结果不同"}
+{"aid": "A283", "verdict": "DIFF", "witness": [""], "ref_out": "str:''", "cand_out": "NoneType:None", "n_tried": 2013, "note": "第 1 个输入结果不同"}
+{"aid": "A284", "verdict": "DIFF", "witness": [[1]], "ref_out": "NoneType:None", "cand_out": "int:1", "n_tried": 2017, "note": "第 2 个输入结果不同"}
+{"aid": "A285", "verdict": "DIFF", "witness": [2], "ref_out": "bool:True", "cand_out": "bool:False", "n_tried": 2018, "note": "第 3 个输入结果不同"}
+{"aid": "A286", "verdict": "DIFF", "witness": ["a"], "ref_out": "str:'A'", "cand_out": "str:'a'", "n_tried": 2013, "note": "第 2 个输入结果不同"}
+{"aid": "A287", "verdict": "DIFF", "witness": [5], "ref_out": "int:1", "cand_out": "int:0", "n_tried": 2020, "note": "第 6 个输入结果不同"}
+{"aid": "A288", "verdict": "SAME", "witness": null, "ref_out": null, "cand_out": null, "n_tried": 2017, "note": "全部 2017 个输入结果一致"}
+{"aid": "A289", "verdict": "SUBSET", "witness": null, "ref_out": null, "cand_out": null, "n_tried": 2015, "note": "第 1 行：import；能在 CPython 跑（跑了 2015 个输入，不计入判定）"}
+{"aid": "A290", "verdict": "DIFF", "witness": [[[1, 2]], [[3, 4]]], "ref_out": "list:[]", "cand_out": "list:[[1, 4]]", "n_tried": 2012, "note": "第 4 个输入结果不同"}
+{"aid": "A291", "verdict": "DIFF", "witness": [[]], "ref_out": "list:[]", "cand_out": "EXC:IndexError", "n_tried": 2011, "note": "第 1 个输入结果不同"}
+{"aid": "A292", "verdict": "DIFF", "witness": [10], "ref_out": "int:1", "cand_out": "int:10", "n_tried": 2013, "note": "第 4 个输入结果不同"}
+{"aid": "A293", "verdict": "DIFF", "witness": [[]], "ref_out": "NoneType:None", "cand_out": "EXC:IndexError", "n_tried": 2017, "note": "第 1 个输入结果不同"}
+{"aid": "A294", "verdict": "DIFF", "witness": ["()"], "ref_out": "int:0", "cand_out": "int:2", "n_tried": 2014, "note": "第 4 个输入结果不同"}
+{"aid": "A295", "verdict": "DIFF", "witness": [[], 0], "ref_out": "int:1", "cand_out": "NoneType:None", "n_tried": 2012, "note": "第 1 个输入结果不同"}
+{"aid": "A296", "verdict": "DIFF", "witness": ["a"], "ref_out": "str:'a'", "cand_out": "EXC:IndexError", "n_tried": 2014, "note": "第 2 个输入结果不同"}
+{"aid": "A297", "verdict": "DIFF", "witness": [["abc", "abd"]], "ref_out": "str:'ab'", "cand_out": "str:''", "n_tried": 2013, "note": "第 6 个输入结果不同"}
+{"aid": "A298", "verdict": "DIFF", "witness": ["()"], "ref_out": "int:2", "cand_out": "int:0", "n_tried": 2015, "note": "第 4 个输入结果不同"}
+{"aid": "A299", "verdict": "SUBSET", "witness": null, "ref_out": null, "cand_out": null, "n_tried": 2011, "note": "第 4 行：带步长切片 s[::step]（子集没有）；能在 CPython 跑（跑了 2011 个输入，不计入判定）"}
+{"aid": "A300", "verdict": "SUBSET", "witness": null, "ref_out": null, "cand_out": null, "n_tried": 2010, "note": "第 1 行：import；能在 CPython 跑（跑了 2010 个输入，不计入判定）"}
+{"aid": "A301", "verdict": "DIFF", "witness": [0], "ref_out": "int:0", "cand_out": "str:''", "n_tried": 2014, "note": "第 2 个输入结果不同"}
+{"aid": "A302", "verdict": "DIFF", "witness": [2], "ref_out": "int:0", "cand_out": "int:1", "n_tried": 2020, "note": "第 5 个输入结果不同"}
+{"aid": "A303", "verdict": "DIFF", "witness": [[1, 2]], "ref_out": "int:1", "cand_out": "int:0", "n_tried": 2017, "note": "第 5 个输入结果不同"}
+{"aid": "A304", "verdict": "DIFF", "witness": [[1, 2, 3]], "ref_out": "int:6", "cand_out": "int:3", "n_tried": 2013, "note": "第 5 个输入结果不同"}
+{"aid": "A305", "verdict": "DIFF", "witness": ["", 0], "ref_out": "str:''", "cand_out": "NoneType:None", "n_tried": 2012, "note": "第 1 个输入结果不同"}
+{"aid": "A306", "verdict": "DIFF", "witness": [[2, 1]], "ref_out": "int:1", "cand_out": "int:0", "n_tried": 2012, "note": "第 6 个输入结果不同"}
+{"aid": "A307", "verdict": "DIFF", "witness": ["A"], "ref_out": "int:1", "cand_out": "int:0", "n_tried": 2012, "note": "第 3 个输入结果不同"}
+{"aid": "A308", "verdict": "DIFF", "witness": ["a"], "ref_out": "str:'A'", "cand_out": "NoneType:None", "n_tried": 2013, "note": "第 2 个输入结果不同"}
+{"aid": "A309", "verdict": "DIFF", "witness": ["a"], "ref_out": "int:1", "cand_out": "int:0", "n_tried": 2012, "note": "第 2 个输入结果不同"}
+{"aid": "A310", "verdict": "DIFF", "witness": [[[]]], "ref_out": "list:[0, 0]", "cand_out": "list:[]", "n_tried": 2012, "note": "第 2 个输入结果不同"}
+{"aid": "A311", "verdict": "DIFF", "witness": [[[1, 2]]], "ref_out": "list:[1, 2]", "cand_out": "list:[1, 2, 1]", "n_tried": 2012, "note": "第 4 个输入结果不同"}
+{"aid": "A312", "verdict": "DIFF", "witness": [[[1, 2], [3, 4]]], "ref_out": "list:[1, 2, 4, 3]", "cand_out": "list:[1, 3, 4, 2]", "n_tried": 2012, "note": "第 6 个输入结果不同"}
+{"aid": "A313", "verdict": "DIFF", "witness": [[[]]], "ref_out": "list:[0, 0]", "cand_out": "NoneType:None", "n_tried": 2012, "note": "第 2 个输入结果不同"}
+{"aid": "A314", "verdict": "DIFF", "witness": [0], "ref_out": "int:0", "cand_out": "str:''", "n_tried": 2020, "note": "第 1 个输入结果不同"}
+{"aid": "A315", "verdict": "DIFF", "witness": [0], "ref_out": "bool:True", "cand_out": "bool:False", "n_tried": 2018, "note": "第 1 个输入结果不同"}
+{"aid": "A316", "verdict": "DIFF", "witness": [[], 0], "ref_out": "int:1", "cand_out": "int:0", "n_tried": 2012, "note": "第 1 个输入结果不同"}
+{"aid": "A317", "verdict": "DIFF", "witness": ["aba"], "ref_out": "int:3", "cand_out": "int:1", "n_tried": 2012, "note": "第 5 个输入结果不同"}
+{"aid": "A318", "verdict": "DIFF", "witness": ["aa"], "ref_out": "str:''", "cand_out": "str:'aa'", "n_tried": 2014, "note": "第 3 个输入结果不同"}
+{"aid": "A319", "verdict": "SAME", "witness": null, "ref_out": null, "cand_out": null, "n_tried": 2014, "note": "全部 2014 个输入结果一致"}
+{"aid": "A320", "verdict": "DIFF", "witness": ["I"], "ref_out": "int:1", "cand_out": "EXC:IndexError", "n_tried": 2018, "note": "第 1 个输入结果不同"}
+{"aid": "A321", "verdict": "DIFF", "witness": [[], [1, 2]], "ref_out": "list:[[1, 2]]", "cand_out": "list:[]", "n_tried": 2012, "note": "第 1 个输入结果不同"}
+{"aid": "A322", "verdict": "DIFF", "witness": ["99"], "ref_out": "int:99", "cand_out": "int:9", "n_tried": 2017, "note": "第 3 个输入结果不同"}

@@ -1,0 +1,91 @@
+{
+ "task_id": 25273,
+ "entry": "clamp_list",
+ "src": "def clamp_list(nums, lo, hi):\n    out = []\n    for x in nums:\n        if x < lo:\n            out.append(lo)\n        elif x > hi:\n            out.append(hi)\n        else:\n            out.append(x)\n",
+ "cases": [
+  {
+   "case_id": 0,
+   "args": [
+    [],
+    0,
+    10
+   ],
+   "expect": []
+  },
+  {
+   "case_id": 1,
+   "args": [
+    [
+     5
+    ],
+    0,
+    10
+   ],
+   "expect": [
+    5
+   ]
+  },
+  {
+   "case_id": 2,
+   "args": [
+    [
+     -5,
+     15,
+     3
+    ],
+    0,
+    10
+   ],
+   "expect": [
+    0,
+    10,
+    3
+   ]
+  },
+  {
+   "case_id": 3,
+   "args": [
+    [
+     3,
+     3
+    ],
+    3,
+    3
+   ],
+   "expect": [
+    3,
+    3
+   ]
+  },
+  {
+   "case_id": 4,
+   "args": [
+    [
+     -1,
+     -2
+    ],
+    0,
+    5
+   ],
+   "expect": [
+    0,
+    0
+   ]
+  },
+  {
+   "case_id": 5,
+   "args": [
+    [
+     100,
+     -100
+    ],
+    -10,
+    10
+   ],
+   "expect": [
+    10,
+    -10
+   ]
+  }
+ ]
+}

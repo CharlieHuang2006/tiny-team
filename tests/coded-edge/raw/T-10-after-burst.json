@@ -1,0 +1,148 @@
+{
+ "burst": [
+  {
+   "dt": null,
+   "id": 5600,
+   "note": "no reply",
+   "ok": null,
+   "rank": 0,
+   "stale": 0
+  },
+  {
+   "dt": null,
+   "id": 5601,
+   "note": "no reply",
+   "ok": null,
+   "rank": 1,
+   "stale": 0
+  },
+  {
+   "dt": null,
+   "id": 5602,
+   "note": "no reply",
+   "ok": null,
+   "rank": 2,
+   "stale": 0
+  },
+  {
+   "dt": null,
+   "id": 5603,
+   "note": "no reply",
+   "ok": null,
+   "rank": 3,
+   "stale": 0
+  },
+  {
+   "dt": null,
+   "id": 5604,
+   "note": "no reply",
+   "ok": null,
+   "rank": 4,
+   "stale": 0
+  },
+  {
+   "dt": null,
+   "id": 5605,
+   "note": "no reply",
+   "ok": null,
+   "rank": 5,
+   "stale": 0
+  },
+  {
+   "dt": null,
+   "id": 5606,
+   "note": "no reply",
+   "ok": null,
+   "rank": 6,
+   "stale": 0
+  },
+  {
+   "dt": null,
+   "id": 5607,
+   "note": "no reply",
+   "ok": null,
+   "rank": 7,
+   "stale": 0
+  },
+  {
+   "dt": null,
+   "id": 5608,
+   "note": "no reply",
+   "ok": null,
+   "rank": 8,
+   "stale": 0
+  },
+  {
+   "dt": null,
+   "id": 5609,
+   "note": "no reply",
+   "ok": null,
+   "rank": 9,
+   "stale": 0
+  }
+ ],
+ "mac": "02:00:00:00:00:01",
+ "port": "/dev/cu.usbserial-COORD",
+ "runs": [
+  {
+   "dt": null,
+   "id": 5100,
+   "note": "no reply within 3 s (unknown, not 0)",
+   "ok": null,
+   "req_bytes": 237,
+   "run": 0,
+   "stale": 0
+  },
+  {
+   "dt": null,
+   "id": 5101,
+   "note": "no reply within 3 s (unknown, not 0)",
+   "ok": null,
+   "req_bytes": 237,
+   "run": 1,
+   "stale": 0
+  },
+  {
+   "dt": null,
+   "id": 5102,
+   "note": "no reply within 3 s (unknown, not 0)",
+   "ok": null,
+   "req_bytes": 237,
+   "run": 2,
+   "stale": 0
+  },
+  {
+   "dt": null,
+   "id": 5103,
+   "note": "no reply within 3 s (unknown, not 0)",
+   "ok": null,
+   "req_bytes": 237,
+   "run": 3,
+   "stale": 0
+  },
+  {
+   "dt": null,
+   "id": 5104,
+   "note": "no reply within 3 s (unknown, not 0)",
+   "ok": null,
+   "req_bytes": 237,
+   "run": 4,
+   "stale": 0
+  },
+  {
+   "dt": null,
+   "id": 5105,
+   "note": "no reply within 3 s (unknown, not 0)",
+   "ok": null,
+   "req_bytes": 237,
+   "run": 5,
+   "stale": 2
+  }
+ ],
+ "summary": {
+  "n_replied": 0,
+  "n_singles": 6,
+  "n_value_ok": 0
+ },
+ "tag": "after"
+}

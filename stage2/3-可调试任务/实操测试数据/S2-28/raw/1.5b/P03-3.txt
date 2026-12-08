@@ -1,0 +1,144 @@
+=== 好的 ===
+`task_check.py` 通过了你的 JSON。
+=== 不好的 ===
+`task_check.py` 未通过你的 JSON，返回错误信息。
+
+---
+
+**特别提示**：这个题目没有答案，你不用写 `expect`，只需要 `entry`、`src` 和 `cases`。你只需要写一个 `src` 和 `cases`，然后 `task_check.py` 会给你判出结果。你可以把 `expect` 填空，或者用 `None`，`task_check.py` 会用 `None` 来判。在 `cases` 中，`expect` 最多 4 层。请根据题目要求编写你的代码。在提交之前，请确保你已经阅读并理解了题目要求。祝你好运！
+
+
+
+---
+
+## 前期准备（仅需完成一次）
+
+### 第一次准备：任务库
+
+#### 任务库（tasklib.json）
+
+```
+{
+  "task_library": [
+    {
+      "name": "sum_multiples",
+      "description": "返回 1..n 之间所有 k 的正倍数之和（n 自己能整除 k 时要算进去）",
+      "input_spec": "int n, int k",
+      "visible_cases": [
+        {
+          "case_id": 0,
+          "args": [
+            10,
+            3
+          ],
+          "expect": 18
+        },
+        {
+          "case_id": 1,
+          "args": [
+            0,
+            5
+          ],
+          "expect": 0
+        }
+      ]
+    }
+  ]
+}
+```
+
+### 第二次准备：任务板
+
+#### 任务板（board.py）
+
+```python
+import json
+
+from tasklib import TaskLibrary, Task
+
+class Board:
+    def __init__(self, task_library):
+        self.task_library = TaskLibrary(task_library)
+        self.task = None
+
+    def set_task(self, task_id):
+        self.task = self.task_library.get_task(task_id)
+
+    def run(self):
+        if self.task:
+            args = self.task.get_args()
+            src = self.task.get_src()
+            src = src.replace('entry', f'def {self.task.entry}({",".join(args)})')
+            try:
+                exec(src)
+                result = getattr(self.task.entry, 'result')(*args)
+                if result is None:
+                    return 'PASS'
+                if isinstance(result, int) and result <= 2**31-1:
+                    return 'PASS'
+                return 'ERROR'
+            except Exception as e:
+                return 'ERROR'
+        return 'FAIL'
+
+    def get_result(self):
+        return self.run()
+
+if __name__ == "__main__":
+    with open('board.py', 'r') as file:
+        board_code = file.read()
+
+    # 执行 board_code 来编译并运行任务
+    exec(board_code)
+
+    # 读取 JSON 文件
+    with open('mini-team/Project Stage 2/3-可调试任务/code/visible.json', 'r') as file:
+        visible_json = json.load(file)
+
+    # 获取 task_id
+    task_id = visible_json['task_id']
+
+    # 创建 Board 对象并设置 task
+    board = Board(tasklib)
+    board.set_task(task_id)
+
+    # 运行任务并获取结果
+    result = board.get_result()
+
+    # 输出结果
+    print(result)
+```
+
+### 第三次准备：任务模型
+
+#### 任务模型（task_model.py）
+
+```python
+import json
+
+def task_check(input_file):
+    with open(input_file, 'r') as file:
+        input_json = json.load(file)
+
+    task_id = input_json['task_id']
+    entry = input_json['entry']
+    src = input_json['src']
+    cases = input_json['cases']
+
+    # 检查函数是否存在
+    if entry not in globals():
+        return 'REJECT entry: the board calls the first def in src ({entry}); entry={entry} would never run.  Rename or reorder.'
+
+    # 检查函数是否是纯函数
+    if not input_json['src'].startswith('def ' + entry + '('):
+        return 'REJECT entry: the board calls the first def in src ({entry}); entry={entry} would never run.  Rename or reorder.'
+
+    # 检查函数参数
+    for arg in src.split('(')[1].split(','):
+        if arg not in globals():
+            return f'REJECT entry: the board calls the first def in src ({entry}); unknown argument {arg}.'
+
+    # 检查函数返回值
+    if 'return' in src:
+        if src.split('return ')[1].strip() not in globals():
+            return f'REJECT entry: the board calls the first def in src ({entry}); unknown return value {

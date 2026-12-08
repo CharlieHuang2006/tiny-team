@@ -1,0 +1,55 @@
+{
+ "task_id": 1317,
+ "entry": "remove_dups",
+ "cases": [
+  {
+   "case_id": 0,
+   "args": [
+    ""
+   ],
+   "expect": ""
+  },
+  {
+   "case_id": 1,
+   "args": [
+    "a"
+   ],
+   "expect": "a"
+  },
+  {
+   "case_id": 2,
+   "args": [
+    "aa"
+   ],
+   "expect": "a"
+  },
+  {
+   "case_id": 3,
+   "args": [
+    "aabbaa"
+   ],
+   "expect": "aba"
+  },
+  {
+   "case_id": 4,
+   "args": [
+    "abcd"
+   ],
+   "expect": "abcd"
+  },
+  {
+   "case_id": 5,
+   "args": [
+    "aaa"
+   ],
+   "expect": "a"
+  },
+  {
+   "case_id": 6,
+   "args": [
+    "aabbccdd"
+   ],
+   "expect": "abcd"
+  }
+ ]
+}

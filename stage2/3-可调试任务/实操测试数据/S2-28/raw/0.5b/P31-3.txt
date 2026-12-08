@@ -1,0 +1,14 @@
+```json
+{
+  "task_id": 1405,
+  "entry": "max_subarray_sum",
+  "src": "def max_subarray_sum(nums):\n    if not nums: return 0\n    max_sum = nums[0]\n    current_sum = nums[0]\n    for num in nums[1:]:\n      current_sum = max(num, current_sum + num)\n      max_sum = max(max_sum, current_sum)\n    return max_sum\n",
+  "cases": [
+    {"case_id": 0, "args": [0], "expect": 0},
+    {"case_id": 1, "args": [
+     [-1, -2, -3]
+    ],
+    "expect": -1
+  }
+]
+```

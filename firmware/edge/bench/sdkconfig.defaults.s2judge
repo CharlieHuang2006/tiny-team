@@ -1,0 +1,6 @@
+# S2-05 judge lane, added on top of either board's base defaults.
+#
+# B (with the card) accepts ASU uploads and judges; A (no card) accepts only
+# the ASS sync that B originates and judges from PSRAM.  One switch, because
+# the role split lives in the unit id, not in the build.
+CONFIG_BENCH_JUDGE=y

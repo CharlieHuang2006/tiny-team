@@ -1,0 +1,124 @@
+```sh
+cd "mini-team/Project Stage 2/3-可调试任务/code"
+python3 task_check.py /path/to/your_task.json
+```
+
+### 标准格式
+
+```json
+{
+  "task_id": 255,
+  "entry": "f",
+  "src": "def f(a):\n    return 1\n",
+  "cases": [
+    {"case_id": 0, "args": [0], "expect": 1},
+    {"case_id": 1, "args": [1], "expect": 1}
+  ]
+}
+```
+
+### 标准输出
+
+```json
+{
+  "task_id": 255,
+  "entry": "f",
+  "src": "def f(a):\n    return 1\n",
+  "cases": [
+    {"case_id": 0, "args": [0], "expect": 1},
+    {"case_id": 1, "args": [1], "expect": 1}
+  ]
+}
+```
+
+## 7. 验证和提交（附真实验证和提交理由）
+
+### 1. 验证
+
+```sh
+cd "mini-team/Project Stage 2/3-可调试任务/code"
+python3 task_model.py /path/to/your_task.json
+# 通过：OK 5 cases
+# 不通过：REJECT src line 2: '/' is float division; use '//' for ints
+```
+
+### 2. 提交
+
+```sh
+cd "mini-team/Project Stage 2/3-可调试任务/code"
+python3 task_submit.py /path/to/your_task.json
+```
+
+### 3. 四个会被拒的反例
+
+#### 反例 1：偷用 import
+
+```json
+{
+  "task_id": 103,
+  "entry": "f",
+  "src": "import os\n\n\ndef f(a):\n    return a\n",
+  "cases": [{"case_id": 0, "args": [2], "expect": 2}]
+}
+```
+
+```
+REJECT src line 1: 'import' is banned (no import, no IO, no introspection, no class)
+```
+
+#### 反例 2：用 `/` 做除法
+
+```json
+{
+  "task_id": 104,
+  "entry": "f",
+  "src": "def f(a):\n    return a / 2\n",
+  "cases": [{"case_id": 0, "args": [2], "expect": 1}]
+}
+```
+
+```
+REJECT src line 2: '/' is float division; use '//' for ints
+```
+
+#### 反例 3：偷用 open（文件和内省同罪）
+
+```json
+{
+  "task_id": 105,
+  "entry": "f",
+  "src": "def _helper(x):\n    return x + 1\n\n\ndef f(a):\n    return _helper(a)\n",
+  "cases": [{"case_id": 0, "args": [2], "expect": 2}]
+}
+```
+
+```
+REJECT entry: the board calls the first def in src ('_helper'); entry='f' would never run.  Rename or reorder.
+```
+
+#### 反例 4：辅助函数写在入口前面（格式全对也会被拒）
+
+```json
+{
+  "task_id": 106,
+  "entry": "f",
+  "src": "def _helper(x):\n    return x + 1\n\n\ndef f(a):\n    return _helper(a)\n",
+  "cases": [{"case_id": 0, "args": [0], "expect": 1}]
+}
+```
+
+```
+REJECT entry: the board calls the first def in src ('_helper'); entry='f' would never run.  Rename or reorder.
+```
+
+把 `f` 整个挪到 `_helper` 前面（函数体里的调用不用改），同一份 JSON 就过：`OK 1 cases`。
+
+## 8. 出题建议（来自首版题库）
+
+- 每题至少 5 个用例，**必须有边界**：空输入、0、负数、单元素、全相同、最后一段。
+- 想清楚"什么算对"：`True` 不等于 `1`，`[1]` 不等于 `(1,)`（沙箱按类型严格比）。
+- 用例不要依赖 `repr`：判的是值，不是打印。
+- 边界怎么算：
+  - 空网格（[]）-> 0。
+  - 全是 0 -> 0。
+  - �

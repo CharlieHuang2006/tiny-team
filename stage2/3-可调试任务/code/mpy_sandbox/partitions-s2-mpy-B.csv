@@ -1,0 +1,8 @@
+# S2-08 新分区表：S2 bench 固件 + 嵌入 MicroPython，unit B（ESP32-S3，16 MB flash）。
+# 与默认 partitions_singleapp.csv 的差别只有 factory 大小（1 MB → 2 MB）；
+# nvs 0x9000 / phy_init 0xf000 / app 0x10000 全部保持原偏移，NVS 不会被清。
+# B 的 16 MB 里其余 14 MB 仍留空（和现在一样：卡是外置 USB MSC，不需要板内分区）。
+# app 实测 0x101410 B（1,053,712），2 MB 分区余量 47%。
+nvs,      data, nvs,     0x9000,  0x6000,
+phy_init, data, phy,     0xf000,  0x1000,
+factory,  app,  factory, 0x10000, 0x200000,

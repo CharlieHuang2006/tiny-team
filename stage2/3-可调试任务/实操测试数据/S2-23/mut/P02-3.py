@@ -1,0 +1,9 @@
+def max_gap(nums):
+    best = 0
+    i = 1
+    while i < len(nums):
+        d = nums[i] - nums[i - 1]
+        if d > best:
+            best = d
+        i += 1
+    return best

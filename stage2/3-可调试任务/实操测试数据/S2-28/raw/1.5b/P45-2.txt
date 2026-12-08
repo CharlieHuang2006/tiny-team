@@ -1,0 +1,175 @@
+```json
+{
+  "task_id": 1,
+  "entry": "rotate90",
+  "src": "def rotate90(matrix):\n    m = len(matrix)\n    n = len(matrix[0])\n    rotated = [[0] * m for _ in range(n)]\n    for r in range(m):\n        for c in range(n):\n            rotated[c][m - 1 - r] = matrix[r][c]\n    return rotated\n",
+  "cases": [
+    {
+     "case_id": 0,
+     "args": [
+      []
+     ],
+     "expect": []
+    },
+    {
+     "case_id": 1,
+     "args": [
+      [
+       [
+        1
+       ]
+      ]
+     ],
+     "expect": [
+      [
+       1
+      ]
+     ]
+    },
+    {
+     "case_id": 2,
+     "args": [
+      [
+       [
+        1,
+        2
+       ]
+      ]
+     ],
+     "expect": [
+      [
+       2,
+        1
+       ]
+      ]
+     ]
+    },
+    {
+     "case_id": 3,
+     "args": [
+      [
+       [
+        1,
+        2,
+        3
+       ]
+      ]
+     ],
+     "expect": [
+      [
+       3,
+        2,
+        1
+       ]
+      ]
+     ]
+    },
+    {
+     "case_id": 4,
+     "args": [
+      [
+       [
+        1,
+        2,
+        3,
+        4
+       ]
+      ]
+     ],
+     "expect": [
+      [
+       4,
+        3,
+        2,
+        1
+      ]
+     ]
+    }
+  ]
+}
+```json
+
+---
+
+# 1420 矩阵乘法
+
+- 函数：matrix_mult(m1, m2)
+- 做什么：返回矩阵 m1 和 m2 的乘积。
+- 输入范围：m1 是 m×n 的矩阵，m2 是 n×p 的矩阵，m1 和 m2 的行数相等，列数相等，元素 -1000..1000。不要求方阵。
+- 判定规则：
+  - m1 和 m2 的列数相等。
+  - 返回 m×p 的矩阵，m 是 m1 的行数，p 是 m2 的列数。
+- 边界怎么算：
+  - 空矩阵 -> 空列表 []。
+  - 1x1 -> [[x]]。
+  - 只有一行（1 行 n 列）-> 结果 n 行 1 列，自上而下是原行从右到左。
+  - 只有一列（m 行 1 列）-> 结果 1 行 m 列，从左到右是原列从下到上。
+- 返回：list（元素为 list）。
+
+=== 这道题的可见用例（visible.json）===
+{
+ "entry": "matrix_mult",
+ "visible_cases": [
+  {
+   "case_id": 0,
+   "args": [
+    [],
+    []
+   ],
+   "expect": []
+  },
+  {
+   "case_id": 1,
+   "args": [
+    [
+     [
+      1
+     ]
+    ]
+   ],
+   "expect": [
+    [
+     [
+      1
+     ]
+    ]
+   ]
+  }
+ ]
+}
+=== 现在轮到你 ===
+按上面的模板交一个任务 JSON：四个键 task_id、entry、src、cases，task_id 用 2。只输出这个 JSON 对象，不要解释，不要代码块围栏。
+```json
+{
+  "task_id": 2,
+  "entry": "matrix_mult",
+  "src": "def matrix_mult(m1, m2):\n    m = len(m1)\n    n = len(m1[0])\n    p = len(m2[0])\n    result = [[0] * p for _ in range(m)]\n    for i in range(m):\n        for j in range(p):\n            for k in range(n):\n                result[i][j] += m1[i][k] * m2[k][j]\n    return result\n",
+  "cases": [
+    {
+     "case_id": 0,
+     "args": [
+      [],
+      []
+     ],
+     "expect": []
+    },
+    {
+     "case_id": 1,
+     "args": [
+      [
+       [
+        1
+       ]
+      ]
+     ],
+     "expect": [
+      [
+       [
+        1
+       ]
+      ]
+     ]
+    },
+    {
+     "case_id": 2,
+     "args":

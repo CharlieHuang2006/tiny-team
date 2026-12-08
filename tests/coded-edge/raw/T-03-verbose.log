@@ -1,0 +1,154 @@
+booting: draining 20s
+<   I (580335) mesh: [wifi]disconnected reason:201(), continuous:6/max:12, root, vote(,)<><>
+<   [0;32mI (580335) mesh: mesh event id=I (583195) mesh: [wifi]disconnected reason:201(), continuous:0/max:12, root, vote(,)<><>
+<   [0;32mI (583195) mesh: mesh event id=8[0m
+<   I (586065) mesh: [wifi]disconnected reason:201(), continuous:1/max:12, root, vote(,)<><>
+<   [0;32mI (586065) mesh: mesh event id=8[0m
+<   W (588275) wifi:inactive timer: now=2300b71d last_rx_time=2264dfcd diff=27e5, aid[2]02:00:00:00:00:02 leave
+<   I (588505) wifi:station: 02:00:00:00:00:02 leave, AID = 2, reason = 4, bss_flags is 756835, bss:0x3ffff23c
+<   [0;32mI (588515) mesh: mesh event id=4[0m
+<   I (588515) mesh: [scan]new scanning time:300ms, beacon interval:100ms
+<   [0;32mI (588515) mesh: mesh event id=6[0m
+<   I (588935) mesh: [wifi]disconnected reason:201(), continuous:2/max:12, root, vote(,)<><>
+<   [0;32mI (588935) mesh: mesh event id=8[0m
+<   I (589015) wifi:station: 02:00:00:00:00:02 join, AID=2, bgn, 40U
+<   [0;32mI (589025) mesh: mesh event id=25[0m
+<   I (591795) mesh: [wifi]disconnected reason:201(), continuous:3/max:12, root, vote(,)<><>
+<   [0;32mI (591795) mesh: mesh event id=8[0m
+<   I (592085) wifi:station: 02:00:00:00:00:02 leave, AID = 2, reason = 15, bss_flags is 34311266, bss:0x3ffff23c
+<   [0;32mI (592085) mesh: mesh event id=4[0m
+<   I (594665) mesh: [wifi]disconnected reason:201(), continuous:4/max:12, root, vote(,)<><>
+<   [0;32mI (594665) mesh: mesh event id=8[0m
+<   I (594745) wifi:station: 02:00:00:00:00:02 join, AID=2, bgn, 40U
+<   [0;32mI (594755) mesh: mesh event id=25[0m
+<   I (597525) mesh: [wifi]disconnected reason:201(), continuous:5/max:12, root, vote(,)<><>
+<   [0;32mI (597525) mesh: mesh event id=8[0m
+<   I (597815) wifi:station: 02:00:00:00:00:02 leave, AID = 2, reason = 15, bss_flags is 34311266, bss:0x3ffff23c
+<   [0;32mI (597825) mesh: mesh event id=4[0m
+<   I (600395) mesh: [wifi]disconnected reason:201(), continuous:6/max:12, root, vote(,)<><>
+<   [0;32mI (600395) mesh: mesh event id=8[0m
+<   I (600485) wifi:station: 02:00:00:00:00:02 join, AID=2, bgn, 40U
+<   [0;32mI (600495) mesh: mesh event id=25[0m
+<   I (603255) mesh: [wifi]disconnected reason:201(), continuous:0/max:12, root, vote(,)<><>
+<   [0;32mI (603255) mesh: mesh event id=8[0m
+>>> {"t":"cc","i":12000,"o":"mv","r":0,"w":10,"n":4,"M":"75ff1d52bbe9e2a2c7bb186cfcf403aaa3c764d463e95c22eee38c65dd2bb2600e8e3b9bbe845bd01888a4e0e2e97ea3309e7b8144ab5c39b78d99bad5a90bcc87131f953a08e081a7d369446b5a6b88","v":"cef6c4b1359d0fd5"}
+>>> {"t":"cc","i":12001,"o":"mv","r":1,"w":10,"n":4,"M":"9d1f56df2a52c9ce161ba9865518f41f9f57393331836cc3079424e12ea2dbc06054fc43e0ec60b3e6a642274f7ea0d0da54f86e38e6b3c439c38c528186449ad9cff78eefb778e8ca6cfef15f95f031","v":"cef6c4b1359d0fd5"}
+>>> {"t":"cc","i":12002,"o":"mv","r":2,"w":10,"n":4,"M":"132d7431e63bac7fddd6c1f2521bf7c9432d9e07956cc8e5f677b1460bdc8e2f6ee237ed9f7fbc83ff2ee70732761f820b0173fe7d91100cf150261b573e506660f1173229ce5978724e6844caef5bc8","v":"cef6c4b1359d0fd5"}
+<   I (603535) wifi:station: 02:00:00:00:00:02 leave, AID = 2, reason = 15, bss_flags is 34311266, bss:0x3ffff23c
+<   [0;32mI (603545) mesh: mesh event id=4[0m
+<   [mesh] {"k":"r","i":9006,"r":1,"s":"ok","v":"3e1078473ffcc14fa67c1affd3686429b04b80d3","c":"ed0c"}
+<   [mesh] {"k":"r","i":9010,"r":0,"s":"ok","v":"9c034e5d91d21322f68d2398438c2d22559ce5c9","c":"98c2"}
+<   [route] cc -> mesh broadcast: {"t":"cc","i":12000,"o":"mv","r":0,"w":10,"n":4,"M":"75ff1d52bbe9e2a2c7bb186cfcf403aaa3c764d463e95c22eee38c65dd2bb2600e8
+<   I (603855) wifi:station: 02:00:00:00:00:02 join, AID=2, bgn, 40U
+<   [0;32mI (603865) mesh: mesh event id=25[0m
+<   [route] cc -> mesh broadcast: {"t":"cc","i":12001,"o":"mv","r":1,"w":10,"n":4,"M":"9d1f56df2a52c9ce161ba9865518f41f9f57393331836cc3079424e12ea2dbc0605
+<   [0;32mI (606095) mesh: mesh event id=5[0m
+<   [0;32mI (606095) mesh: child connected: 02:00:00:00:00:02[0m
+<   [0;32mI (606125) mesh: mesh event id=8[0m
+<   I (606125) mesh: [wifi]disconnected reason:201(), continuous:1/max:12, root, vote(,)<><>
+<   [route] cc -> mesh broadcast: {"t":"cc","i":12002,"o":"mv","r":2,"w":10,"n":4,"M":"132d7431e63bac7fddd6c1f2521bf7c9432d9e07956cc8e5f677b1460bdc8e2f6ee
+<   I (608985) mesh: [wifi]disconnected reason:201(), continuous:2/max:12, root, vote(,)<><>
+<   [0;32mI (608985) mesh: mesh event id=8[0m
+<   I (609025) mesh: 1142[xrsp:1]the asked:70, max window:9, force to increase/decrease(up) xseqno:1 for child 02:00:00:00:00:02, xrsp_seqno:60, heap:2696
+<   I (609035) mesh: 1293[recv]cidx[1]02:00:00:00:00:02, xseqno duplicate check failure, new xseqno:70, in:1, out:1, pending:0
+<   I (609035) mesh: 1302[recv]cidx[1]02:00:00:00:00:02 xseqno loss, current/new:0/70, in:1, out:1, pending:0
+>>> {"t":"cc","i":12005,"o":"mv","r":0,"w":10,"n":4,"M":"75ff1d52bbe9e2a2c7bb186cfcf403aaa3c764d463e95c22eee38c65dd2bb2600e8e3b9bbe845bd01888a4e0e2e97ea3309e7b8144ab5c39b78d99bad5a90bcc87131f953a08e081a7d369446b5a6b88","v":"cef6c4b1359d0fd5"}
+>>> {"t":"cc","i":12006,"o":"mv","r":1,"w":10,"n":4,"M":"9d1f56df2a52c9ce161ba9865518f41f9f57393331836cc3079424e12ea2dbc06054fc43e0ec60b3e6a642274f7ea0d0da54f86e38e6b3c439c38c528186449ad9cff78eefb778e8ca6cfef15f95f031","v":"cef6c4b1359d0fd5"}
+<   [mesh] {"k":"r","i":12002,"r":2,"s":"ok","v":"7467c90ecf2df3e89395c1ab78780065a2e5b615","c":"af20"}
+<   [route] cc -> mesh broadcast: {"t":"cc","i":12005,"o":"mv","r":0,"w":10,"n":4,"M":"75ff1d52bbe9e2a2c7bb186cfcf403aaa3c764d463e95c22eee38c65dd2bb2600e8
+<   [0;32mI (611855) mesh: mesh event id=8[0m
+<   I (611855) mesh: [wifi]disconnected reason:201(), continuous:3/max:12, root, vote(,)<><>
+<   [mesh] {"k":"r","i":9011,"r":1,"s":"ok","v":"7d8ce8b69a59a124b09af7fa2ce37e3422018571","c":"0334"}
+<   [route] cc -> mesh broadcast: {"t":"cc","i":12006,"o":"mv","r":1,"w":10,"n":4,"M":"9d1f56df2a52c9ce161ba9865518f41f9f57393331836cc3079424e12ea2dbc0605
+<   I (613545) mesh: [scan]new scanning time:600ms, beacon interval:300ms
+<   I (614725) mesh: [wifi]disconnected reason:201(), continuous:4/max:12, root, vote(,)<><>
+<   [0;32mI (614725) mesh: mesh event id=8[0m
+[00] seed=20261128 coded=False t_k=None copies=0 direct=False t=None local=0.074ms
+>>> {"t":"cc","i":12010,"o":"mv","r":0,"w":10,"n":4,"M":"05fd6cc6ac054ba72839dae8f6460b8e65104e69b822c4e0d47a28b531bfa02b06d014147b8825310d993d3d60ca87a183f6167dc937e7fba434fda56cd49d4601319d9790599eb2c8960d8eedb63dda","v":"ea20cf3b8142ce95"}
+>>> {"t":"cc","i":12011,"o":"mv","r":1,"w":10,"n":4,"M":"9bd770cc01873ce17defb450642c0e8a05db90886fdcd782fd83806a002bf0947dc5a7178cb24a8f91d604459a1d37c6c96dd03195c40aa6bbac58e67963e3ae6f12385f994099350998fde2f2e2060f","v":"ea20cf3b8142ce95"}
+>>> {"t":"cc","i":12012,"o":"mv","r":2,"w":10,"n":4,"M":"a1d4dd92ad8c8888a6288f475a811a186aebdef1280d9c71d20ca91f31ea90ce8495bb2b08496fc09f6f4182fae7bf674d72e6ae5f0af2a15fef569ae63781037043d5f629a837f6d22e0b7fe0a743e9","v":"ea20cf3b8142ce95"}
+<   [mesh] {"k":"r","i":9012,"r":2,"s":"ok","v":"199e37222c3ab446a7361ba1706fab56779d6b49","c":"cc3d"}
+<   [route] cc -> mesh broadcast: {"t":"cc","i":12010,"o":"mv","r":0,"w":10,"n":4,"M":"05fd6cc6ac054ba72839dae8f6460b8e65104e69b822c4e0d47a28b531bfa02b06d
+<   [route] cc -> mesh broadcast: {"t":"cc","i":12011,"o":"mv","r":1,"w":10,"n":4,"M":"9bd770cc01873ce17defb450642c0e8a05db90886fdcd782fd83806a002bf0947dc
+<   I (617585) mesh: [wifi]disconnected reason:201(), continuous:5/max:12, root, vote(,)<><>
+<   [0;32mI (617585) mesh: mesh event id=8[0m
+<   [route] cc -> mesh broadcast: {"t":"cc","i":12012,"o":"mv","r":2,"w":10,"n":4,"M":"a1d4dd92ad8c8888a6288f475a811a186aebdef1280d9c71d20ca91f31ea90ce849
+<   I (620455) mesh: [wifi]disconnected reason:201(), continuous:6/max:12, root, vote(,)<><>
+<   [0;32mI (620455) mesh: mesh event id=8[0m
+>>> {"t":"cc","i":12015,"o":"mv","r":0,"w":10,"n":4,"M":"05fd6cc6ac054ba72839dae8f6460b8e65104e69b822c4e0d47a28b531bfa02b06d014147b8825310d993d3d60ca87a183f6167dc937e7fba434fda56cd49d4601319d9790599eb2c8960d8eedb63dda","v":"ea20cf3b8142ce95"}
+>>> {"t":"cc","i":12016,"o":"mv","r":1,"w":10,"n":4,"M":"9bd770cc01873ce17defb450642c0e8a05db90886fdcd782fd83806a002bf0947dc5a7178cb24a8f91d604459a1d37c6c96dd03195c40aa6bbac58e67963e3ae6f12385f994099350998fde2f2e2060f","v":"ea20cf3b8142ce95"}
+<   [mesh] {"k":"r","i":9015,"r":0,"s":"ok","v":"9c034e5d91d21322f68d2398438c2d22559ce5c9","c":"98c2"}
+<   [route] cc -> mesh broadcast: {"t":"cc","i":12015,"o":"mv","r":0,"w":10,"n":4,"M":"05fd6cc6ac054ba72839dae8f6460b8e65104e69b822c4e0d47a28b531bfa02b06d
+<   [0;32mI (623315) mesh: mesh event id=8[0m
+<   I (623315) mesh: [wifi]disconnected reason:201(), continuous:0/max:12, root, vote(,)<><>
+<   [route] cc -> mesh broadcast: {"t":"cc","i":12016,"o":"mv","r":1,"w":10,"n":4,"M":"9bd770cc01873ce17defb450642c0e8a05db90886fdcd782fd83806a002bf0947dc
+<   [0;32mI (626185) mesh: mesh event id=8[0m
+<   I (626185) mesh: [wifi]disconnected reason:201(), continuous:1/max:12, root, vote(,)<><>
+[01] seed=20261129 coded=False t_k=None copies=0 direct=False t=None local=0.067ms
+{
+ "arrived": {
+  "max": 0,
+  "median": 0.0,
+  "min": 0,
+  "n": 2
+ },
+ "block_rows": 10,
+ "coded_attempts": 2,
+ "coded_ok": 0,
+ "coded_t_all_s": {
+  "n": 0
+ },
+ "coded_t_k_s": {
+  "n": 0
+ },
+ "decode_ms": {
+  "n": 0
+ },
+ "direct_bytes": {
+  "max": 240,
+  "median": 240.0,
+  "min": 240,
+  "n": 2
+ },
+ "direct_ok": 0,
+ "direct_t_s": {
+  "n": 0
+ },
+ "encoding": "parity",
+ "k": 2,
+ "line_bytes_here": 240,
+ "line_cap_bytes": 254,
+ "local_ms": {
+  "max": 0.074,
+  "median": 0.07,
+  "min": 0.067,
+  "n": 2
+ },
+ "max_block_rows_here": 10,
+ "max_cells_per_shard": 64,
+ "n": 3,
+ "physical_copies": {
+  "max": 0,
+  "median": 0.0,
+  "min": 0,
+  "n": 2
+ },
+ "redundancy": 1.5,
+ "rejected": {
+  "max": 0,
+  "median": 0.0,
+  "min": 0,
+  "n": 2
+ },
+ "req_bytes": {
+  "max": 238,
+  "median": 238.0,
+  "min": 238,
+  "n": 2
+ },
+ "runs": 2,
+ "seed": 20261128,
+ "task": "mv",
+ "to_local": [],
+ "vec_len": 4
+}

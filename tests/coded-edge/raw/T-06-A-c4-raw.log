@@ -1,0 +1,38 @@
+0, timeout_count:20
+s timBuild:Mar 27 2021
+rst:0x1 (POWERON),boot:0xa (SPI_FAST_FLASH_BOOT)
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2810,len:0x1828
+load:0x403c8700,len:0x4
+load:0x403c8704,len:0xce8
+load:0x4W (55480) mesh: [mesh_schedule.c,3127] [WND-RX]max_wnd:9, 1200 ms timeout, seqno:0, xseqno:2, no_wnd_count:0, timeout_count:21
+W (56680) mesh: [mesh_schedule.c,3127] [WND-RX]max_wnd:9, 1200 ms timeout, seqno:0, xseqno:2, no_wnd_count:0, timeout_count:22
+W (57881) mesh: [mesh_schedule.c,3127] [WND-RX]max_wnd:9, 1200 ms timeout, seqno:0, xseqno:2, no_wnd_count:0, timeout_count:23
+I (58099) mesh: 5161<active>parent layer:0(node), channel:1, rssi:-21, assoc:0(cnx rssi threshold:-120)my_assoc:0
+W (59081) mesh: [mesh_schedule.c,3127] [WND-RX]max_wnd:9, 1200 ms timeout, seqno:0, xseqno:2, no_wnd_count:0, timeout_count:24
+I (59601) mesh: [SCAN][ch:1]AP:2, other(ID:0, RD:2), MAP:0, idle:0, candidate:0, root:0, topMAP:0[c:2,i:2][02:00:00:00:00:05][FIXED-ROOT]<weak>
+I (59603) mesh: [FAIL][1]root:0, fail:1, normal:0[weak]
+
+I (59608) mesh: 2004<arm>parent monitor, my layer:2(cap:3)(node), interval:10885ms, retries:2<>
+W (60281) mesh: [mesh_schedule.c,3127] [WND-RX]max_wnd:9, 1200 ms timeout, seqno:0, xseqno:2, no_wnd_count:0, timeout_count:25
+I (60673) wifi:dp: 1, bi: 307200, li: 1, scale listen interval from 307200 us to 307200 us
+W (61481) mesh: [mesh_schedule.c,3127] [WND-RX]max_wnd:9, 1200 ms timeout, seqno:0, xseqno:2, no_wnd_count:0, timeout_count:26
+I (62519) wifi:dp: 1, bi: 102400, li: 3, scale listen interval from 307200 us to 307200 us
+W (62681) mesh: [mesh_schedule.c,3127] [WND-RX]max_wnd:9, 1200 ms timeout, seqno:0, xseqno:2, no_wnd_count:0, timeout_count:27
+W (63881) mesh: [mesh_schedule.c,3127] [WND-RX]max_wnd:9, 1200 ms timeout, seqno:0, xseqno:2, no_wnd_count:0, timeout_count:28
+W (65081) mesh: [mesh_schedule.c,3127] [WND-RX]max_wnd:9, 1200 ms timeout, seqno:0, xseqno:2, no_wnd_count:0, timeout_count:29
+W (66281) mesh: [mesh_schedule.c,3127] [WND-RX]max_wnd:9, 1200 ms timeout, seqno:0, xseqno:2, no_wnd_count:0, timeout_count:30
+W (67481) mesh: [mesh_schedule.c,3127] [WND-RX]max_wnd:9, 1200 ms timeout, seqno:0, xseqno:2, no_wnd_count:0, timeout_count:31
+W (68681) mesh: [mesh_schedule.c,3127] [WND-RX]max_wnd:9, 1200 ms timeout, seqno:0, xseqno:2, no_wnd_count:0, timeout_count:32
+W (69882) mesh: [mesh_schedule.c,3127] [WND-RX]max_wnd:9, 1200 ms timeout, seqno:0, xseqno:2, no_wnd_count:0, timeout_count:33
+I (70765) mesh: 5161<active>parent layer:0(node), channel:1, rssi:-21, assoc:0(cnx rssi threshold:-120)my_assoc:0
+W (71082) mesh: [mesh_schedule.c,3127] [WND-RX]max_wnd:9, 1200 ms timeout, seqno:0, xseqno:2, no_wnd_count:0, timeout_count:34
+I (72267) mesh: [SCAN][ch:1]AP:2, other(ID:0, RD:2), MAP:0, idle:0, candidate:0, root:0, topMAP:0[c:2,i:2][02:00:00:00:00:05][FIXED-ROOT]<weak>
+I (72269) mesh: [FAIL][1]root:0, fail:1, normal:0[weak]
+
+I (72274) mesh: 2004<arm>parent monitor, my layer:2(cap:3)(node), interval:12425ms, retries:3<>
+W (72282) mesh: [mesh_schedule.c,3127] [WND-RX]max_wnd:9, 1200 ms timeout, seqno:0, xseqno:2, no_wnd_count:0, timeout_count:35
+W (73494) mesh: [mesh_schedule.c,3127] [WND-RX]max_wnd:9, 1200 ms timeout, seqno:0, xseqno:2, no_wnd_count:0, timeout_count:36
+W (74694) mesh: [mesh_schedule.c,3127] [WND-RX]max_wnd:9, 1200 ms timeout, seqno:0, xseqno:2, no_wnd_count:0, timeout_count:37
+W (75894) mesh: [mesh_schedule.c,3127] [WND-RX]max_wnd:9, 1200 ms timeout, seqno:0, xseqno:2, no_wnd_count:0, timeout_count:38

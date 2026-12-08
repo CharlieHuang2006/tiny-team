@@ -1,0 +1,153 @@
+```sh
+cd "mini-team/Project Stage 2/3-可调试任务/code"
+python3 task_check.py /path/to/your_task.json
+```
+
+### 预算
+
+- 根据输入的范围，输入范围有 0 到 2**31 - 1，因此有 32 条用例；每个用例有 5 条输入和 1 条输出（4 根）。
+
+### 其他注意事项
+
+- 模块化（最好使用包，但是写清楚是需要的）；
+- 按照题库的要求，每个参数的取值范围必须是 `int` 或 `None`；
+- 请不要使用 `repr` 进行判错，因为判错会出问题，判的是值，不是打印。
+
+## 7. 请把这个 JSON 转换为 JSON 文件（格式为：`{ "task_id": 7, "entry": "count_char", "src": "def count_char(s, ch):\n    n = 0\n    ...\n" }`）
+
+### 示例
+
+```json
+{
+  "task_id": 7,
+  "entry": "count_char",
+  "src": "def count_char(s, ch):\n    n = 0\n    ...\n"
+}
+```
+
+## 8. 请把这个 JSON 文件转换为 MicroPython 模块（格式为：`def count_char(s, ch): ...`）
+
+### 示例
+
+```python
+def count_char(s, ch):
+    n = 0
+    for c in s:
+        if c == ch:
+            n += 1
+    return n
+```
+
+### 9. 请把这个 JSON 文件转换为 MicroPython 模块（格式为：`def count_char(s, ch): ...`）
+
+### 示例
+
+```python
+def count_char(s, ch):
+    n = 0
+    for c in s:
+        if c == ch:
+            n += 1
+    return n
+```
+
+### 10. 请把这个 JSON 文件转换为 MicroPython 模块（格式为：`def count_char(s, ch): ...`）
+
+### 示例
+
+```python
+def count_char(s, ch):
+    n = 0
+    for c in s:
+        if c == ch:
+            n += 1
+    return n
+```
+
+### 11. 请把这个 JSON 文件转换为 MicroPython 模块（格式为：`def count_char(s, ch): ...`）
+
+### 示例
+
+```python
+def count_char(s, ch):
+    n = 0
+    for c in s:
+        if c == ch:
+            n += 1
+    return n
+```
+
+### 12. 请把这个 JSON 文件转换为 MicroPython 模块（格式为：`def count_char(s, ch): ...`）
+
+### 示例
+
+```python
+def count_char(s, ch):
+    n = 0
+    for c in s:
+        if c == ch:
+            n += 1
+    return n
+```
+
+### 13. 请把这个 JSON 文件转换为 MicroPython 模块（格式为：`def count_char(s, ch): ...`）
+
+### 示例
+
+```python
+def count_char(s, ch):
+    n = 0
+    for c in s:
+        if c == ch:
+            n += 1
+    return n
+```
+
+### 14. 请把这个 JSON 文件转换为 MicroPython 模块（格式为：`def count_char(s, ch): ...`）
+
+### 示例
+
+```python
+def count_char(s, ch):
+    n = 0
+    for c in s:
+        if c == ch:
+            n += 1
+    return n
+```
+
+### 15. 请把这个 JSON 文件转换为 MicroPython 模块（格式为：`def count_char(s, ch): ...`）
+
+### 示例
+
+```python
+def count_char(s, ch):
+    n = 0
+    for c in s:
+        if c == ch:
+            n += 1
+    return n
+```
+
+### 16. 请把这个 JSON 文件转换为 MicroPython 模块（格式为：`def count_char(s, ch): ...`）
+
+### 示例
+
+```python
+def count_char(s, ch):
+    n = 0
+    for c in s:
+        if c == ch:
+            n += 1
+    return n
+```
+
+### 17. 请把这个 JSON 文件转换为 MicroPython 模块（格式为：`def count_char(s, ch): ...`）
+
+### 示例
+
+```python
+def count_char(s, ch):
+    n = 0
+    for c in s:
+       

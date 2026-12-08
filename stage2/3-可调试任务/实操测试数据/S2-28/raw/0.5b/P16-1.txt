@@ -1,0 +1,173 @@
+请将 JSON 部分填完。 ===
+
+## 7. 交的最终结果
+
+```json
+{
+  "task_id": 108,
+  "entry": "run_length_encode",
+  "src": "def run_length_encode(s):\n    if not s: return s\n    n = 1\n    i = 0\n    while i < len(s):\n        c = s[i]\n        i += 1\n        if c == s[i - 1]:\n            n += 1\n        else:\n            n = 1\n    return n\n",
+  "cases": [
+    {"case_id": 0, "args": ["", "a"], "expect": ""},
+    {"case_id": 1, "args": ["aaa", "a"], "expect": "3a2b"},
+    {"case_id": 2, "args": ["abc", "a"], "expect": "10a"},
+    {"case_id": 3, "args": ["aaa", "b"], "expect": "0a"},
+    {"case_id": 4, "args": ["AaA", "A"], "expect": "2a"}
+  ]
+}
+```
+
+请在 `visible.json` 中填完这个 JSON 对象。 ===
+
+## 8. 附 spec（附真实拒收理由）
+
+```json
+{
+  "task_id": 109,
+  "entry": "run_length_encode",
+  "visible_cases": [
+    {
+     "case_id": 0,
+     "args": [
+      ""
+     ],
+     "expect": ""
+    },
+    {
+     "case_id": 1,
+     "args": [
+      "a"
+     ],
+     "expect": "1a"
+    }
+  ]
+}
+```
+
+```
+REJECT src line 1: 'run_length_encode' is banned (no import, no IO, no introspection, no class)
+```
+
+### 附 spec（附真实拒收理由）
+
+```json
+{
+  "task_id": 110,
+  "entry": "run_length_encode",
+  "visible_cases": [
+    {
+     "case_id": 0,
+     "args": [
+      "a"
+     ],
+     "expect": "1a"
+    }
+  ]
+}
+```
+
+```
+REJECT src line 1: 'run_length_encode' is banned (no import, no IO, no introspection, no class)
+```
+
+### 附 spec（附真实拒收理由）
+
+```json
+{
+  "task_id": 111,
+  "entry": "run_length_encode",
+  "visible_cases": [
+    {
+     "case_id": 0,
+     "args": [
+      "a"
+     ],
+     "expect": "1a"
+    }
+  ]
+}
+```
+
+```
+REJECT src line 1: 'run_length_encode' is banned (no import, no IO, no introspection, no class)
+```
+
+### 附 spec（附真实拒收理由）
+
+```json
+{
+  "task_id": 112,
+  "entry": "run_length_encode",
+  "visible_cases": [
+    {
+     "case_id": 0,
+     "args": [
+      "a"
+     ],
+     "expect": "1a"
+    }
+  ]
+}
+```
+
+```
+REJECT src line 1: 'run_length_encode' is banned (no import, no IO, no introspection, no class)
+```
+
+### 附 spec（附真实拒收理由）
+
+```json
+{
+  "task_id": 113,
+  "entry": "run_length_encode",
+  "visible_cases": [
+    {
+     "case_id": 0,
+     "args": [
+      "a"
+     ],
+     "expect": "1a"
+    }
+  ]
+}
+```
+
+```
+REJECT src line 1: 'run_length_encode' is banned (no import, no IO, no introspection, no class)
+```
+
+### 附 spec（附真实拒收理由）
+
+```json
+{
+  "task_id": 114,
+  "entry": "run_length_encode",
+  "visible_cases": [
+    {
+     "case_id": 0,
+     "args": [
+      "a"
+     ],
+     "expect": "1a"
+    }
+  ]
+}
+```
+
+```
+REJECT src line 1: 'run_length_encode' is banned (no import, no IO, no introspection, no class)
+```
+
+### 附 spec（附真实拒收理由）
+
+```json
+{
+  "task_id": 115,
+  "entry": "run_length_encode",
+  "visible_cases": [
+    {
+     "case_id": 0,
+     "args": [
+      "a"
+     ],
+     "expect": "1a"

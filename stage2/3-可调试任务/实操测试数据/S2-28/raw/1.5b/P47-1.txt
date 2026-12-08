@@ -1,0 +1,184 @@
+# 1523 reverse_string
+=== 这道题的可见用例（visible.json）===
+{
+ "entry": "reverse_string",
+ "visible_cases": [
+  {
+   "case_id": 0,
+   "args": [
+    "abc"
+   ],
+   "expect": "cba"
+  },
+  {
+   "case_id": 1,
+   "args": [
+    "abcd"
+   ],
+   "expect": "dcba"
+  }
+ ]
+} === 这道题的 spec ===
+# 1523 reverse_string
+
+- 函数：reverse_string(s)
+- 做什么：返回字符串的反转。
+- 输入范围：s 是字符串。
+- 判定规则：
+  - 原字符串中的每个字符，出现在结果字符串中。
+  - 没有空格。
+- 返回：str。
+
+
+=== 这道题的可见用例（visible.json）===
+{
+ "entry": "reverse_string",
+ "visible_cases": [
+  {
+   "case_id": 0,
+   "args": [
+    "abc"
+   ],
+   "expect": "cba"
+  },
+  {
+   "case_id": 1,
+   "args": [
+    "abcd"
+   ],
+   "expect": "dcba"
+  }
+ ]
+} === 这道题的 spec ===
+# 1523 reverse_string
+
+- 函数：reverse_string(s)
+- 做什么：返回字符串的反转。
+- 输入范围：s 是字符串。
+- 判定规则：
+  - 原字符串中的每个字符，出现在结果字符串中。
+  - 没有空格。
+- 返回：str。
+
+
+=== 这道题的可见用例（visible.json）===
+{
+ "entry": "reverse_string",
+ "visible_cases": [
+  {
+   "case_id": 0,
+   "args": [
+    "abc"
+   ],
+   "expect": "cba"
+  },
+  {
+   "case_id": 1,
+   "args": [
+    "abcd"
+   ],
+   "expect": "dcba"
+  }
+ ]
+} === 这道题的 spec ===
+# 1523 reverse_string
+
+- 函数：reverse_string(s)
+- 做什么：返回字符串的反转。
+- 输入范围：s 是字符串。
+- 判定规则：
+  - 原字符串中的每个字符，出现在结果字符串中。
+  - 没有空格。
+- 返回：str。
+
+
+=== 这道题的可见用例（visible.json）===
+{
+ "entry": "reverse_string",
+ "visible_cases": [
+  {
+   "case_id": 0,
+   "args": [
+    "abc"
+   ],
+   "expect": "cba"
+  },
+  {
+   "case_id": 1,
+   "args": [
+    "abcd"
+   ],
+   "expect": "dcba"
+  }
+ ]
+} === 这道题的 spec ===
+# 1523 reverse_string
+
+- 函数：reverse_string(s)
+- 做什么：返回字符串的反转。
+- 输入范围：s 是字符串。
+- 判定规则：
+  - 原字符串中的每个字符，出现在结果字符串中。
+  - 没有空格。
+- 返回：str。
+
+
+=== 这道题的可见用例（visible.json）===
+{
+ "entry": "reverse_string",
+ "visible_cases": [
+  {
+   "case_id": 0,
+   "args": [
+    "abc"
+   ],
+   "expect": "cba"
+  },
+  {
+   "case_id": 1,
+   "args": [
+    "abcd"
+   ],
+   "expect": "dcba"
+  }
+ ]
+} === 这道题的 spec ===
+# 1523 reverse_string
+
+- 函数：reverse_string(s)
+- 做什么：返回字符串的反转。
+- 输入范围：s 是字符串。
+- 判定规则：
+  - 原字符串中的每个字符，出现在结果字符串中。
+  - 没有空格。
+- 返回：str。
+
+
+=== 这道题的可见用例（visible.json）===
+{
+ "entry": "reverse_string",
+ "visible_cases": [
+  {
+   "case_id": 0,
+   "args": [
+    "abc"
+   ],
+   "expect": "cba"
+  },
+  {
+   "case_id": 1,
+   "args": [
+    "abcd"
+   ],
+   "expect": "dcba"
+  }
+ ]
+} === 这道题的 spec ===
+# 1523 reverse_string
+
+- 函数：reverse_string(s)
+- 做什么：返回字符串的反转。
+- 输入范围：s 是字符串。
+- 判定规则：
+  - 原字符串中的每个字符，出现在结果字符串中。
+  - �

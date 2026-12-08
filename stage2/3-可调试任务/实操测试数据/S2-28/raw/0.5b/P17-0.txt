@@ -1,0 +1,104 @@
+```json
+{
+  "task_id": 107,
+  "entry": "remove_dups",
+  "src": "def remove_dups(s):\n    return list(set(s))\n",
+  "cases": [
+    {"case_id": 0, "args": ["a"], "expect": ["a"]}
+  ]
+}
+```
+
+## 7. 交结果
+
+```json
+{
+  "task_id": 108,
+  "entry": "remove_dups",
+  "src": "def remove_dups(s):\n    return list(set(s))\n",
+  "cases": [
+    {"case_id": 0, "args": ["a", "b", "c", "d"], "expect": ["a", "b", "c", "d"]}
+  ]
+}
+```
+
+`task_check.py` → `OK 1 cases`。用例覆盖了空字符串、连续空格、首尾空格、负数、零、超长。
+
+### 8. 附真实拒收理由
+
+### 反例 1：偷用 import
+
+```json
+{
+  "task_id": 109,
+  "entry": "f",
+  "src": "import os\n\n\ndef f(a):\n    return a\n",
+  "cases": [{"case_id": 0, "args": [2], "expect": 2}]
+}
+```
+
+```
+REJECT src line 1: 'import' is banned (no import, no IO, no introspection, no class)
+```
+
+### 反例 2：用 `/` 做除法
+
+```json
+{
+  "task_id": 110,
+  "entry": "f",
+  "src": "def f(a):\n    return a / 2\n",
+  "cases": [{"case_id": 0, "args": [2], "expect": 1}]
+}
+```
+
+```
+REJECT src line 2: '/' is float division; use '//' for ints
+```
+
+### 反例 3：偷用 open（文件和内省同罪）
+
+```json
+{
+  "task_id": 111,
+  "entry": "f",
+  "src": "def _helper(x):\n    return x + 1\n\n\ndef f(a):\n    return _helper(a)\n",
+  "cases": [{"case_id": 0, "args": [2], "expect": 2}]
+}
+```
+
+```
+REJECT entry: the board calls the first def in src ('_helper'); entry='f' would never run.  Rename or reorder.
+```
+
+浮点字面量同理：`return 1.5` → `REJECT src line 2: float literal '1.5'`。
+
+### 反例 4：辅助函数写在入口前面（格式全对也会被拒）
+
+```json
+{
+  "task_id": 112,
+  "entry": "f",
+  "src": "def _helper(x):\n    return x + 1\n\n\ndef f(a):\n    return _helper(a)\n",
+  "cases": [{"case_id": 0, "args": [1], "expect": 2}]
+}
+```
+
+```
+REJECT entry: the board calls the first def in src ('_helper'); entry='f' would never run.  Rename or reorder.
+```
+
+把 `f` 整个挪到 `_helper` 前面（函数体里的调用不用改），同一份 JSON 就过：`OK 1 cases`。
+
+## 9. 出题建议（来自首版题库）
+
+- 每题至少 5 个用例，**必须有边界**：空输入、0、负数、单元素、全相同、最后一段。
+- 想清楚"什么算对"：`True` 不等于 `1`，`[1]` 不等于 `(1,)`（沙箱按类型严格比）。
+- 用例不要依赖 `repr`：判的是值，不是打印。
+- 不要考浮点、大整数（|x| ≥ 2**31 会被拒）、文件、网络、随机数、时间。
+- 死循环会被判 `TIMEOUT`（200 ms），爆内存判 `MEMORY`（256 KiB 堆），抛异常判 `ERROR`——
+  这些不是你该故意交的，但 debug 任务时它们就是"这块代码有 bug"的证据。
+
+### 交任务时一起附一份 spec（一到三句）
+
+`src` 和用例之外，再写一到三句话说明输入；spec 不进 JSON（JSON 还是四个键），和 JSON

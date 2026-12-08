@@ -1,0 +1,132 @@
+```sh
+cd "mini-team/Project Stage 2/3-可调试任务/code"
+python3 task_check.py /path/to/your_task.json
+```
+
+### 标准格式
+
+```json
+{
+  "task_id": 25,
+  "entry": "remove_dups",
+  "src": "def remove_dups(s):\n    d = set()\n    for x in s:\n        if x not in d:\n            d.add(x)\n    return list(d)\n",
+  "cases": [
+    {"case_id": 0, "args": ["a"], "expect": ["a"]},
+    {"case_id": 1, "args": ["aaa", "a"], "expect": ["aaa", "a"]},
+    {"case_id": 2, "args": ["abc", "a"], "expect": ["abc"]},
+    {"case_id": 3, "args": ["aaa", "b"], "expect": ["b"]},
+    {"case_id": 4, "args": ["AaA", "A"], "expect": ["2"]}
+  ]
+}
+```
+
+### 参考模型
+
+```sh
+python3 task_model.py /path/to/your_task.json
+```
+
+### 标准输出
+
+```json
+{
+  "task_id": 25,
+  "entry": "remove_dups",
+  "src": "def remove_dups(s):\n    d = set()\n    for x in s:\n        if x not in d:\n            d.add(x)\n    return list(d)\n",
+  "cases": [
+    {"case_id": 0, "args": ["a"], "expect": ["a"]},
+    {"case_id": 1, "args": ["aaa", "a"], "expect": ["aaa", "a"]},
+    {"case_id": 2, "args": ["abc", "a"], "expect": ["abc"]},
+    {"case_id": 3, "args": ["aaa", "b"], "expect": ["b"]},
+    {"case_id": 4, "args": ["AaA", "A"], "expect": ["2"]}
+  ]
+}
+```
+
+### 附真实拒收理由
+
+#### 1. 偷用 import
+
+```json
+{
+  "task_id": 103,
+  "entry": "f",
+  "src": "import os\n\n\ndef f(a):\n    return a\n",
+  "cases": [{"case_id": 0, "args": [2], "expect": 2}]
+}
+```
+
+```
+REJECT src line 1: 'import' is banned (no import, no IO, no introspection, no class)
+```
+
+#### 2. 用 `/` 做除法
+
+```json
+{
+  "task_id": 104,
+  "entry": "f",
+  "src": "def f(a):\n    return a / 2\n",
+  "cases": [{"case_id": 0, "args": [2], "expect": 1}]
+}
+```
+
+```
+REJECT src line 2: '/' is float division; use '//' for ints
+```
+
+#### 3. 偷用 open（文件和内省同罪）
+
+```json
+{
+  "task_id": 105,
+  "entry": "f",
+  "src": "def _helper(x):\n    return x + 1\n\n\ndef f(a):\n    return _helper(a)\n",
+  "cases": [{"case_id": 0, "args": [2], "expect": 2}]
+}
+```
+
+```
+REJECT entry: the board calls the first def in src ('_helper'); entry='f' would never run.  Rename or reorder.
+```
+
+#### 4. 辅助函数写在入口前面（格式全对也会被拒）
+
+```json
+{
+  "task_id": 106,
+  "entry": "f",
+  "visible_cases": [
+   {
+    "case_id": 0,
+    "args": [
+     ""
+    ],
+    "expect": ""
+   },
+   {
+    "case_id": 1,
+    "args": [
+     "a"
+    ],
+    "expect": "a"
+   }
+ ]
+}
+```
+
+#### 5. 出题建议（来自首版题库）
+
+```json
+去掉字符串里连续重复的字符，只保留每段连续重复的第一个，如 "aabbaa" → "aba"。
+空串返回空串；本来就不重复的字符串原样返回；只合并相邻的重复，不跨段合并。
+
+```
+
+## 7. 附真实拒收理由
+
+#### 1. 偷用 import
+
+```json
+{
+  "task_id": 1

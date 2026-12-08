@@ -1,0 +1,30 @@
+# pair probe root=/dev/cu.usbserial-COORD child=/dev/cu.usbmodem-A id=4900
+>>> t=0.000 id=4900 237B
+  0.280 root  [route] cc -> mesh broadcast: {"t":"cc","i":4900,"o":"mv","r":0,"w":10,"n":4,"M":"244ee71bf79a3fcb261d3bce31722a43fe53ff3f114de427edc515d23ac523eb5280f4a3e2f909c9d3e17440d76f2cc99ff3a94618c14dfcc8352a16dc3f89fb9b048e82f530a5ea545599038d89d755","v":"d7a8b80240826530"}
+  0.280 root  I (110235) wifi:station: 02:00:00:00:00:03 leave, AID = 2, reason = 15, bss_flags is 34311266, bss:0x3fffebb8
+  0.280 root  [0;32mI (110245) mesh: mesh event id=4[0m
+  0.280 root  [0;32mI (110265) mesh: mesh event id=8[0m
+  0.280 root  I (110265) mesh: [wifi]disconnected reason:201(), continuous:3/max:12, root, vote(,)<><>
+  0.280 root  [mesh] {"k":"r","i":4900,"r":0,"s":"ok","v":"7e2cf941eec47eab4f7057dabf5ca32fb2cecd52","c":"881e"}
+  0.280 root  I (110275) wifi:station: 02:00:00:00:00:03 join, AID=2, bgn, 40U
+  0.280 root  [0;32mI (110295) mesh: mesh event id=25[0m
+  3.145 root  I (113135) mesh: [wifi]disconnected reason:201(), continuous:4/max:12, root, vote(,)<><>
+  3.146 root  [0;32mI (113135) mesh: mesh event id=8[0m
+  3.398 root  I (113415) wifi:station: 02:00:00:00:00:03 leave, AID = 2, reason = 15, bss_flags is 34311266, bss:0x3fffebb8
+  3.398 root  [0;32mI (113425) mesh: mesh event id=4[0m
+  3.701 root  I (113575) wifi:station: 02:00:00:00:00:03 join, AID=2, bgn, 40U
+  3.702 root  [0;32mI (113575) mesh: mesh event id=25[0m
+  6.000 root  [0;32mI (115995) mesh: mesh event id=8[0m
+  6.000 root  I (115995) mesh: [wifi]disconnected reason:201(), continuous:5/max:12, root, vote(,)<><>
+  6.534 root  I (116595) wifi:station: 02:00:00:00:00:03 leave, AID = 2, reason = 15, bss_flags is 34311266, bss:0x3fffebb8
+  6.535 root  [0;32mI (116595) mesh: mesh event id=4[0m
+  6.804 root  I (116745) wifi:station: 02:00:00:00:00:03 join, AID=2, bgn, 40U
+  6.804 root  [0;32mI (116745) mesh: mesh event id=25[0m
+  8.810 root  [0;32mI (118865) mesh: mesh event id=8[0m
+  8.810 root  I (118865) mesh: [wifi]disconnected reason:201(), continuous:6/max:12, root, vote(,)<><>
+  9.655 root  I (119765) wifi:station: 02:00:00:00:00:03 leave, AID = 2, reason = 15, bss_flags is 34311266, bss:0x3fffebb8
+  9.655 root  [0;32mI (119765) mesh: mesh event id=4[0m
+ 11.403 root  I (121335) wifi:station: 02:00:00:00:00:03 join, AID=2, bgn, 40U
+ 11.404 root  [0;32mI (121345) mesh: mesh event id=25[0m
+ 11.687 root  [0;32mI (121735) mesh: mesh event id=8[0m
+ 11.687 root  I (121735) mesh: [wifi]disconnected reason:201(), continuous:0/max:12, root, vote(,)<><>

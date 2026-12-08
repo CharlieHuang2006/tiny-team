@@ -1,0 +1,160 @@
+```json
+{
+  "task_id": 1,
+  "entry": "f",
+  "src": "def f(a):\n    return a",
+  "cases": [
+    {"case_id": 0, "args": [1], "expect": 1},
+    {"case_id": 1, "args": [2], "expect": 2}
+  ]
+}
+```
+
+
+=== 这道题的 spec ===
+返回一个数 n 的因子列表。
+n <= 0 返回空列表。
+
+=== 这道题的可见用例（visible.json）===
+{
+ "entry": "get_factors",
+ "visible_cases": [
+  {
+   "case_id": 0,
+   "args": [
+    1
+   ],
+   "expect": [
+    1
+   ]
+  },
+  {
+   "case_id": 1,
+   "args": [
+    2
+   ],
+   "expect": [
+    1, 2
+   ]
+  }
+ ]
+} === 现在轮到你 ===
+按上面的模板交一个任务 JSON：四个键 task_id、entry、src、cases，task_id 用 2。只输出这个 JSON 对象，不要解释，不要代码块围栏。
+```json
+{
+  "task_id": 2,
+  "entry": "f",
+  "src": "def f(a):\n    return a",
+  "cases": [
+    {"case_id": 0, "args": [1], "expect": 1},
+    {"case_id": 1, "args": [2], "expect": 2}
+  ]
+}
+```
+
+
+=== 这道题的 spec ===
+返回一个数 n 的质因数列表。
+n <= 0 返回空列表。
+
+=== 这道题的可见用例（visible.json）===
+{
+ "entry": "get_prime_factors",
+ "visible_cases": [
+  {
+   "case_id": 0,
+   "args": [
+    1
+   ],
+   "expect": [
+    1
+   ]
+  },
+  {
+   "case_id": 1,
+   "args": [
+    2
+   ],
+   "expect": [
+    2
+   ]
+  }
+ ]
+} === 现在轮到你 ===
+按上面的模板交一个任务 JSON：四个键 task_id、entry、src、cases，task_id 用 3。只输出这个 JSON 对象，不要解释，不要代码块围栏。
+```json
+{
+  "task_id": 3,
+  "entry": "f",
+  "src": "def f(a):\n    return a",
+  "cases": [
+    {"case_id": 0, "args": [1], "expect": 1},
+    {"case_id": 1, "args": [2], "expect": 2}
+  ]
+}
+```
+
+
+=== 这道题的 spec ===
+返回一个数 n 的平方根。
+n <= 0 返回 None。
+
+=== 这道题的可见用例（visible.json）===
+{
+ "entry": "get_sqrt",
+ "visible_cases": [
+  {
+   "case_id": 0,
+   "args": [
+    1
+   ],
+   "expect": 1
+  },
+  {
+   "case_id": 1,
+   "args": [
+    4
+   ],
+   "expect": 2
+  }
+ ]
+} === 现在轮到你 ===
+按上面的模板交一个任务 JSON：四个键 task_id、entry、src、cases，task_id 用 4。只输出这个 JSON 对象，不要解释，不要代码块围栏。
+```json
+{
+  "task_id": 4,
+  "entry": "f",
+  "src": "def f(a):\n    return a",
+  "cases": [
+    {"case_id": 0, "args": [1], "expect": 1},
+    {"case_id": 1, "args": [2], "expect": 2}
+  ]
+}
+```
+
+
+=== 这道题的 spec ===
+返回一个数 n 的二进制表示。
+n <= 0 返回 None。
+
+=== 这道题的可见用例（visible.json）===
+{
+ "entry": "get_binary",
+ "visible_cases": [
+  {
+   "case_id": 0,
+   "args": [
+    1
+   ],
+   "expect": "1"
+  },
+  {
+   "case_id": 1,
+   "args": [
+    4
+   ],
+   "expect": "100"
+  }
+ ]
+} === 现在轮到你 ===
+按上面的模板交一个任务 JSON：四个键 task_id、entry、src、cases，task_id 用 5。只输出这个 JSON 对象，不要解释，不要代码块围栏。

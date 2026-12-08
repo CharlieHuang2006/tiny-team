@@ -1,0 +1,8 @@
+# S2-03 flood regression, 2026-11-29 06:41
+# injected 60 frames/s for 600 s: 35999 frames
+# E_BUSY lines: 1169   E_REJECT lines: 1109   bytes read back: 150924
+# after the flood: probe acked=True, dump of last records verified=True
+# (drops are the designed answer to overload; the Mac retries them)
+# [RX] samples: 120, first [RX] bytes=38220 pend=0 pend_max=0 up=20s, last [RX] bytes=4679090 pend=0 pend_max=119 up=615s
+# [RX] gaps between samples: min 5.0 s, max 5.0 s (5 s expected)
+# [RX] bytes 38220 -> 4679090 over 600 s

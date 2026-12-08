@@ -1,0 +1,49 @@
+{
+ "task_id": 25118,
+ "entry": "longest_word",
+ "src": "def longest_word(s):\n    if s == '':\n        return ''\n    words = s.split(' ')\n    return words[len(words) - 1]\n",
+ "cases": [
+  {
+   "case_id": 0,
+   "args": [
+    ""
+   ],
+   "expect": ""
+  },
+  {
+   "case_id": 1,
+   "args": [
+    "a bb ccc"
+   ],
+   "expect": "ccc"
+  },
+  {
+   "case_id": 2,
+   "args": [
+    "aa bb"
+   ],
+   "expect": "aa"
+  },
+  {
+   "case_id": 3,
+   "args": [
+    "x"
+   ],
+   "expect": "x"
+  },
+  {
+   "case_id": 4,
+   "args": [
+    "abc de fgh"
+   ],
+   "expect": "abc"
+  },
+  {
+   "case_id": 5,
+   "args": [
+    "one three two"
+   ],
+   "expect": "three"
+  }
+ ]
+}

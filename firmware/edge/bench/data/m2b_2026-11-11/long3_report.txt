@@ -1,0 +1,34 @@
+====================================================================
+long3_A.log
+  samples      : 72 over 587 s (9.8 min)
+  coverage     : no hole > 60 s, 72 points, longest sample interval 10.1 s
+  recorder     : host suspend 0.0 s, longest data hole 10.0 s, 1 attach(es), 60566 B
+  g            : 0.50
+  resid min/med/max : 3.932e-06 / 6.106e-06 / 8.824e-04
+  locked       : 72/72 = 100.00%  (resid < 1e-03)
+  worst resid per quarter: 8.82e-04  1.24e-05  1.35e-05  1.43e-05
+  last/first quarter ratio : 0.02x
+  frames       : sent=1305739 got=1279351 (97.98% delivered) rej=1 gap=239 (0.019%)
+  delivery per quarter: 98.12%  97.90%  98.02%  97.88%
+  age (reporter view, biased high): last=32213us max=976123us
+  engine-side lag : mean=459us median_bucket<0.8ms slow(>5ms)=466/1279389
+  !! delivery 97.98% < 99% -- link is dropping frames
+     note: 466 slow polls / 239 seq skips = 1.9 per skip  -> reporter stalls, not wire loss
+====================================================================
+long3_B.log
+  samples      : 72 over 587 s (9.8 min)
+  coverage     : no hole > 60 s, 72 points, longest sample interval 10.1 s
+  recorder     : host suspend 0.0 s, longest data hole 10.0 s, 1 attach(es), 60682 B
+  g            : 0.50
+  resid min/med/max : 0.000e+00 / 5.879e-06 / 1.844e-05
+  locked       : 72/72 = 100.00%  (resid < 1e-03)
+  worst resid per quarter: 6.11e-06  1.24e-05  1.35e-05  1.84e-05
+  last/first quarter ratio : 3.02x
+  frames       : sent=1306237 got=1278923 (97.91% delivered) rej=4 gap=237 (0.019%)
+  delivery per quarter: 98.04%  97.89%  97.89%  97.85%
+  age (reporter view, biased high): last=31854us max=119839us
+  engine-side lag : mean=458us median_bucket<0.8ms slow(>5ms)=464/1281102
+  !! delivery 97.91% < 99% -- link is dropping frames
+     note: 464 slow polls / 237 seq skips = 2.0 per skip  -> reporter stalls, not wire loss
+====================================================================
+VERDICT: locked for the whole run

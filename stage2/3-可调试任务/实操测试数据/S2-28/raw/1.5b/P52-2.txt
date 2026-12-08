@@ -1,0 +1,224 @@
+```json
+{
+  "task_id": 1,
+  "entry": "longest_common_prefix",
+  "src": "def longest_common_prefix(words):\n    if words == []:\n        return ''\n    if len(words) == 1:\n        return words[0]\n    prefix = words[0]\n    for word in words[1:]:\n        while not word.startswith(prefix):\n            prefix = prefix[:-1]\n            if not prefix:\n                return ''\n    return prefix",
+  "cases": [
+    {
+      "case_id": 0,
+      "args": [
+        []
+      ],
+      "expect": ""
+    },
+    {
+      "case_id": 1,
+      "args": [
+        [
+         ""
+        ]
+      ],
+      "expect": ""
+    },
+    {
+      "case_id": 2,
+      "args": [
+        [
+         "ab",
+         "abc",
+         "abcd",
+         "abcde"
+        ]
+      ],
+      "expect": "abc"
+    },
+    {
+      "case_id": 3,
+      "args": [
+        [
+         "abc",
+         "a",
+         "b",
+         "c",
+         "d"
+        ]
+      ],
+      "expect": "a"
+    },
+    {
+      "case_id": 4,
+      "args": [
+        [
+         "abc",
+         "a",
+         "b",
+         "c",
+         "d",
+         "",
+         "f",
+         "g"
+        ]
+      ],
+      "expect": "a"
+    },
+    {
+      "case_id": 5,
+      "args": [
+        [
+         "",
+         "a",
+         "b",
+         "c",
+         "d",
+         "e"
+        ]
+      ],
+      "expect": ""
+    },
+    {
+      "case_id": 6,
+      "args": [
+        [
+         "a",
+         "b",
+         "c",
+         "d",
+         "e",
+         "f",
+         "g",
+         "h",
+         "i"
+        ]
+      ],
+      "expect": "a"
+    },
+    {
+      "case_id": 7,
+      "args": [
+        [
+         "abc",
+         "abc",
+         "abc",
+         "abc",
+         "abc"
+        ]
+      ],
+      "expect": "abc"
+    },
+    {
+      "case_id": 8,
+      "args": [
+        [
+         "a",
+         "b",
+         "c",
+         "d",
+         "e",
+         "f",
+         "g",
+         "h",
+         "i",
+         "j"
+        ]
+      ],
+      "expect": "a"
+    }
+  ]
+}
+```json
+```json
+{
+  "task_id": 1,
+  "entry": "longest_common_prefix",
+  "src": "def longest_common_prefix(words):\n    if words == []:\n        return ''\n    if len(words) == 1:\n        return words[0]\n    prefix = words[0]\n    for word in words[1:]:\n        while not word.startswith(prefix):\n            prefix = prefix[:-1]\n            if not prefix:\n                return ''\n    return prefix",
+  "cases": [
+    {
+      "case_id": 0,
+      "args": [
+        []
+      ],
+      "expect": ""
+    },
+    {
+      "case_id": 1,
+      "args": [
+        [
+         ""
+        ]
+      ],
+      "expect": ""
+    },
+    {
+      "case_id": 2,
+      "args": [
+        [
+         "ab",
+         "abc",
+         "abcd",
+         "abcde"
+        ]
+      ],
+      "expect": "abc"
+    },
+    {
+      "case_id": 3,
+      "args": [
+        [
+         "abc",
+         "a",
+         "b",
+         "c",
+         "d"
+        ]
+      ],
+      "expect": "a"
+    },
+    {
+      "case_id": 4,
+      "args": [
+        [
+         "abc",
+         "a",
+         "b",
+         "c",
+         "d",
+         "",
+         "f",
+         "g"
+        ]
+      ],
+      "expect": "a"
+    },
+    {
+      "case_id": 5,
+      "args": [
+        [
+         "",
+         "a",
+         "b",
+         "c",
+         "d",
+         "e"
+        ]
+      ],
+      "expect": ""
+    },
+    {
+      "case_id": 6,
+      "args": [
+        [
+         "a",
+         "b",
+         "c",
+         "d",
+         "e",
+         "f",
+         "g",
+         "h",
+         "i"
+        ]
+      ],
+      "expect": "a"
+    },
+    {
+      "case_id

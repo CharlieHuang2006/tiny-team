@@ -1,0 +1,26 @@
+```json
+{
+  "task_id": 1426,
+  "entry": "longest_common_prefix",
+  "src": "def longest_common_prefix(words):\n    if not words:\n        return ''\n    prefix = words[0]\n    for word in words[1:]:\n        while word.startswith(prefix):\n            prefix = word\n        if not prefix:\n            return ''\n    return prefix\n",
+  "cases": [
+    {"case_id": 0, "args": [[]], "expect": ""},
+    {"case_id": 1, "args": [[""]], "expect": ""},
+    {"case_id": 2, "args": [["a", "b", "c"]], "expect": "a"},
+    {"case_id": 3, "args": [["a", "b", "c", "d"]], "expect": "a"},
+    {"case_id": 4, "args": [["a", "b", "c", "d", "e"]], "expect": "a"},
+    {"case_id": 5, "args": [["a", "b", "c", "d", "e", "f"]], "expect": "a"},
+    {"case_id": 6, "args": [["a", "b", "c", "d", "e", "f", "g"]], "expect": "a"},
+    {"case_id": 7, "args": [["a", "b", "c", "d", "e", "f", "g", "h"]], "expect": "a"},
+    {"case_id": 8, "args": [["a", "b", "c", "d", "e", "f", "g", "h", "i"]], "expect": "a"},
+    {"case_id": 9, "args": [["a", "b", "c", "d", "e", "f", "g", "h", "i", "j"]], "expect": "a"},
+    {"case_id": 10, "args": [["a", "b", "c", "d", "e", "f", "g", "h", "i", "j", "k"]], "expect": "a"},
+    {"case_id": 11, "args": [["a", "b", "c", "d", "e", "f", "g", "h", "i", "j", "k", "l"]], "expect": "a"},
+    {"case_id": 12, "args": [["a", "b", "c", "d", "e", "f", "g", "h", "i", "j", "k", "l", "m"]], "expect": "a"},
+    {"case_id": 13, "args": [["a", "b", "c", "d", "e", "f", "g", "h", "i", "j", "k", "l", "m", "n"]], "expect": "a"},
+    {"case_id": 14, "args": [["a", "b", "c", "d", "e", "f", "g", "h", "i", "j", "k", "l", "m", "n", "o"]], "expect": "a"},
+    {"case_id": 15, "args": [["a", "b", "c", "d", "e", "f", "g", "h", "i", "j", "k", "l", "m", "n", "o", "p"]], "expect": "a"},
+    {"case_id": 16, "args": [["a", "b", "c", "d", "e", "f", "g", "h", "i", "j", "k", "l", "m", "n", "o", "p", "q"]], "expect": "a"},
+    {"case_id": 17, "args": [["a", "b", "c", "d", "e", "f", "g", "h", "i", "j", "k", "l", "m", "n", "o", "p", "q", "r"]], "expect": "a"},
+    {"case_id": 18, "args": [["a", "b", "c", "d", "e", "f", "g", "h", "i", "j", "k", "l", "m", "n", "o", "p", "q", "r", "s"]], "expect": "a"},
+    {"case_id": 19, "args": [["a

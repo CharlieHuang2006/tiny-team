@@ -1,0 +1,17 @@
+{
+ "name": "16-sha-mismatch-error",
+ "note": "header digest disagrees with what arrived",
+ "entries": [
+  [
+   1,
+   0,
+   "exact",
+   "edeaaff3f1774ad2888673770c6d64097e391bc362d7d6fb34982ddf0efd18cb"
+  ]
+ ],
+ "frames": [
+  "ASQ|16|1|0|4|0000000000000000000000000000000000000000000000000000000000000000\n",
+  "AS1|16|0|1|YWJjCg==\n"
+ ],
+ "reply": "ASR|16|1|0|ERROR|edeaaff3f1774ad2888673770c6d64097e391bc362d7d6fb34982ddf0efd18cb|B"
+}

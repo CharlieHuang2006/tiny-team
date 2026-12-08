@@ -1,0 +1,63 @@
+{
+ "task_id": 1514,
+ "entry": "longest_valid_parens",
+ "src": "def longest_valid_parens(s):\n    n = len(s)\n    best = 0\n    for i in range(n):\n        depth = 0\n        for j in range(i, n):\n            if s[j] == '(':\n                depth += 1\n            else:\n                depth -= 1\n            if depth < 0:\n                break\n            if depth == 0 and j - i + 1 > best:\n                best = j - i + 1\n    return best\n",
+ "cases": [
+  {
+   "case_id": 0,
+   "args": [
+    ""
+   ],
+   "expect": 0
+  },
+  {
+   "case_id": 1,
+   "args": [
+    "("
+   ],
+   "expect": 0
+  },
+  {
+   "case_id": 2,
+   "args": [
+    ")"
+   ],
+   "expect": 0
+  },
+  {
+   "case_id": 3,
+   "args": [
+    "(()"
+   ],
+   "expect": 2
+  },
+  {
+   "case_id": 4,
+   "args": [
+    ")()())"
+   ],
+   "expect": 4
+  },
+  {
+   "case_id": 5,
+   "args": [
+    "()(()"
+   ],
+   "expect": 2
+  },
+  {
+   "case_id": 6,
+   "args": [
+    "()(())"
+   ],
+   "expect": 6
+  },
+  {
+   "case_id": 7,
+   "args": [
+    "()()"
+   ],
+   "expect": 4
+  }
+ ]
+}

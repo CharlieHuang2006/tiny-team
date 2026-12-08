@@ -1,0 +1,1 @@
+{"aid": "M28031", "entry": "clamp_list", "verdict": "DIFF", "witness": [[-5], 0, 10], "ref_out": "list:[0]", "cand_out": "list:[]", "n_tried": 2008, "note": "\u7b2c 4 \u4e2a\u8f93\u5165\u7ed3\u679c\u4e0d\u540c"}

@@ -1,0 +1,11 @@
+# Wireless mini-team variant: the two-unit couple (unchanged) plus the ESP-MESH
+# child + TinyML lane.  Everything else in the matrix build is untouched.
+#
+# The couple lane keeps the two boards locked over UART1; the mesh lane adds a
+# wireless child that talks to the coordinator (classic ESP32 root) over
+# ESP-MESH.  The two lanes are independent: UART1 carries the Lorenz coupling,
+# Wi-Fi carries the team harness.  Enabling Wi-Fi costs some engine throughput
+# (RF interrupts + the mesh stack), which is expected and not measured here.
+CONFIG_BENCH_COUPLE=y
+CONFIG_BENCH_COUPLE_EVERY=16
+CONFIG_BENCH_MESH=y

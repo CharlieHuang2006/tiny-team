@@ -1,0 +1,63 @@
+{
+ "task_id": 25006,
+ "entry": "longest_palindrome_len",
+ "src": "def longest_palindrome_len(s):\n    n = len(s)\n    best = 1\n    for i in range(n):\n        l = i\n        r = i\n        while l >= 0 and r < n and s[l] == s[r]:\n            if r - l + 1 > best:\n                best = r - l + 1\n            l -= 1\n            r += 1\n        l = i\n        r = i + 1\n        while l >= 0 and r < n and s[l] == s[r]:\n            if r - l + 1 > best:\n                best = r - l + 1\n            l -= 1\n            r += 1\n    return best\n",
+ "cases": [
+  {
+   "case_id": 0,
+   "args": [
+    ""
+   ],
+   "expect": 0
+  },
+  {
+   "case_id": 1,
+   "args": [
+    "a"
+   ],
+   "expect": 1
+  },
+  {
+   "case_id": 2,
+   "args": [
+    "ab"
+   ],
+   "expect": 1
+  },
+  {
+   "case_id": 3,
+   "args": [
+    "babad"
+   ],
+   "expect": 3
+  },
+  {
+   "case_id": 4,
+   "args": [
+    "cbbd"
+   ],
+   "expect": 2
+  },
+  {
+   "case_id": 5,
+   "args": [
+    "forgeeksskeegfor"
+   ],
+   "expect": 10
+  },
+  {
+   "case_id": 6,
+   "args": [
+    "abacaba"
+   ],
+   "expect": 7
+  },
+  {
+   "case_id": 7,
+   "args": [
+    "aaaa"
+   ],
+   "expect": 4
+  }
+ ]
+}

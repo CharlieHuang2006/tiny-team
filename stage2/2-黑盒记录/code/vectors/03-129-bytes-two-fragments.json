@@ -1,0 +1,16 @@
+{
+ "name": "03-129-bytes-two-fragments",
+ "note": "one byte past the chunk -> two fragments, one record",
+ "events": [
+  {
+   "at": 1200,
+   "frame": "BB1|3|1700000000000|0|0|0|2|QkJCQkJCQkJCQkJCQkJCQkJCQkJCQkJCQkJCQkJCQkJCQkJCQkJCQkJCQkJCQkJCQkJCQkJCQkJCQkJCQkJCQkJCQkJCQkJCQkJCQkJCQkJCQkJCQkJCQkJCQkJCQkJCQkJCQkJCQkJCQkJCQkJCQkJCQkJCQkJCQkJCQkJCQkI=\n"
+  },
+  {
+   "at": 1200,
+   "frame": "BB1|3|1700000000000|0|0|1|2|Qg==\n"
+  }
+ ],
+ "records": 1,
+ "sha256": "270548bd1597ff32b17b225f7dab81cb801384abf2f4e47fccb69a94f182695c"
+}

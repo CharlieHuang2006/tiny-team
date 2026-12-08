@@ -1,0 +1,77 @@
+{
+ "batches": 1,
+ "coded_ok": 0,
+ "jsonl": "raw/T-03-dbg-w5.jsonl",
+ "name": "dbg-w5",
+ "per_batch": [
+  {
+   "arrived": {
+    "max": 0,
+    "median": 0.0,
+    "min": 0,
+    "n": 2
+   },
+   "block_rows": 5,
+   "coded_attempts": 2,
+   "coded_ok": 0,
+   "coded_t_all_s": {
+    "n": 0
+   },
+   "coded_t_k_s": {
+    "n": 0
+   },
+   "decode_ms": {
+    "n": 0
+   },
+   "direct_bytes": {
+    "max": 159,
+    "median": 159.0,
+    "min": 159,
+    "n": 2
+   },
+   "direct_ok": 0,
+   "direct_t_s": {
+    "n": 0
+   },
+   "encoding": "parity",
+   "k": 2,
+   "line_bytes_here": 159,
+   "line_cap_bytes": 254,
+   "local_ms": {
+    "max": 0.042,
+    "median": 0.039,
+    "min": 0.035,
+    "n": 2
+   },
+   "max_block_rows_here": 10,
+   "max_cells_per_shard": 64,
+   "n": 3,
+   "physical_copies": {
+    "max": 0,
+    "median": 0.0,
+    "min": 0,
+    "n": 2
+   },
+   "redundancy": 1.5,
+   "rejected": {
+    "max": 0,
+    "median": 0.0,
+    "min": 0,
+    "n": 2
+   },
+   "req_bytes": {
+    "max": 156,
+    "median": 156.0,
+    "min": 156,
+    "n": 2
+   },
+   "runs": 2,
+   "seed": 20261128,
+   "task": "mv",
+   "to_local": [],
+   "vec_len": 4
+  }
+ ],
+ "runs": 2,
+ "runs_per_batch": 2
+}

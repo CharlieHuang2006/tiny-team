@@ -1,0 +1,1 @@
+{"aid": "M28042", "entry": "reverse_words", "verdict": "DIFF", "witness": ["ab c"], "ref_out": "str:'c ab'", "cand_out": "str:'ab c'", "n_tried": 2011, "note": "\u7b2c 3 \u4e2a\u8f93\u5165\u7ed3\u679c\u4e0d\u540c"}

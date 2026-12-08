@@ -1,0 +1,68 @@
+{
+ "task_id": 28018,
+ "entry": "second_largest",
+ "src": "def second_largest(nums):\n    if len(nums) < 2: return None\n    max = nums[0]\n    for num in nums[1:]:\n        if num > max:\n            max = num\n    return max\n",
+ "cases": [
+  {
+   "case_id": 0,
+   "args": [
+    []
+   ],
+   "expect": null
+  },
+  {
+   "case_id": 1,
+   "args": [
+    [
+     5,
+     5,
+     5
+    ]
+   ],
+   "expect": null
+  },
+  {
+   "case_id": 2,
+   "args": [
+    [
+     3,
+     1,
+     2
+    ]
+   ],
+   "expect": 2
+  },
+  {
+   "case_id": 3,
+   "args": [
+    [
+     -1,
+     -2
+    ]
+   ],
+   "expect": -2
+  },
+  {
+   "case_id": 4,
+   "args": [
+    [
+     10,
+     10,
+     9
+    ]
+   ],
+   "expect": 9
+  },
+  {
+   "case_id": 5,
+   "args": [
+    [
+     1,
+     2,
+     2
+    ]
+   ],
+   "expect": 1
+  }
+ ]
+}

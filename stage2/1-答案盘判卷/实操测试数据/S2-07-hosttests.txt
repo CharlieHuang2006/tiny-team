@@ -1,0 +1,6 @@
+# S2-07 host C tests
+ok: 13 frame vectors, 3 receipts, 2 spoof, 7 normal, dedup
+all checks passed (25 vectors, 0 failed)
+all checks passed (39 checks, 0 failed)
+  ok   asm: duplicate fragment kept once
+== all checks passed (0 failed) ==

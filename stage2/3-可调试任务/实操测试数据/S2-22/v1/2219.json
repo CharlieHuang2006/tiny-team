@@ -1,0 +1,15 @@
+{
+  "task_id": 2219,
+  "entry": "count_substring",
+  "src": "def count_substring(s, sub):\n    if sub == \"\":\n        return -1\n    n = 0\n    i = 0\n    k = len(sub)\n    while i + k <= len(s):\n        if s[i:i + k] == sub:\n            n += 1\n            i += k\n        else:\n            i += 1\n    return n\n",
+  "cases": [
+    {"case_id": 0, "args": ["aaaa", "aa"], "expect": 2},
+    {"case_id": 1, "args": ["abcabc", "abc"], "expect": 2},
+    {"case_id": 2, "args": ["hello", "l"], "expect": 2},
+    {"case_id": 3, "args": ["hello", "z"], "expect": 0},
+    {"case_id": 4, "args": ["abc", "abcd"], "expect": 0},
+    {"case_id": 5, "args": ["banana", "ana"], "expect": 1},
+    {"case_id": 6, "args": ["", "a"], "expect": 0},
+    {"case_id": 7, "args": ["aaa", ""], "expect": -1}
+  ]
+}

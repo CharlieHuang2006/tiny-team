@@ -1,0 +1,118 @@
+```sh
+cd "mini-team/Project Stage 2/3-可调试任务/code"
+python3 task_check.py /path/to/your_task.json
+```
+
+### 标准任务格式
+
+标准任务格式包括四个键：
+
+```json
+{
+  "task_id": 7,
+  "entry": "count_char",
+  "src": "def count_char(s, ch):\n    n = 0\n    ...\n",
+  "cases": [
+    {"case_id": 0, "args": ["", "a"], "expect": 0},
+    {"case_id": 1, "args": ["aaa", "a"], "expect": 3}
+  ]
+}
+```
+
+## 7. 示例
+
+#### 1. `count_char` 函数
+
+`src` 是 `def count_char(s, ch):\n    n = 0\n    ...\n`
+
+#### 2. `sum_even` 函数
+
+`src` 是 `def sum_even(nums):\n    total = 0\n    for x in nums:\n        if x % 2 == 0:\n            total += x\n    return total\n`
+
+#### 3. `count_char` 函数
+
+`src` 是 `def count_char(s, ch):\n    n = 0\n    ...\n`
+
+#### 4. `count_char` 函数
+
+`src` 是 `def count_char(s, ch):\n    n = 0\n    ...\n`
+
+#### 5. `sum_even` 函数
+
+`src` 是 `def sum_even(nums):\n    total = 0\n    for x in nums:\n        if x % 2 == 0:\n            total += x\n    return total\n`
+
+#### 6. `sum_char` 函数
+
+`src` 是 `def count_char(s, ch):\n    n = 0\n    ...\n`
+
+#### 7. `sum_char` 函数
+
+`src` 是 `def count_char(s, ch):\n    n = 0\n    ...\n`
+
+#### 8. `sum_char` 函数
+
+`src` 是 `def count_char(s, ch):\n    n = 0\n    ...\n`
+
+#### 9. `sum_char` 函数
+
+`src` 是 `def count_char(s, ch):\n    n = 0\n    ...\n`
+
+#### 10. `sum_char` 函数
+
+`src` 是 `def count_char(s, ch):\n    n = 0\n    ...\n`
+
+#### 11. `sum_char` 函数
+
+`src` 是 `def count_char(s, ch):\n    n = 0\n    ...\n`
+
+#### 12. `sum_char` 函数
+
+`src` 是 `def count_char(s, ch):\n    n = 0\n    ...\n`
+
+#### 13. `sum_char` 函数
+
+`src` 是 `def count_char(s, ch):\n    n = 0\n    ...\n`
+
+#### 14. `sum_char` 函数
+
+`src` 是 `def count_char(s, ch):\n    n = 0\n    ...\n`
+
+#### 15. `sum_char` 函数
+
+`src` 是 `def count_char(s, ch):\n    n = 0\n    ...\n`
+
+#### 16. `sum_char` 函数
+
+`src` 是 `def count_char(s, ch):\n    n = 0\n    ...\n`
+
+#### 17. `sum_char` 函数
+
+`src` 是 `def count_char(s, ch):\n    n = 0\n    ...\n`
+
+#### 18. `sum_char` 函数
+
+`src` 是 `def count_char(s, ch):\n    n = 0\n    ...\n`
+
+#### 19. `sum_char` 函数
+
+`src` 是 `def count_char(s, ch):\n    n = 0\n    ...\n`
+
+#### 20. `sum_char` 函数
+
+`src` 是 `def count_char(s, ch):\n    n = 0\n    ...\n`
+
+#### 21. `sum_char` 函数
+
+`src` 是 `def count_char(s, ch):\n    n = 0\n    ...\n`
+
+#### 22. `sum_char` 函数
+
+`src` 是 `def count_char(s, ch):\n    n = 0\n    ...\n`
+
+#### 23. `sum_char` 函数
+
+`src` 是 `def count_char(s, ch):\n    n = 0\n    ...\n`
+
+#### 24. `sum_char` 函数
+
+`src` 是 `def count_char(s, ch):\n    n = 0\n

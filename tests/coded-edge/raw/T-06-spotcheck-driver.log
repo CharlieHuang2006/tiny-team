@@ -1,0 +1,6 @@
+coordinator off=0x0 0x8000 identical PASS
+coordinator off=0x7f0000 0x10000 identical PASS
+A off=0x0 0x8000 identical PASS
+A off=0x3f0000 0x10000 identical PASS
+B off=0x0 0x8000 identical PASS
+B off=0x7f0000 0x10000 identical PASS

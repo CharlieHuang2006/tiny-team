@@ -1,0 +1,133 @@
+```json
+{
+  "task_id": 1,
+  "entry": "count_char",
+  "src": "def count_char(s, ch):\n    n = 0\n    for c in s:\n        if c == ch:\n            n += 1\n    return n\n",
+  "cases": [
+    {"case_id": 0, "args": ["", "a"], "expect": 0},
+    {"case_id": 1, "args": ["aaa", "a"], "expect": 3}
+  ]
+}
+``` === 交完这个任务，再交一个任务 ===
+
+```json
+{
+  "task_id": 2,
+  "entry": "f",
+  "src": "def f(a):\n    return a\n",
+  "cases": [
+    {"case_id": 0, "args": [2], "expect": 2}
+  ]
+}
+``` === 交完这个任务，再交一个任务 ===
+
+```json
+{
+  "task_id": 3,
+  "entry": "f",
+  "src": "def f(a):\n    return a\n",
+  "cases": [
+    {"case_id": 0, "args": [2], "expect": 2}
+  ]
+}
+``` === 交完这个任务，再交一个任务 ===
+
+```json
+{
+  "task_id": 4,
+  "entry": "f",
+  "src": "def f(a):\n    return a\n",
+  "cases": [
+    {"case_id": 0, "args": [2], "expect": 2}
+  ]
+}
+``` === 交完这个任务，再交一个任务 ===
+
+```json
+{
+  "task_id": 5,
+  "entry": "f",
+  "src": "def f(a):\n    return a\n",
+  "cases": [
+    {"case_id": 0, "args": [2], "expect": 2}
+  ]
+}
+``` === 交完这个任务，再交一个任务 ===
+
+```json
+{
+  "task_id": 6,
+  "entry": "f",
+  "src": "def f(a):\n    return a\n",
+  "cases": [
+    {"case_id": 0, "args": [2], "expect": 2}
+  ]
+}
+``` === 交完这个任务，再交一个任务 ===
+
+```json
+{
+  "task_id": 7,
+  "entry": "count_char",
+  "src": "def count_char(s, ch):\n    n = 0\n    for c in s:\n        if c == ch:\n            n += 1\n    return n\n",
+  "cases": [
+    {"case_id": 0, "args": ["", "a"], "expect": 0},
+    {"case_id": 1, "args": ["aaa", "a"], "expect": 3}
+  ]
+}
+``` === 交完这个任务，再交一个任务 ===
+
+```json
+{
+  "task_id": 8,
+  "entry": "f",
+  "src": "def f(a):\n    return a\n",
+  "cases": [
+    {"case_id": 0, "args": [2], "expect": 2}
+  ]
+}
+``` === 交完这个任务，再交一个任务 ===
+
+```json
+{
+  "task_id": 9,
+  "entry": "f",
+  "src": "def f(a):\n    return a\n",
+  "cases": [
+    {"case_id": 0, "args": [2], "expect": 2}
+  ]
+}
+``` === 交完这个任务，再交一个任务 ===
+
+```json
+{
+  "task_id": 10,
+  "entry": "f",
+  "src": "def f(a):\n    return a\n",
+  "cases": [
+    {"case_id": 0, "args": [2], "expect": 2}
+  ]
+}
+``` === 交完这个任务，再交一个任务 ===
+
+```json
+{
+  "task_id": 11,
+  "entry": "f",
+  "src": "def f(a):\n    return a\n",
+  "cases": [
+    {"case_id": 0, "args": [2], "expect": 2}
+  ]
+}
+``` === 交完这个任务，再交一个任务 ===
+
+```json
+{
+  "task_id": 12,
+  "entry": "f",
+  "src": "def f(a):\n    return a\n",
+  "cases": [
+    {"case_id": 0, "args": [2], "expect": 2}
+  ]
+}
+``` === 交完这个任务，再交一个任务 ===

@@ -1,0 +1,26 @@
+```json
+{
+  "task_id": 1422,
+  "entry": "longest_palindrome_len",
+  "src": "def longest_palindrome_len(s):\n    if len(s) <= 1:\n        return len(s)\n    else:\n        s = s[::-1]\n        for i in range(len(s)):\n            if s[i] == s[i+1]:\n                return len(s)\n    return len(s)\n",
+    "cases": [
+      {"case_id": 0, "args": ["a"], "expect": 1},
+      {"case_id": 1, "args": ["a", "b"], "expect": 2},
+      {"case_id": 2, "args": ["a", "b", "c"], "expect": 3},
+      {"case_id": 3, "args": ["a", "b", "c", "d"], "expect": 4},
+      {"case_id": 4, "args": ["a", "b", "c", "d", "e"], "expect": 5},
+      {"case_id": 5, "args": ["a", "b", "c", "d", "e", "f"], "expect": 6},
+      {"case_id": 6, "args": ["a", "b", "c", "d", "e", "f", "g"], "expect": 7},
+      {"case_id": 7, "args": ["a", "b", "c", "d", "e", "f", "g", "h"], "expect": 8},
+      {"case_id": 8, "args": ["a", "b", "c", "d", "e", "f", "g", "h", "i"], "expect": 9},
+      {"case_id": 9, "args": ["a", "b", "c", "d", "e", "f", "g", "h", "i", "j"], "expect": 10},
+      {"case_id": 10, "args": ["a", "b", "c", "d", "e", "f", "g", "h", "i", "j", "k"], "expect": 11},
+      {"case_id": 11, "args": ["a", "b", "c", "d", "e", "f", "g", "h", "i", "j", "k", "l"], "expect": 12},
+      {"case_id": 12, "args": ["a", "b", "c", "d", "e", "f", "g", "h", "i", "j", "k", "l", "m"], "expect": 13},
+      {"case_id": 13, "args": ["a", "b", "c", "d", "e", "f", "g", "h", "i", "j", "k", "l", "m", "n"], "expect": 14},
+      {"case_id": 14, "args": ["a", "b", "c", "d", "e", "f", "g", "h", "i", "j", "k", "l", "m", "n", "o"], "expect": 15},
+      {"case_id": 15, "args": ["a", "b", "c", "d", "e", "f", "g", "h", "i", "j", "k", "l", "m", "n", "o", "p"], "expect": 16},
+      {"case_id": 16, "args": ["a", "b", "c", "d", "e", "f", "g", "h", "i", "j", "k", "l", "m", "n", "o", "p", "q"], "expect": 17},
+      {"case_id": 17, "args": ["a", "b", "c", "d", "e", "f", "g", "h", "i", "j", "k", "l", "m", "n", "o", "p", "q", "r"], "expect": 18},
+      {"case_id": 18, "args": ["a", "b", "c", "d", "e", "f", "g", "h", "i", "j", "k", "l", "m", "n", "o", "p", "q", "r", "s"], "expect": 19},
+      {"case_id

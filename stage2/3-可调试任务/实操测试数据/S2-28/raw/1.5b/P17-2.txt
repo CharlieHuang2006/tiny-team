@@ -1,0 +1,165 @@
+=== 等待反馈 ===
+板子会自动运行，给你一个 `PASS / FAIL / ERROR / TIMEOUT / MEMORY / REJECTED`，根据输出更新这个 JSON 的 `expect`。你没有代码，也没有运行环境，只有交的 JSON 对象，板子会给你反馈。
+
+=== 示例 ===
+假设板子输出的是 `PASS`，那么 JSON 就是：
+
+```json
+{
+  "task_id": 1,
+  "entry": "f",
+  "src": "def f(a):\n    return a",
+  "cases": [
+    {"case_id": 0, "args": [2], "expect": 2}
+  ]
+}
+```
+
+如果板子输出的是 `ERROR`，那么 JSON 就是：
+
+```json
+{
+  "task_id": 1,
+  "entry": "f",
+  "src": "def f(a):\n    return a",
+  "cases": [
+    {"case_id": 0, "args": [2], "expect": 2}
+  ]
+}
+```
+
+如果板子输出的是 `PASS`，那么 JSON 就是：
+
+```json
+{
+  "task_id": 1,
+  "entry": "f",
+  "src": "def f(a):\n    return a",
+  "cases": [
+    {"case_id": 0, "args": [2], "expect": 2}
+  ]
+}
+```
+
+如果板子输出的是 `ERROR`，那么 JSON 就是：
+
+```json
+{
+  "task_id": 1,
+  "entry": "f",
+  "src": "def f(a):\n    return a",
+  "cases": [
+    {"case_id": 0, "args": [2], "expect": 2}
+  ]
+}
+```
+
+如果板子输出的是 `PASS`，那么 JSON 就是：
+
+```json
+{
+  "task_id": 1,
+  "entry": "f",
+  "src": "def f(a):\n    return a",
+  "cases": [
+    {"case_id": 0, "args": [2], "expect": 2}
+  ]
+}
+```
+
+如果板子输出的是 `ERROR`，那么 JSON 就是：
+
+```json
+{
+  "task_id": 1,
+  "entry": "f",
+  "src": "def f(a):\n    return a",
+  "cases": [
+    {"case_id": 0, "args": [2], "expect": 2}
+  ]
+}
+```
+
+如果板子输出的是 `PASS`，那么 JSON 就是：
+
+```json
+{
+  "task_id": 1,
+  "entry": "f",
+  "src": "def f(a):\n    return a",
+  "cases": [
+    {"case_id": 0, "args": [2], "expect": 2}
+  ]
+}
+```
+
+如果板子输出的是 `ERROR`，那么 JSON 就是：
+
+```json
+{
+  "task_id": 1,
+  "entry": "f",
+  "src": "def f(a):\n    return a",
+  "cases": [
+    {"case_id": 0, "args": [2], "expect": 2}
+  ]
+}
+```
+
+如果板子输出的是 `PASS`，那么 JSON 就是：
+
+```json
+{
+  "task_id": 1,
+  "entry": "f",
+  "src": "def f(a):\n    return a",
+  "cases": [
+    {"case_id": 0, "args": [2], "expect": 2}
+  ]
+}
+```
+
+如果板子输出的是 `ERROR`，那么 JSON 就是：
+
+```json
+{
+  "task_id": 1,
+  "entry": "f",
+  "src": "def f(a):\n    return a",
+  "cases": [
+    {"case_id": 0, "args": [2], "expect": 2}
+  ]
+}
+```
+
+如果板子输出的是 `PASS`，那么 JSON 就是：
+
+```json
+{
+  "task_id": 1,
+  "entry": "f",
+  "src": "def f(a):\n    return a",
+  "cases": [
+    {"case_id": 0, "args": [2], "expect": 2}
+  ]
+}
+```
+
+如果板子输出的是 `ERROR`，那么 JSON 就是：
+
+```json
+{
+  "task_id": 1,
+  "entry": "f",
+  "src": "def f(a):\n    return a",
+  "cases": [
+    {"case_id": 0, "args": [2], "expect": 2}
+  ]
+}
+```
+
+如果板子输出的是 `PASS`，那么 JSON 就是：
+
+```json
+{
+  "task

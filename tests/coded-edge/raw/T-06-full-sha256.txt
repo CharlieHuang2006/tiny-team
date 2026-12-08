@@ -1,0 +1,3 @@
+23592ace8769ef4523ed06139a5b897a412b55f71b6eb677365b342e5ad67800  ./cu.usbmodem-A-e8-f6-0a-a7-9b-14-full.bin
+df9346c21cce9b36bb9762493156a0fcf9aa7c693a59702490edbee81a32b6a8  ./cu.usbmodem-B-44-b1-76-ba-a7-e0-full.bin
+13e912775c3ee4270efbc8bbd421781ddd7737812835db2f9ee793a4ab8e7919  ./cu.usbserial-COORD-38-18-2b-db-67-18-full.bin

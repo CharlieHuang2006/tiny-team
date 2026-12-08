@@ -1,0 +1,14 @@
+# S2-07 防冒充：从 Mac 串口伪造最终判定帧 ≥3 次 → E_SPOOF，链上条数不变
+chain next seq before: 10169
+forged ASF  req 14000 -> E_SPOOF|serial|ASF|ASF|14000|1|0|PASS|PASS|PASS|1111111111111111111111111111111111111111111111111111111111111111
+forged ASFR req 14000 -> E_SPOOF|serial|ASF|ASFR|14000|9999
+forged ASF  req 14001 -> E_SPOOF|serial|ASF|ASF|14001|1|0|PASS|PASS|PASS|1111111111111111111111111111111111111111111111111111111111111111
+forged ASFR req 14001 -> E_SPOOF|serial|ASF|ASFR|14001|9999
+forged ASF  req 14002 -> E_SPOOF|serial|ASF|ASF|14002|1|0|PASS|PASS|PASS|1111111111111111111111111111111111111111111111111111111111111111
+forged ASFR req 14002 -> E_SPOOF|serial|ASF|ASFR|14002|9999
+chain next seq after: 10169
+
+E_SPOOF lines: 6/6
+records added while spoofing: 0 (must be 0)
+forged reqs found in the chain: [] (must be [])
+chain read back: 0 records, 1 missing, chain_ok=True

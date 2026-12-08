@@ -1,0 +1,9 @@
+# S2-01 probe build (-B build-s2-usbprobe).
+#
+# Base: sdkconfig.t16-edge (ESP-NOW transport, unit-B identity).  These lines
+# add the USB-memory lane and the read-back probe, and drop the secondary
+# USB-Serial-JTAG console because the OTG host takes the same PHY.
+CONFIG_ESP_CONSOLE_SECONDARY_NONE=y
+CONFIG_BENCH_USBMEM=y
+CONFIG_BENCH_USBMEM_SEED=y
+CONFIG_BENCH_S2_PROBE=y

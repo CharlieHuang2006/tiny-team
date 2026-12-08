@@ -1,0 +1,8 @@
+{"task_id": 1326, "entry": "sum_by_depth", "src": "def sum_by_depth(container):\n    if len(container) == 0:\n        return []\n    totals = []\n    fill_depth(container, 0, totals)\n    return totals\n\n\ndef fill_depth(container, level, totals):\n    while len(totals) <= level:\n        totals.append(0)\n    for item in container:\n        if isinstance(item, list):\n            fill_depth(item, level + 1, totals)\n        else:\n            totals[level] += item\n", "cases": [
+{"case_id": 0, "args": [[]], "expect": []},
+{"case_id": 1, "args": [[1, 2]], "expect": [3]},
+{"case_id": 2, "args": [[1, [2, 3]]], "expect": [1, 5]},
+{"case_id": 3, "args": [[[1], [2]]], "expect": [0, 3]},
+{"case_id": 4, "args": [[1, [2, [3]]]], "expect": [1, 2, 3]},
+{"case_id": 5, "args": [[-1, [-2, 5]]], "expect": [-1, 3]}
+]}

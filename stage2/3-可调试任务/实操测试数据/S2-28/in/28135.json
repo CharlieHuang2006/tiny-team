@@ -1,0 +1,56 @@
+{
+ "task_id": 28135,
+ "entry": "collapse_adjacent",
+ "src": "def collapse_adjacent(s):\n    if len(s) <= 1:\n        return s\n    else:\n        for i in range(len(s) - 1):\n            if s[i] == s[i + 1]:\n                s = s[:i] + s[i + 2:] + s[i + 1]\n                break\n        return s\n",
+ "cases": [
+  {
+   "case_id": 0,
+   "args": [
+    ""
+   ],
+   "expect": ""
+  },
+  {
+   "case_id": 1,
+   "args": [
+    "a"
+   ],
+   "expect": "a"
+  },
+  {
+   "case_id": 2,
+   "args": [
+    "abbaca"
+   ],
+   "expect": "ca"
+  },
+  {
+   "case_id": 3,
+   "args": [
+    "abba"
+   ],
+   "expect": ""
+  },
+  {
+   "case_id": 4,
+   "args": [
+    "aaaa"
+   ],
+   "expect": ""
+  },
+  {
+   "case_id": 5,
+   "args": [
+    "abcde"
+   ],
+   "expect": "abcde"
+  },
+  {
+   "case_id": 6,
+   "args": [
+    "aab"
+   ],
+   "expect": "b"
+  }
+ ]
+}

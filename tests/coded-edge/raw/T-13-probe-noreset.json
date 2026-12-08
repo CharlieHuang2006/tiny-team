@@ -1,0 +1,148 @@
+{
+ "burst": [],
+ "mac": "02:00:00:00:00:01",
+ "port": "/dev/cu.usbserial-COORD",
+ "runs": [
+  {
+   "dt": null,
+   "id": 8000,
+   "note": "no reply within 6 s (unknown, not 0)",
+   "ok": null,
+   "req_bytes": 237,
+   "run": 0,
+   "stale": 0
+  },
+  {
+   "dt": null,
+   "id": 8001,
+   "note": "no reply within 6 s (unknown, not 0)",
+   "ok": null,
+   "req_bytes": 237,
+   "run": 1,
+   "stale": 0
+  },
+  {
+   "dt": null,
+   "id": 8002,
+   "note": "no reply within 6 s (unknown, not 0)",
+   "ok": null,
+   "req_bytes": 237,
+   "run": 2,
+   "stale": 0
+  },
+  {
+   "dt": null,
+   "id": 8003,
+   "note": "no reply within 6 s (unknown, not 0)",
+   "ok": null,
+   "req_bytes": 237,
+   "run": 3,
+   "stale": 0
+  },
+  {
+   "dt": null,
+   "id": 8004,
+   "note": "no reply within 6 s (unknown, not 0)",
+   "ok": null,
+   "req_bytes": 237,
+   "run": 4,
+   "stale": 0
+  },
+  {
+   "dt": null,
+   "id": 8005,
+   "note": "no reply within 6 s (unknown, not 0)",
+   "ok": null,
+   "req_bytes": 237,
+   "run": 5,
+   "stale": 0
+  },
+  {
+   "dt": null,
+   "id": 8006,
+   "note": "no reply within 6 s (unknown, not 0)",
+   "ok": null,
+   "req_bytes": 237,
+   "run": 6,
+   "stale": 0
+  },
+  {
+   "dt": null,
+   "id": 8007,
+   "note": "no reply within 6 s (unknown, not 0)",
+   "ok": null,
+   "req_bytes": 237,
+   "run": 7,
+   "stale": 0
+  },
+  {
+   "dt": null,
+   "id": 8008,
+   "note": "no reply within 6 s (unknown, not 0)",
+   "ok": null,
+   "req_bytes": 237,
+   "run": 8,
+   "stale": 0
+  },
+  {
+   "dt": null,
+   "id": 8009,
+   "note": "no reply within 6 s (unknown, not 0)",
+   "ok": null,
+   "req_bytes": 237,
+   "run": 9,
+   "stale": 0
+  },
+  {
+   "dt": null,
+   "id": 8010,
+   "note": "no reply within 6 s (unknown, not 0)",
+   "ok": null,
+   "req_bytes": 237,
+   "run": 10,
+   "stale": 0
+  },
+  {
+   "dt": null,
+   "id": 8011,
+   "note": "no reply within 6 s (unknown, not 0)",
+   "ok": null,
+   "req_bytes": 237,
+   "run": 11,
+   "stale": 0
+  },
+  {
+   "dt": null,
+   "id": 8012,
+   "note": "no reply within 6 s (unknown, not 0)",
+   "ok": null,
+   "req_bytes": 237,
+   "run": 12,
+   "stale": 0
+  },
+  {
+   "dt": null,
+   "id": 8013,
+   "note": "no reply within 6 s (unknown, not 0)",
+   "ok": null,
+   "req_bytes": 237,
+   "run": 13,
+   "stale": 0
+  },
+  {
+   "dt": null,
+   "id": 8014,
+   "note": "no reply within 6 s (unknown, not 0)",
+   "ok": null,
+   "req_bytes": 237,
+   "run": 14,
+   "stale": 0
+  }
+ ],
+ "summary": {
+  "n_replied": 0,
+  "n_singles": 15,
+  "n_value_ok": 0
+ },
+ "tag": "t13-noreset"
+}

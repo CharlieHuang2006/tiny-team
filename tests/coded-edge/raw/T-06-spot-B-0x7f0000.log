@@ -1,0 +1,36 @@
+esptool v5.6.0
+Serial port /dev/cu.usbmodem-B:
+Connecting....
+Detecting chip type... ESP32-S3
+Connected to ESP32-S3 on /dev/cu.usbmodem-B:
+Chip type:          ESP32-S3 (QFN56) (revision v0.2)
+Features:           Wi-Fi, BT 5 (LE), Dual Core + LP Core, 240MHz, Embedded PSRAM 8MB (AP_3v3)
+Crystal frequency:  40MHz
+MAC:                02:00:00:00:00:03
+
+Uploading stub flasher...
+Running stub flasher...
+Stub flasher running.
+Changing baud rate to 230400...
+Changed.
+
+Configuring flash size...
+Reading from 0x007f1000 ━╸                               6.2% 4.00kB/64.00kB [0s] 
+Reading from 0x007f2000 ━━━╸                            12.5% 8.00kB/64.00kB [0s] 
+Reading from 0x007f3000 ━━━━━╸                          18.8% 12.00kB/64.00kB [0s] 
+Reading from 0x007f4000 ━━━━━━━╸                        25.0% 16.00kB/64.00kB [0s] 
+Reading from 0x007f5000 ━━━━━━━━━                       31.2% 20.00kB/64.00kB [0s] 
+Reading from 0x007f6000 ━━━━━━━━━━━                     37.5% 24.00kB/64.00kB [1s] 
+Reading from 0x007f7000 ━━━━━━━━━━━━━                   43.8% 28.00kB/64.00kB [1s] 
+Reading from 0x007f8000 ━━━━━━━━━━━━━━━                 50.0% 32.00kB/64.00kB [1s] 
+Reading from 0x007f9000 ━━━━━━━━━━━━━━━━╸               56.2% 36.00kB/64.00kB [1s] 
+Reading from 0x007fa000 ━━━━━━━━━━━━━━━━━━╸             62.5% 40.00kB/64.00kB [1s] 
+Reading from 0x007fb000 ━━━━━━━━━━━━━━━━━━━━╸           68.8% 44.00kB/64.00kB [2s] 
+Reading from 0x007fc000 ━━━━━━━━━━━━━━━━━━━━━━╸         75.0% 48.00kB/64.00kB [2s] 
+Reading from 0x007fd000 ━━━━━━━━━━━━━━━━━━━━━━━━        81.2% 52.00kB/64.00kB [2s] 
+Reading from 0x007fe000 ━━━━━━━━━━━━━━━━━━━━━━━━━━      87.5% 56.00kB/64.00kB [2s] 
+Reading from 0x007ff000 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━    93.8% 60.00kB/64.00kB [2s] 
+Reading from 0x00800000 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 100.0% 64.00kB/64.00kB [3s] 
+Read 65536 bytes from 0x007f0000 in 3.1 seconds (171.1 kbit/s) to '/var/folders/x2/4lt__6_x023gbb3r2n93mhv00000gn/T/tmp.KoMTSR5mun/B-0x7f0000.bin'.
+
+Hard resetting via RTS pin...

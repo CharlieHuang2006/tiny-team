@@ -1,0 +1,62 @@
+entries: 52 candidates: 269
+ref binary_gap               inputs=2020 0.0s
+ref caesar_shift             inputs=2012 0.1s
+ref clamp_list               inputs=2008 0.2s
+ref coin_change_ways         inputs=2012 0.1s
+ref collapse_adjacent        inputs=2014 0.1s
+ref compress                 inputs=2013 0.1s
+ref count_divisors           inputs=2015 0.0s
+ref count_inversions         inputs=2013 0.2s
+ref count_islands            inputs=2011 0.5s
+ref count_leaves             inputs=2009 0.1s
+ref count_primes_below       inputs=2014 0.4s
+ref count_substr             inputs=2013 0.1s
+ref count_vowels             inputs=2012 0.1s
+ref digit_root               inputs=2013 0.0s
+ref digit_sum                inputs=2012 0.0s
+ref edit_distance            inputs=2014 0.1s
+ref eval_expr                inputs=2017 0.0s
+ref flatten_sum              inputs=2011 0.1s
+ref insert_interval          inputs=2012 0.0s
+ref int_to_base              inputs=2018 0.0s
+ref int_to_roman             inputs=2018 0.0s
+ref interval_intersection    inputs=2012 0.1s
+ref is_armstrong             inputs=2018 0.0s
+ref is_palindrome            inputs=2014 0.1s
+ref justify_lines            inputs=2012 0.3s
+ref lcm                      inputs=2014 0.0s
+ref lcs_len                  inputs=2012 0.3s
+ref lis_len                  inputs=2014 0.2s
+ref longest_common_prefix    inputs=2013 1.0s
+ref longest_palindrome_len   inputs=2012 0.2s
+ref longest_valid_parens     inputs=2015 0.3s
+ref longest_word             inputs=2013 0.1s
+ref max_depth                inputs=2012 0.1s
+ref max_gap                  inputs=2012 0.1s
+ref max_subarray_sum         inputs=2013 0.1s
+ref merge_intervals          inputs=2013 0.1s
+ref min_add_to_valid         inputs=2014 0.1s
+ref remove_dups              inputs=2010 0.1s
+ref remove_outer_parens      inputs=2010 0.1s
+ref reverse_words            inputs=2011 0.1s
+ref roman_to_int             inputs=2018 0.0s
+ref rotate90                 inputs=2011 0.2s
+ref run_length_encode        inputs=2011 0.1s
+ref second_largest           inputs=2017 0.1s
+ref simplify_path            inputs=2015 0.1s
+ref spiral_order             inputs=2012 0.2s
+ref sum_by_depth             inputs=2012 0.1s
+ref sum_multiples            inputs=2017 0.0s
+ref swap_case                inputs=2013 0.1s
+ref title_words              inputs=2013 0.1s
+ref total_covered            inputs=2012 0.1s
+ref transpose                inputs=2012 0.2s
+static done: 154 flagged, 131 to run
+slice paths: str=7 seq=3 runtime=1
+ran 20/131
+ran 40/131
+ran 60/131
+ran 80/131
+ran 100/131
+ran 120/131
+verdicts: {'INVALID': 138, 'SUBSET': 16, 'SAME': 21, 'DIFF': 94}

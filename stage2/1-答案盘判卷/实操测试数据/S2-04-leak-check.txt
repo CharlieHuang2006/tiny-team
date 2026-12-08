@@ -1,0 +1,6 @@
+# S2-04 leak check: does any expected answer appear where it must not?
+# searched: ans.bin (the card library), the dry-run label file, the unit-test log
+
+# expected outputs searched: 7 (>= 8 bytes each); hits: 0
+# reply lines structurally checked: 150; lines with extra fields or forbidden tokens: 0
+# ans.bin bytes: 2432; sha256 field is the only per-case payload

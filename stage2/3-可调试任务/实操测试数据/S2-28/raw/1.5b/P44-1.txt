@@ -1,0 +1,123 @@
+例如：`{"task_id": 7, "entry": "count_char", "src": "def count_char(s, ch):\n    n = 0\n    ...\n", "cases": [{"case_id": 0, "args": ["", "a"], "expect": 0}, {"case_id": 1, "args": ["aaa", "a"], "expect": 3}]}`
+=== 这道题的参考模型（参考模型的 spec 不进 JSON，和 JSON 一起交）===
+```
+# 1418 spiral_order
+
+- 函数：spiral_order(matrix)
+- 做什么：把矩阵里的元素按顺时针螺旋顺序（从左上角出发，先向右，到边就顺时针转向）排成一个列表返回。
+- 输入范围：matrix 是矩形的二维整数列表（每行长度相同），行数 0..20，列数 0..20，元素 -1000..1000。不要求方阵（可以是 1 行或 1 列）。
+- 判定规则：
+  - 顺序：右 -> 下 -> 左 -> 上 -> 再右，逐层向内，直到元素全部取完。
+  - 每一层走到边界或已取过的元素就转向（不能重复取）。
+- 边界怎么算：
+  - 空矩阵（[]）-> 空列表 []。
+  - 只有一行 -> 就是那一行从左到右。
+  - 只有一列 -> 就是那一列从上到下。
+  - 1x1 -> 单个元素。
+- 返回：list（长度 = 元素总数）。
+
+=== 这道题的可见用例（visible.json）===
+{
+ "entry": "spiral_order",
+ "visible_cases": [
+  {
+   "case_id": 0,
+   "args": [
+    []
+   ],
+   "expect": []
+  },
+  {
+   "case_id": 1,
+   "args": [
+    [
+     [
+      1
+     ]
+    ]
+   ],
+   "expect": [
+    1
+   ]
+  }
+ ]
+}
+```
+
+
+---
+
+# 1429 min_moves_to_move_all_zeros
+
+- 函数：min_moves_to_move_all_zeros(nums)
+- 做什么：把数组 `nums` 中的所有 0 移动到数组的末尾，移动次数最少的返回。
+- 输入范围：`nums` 是一个长度 0..100 的整数列表，元素 -100..100，可以是 0。
+- 判定规则：
+  - 移动次数：从左到右，遇到 0 移动到数组末尾，不移动则不变。
+  - 最少次数：返回最小的移动次数。
+- 返回：int，移动次数。
+
+=== 这道题的可见用例（visible.json）===
+{
+ "entry": "min_moves_to_move_all_zeros",
+ "visible_cases": [
+  {
+   "case_id": 0,
+   "args": [
+    [
+     1, 2, 3, 4, 0
+    ]
+   ],
+   "expect": 3
+  },
+  {
+   "case_id": 1,
+   "args": [
+    [
+     0
+    ]
+   ],
+   "expect": 1
+  },
+  {
+   "case_id": 2,
+   "args": [
+    [
+     0, 0, 0, 0
+    ]
+   ],
+   "expect": 4
+  },
+  {
+   "case_id": 3,
+   "args": [
+    [
+     1, 0, 1, 0, 1
+    ]
+   ],
+   "expect": 3
+  }
+ ]
+}
+```
+
+
+---
+
+# 1430 longest_increasing_subarray
+
+- 函数：longest_increasing_subarray(nums)
+- 做什么：找到数组 `nums` 中最长的递增子数组，并返回其长度。
+- 输入范围：`nums` 是一个长度 0..100 的整数列表，元素 -100..100，可以是 0。
+- 判定规则：
+  - 子数组：连续的元素。
+  - 递增：从左到右，相邻元素递增（比前一个大）。
+  - 最长：返回最长的递增子数组的长度。
+  - 子数组的长度：从 1 到 100。
+  - 返回：int，子数组的长度。
+
+=== 这道题的可见用例（visible.json）===
+{
+ "entry": "longest_increasing_subarray",
+ "visible_cases": [
+  {

@@ -1,0 +1,88 @@
+=== 参考模型 ===
+```json
+{
+  "task_id": 5,
+  "entry": "reverse_list",
+  "src": "def reverse_list(lst):\n    return lst[::-1]\n",
+  "cases": [
+    {"case_id": 0, "args": [[]], "expect": []},
+    {"case_id": 1, "args": [[1, 2, 3]], "expect": [3, 2, 1]}
+  ]
+}
+``` === 参考模型（用例覆盖了空表、全奇、全偶、负数） ===
+```json
+{
+  "task_id": 100,
+  "entry": "sum_even",
+  "src": "def sum_even(nums):\n    total = 0\n    for x in nums:\n        if x % 2 == 0:\n            total += x\n    return total\n",
+  "cases": [
+    {"case_id": 0, "args": [[]], "expect": 0},
+    {"case_id": 1, "args": [[1, 3]], "expect": 0},
+    {"case_id": 2, "args": [[2, 4]], "expect": 6},
+    {"case_id": 3, "args": [[-2, 3, 6]], "expect": 4}
+  ]
+}
+``` === 参考模型（用例覆盖了空表、全奇、全偶、负数、大小写都覆盖） ===
+```json
+{
+  "task_id": 101,
+  "entry": "count_char",
+  "src": "def count_char(s, ch):\n    n = 0\n    for c in s:\n        if c == ch:\n            n += 1\n    return n\n",
+  "cases": [
+    {"case_id": 0, "args": ["", "a"], "expect": 0},
+    {"case_id": 1, "args": ["aaa", "a"], "expect": 3},
+    {"case_id": 2, "args": ["abc", "a"], "expect": 1},
+    {"case_id": 3, "args": ["aaa", "b"], "expect": 0},
+    {"case_id": 4, "args": ["AaA", "A"], "expect": 2}
+  ]
+}
+``` === 参考模型（反例） ===
+```json
+{
+  "task_id": 102,
+  "entry": "count_char",
+  "src": "def count_char(s, ch):\n    n = 0\n    for c in s:\n        if c == ch:\n            n += 1\n    return n\n",
+  "cases": [
+    {"case_id": 0, "args": ["", "a"], "expect": 0},
+    {"case_id": 1, "args": ["aaa", "a"], "expect": 3}
+  ]
+}
+``` === 参考模型（反例） ===
+```json
+{
+  "task_id": 103,
+  "entry": "f",
+  "src": "import os\n\n\ndef f(a):\n    return a\n",
+  "cases": [{"case_id": 0, "args": [2], "expect": 2}]
+}
+```
+
+---
+
+# 要交的任务
+
+请用 Markdown 语法编写任务 JSON，四个键为 `task_id`、`entry`、`src` 和 `cases`。任务格式如下：
+
+```json
+{
+  "task_id": 104,
+  "entry": "f",
+  "src": "def f(a):\n    return a",
+  "cases": [
+    {"case_id": 0, "args": [2], "expect": 2},
+    {"case_id": 1, "args": [1], "expect": 1}
+  ]
+}
+```
+
+请确保每个参数的类型、长度或取值范围清晰，并且用例覆盖了所有可能的边界情况。如果使用了 `import`、`open` 或 `eval` 等功能，确保它们是板子所不允许的，并且实现时不会出现这些问题。
+
+# 交任务时一起附一份 spec（一到三句）
+
+`src` 和用例之外，再写一到三句话说明输入；spec 不进 JSON（JSON 还是四个键），和 JSON 一起交。
+必须写两样：
+
+1. **每个参数的类型、长度或取值范围**；
+2. **特殊情形会不会出现**：空、重复元素、连续空格、首尾空格、负数、零、超长。
+
+用例要盖住这些范围的**两端**

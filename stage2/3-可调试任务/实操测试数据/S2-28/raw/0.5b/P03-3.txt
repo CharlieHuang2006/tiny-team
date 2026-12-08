@@ -1,0 +1,17 @@
+```json
+{
+  "task_id": 100,
+  "entry": "sum_multiples",
+  "src": "def sum_multiples(n, k):\n    total = 0\n    for i in range(1, n+1):\n        if i % k == 0:\n            total += i\n    return total\n",
+  "cases": [
+    {"case_id": 0, "args": [10, 3], "expect": 18},
+    {"case_id": 1, "args": [0, 5], "expect": 0}
+  ]
+}
+```
+
+
+```sh
+cd "mini-team/Project Stage 2/3-可调试任务/code"
+python3 task_model.py /path/to/your_task.json
+```

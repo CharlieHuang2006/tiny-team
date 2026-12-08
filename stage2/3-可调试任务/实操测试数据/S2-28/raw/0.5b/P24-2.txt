@@ -1,0 +1,68 @@
+```sh
+cd "mini-team/Project Stage 2/3-可调试任务/code"
+python3 task_check.py /path/to/your_task.json
+```
+
+### 标准用例
+
+```
+{
+  "task_id": 43,
+  "entry": "count_leaves",
+  "src": "def count_leaves(nums):\n    leaves = 0\n    for n in nums:\n        if type(n) == list:\n            leaves += count_leaves(n)\n        else:\n            leaves += 1\n    return leaves\n",
+  "cases": [
+    {"case_id": 0, "args": [[]], "expect": 0},
+    {"case_id": 1, "args": [[1, 2]], "expect": 2},
+    {"case_id": 2, "args": [[1, [2], 3]], "expect": 1},
+    {"case_id": 3, "args": [[1, [2], 3, [4], 5]], "expect": 2}
+  ]
+}
+```
+```json
+{
+  "task_id": 44,
+  "entry": "count_leaves",
+  "src": "def count_leaves(nums):\n    leaves = 0\n    for n in nums:\n        if type(n) == list:\n            leaves += count_leaves(n)\n        else:\n            leaves += 1\n    return leaves\n",
+  "cases": [
+    {"case_id": 0, "args": [[1, 2, 3]], "expect": 1},
+    {"case_id": 1, "args": [[1, [2, 3], 4]], "expect": 2},
+    {"case_id": 2, "args": [[1, [2, 3, 4, 5]], "expect": 3},
+    {"case_id": 3, "args": [[1, [2, 3], 4, 5, [6]], "expect": 3}
+  ]
+}
+```
+```json
+{
+  "task_id": 45,
+  "entry": "count_leaves",
+  "src": "def count_leaves(nums):\n    leaves = 0\n    for n in nums:\n        if type(n) == list:\n            leaves += count_leaves(n)\n        else:\n            leaves += 1\n    return leaves\n",
+  "cases": [
+    {"case_id": 0, "args": [[1, 2, 3]], "expect": 1},
+    {"case_id": 1, "args": [[1, [2, 3], 4]], "expect": 2},
+    {"case_id": 2, "args": [[1, [2, 3, 4, 5]], "expect": 3},
+    {"case_id": 3, "args": [[1, [2, 3], 4, 5, [6, 7]], "expect": 4}
+  ]
+}
+```
+```json
+{
+  "task_id": 46,
+  "entry": "count_leaves",
+  "src": "def count_leaves(nums):\n    leaves = 0\n    for n in nums:\n        if type(n) == list:\n            leaves += count_leaves(n)\n        else:\n            leaves += 1\n    return leaves\n",
+  "cases": [
+    {"case_id": 0, "args": [[1, 2, 3]], "expect": 1},
+    {"case_id": 1, "args": [[1, [2, 3], 4]], "expect": 2},
+    {"case_id": 2, "args": [[1, [2, 3, 4, 5]], "expect": 3},
+    {"case_id": 3, "args": [[1, [2, 3], 4, 5, [6, 7, 8]], "expect": 4}
+  ]
+}
+```
+```json
+{
+  "task_id": 47,
+  "entry": "count_leaves",
+  "src": "def count_leaves(nums):\n    leaves = 0\n    for n in nums:\n        if type(n) == list:\n            leaves += count_leaves(n)\n        else:\n            leaves += 1\n    return leaves\n",
+  "cases": [
+    {"case_id": 0, "args": [[1, 2, 3]], "expect": 1},
+    {"case_id": 1, "args": [[1, [2, 3], 4]], "expect": 2},
+    {"case_id": 2,

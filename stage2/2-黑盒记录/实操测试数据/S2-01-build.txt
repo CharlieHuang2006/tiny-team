@@ -1,0 +1,8 @@
+# S2-01 build, 2026-11-29 01:44
+cmd: idf.py -B build-s2-usbprobe -D SDKCONFIG=$PWD/sdkconfig.s2-usbprobe -D SDKCONFIG_DEFAULTS="sdkconfig.t16-edge;sdkconfig.defaults.usb;sdkconfig.defaults.s2probe" build
+1273:Project build complete. To flash, run:
+-rw-r--r--@ 1 user  staff  916688 Nov 29 01:39 ~/esp/mini-team/edge/bench/build-s2-usbprobe/chaos_bench.bin
+554:CONFIG_BENCH_USBMEM=y
+556:CONFIG_BENCH_S2_PROBE=y
+564:CONFIG_BENCH_MESH=y
+1231:CONFIG_ESP_CONSOLE_SECONDARY_NONE=y

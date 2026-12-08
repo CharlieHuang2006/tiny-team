@@ -1,0 +1,92 @@
+在本地运行 task_check.py 检查，如果通过就提交你的任务 JSON 对象。
+
+### 任务说明（给 LLM coding agent）
+
+你是一个 LLM 编码 agent，需要根据给定的模板任务格式，编写一个满足要求的 JSON 对象。这个 JSON 对象应该包含一个函数 `count_char`，该函数接受两个参数 `s` 和 `ch`，返回一个整数，表示字符串 `s` 中字符 `ch` 出现的次数。你只需要实现这个函数，不需要任何其他功能。这个函数的实现应该简单易懂，使用内置函数和字面量即可。你的任务是编写一个符合要求的 JSON 对象，该对象包含一个函数 `count_char`，该函数接受两个参数 `s` 和 `ch`，返回一个整数，表示字符串 `s` 中字符 `ch` 出现的次数。你只需要实现这个函数，不需要任何其他功能。这个函数的实现应该简单易懂，使用内置函数和字面量即可。=== 这道题的可见用例（visible.json）===
+{
+ "entry": "flatten_sum",
+ "visible_cases": [
+  {
+   "case_id": 0,
+   "args": [
+    []
+   ],
+   "expect": 0
+  },
+  {
+   "case_id": 1,
+   "args": [
+    [
+     1,
+     2
+    ]
+   ],
+   "expect": 3
+  }
+ ]
+}
+=== 现在轮到你 ===
+按上面的模板交一个任务 JSON：四个键 task_id、entry、src、cases，task_id 用 2。只输出这个 JSON 对象，不要解释，不要代码块围栏。
+在本地运行 task_check.py 检查，如果通过就提交你的任务 JSON 对象。
+
+### 任务说明（给 LLM coding agent）
+
+你是一个 LLM 编码 agent，需要根据给定的模板任务格式，编写一个满足要求的 JSON 对象。这个 JSON 对象应该包含一个函数 `flatten_sum`，该函数接受一个参数 `nums`，返回一个整数，表示列表 `nums` 中所有整数的和。你只需要实现这个函数，不需要任何其他功能。这个函数的实现应该简单易懂，使用内置函数和字面量即可。这个函数的实现应该简单易懂，使用内置函数和字面量即可。=== 这道题的可见用例（visible.json）===
+{
+ "entry": "flatten_sum",
+ "visible_cases": [
+  {
+   "case_id": 0,
+   "args": [
+    []
+   ],
+   "expect": 0
+  },
+  {
+   "case_id": 1,
+   "args": [
+    [
+     1,
+     2
+    ]
+   ],
+   "expect": 3
+  }
+ ]
+}
+=== 现在轮到你 ===
+按上面的模板交一个任务 JSON：四个键 task_id、entry、src、cases，task_id 用 3。只输出这个 JSON 对象，不要解释，不要代码块围栏。
+在本地运行 task_check.py 检查，如果通过就提交你的任务 JSON 对象。
+
+### 任务说明（给 LLM coding agent）
+
+你是一个 LLM 编码 agent，需要根据给定的模板任务格式，编写一个满足要求的 JSON 对象。这个 JSON 对象应该包含一个函数 `sum_even`，该函数接受一个参数 `nums`，返回一个整数，表示列表 `nums` 中所有偶数的和。你只需要实现这个函数，不需要任何其他功能。这个函数的实现应该简单易懂，使用内置函数和字面量即可。这个函数的实现应该简单易懂，使用内置函数和字面量即可。=== 这道题的可见用例（visible.json）===
+{
+ "entry": "flatten_sum",
+ "visible_cases": [
+  {
+   "case_id": 0,
+   "args": [
+    []
+   ],
+   "expect": 0
+  },
+  {
+   "case_id": 1,
+   "args": [
+    [
+     1,
+     2
+    ]
+   ],
+   "expect": 3
+  }
+ ]
+}
+=== 现在轮到你 ===
+按上面的模板交一个任务 JSON：四个键 task_id、entry、src、cases，task_id 用 4。只输出这个 JSON 对象，不要解释，不要代码块围栏。
+在本地运行 task_check.py 检查，如果通过就提交你的任务 JSON 对象。
+
+### 任务说明（给 LLM coding agent）
+
+你是一个 LLM 编码 agent，需要根据给定的模板任务格式，编写一个满足要求的 JSON 对象。这个 JSON 对象应该包含一个函数 `sum_even

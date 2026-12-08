@@ -1,0 +1,10 @@
+```json
+{
+  "task_id": 107,
+  "entry": "longest_word",
+  "src": "def longest_word(s):\n    return max(s.split(), key=len)\n",
+  "cases": [
+    {"case_id": 0, "args": ["a bb ccc"], "expect": "ccc"},
+    {"case_id": 1, "args": ["a bb ccc", "a b ccc"], "expect": "ccc"},
+    {"case_id": 2, "args": ["a bb ccc", "a b ccc", "a b ccc", "a b ccc"], "expect": "ccc"},
+    {"case_id": 3, "args": ["a bb ccc", "a b ccc", "a b ccc", "a b ccc", "a b ccc", "a b ccc", "a b ccc", "a b ccc", "a b ccc", "a b ccc", "a b ccc", "a b ccc", "a b ccc", "a b ccc", "a b ccc", "a b ccc", "a b ccc", "a b ccc", "a b ccc", "a b ccc", "a b ccc", "a b ccc", "a b ccc", "a b ccc", "a b ccc", "a b ccc", "a b ccc", "a b ccc", "a b ccc", "a b ccc", "a b ccc", "a b ccc", "a b ccc", "a b ccc", "a b ccc", "a b ccc", "a b ccc", "a b ccc", "a b ccc", "a b ccc", "a b ccc", "a b ccc", "a b ccc", "a b ccc", "a b ccc", "a b ccc", "a b ccc", "a b ccc", "a b ccc", "a b ccc", "a b ccc", "a b ccc", "a b ccc", "a b ccc", "a b ccc", "a b ccc", "a b ccc", "a b ccc", "a b ccc", "a b ccc", "a b ccc", "a b ccc", "a b ccc", "a b ccc", "a b ccc", "a b ccc", "a b ccc", "a b ccc", "a b ccc", "a b ccc", "a b ccc", "a b ccc", "a b ccc", "a b ccc", "a b ccc", "a b ccc", "a b ccc", "a b ccc", "a b ccc", "a b ccc", "a b ccc", "a b ccc", "a b ccc", "a b ccc", "a b ccc", "a b ccc", "a b ccc", "a b ccc", "a b ccc", "a b ccc", "a b ccc", "a b ccc", "a b ccc", "a b ccc", "a b ccc", "a b ccc", "a b ccc", "a b ccc", "a b ccc", "a b ccc", "a b ccc", "a b ccc", "a b ccc", "a b ccc", "a b ccc", "a b ccc", "a b ccc", "a b ccc", "a b ccc", "a b ccc", "a b ccc", "a b ccc", "a b ccc", "a b ccc", "a b ccc", "a b ccc", "a b ccc", "a b ccc", "a b ccc", "a b ccc", "a b ccc", "a b ccc", "a b ccc", "a b ccc", "a b ccc", "a b ccc", "a b ccc", "a b ccc", "a b ccc", "a b ccc", "a b ccc", "a b ccc", "a b ccc", "a b ccc", "a b ccc", "a b ccc", "a b ccc", "a b ccc", "a b ccc", "a b ccc", "a b ccc", "a b ccc", "a b ccc", "a b ccc", "a b ccc",

@@ -1,0 +1,19 @@
+# port=/dev/cu.usbserial-COORD baud=115200 boot=8.0s requests=2
+[   0.00s boot] [0m
+[   0.00s] root, vote(,)<><>
+[   0.00s] [0;32mI (514125) mesh: mesh event id=8ax:12, root, vote(,)<><>
+[   1.30s] [0;32mI (488355) mesh: mesh event id=I (516995) mesh: [wifi]disconnected reason:201(), continuous:5/max:12, root, vote(,)<><>
+[   1.30s] [0;32mI (516995) mesh: mesh event id=8[0m
+[   4.16s] I (519855) mesh: [wifi]disconnected reason:201(), continuous:6/max:12, root, vote(,)<><>
+[   4.16s] [0;32mI (519855) mesh: mesh event id=8[0m
+[   7.03s] I (522725) mesh: [wifi]disconnected reason:201(), continuous:0/max:12, root, vote(,)<><>
+[   7.03s] [0;32mI (522725) mesh: mesh event id=8[0m
+[   8.10s req00] >>> {"t":"cc","i":800,"o":"mv","r":7,"w":1,"n":2,"M":"00020003","v":"00050007","to":"coordinator"}
+[   8.12s req00] [local] {"k":"r","i":800,"r":7,"s":"ok","v":"001f","c":"5748"}
+[   9.19s req01] >>> {"t":"cc","i":801,"o":"crc","r":8,"v":"00112233","to":"coordinator"}
+[   9.21s req01] [local] {"k":"r","i":801,"r":8,"s":"ok","v":"24c2316d","c":"7f2b"}
+[   9.89s] [0;32mI (525585) mesh: mesh event id=8[0m
+[   9.89s] I (525585) mesh: [wifi]disconnected reason:201(), continuous:1/max:12, root, vote(,)<><>
+[  12.76s tail] I (528455) mesh: [wifi]disconnected reason:201(), continuous:2/max:12, root, vote(,)<><>
+[  12.76s] [0;32mI (528455) mesh: mesh event id=8[0m
+# done, pending=2

@@ -1,0 +1,14 @@
+{
+  "task_id": 2218,
+  "entry": "caesar_lower",
+  "src": "def caesar_lower(s, k):\n    k = k % 26\n    out = \"\"\n    for c in s:\n        if \"a\" <= c <= \"z\":\n            out += chr((ord(c) - ord(\"a\") + k) % 26 + ord(\"a\"))\n        else:\n            out += c\n    return out\n",
+  "cases": [
+    {"case_id": 0, "args": ["abc", 1], "expect": "bcd"},
+    {"case_id": 1, "args": ["xyz", 3], "expect": "abc"},
+    {"case_id": 2, "args": ["abc", 0], "expect": "abc"},
+    {"case_id": 3, "args": ["", 5], "expect": ""},
+    {"case_id": 4, "args": ["hello world", 2], "expect": "jgnnq yqtnf"},
+    {"case_id": 5, "args": ["z", 1], "expect": "a"},
+    {"case_id": 6, "args": ["abc", 25], "expect": "zab"}
+  ]
+}

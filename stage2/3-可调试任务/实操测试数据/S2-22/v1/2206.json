@@ -1,0 +1,15 @@
+{
+  "task_id": 2206,
+  "entry": "count_primes_upto",
+  "src": "def count_primes_upto(n):\n    count = 0\n    i = 2\n    while i <= n:\n        if _is_prime(i):\n            count += 1\n        i += 1\n    return count\n\n\ndef _is_prime(n):\n    if n < 2:\n        return False\n    d = 2\n    while d * d <= n:\n        if n % d == 0:\n            return False\n        d += 1\n    return True\n",
+  "cases": [
+    {"case_id": 0, "args": [0], "expect": 0},
+    {"case_id": 1, "args": [1], "expect": 0},
+    {"case_id": 2, "args": [2], "expect": 1},
+    {"case_id": 3, "args": [10], "expect": 4},
+    {"case_id": 4, "args": [30], "expect": 10},
+    {"case_id": 5, "args": [97], "expect": 25},
+    {"case_id": 6, "args": [100], "expect": 25},
+    {"case_id": 7, "args": [200], "expect": 46}
+  ]
+}

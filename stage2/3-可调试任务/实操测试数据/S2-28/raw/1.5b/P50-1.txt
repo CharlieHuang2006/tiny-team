@@ -1,0 +1,54 @@
+=======
+```
+{"task_id": 7, "entry": "count_char", "src": "def count_char(s, ch):\n    n = 0\n    for c in s:\n        if c == ch:\n            n += 1\n    return n\n", "cases": [{"case_id": 0, "args": ["", "a"], "expect": 0}, {"case_id": 1, "args": ["aaa", "a"], "expect": 3}]}
+```=======
+=======
+```
+{"task_id": 101, "entry": "sum_even", "src": "def sum_even(nums):\n    total = 0\n    for x in nums:\n        if x % 2 == 0:\n            total += x\n    return total\n", "cases": [{"case_id": 0, "args": [[]], "expect": 0}, {"case_id": 1, "args": [[1, 3]], "expect": 0}, {"case_id": 2, "args": [[2, 4]], "expect": 6}, {"case_id": 3, "args": [[-2, 3, 6]], "expect": 4}]
+```=======
+=======
+```
+{"task_id": 102, "entry": "count_char", "src": "def count_char(s, ch):\n    n = 0\n    for c in s:\n        if c == ch:\n            n += 1\n    return n\n", "cases": [{"case_id": 0, "args": ["", "a"], "expect": 0}, {"case_id": 1, "args": ["aaa", "a"], "expect": 3}, {"case_id": 2, "args": ["abc", "a"], "expect": 1}, {"case_id": 3, "args": ["aaa", "b"], "expect": 0}, {"case_id": 4, "args": ["AaA", "A"], "expect": 2}]
+```=======
+=======
+
+## 注意事项
+
+- 如果用例没有实现，"REJECT cases"；
+- 如果实现但判错，"ERROR cases"；
+- 如果实现但超时，"TIMEOUT cases"；
+- 如果实现但内存不足，"MEMORY cases"；
+- 如果实现但用例错误，"REJECTED cases"。
+
+**板子会自动运行你的代码，你不用自己运行**。注意，你的任务 JSON 里没有 `src` 和 `cases`，只有 `entry`，这是 `task_check.py` 的要求，你必须自检。
+
+（下面都是 `task_check.py` 实跑输出。四份 JSON 只差这一处：`"task_id"` 各不同，其余键同
+`{"entry": "f", "src": "def f(a):\n    return a\n"}`。）
+
+```
+# 1) expect 套 4 层
+"cases": [{"case_id": 0, "args": [[]], "expect": [[[[1]]]]}]
+OK 1 cases
+
+# 2) expect 套 5 层
+"cases": [{"case_id": 0, "args": [[]], "expect": [[[[[1]]]]]}]
+REJECT cases[0].expect[0][0][0][0]: nested deeper than 4
+
+# 3) args 里那个参数套 3 层（加 args 自己这层 = 总数 4）
+"cases": [{"case_id": 0, "args": [[[[1]]]], "expect": [[[1]]]}]
+OK 1 cases
+
+# 4) args 里那个参数套 4 层（总数 5）
+"cases": [{"case_id": 0, "args": [[[[[1]]]]], "expect": [[[1]]]}]
+REJECT cases[0].args[0][0][0][0]: nested deeper than 4
+```
+
+## 2. 不许用的东西（打包时直接拒收）
+
+| 不许 | 原因 | 换成 |
+|---|---|---|
+| `import ...` / `from ... import` | 沙箱里没有任何模块，import 也被封 | 只用内置函数和字面量 |
+| `open` | 板子不让碰文件 | — |
+| `eval` / `exec` / `compile` | 现编现跑，绕过检查 | 写清楚的代码 |
+| `getattr` / `setattr` / `delattr` / `hasattr` / `globals` / `locals` / `vars` / `dir` | 内省能绕过一切 | 直接写属性名 |
+| `class

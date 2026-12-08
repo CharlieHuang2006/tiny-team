@@ -1,0 +1,48 @@
+```json
+{
+  "task_id": 1409,
+  "entry": "int_to_base",
+  "src": "def int_to_base(n, base):\n    if n == 0:\n        return '0'\n    if n < 0:\n        return '-' + int_to_base(-n, base)\n    digits = []\n    while n > 0:\n        digits.append(int(n % base))\n        n //= base\n    return ''.join(str(d) for d in digits[::-1])",
+  "cases": [
+    {"case_id": 0, "args": [0, 2], "expect": "0"},
+    {"case_id": 1, "args": [10, 2], "expect": "1010"},
+    {"case_id": 2, "args": [10, 16], "expect": "aef"},
+    {"case_id": 3, "args": [10, 36], "expect": "aef"},
+    {"case_id": 4, "args": [-1, 2], "expect": "-1"},
+    {"case_id": 5, "args": [100, 10], "expect": "110100"},
+    {"case_id": 6, "args": [100, 16], "expect": "3e8"},
+    {"case_id": 7, "args": [100, 36], "expect": "3e8"},
+    {"case_id": 8, "args": [1000, 10], "expect": "1111000"},
+    {"case_id": 9, "args": [1000, 16], "expect": "3e3"},
+    {"case_id": 10, "args": [1000, 36], "expect": "3e3"}
+  ]
+}
+```json
+```json
+{
+  "task_id": 1409,
+  "entry": "int_to_base",
+  "src": "def int_to_base(n, base):\n    if n == 0:\n        return '0'\n    if n < 0:\n        return '-' + int_to_base(-n, base)\n    digits = []\n    while n > 0:\n        digits.append(int(n % base))\n        n //= base\n    return ''.join(str(d) for d in digits[::-1])",
+  "cases": [
+    {"case_id": 0, "args": [0, 2], "expect": "0"},
+    {"case_id": 1, "args": [10, 2], "expect": "1010"},
+    {"case_id": 2, "args": [10, 16], "expect": "aef"},
+    {"case_id": 3, "args": [10, 36], "expect": "aef"},
+    {"case_id": 4, "args": [-1, 2], "expect": "-1"},
+    {"case_id": 5, "args": [100, 10], "expect": "110100"},
+    {"case_id": 6, "args": [100, 16], "expect": "3e8"},
+    {"case_id": 7, "args": [100, 36], "expect": "3e8"},
+    {"case_id": 8, "args": [1000, 10], "expect": "1111000"},
+    {"case_id": 9, "args": [1000, 16], "expect": "3e3"},
+    {"case_id": 10, "args": [1000, 36], "expect": "3e3"}
+  ]
+}
+```json
+```json
+{
+  "task_id": 1409,
+  "entry": "int_to_base",
+  "src": "def int_to_base(n, base):\n    if n == 0:\n        return '0'\n    if n < 0:\n        return '-' + int_to_base(-n, base)\n    digits = []\n    while n > 0:\n        digits.append(int(n % base))\n        n //= base\n    return ''.join(str(d) for d in digits[::-1])",
+  "cases": [
+    {"case_id": 0, "args": [0, 2], "expect": "0"},
+    {"case_id": 1, "args": [10,

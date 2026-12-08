@@ -1,0 +1,77 @@
+=== 好的 ===
+```
+{
+  "task_id": 100,
+  "entry": "count_substr",
+  "src": "def count_substr(s, sub):\n    n = 0\n    i = 0\n    while i < len(s):\n        if s[i:i+len(sub)] == sub:\n            n += 1\n            i += len(sub)\n        else:\n            i += 1\n    return n\n",
+  "cases": [
+    {"case_id": 0, "args": ["", "a"], "expect": 0},
+    {"case_id": 1, "args": ["aaa", "a"], "expect": 3}
+  ]
+}
+``` === 不好的 ===
+```
+{
+  "task_id": 100,
+  "entry": "count_substr",
+  "src": "def count_substr(s, sub):\n    n = 0\n    i = 0\n    while i < len(s):\n        if s[i:i+len(sub)] == sub:\n            n += 1\n            i += len(sub)\n        else:\n            i += 1\n    return n\n",
+  "cases": [
+    {"case_id": 0, "args": ["", "a"], "expect": 1}
+  ]
+}
+``` === 死循环 ===
+```
+{
+  "task_id": 100,
+  "entry": "count_substr",
+  "src": "def count_substr(s, sub):\n    n = 0\n    i = 0\n    while i < len(s):\n        if s[i:i+len(sub)] == sub:\n            n += 1\n            i += len(sub)\n        else:\n            i += 1\n    return n\n",
+  "cases": [
+    {"case_id": 0, "args": ["aaa", "aa"], "expect": 0}
+  ]
+}
+``` === 大整数 ===
+```
+{
+  "task_id": 100,
+  "entry": "count_substr",
+  "src": "def count_substr(s, sub):\n    n = 0\n    i = 0\n    while i < len(s):\n        if s[i:i+len(sub)] == sub:\n            n += 1\n            i += len(sub)\n        else:\n            i += 1\n    return n\n",
+  "cases": [
+    {"case_id": 0, "args": ["aaa", "aaa"], "expect": 1}
+  ]
+}
+``` === 文件 ===
+```
+{
+  "task_id": 100,
+  "entry": "count_substr",
+  "src": "def count_substr(s, sub):\n    n = 0\n    i = 0\n    while i < len(s):\n        if s[i:i+len(sub)] == sub:\n            n += 1\n            i += len(sub)\n        else:\n            i += 1\n    return n\n",
+  "cases": [
+    {"case_id": 0, "args": ["aaa", "a"], "expect": 1}
+  ]
+}
+``` === 随机数 ===
+```
+{
+  "task_id": 100,
+  "entry": "count_substr",
+  "src": "def count_substr(s, sub):\n    n = 0\n    i = 0\n    while i < len(s):\n        if s[i:i+len(sub)] == sub:\n            n += 1\n            i += len(sub)\n        else:\n            i += 1\n    return n\n",
+  "cases": [
+    {"case_id": 0, "args": ["aaa", "a"], "expect": 1}
+  ]
+}
+``` === 时间 ===
+```
+{
+  "task_id": 100,
+  "entry": "count_substr",
+  "src": "def count_substr(s, sub):\n    n = 0\n    i = 0\n    while i < len(s):\n        if s[i:i+len(sub)] == sub:\n            n += 1\n            i += len(sub)\n        else:\n            i += 1\n    return n\n",
+  "cases": [
+    {"case_id": 0, "args": ["aaa", "a"], "expect": 1}
+  ]
+}
+``` === 首尾空格 ===
+```
+{
+  "task_id": 100,
+  "entry": "count_substr",
+  "src": "def count_substr(s, sub):\n    n = 0\n    i = 0\n    while i < len(s):\n        if s[i:i+len(sub)] == sub:\n            n += 1

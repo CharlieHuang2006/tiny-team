@@ -1,0 +1,27 @@
+01-exact-pass                  ok       lib=2e73eaaf up=True sync=True; 
+02-exact-fail                  ok       
+03-rstrip-forgives-trailing-spaces ok       lib=5fe5f15b up=True sync=True; 
+04-rstrip-forgives-crlf        ok       lib=7bab5366 up=True sync=True; 
+05-rstrip-does-not-forgive-content ok       lib=83c964bc up=True sync=True; 
+06-rstrip-forgives-trailing-blank-lines ok       lib=cd37d2a8 up=True sync=True; 
+07-exact-missing-final-newline-fails ok       lib=5713f2c4 up=True sync=True; 
+08-unknown-task                ok       lib=2e73eaaf up=True sync=True; 
+09-unknown-case                ok       
+10-empty-pass                  ok       lib=f8a06b4d up=True sync=True; 
+11-empty-fail                  ok       lib=0e98f17a up=True sync=True; 
+12-two-fragments-pass          ok       lib=41085aab up=True sync=True; 
+13-six-fragments-pass          ok       lib=208e5e66 up=True sync=True; 
+14-two-fragments-fail          ok       lib=41085aab up=True sync=True; 
+15-length-mismatch-error       ok       lib=2e73eaaf up=True sync=True; 
+16-sha-mismatch-error          ok       
+17-fragment-count-changed      ok       refused, no reply
+18-fragment-for-unknown-request ok       refused, no reply
+19-oversize-frame              ok       refused, no reply
+20-out-of-order-fragments      ok       reply on retry 2; 
+21-duplicate-fragment          ok       
+22-request-interrupts-request  ok       lib=2e73eaaf up=True sync=True; 
+23-mismatch-a-fail-b-pass      ok       
+24-mismatch-a-pass-b-fail      ok       
+25-mismatch-a-unknown-b-pass   ok       
+summary: 25 ok, 0 mismatch, 1 unexpected (43.1 s)
+evidence: ../实操测试数据/S2-07-vectors.txt (7562 B)

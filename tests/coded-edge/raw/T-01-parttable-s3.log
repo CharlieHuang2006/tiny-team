@@ -1,0 +1,4 @@
+Reading from 0x00008c00 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 100.0% 3.00kB/3.00kB [0s] 
+Read 3072 bytes from 0x00008000 in 0.3 seconds (88.1 kbit/s) to 'T-01-parttable-s3.bin'.
+
+Hard resetting via RTS pin...
